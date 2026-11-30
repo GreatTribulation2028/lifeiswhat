@@ -1,5 +1,6 @@
-// 宗教 | 由 htnl_build_news_js.py ＋htnl_semantic_reroute.py 生成 | 共 163 條
+// 宗教 | 由 htnl_build_news_js.py ＋htnl_semantic_reroute.py 生成 | 共 164 條
 var DATA_RELIGION = `
+2026-11-30	爭鮮「薑片熱水」邪教喝法爆紅！員工目睹傻眼：外國人還加黑糖包	https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Jem9ycjZHT3pScUZ4Z2IzVngyb0V5VlJkLU5wYzdvSG95WC1qVFNsM0lrS2ZNU1JsdFBrUDBZdDBvdG5LdmpFQnBzZF_SAVJBVV95cUxOOW8yWE5UekktSVo2d3VHX0JWdlhqN293aGVVSXFwa29QUDkzR1R2aGxsZDlPVkg4MXNwLVpNWThjU2tDSWhhOVAtYmp6WUJWXzdn?oc=5	異端邪教	-
 2026-11-27	肯亞絕食邪教奪上百命 邪教領袖再判123起過失殺人罪	https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QNGU4d3NJRkQ2SGRWU1czN29OMkhkQ1dQVXNhcHVsb3FIV0JCbUgyTXlCUE91MHF1MkFUVzRFVE9uS1Nqd3dubmloRUFuTUtES1Y5V1YyZ1dTZDFkWG1OVA?oc=5	異端邪教	-
 2026-11-27	美國新國會LGBT議員創新高 基督徒憂宗教自由受威脅	https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SNWpzNER1aEFfOURlelphRlE0ekZXclZDOTlxWV8wT1JYdkp1dTdUaGtoYmxyTmtkempFVHdwXzJVbFN2cTdCRUxVTzdXU1YyeWhXUENOVHIwQQ?oc=5	宗教	-
 2026-11-27	洋流為何讓人感動落淚？ 陳沂：通常只有「邪教」才會這樣	https://news.google.com/rss/articles/CBMigwFBVV95cUxNVmhad0REbmNhMlJ4NXFCekFqQmk4QTlBd0RuamFHdXV5UmluZm8xaDRwUVVScjk5NkR2VEZ5czVrdnJRcHhyUXA2cXNXNWRjcUtrdzc2SlBTMjh4MS1KM1VNNFZNYW52cFJjOUkwWTZQZFV4N3cwTjV3RktfYlhUalpYQQ?oc=5	異端邪教	-

@@ -1,5 +1,6 @@
-// 瘟疫 | 由 htnl_build_news_js.py ＋htnl_semantic_reroute.py 生成 | 共 806 條
+// 瘟疫 | 由 htnl_build_news_js.py ＋htnl_semantic_reroute.py 生成 | 共 807 條
 var DATA_PLAGUE = `
+2026-11-30	流感疫苗為何並非「即時生效」？	https://news.google.com/rss/articles/CBMi6AFBVV95cUxPXzRtZS1ib3Rtd3FFcVNBSWxwak5HOTd2blNtQ1k2WVpqbmpDbm50Yjd4RnFlZlhtdUxjRmpGamVSX1ZWbnlCUDlBSUxVRUEzdHdVSVgzQm5pY2FHdzUyMlZzTnM4ZzBUWUlsR3FnX2t3Q2FSQjZfYU9JWHBWV0t6cGdkejVEa1h2Q1dTbl8wY0Vmb3FpRGRMNTdRNlZYalIzQnk5VTdVU2MwVDRTX29UYzN3MEpkWlhjUVB1THdtUHgxRmN6cVlha2hPUjdpbHFubUNHckREcnh0S2hqWWJRN2tPb1d1Ym1o?oc=5	疫苗	-
 2026-11-29	貝勒可攜式噬菌體濃縮器發現36種新病毒，全新腸道病毒目同步現形	https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XRXhRR29MOVU2Tjdfdl9tR1dqa3pMckhhZl8ydks0ZG1CLS1DZjUxQjRINXhlQ2FIdldXSDJZUTN0RnJ0QXloQ2tKZmxWU2NBZFhSeUYyNVh6Y08yMkxB?oc=5	其他瘟疫	-
 2026-11-29	流感接種創新高、肺鏈疫苗也升溫 基層醫憂錯失防疫黃金期	https://news.google.com/rss/articles/CBMiUEFVX3lxTE96blhmQ1BLaUh4YW40NENVNThmRWQySHJlNWdHVHNzc1R0czcwXzZndllLMzY0S2xOcWJRaWFQNzJnWUUta3dDU1ZxM2JidHdo0gFWQVVfeXFMTmktdEFiQUNrNy1weFNVanJ6NTdSVHJseXN6WkxkVjBTQ0tOTXRQNndPVURtNTc5RkZmam1xTF9odGY2b2F1aDBOdWN2UDJjU3o3T016a1E?oc=5	疫苗	-
 2026-11-29	夏冬流感緊密銜接 專家籲外遊前盡快打齊疫苗	https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QU2RkVjk4UXRzaDVWazRDZW9TTW15a2xrWjhYMHMxSWZDdnotN3JxZUFUQ0Fic2R4YVVERW9PckNkejhFTUdSRkxSRkxjb0lUUHE4SGI3RlN2Y3pCcmRab3lR?oc=5	疫苗	-

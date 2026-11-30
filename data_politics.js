@@ -1,6 +1,7 @@
-// 政治 | 由 htnl_build_news_js.py ＋htnl_semantic_reroute.py 生成 | 共 265 條
+// 政治 | 由 htnl_build_news_js.py ＋htnl_semantic_reroute.py 生成 | 共 266 條
 var DATA_POLITICS = `
 2026-11-30	瑞士公投通過准向36參戰國軍售 亞洲1國入列 烏克蘭仍被禁售	https://news.google.com/rss/articles/CBMilANBVV95cUxPLVEtYnhHbHJBdkUwY0xTS3p1S1BXdF9DVlZFek5peC1yR1pKTlZpVWJxbk9SaWtIbFZwSmItdkVFRTFTaXgxcXBhaXJwckhnQXdkZ2EzWVpMM3B5YWtxWWd4VG9CUWdKMDRhR0R5TXJUY0RzcHFDam5MSFRfY0JiQ2hkMVFZMFh4T2hBSlBNOEhHY1BnS3ZnVG1iMUw2bmJ0WV9KUldEREt6YktLbFBjLUt6MmRSR2tkOTAwaGg0bHljcDAwZkZMd08zX3pfS21uV1g4UllKRXNOempabzNtQmU5dlBXQlRRNjQwWGNNaWROZFVQR0pnekd5azNEeFdGS0lmbTBBQ042V2xTaVNPMVNYenNYWWtoNk1nTWxFYkpMNE1HY053b1RLcElSbU01akowN0dHQmhNeE44dUNCUmhKeWJfZEhncmZ2VktzWFFlLVFPbi14TnFqd3A3UkwyRFpZYjhOUUtEUURQT2FzVnJNSVhYUFhfdEMtVWxQUS1jc0RQN0FULUZrZ3poTDFtQkc1RA?oc=5	政治	-
+2026-11-30	何欣純才當選！網急催「普發5萬」：兩年內沒發錢就罷免	https://www.ettoday.net/news/20261130/3280993.htm	大選	-
 2026-11-28	連跑4地「為小雞打氣」才有空投票 許淑華盼南投投票率破七成	https://www.ettoday.net/news/20261128/3279911.htm	大選	-
 2026-11-28	超多人遇到！投票被問「要不要領公投票」網炸鍋 規定曝光	https://www.ettoday.net/news/20261128/3279908.htm	大選	-
 2026-11-28	苗栗投票傳2起違規！竹南公投票遭攜出 外籍看護陪長者投票竟接手機	https://news.ltn.com.tw/news/society/breakingnews/5656289	大選	-
