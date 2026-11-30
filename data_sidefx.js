@@ -1,5 +1,6 @@
-// 藥物副作用 | 由 htnl_build_news_js.py ＋htnl_semantic_reroute.py 生成 | 共 46 條
+// 藥物副作用 | 由 htnl_build_news_js.py ＋htnl_semantic_reroute.py 生成 | 共 47 條
 var DATA_SIDEFX = `
+2026-11-30	瘦瘦針驚傳意外副作用！使用者嗅覺竟變敏銳 掀香水收藏熱	https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDRGh5d3Q4ZWppbDlzNDY5Qi1qd3htWGRlUUZLODNsZTBaZ2Fxclh4LTNfb1FTWjRFdmlMY3hucTlrdjMzTHR5V3JzbFJnUjN1?oc=5	生殖其他	-
 2026-11-26	日本國防預算暴增副作用？ 加速自衛官被民間企業挖角| 亞太局勢	https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzbF9uS1Bzcy1meV9PMmRvU21vc0tVQWgxbnlHVjFJTDk2NUd5YXowY0gzWkhEeDFEVFdscGVPNmItVnBIcmw1OU9KNWRuUjBzdGh3Yk91bw?oc=5	生殖其他	-
 2026-11-22	【專題】頭期款只要5%就能買房！澳洲出手救首購族 半年後出現副作用 | 上報	https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vNnVkYmVxd3JiMk9Zc0ZlaHNPNk9BY29PSGVvUVlTRmtLQTJ2MGdzd0VycGpOT2FaMjRsSHIwSzBDcG9oV2lENjB5NkpNdWtlZS16TDF3?oc=5	生殖其他	-
 2026-11-21	限空猛藥雙面刃 小心副作用	https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdVNIdHRWOHJPaUJtMm9Zejh4dnliUGppWUJxN19SM1lIMXlvU0EwdTdudHpJR284ZVJCYlgzMzNyYklDdGZCejNhdFczdktYWHo2T2R0U1JYZE1hazVkMzVWRk0tMlFmMDEtUjBMckhYaFVNU2dRTXQyaWxYLXNCYmZPSnpZSDFvLTQtSC0yU09ENTJRVVhRczlTNEhXNVpSQVZxT1JadmV5bUlQWHBUc2tiNVRRNW5fVkZtcjk3M1k2UFNkTEJaWlJydVpaMEJfRDJfVm8yWW42WDFGMFF5alZ4TDQ?oc=5	生殖其他	-
