@@ -1,6 +1,7 @@
-// 自殺 | 由 htnl_suicide_split.py ＋htnl_semantic_reroute.py 生成 | 共 1429 條
+// 自殺 | 由 htnl_suicide_split.py ＋htnl_semantic_reroute.py 生成 | 共 1430 條
 var DATA_SUICIDE = `
 2026-12-01	診所院長墜樓亡 疑遭女牙助掏空3000萬	https://www.ettoday.net/news/20261201/3281223.htm	跳樓墮樓	-
+2026-12-01	白頭海鵰鉛中毒虛弱站草地 民眾不救「圍觀搶拍照」無奈安樂死	https://pets.ettoday.net/news/3281417	其他方式	-
 2026-12-01	楊承勳割頸案！家屬簽國賠協議促校園改革 喊話新任首長強化校安	https://www.ettoday.net/news/20261201/3281515.htm	割腕自殘	-
 2026-11-30	獨家踢爆｜蛇蠍女周旋5男生3子！蕭美琴鄰居牙醫墜樓亡盜千萬搞垮診所「我要毀了你」（壹蘋10點強打）	https://news.google.com/rss/articles/CBMif0FVX3lxTE9uXzNMSlhWeEtKZENIV1YxZmE1MGtrU3pVWFhQWFhMRE9Dcm43RjdFNFdPR2JLam1BX2U4eVBJRFk0b0RoRDA3VGhweG1YWUNRelIxYW5GbUE3OGk0cXNvb1p6dEV6eDIxLUJLSXF4cjRPaENzcGtiaHRvRjRoeHM?oc=5	跳樓墮樓	-
 2026-11-30	牙醫院長無故墜樓亡? 家屬控女員工捲款千萬逼走絕路－民視新聞- 民視新聞網	https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5kcDhRZDh6Z2VtZW81OWNFVXduV09fUXhZa01YNkFDX29mN3ZrdHVuQjV2X0RjWnp3N0d3TjhMZWlLc256Ti1oX3dRVHR0MVk2S0JudG1Icmp1VGdFNmxWZnZfemdWSWM?oc=5	跳樓墮樓	-
