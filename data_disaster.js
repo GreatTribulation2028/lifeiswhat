@@ -1,5 +1,6 @@
-// 天災 | 由 htnl_build_news_js.py ＋htnl_semantic_reroute.py 生成 | 共 489 條
+// 天災 | 由 htnl_build_news_js.py ＋htnl_semantic_reroute.py 生成 | 共 490 條
 var DATA_DISASTER = `
+2026-12-01	愛女颱風天騎機車外出自摔掉落水溝身亡 父親提告國賠敗訴	https://news.ltn.com.tw/news/society/breakingnews/5658977	天災	-
 2026-11-30	阿拉斯加附近7.5地震 當局發布海嘯警報	https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sZndYQ3Z4VDlIVFlPZ1h0WEpLT3dtTmY0QndYRDUwaGNQSkNKUEVhRXNUNGlPMEhjQnRUR0lHb1dTb3c4Z1p2aTAxMm5DVlpzMUEtc2szYTE?oc=5	地震	-
 2026-11-30	阿拉斯加州海域7.5級地震 觸發海嘯警報	https://news.google.com/rss/articles/CBMijwFBVV95cUxNeHFyX0pLSlNWQkxESmN3LWJpSmlWUzRhZ1lydVBhaDRrcWY0T2ExSThsNFJyNWlsN2JJWTMzUzdwM09hMHY3b05UNWNNcG5qLUJ4aU9pLW95YWhCQUtGakZwVGRPMkpydTdwWlNmOTFQcXFPdWFqOWFWeU5odVhuVGJBRXRyN09iUW81T2pEYw?oc=5	地震	-
 2026-11-30	洛杉磯5級地震後逾百次餘震 會有大地震嗎	https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yUVp6UVZJR2tmZHVoWTI2UF9KMWswY0lJd2ZFQ0NIYUdTa0FVbVZMeU5RWkdnTm5WQUlkYlU4Q0VWS2VuR2NKeVF0WURCMGFoQnd2dXdUSDhqbGNMRThhWWJn0gFnQVVfeXFMTkpEX2lrODJacm5qNlkxOUpyV1A4bDVJWmcxLXlFRHc4RFRfSWFFcDZ1WXJRWVFLRlNhNXZtWFBKTkllN29fV3BUeXdpbGU1bTRaMXFUamZwdmMwQU5qcHJyS182NnNUdw?oc=5	地震	-

@@ -1,7 +1,8 @@
-// 火警 | 由 htnl_build_news_js.py ＋htnl_semantic_reroute.py 生成 | 共 1774 條
+// 火警 | 由 htnl_build_news_js.py ＋htnl_semantic_reroute.py 生成 | 共 1775 條
 var DATA_FIRE = `
 2026-12-01	韓國江原道江陵市發生山林火災李在明指示全力滅火- 國際	https://news.google.com/rss/articles/CBMiekFVX3lxTE8wSnFab1RBRThhWXl3TG1lcUE3Vk5WNjB0SV92Tm9lOEFMMVZ4dVJtQllaVC1kbW5OajdkSHVCaEdfOEJqWWtXd0taZ3h5b2R3Z1dfRmJoRjZBVENLYmZHUDl4Z0ZoMkdxWmE2VkZIb3JYcVhMWFoyd2tR?oc=5	火警	-
 2026-12-01	陽台擺枕木莫名起火 台東縣府原民處火警虛驚	https://news.ltn.com.tw/news/society/breakingnews/5658911	其他火警	-
+2026-12-01	汽車行駛過程突冒煙起火 駕駛忙逃生	https://news.ltn.com.tw/news/society/breakingnews/5658998	其他火警	-
 2026-11-30	高雄鐵皮屋深夜火警 2人死裡逃生相擁痛哭	https://news.ltn.com.tw/news/society/breakingnews/5658038	其他火警	-
 2026-11-30	高雄大社鐵皮屋火警竄橘紅火光 2男一度失聯獲救相擁而泣	https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VelBHQzJZNmNnRUJKakRIM19kdUlBUTE3VjY1UkZ1cFJJQUwzQVJSbF9vbFRua0g5RXVOaHpPMERNVEgyU1hQMVNPZUJwY25K0gFWQVVfeXFMUEtUZ2ZVMnpOZmxCUHhiQXRMSC0xLXpuV3Y2MmVTRGQtRGJobFB4am5laHBuUmNzcHc3VUM2SnYwMUEwSVQ1MGlwUzg3TmtTMEtrcE9QV1E?oc=5	其他火警	-
 2026-11-30	韓東部江陵市發生森林火災 過火面積超20公頃	https://news.google.com/rss/articles/CBMieEFVX3lxTE9tX3g2Q2V1YlNEczRaTWh1alYyWGdvbUFQOG5uM0VPVTFBRm42OFVZLUFPendJY1lVaW44RjlzLWxueG16ZVpsR25lUUltMXRJWlRxdlZmbGdJMkxlUmk2V0J6bGdXb2xRb2VBSEk0cWtvSGU1dHloNw?oc=5	其他火警	-

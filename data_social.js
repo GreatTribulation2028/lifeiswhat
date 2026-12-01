@@ -1,5 +1,6 @@
-// 社會 | 由 htnl_build_news_js.py ＋htnl_semantic_reroute.py 生成 | 共 1252 條
+// 社會 | 由 htnl_build_news_js.py ＋htnl_semantic_reroute.py 生成 | 共 1253 條
 var DATA_SOCIAL = `
+2026-12-01	檢察官會勘新莊工地3死意外 新北市工務局：老舊建築共同壁倒塌	https://news.ltn.com.tw/news/society/breakingnews/5659288	社會	-
 2026-11-30	闖總統府持刀喊「上帝要我來殺人」 6旬翁自嘲鬧劇一場判4月	https://www.ettoday.net/news/20261130/3280982.htm	命案兇殺	-
 2026-11-30	銅鑼灣男童打爛水晶被罰行乞 大律師分析母親或涉虐兒及非法行乞	https://news.google.com/rss/articles/CBMiuwNBVV95cUxNSjVCaU1FRVE1VWJIaVNVNjlVM0l5b3ZDZ3JER2xSaG9ubUFMUEVqRXdTQm9uV3B4bTUyWjJGdkZOU2xKM3pYZmFKdXFYR01IQzFXdkgzRTktbllLNWx2ODBZdGwzZWdMUHZfcmFhRDlOaEVRbmVNM1htVHphSnViMDk3Z29QSHBrdWpNaDJRWWpJNmVCR0V6SzJhTkFkRnIxY014R0VWb2hpYU1qMjczdVUzZlgtTlRFeXJlSkpEQXJMNEF5V3BTeVJmbU80dnFRRVNTdDJueUJDblpSVnJ1M0dOY0kyYnNuWEJvMVpTQ0xuWXJuamgzZ1ZxaWlqSWRWRnJubVlnRG12THVqVjBxRml1aE8tYlNpS0JjaDdlZm55UXBfRHZ2WndkclUza3A0VmFhRGZQN0owRUhWbld4bnhtSGl3THJtVUp5N2QxMDMxT1p6TDE1RG42RUNWekxDX0ZyRnlXMHFoNXY0U3Q4ZF8yYmdIMUJYcGlZQzZ4Q1Q0RVVnUzh3VGw0N0h4dDNnSnpKc08zQnRQMl9WRXlNaHFzeXJ6XzBYTkhUbDBlTXZLSzY5UDc0ZVRPRQ?oc=5	未分類	-
 2026-11-30	越南婦失蹤疑遭謀殺 疑兇同鄉女友曾安排船隻助潛逃內地	https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcDNkRkpuMTU2Z0hkZGdfNXU1Q09fQ2I0eV80alJuRFRZbmQ2aTNMNlZHcmdVUlpDMWdMYzZqbjBlSEkwSEk4YTU0THJRbXdTY2t4SW51WVpyVHV1QnhlNHdJY0VfQUlpcHk5U3FaUTJqNGJtcm5sUzR0cUtySjUtY190dWp0VHE0YTdR?oc=5	命案兇殺	-
