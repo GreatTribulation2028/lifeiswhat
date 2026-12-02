@@ -702,7 +702,6 @@ var DATA_0000 = `
 2023-03-14	山頂凌霄閣女子墮樓 送院搶救後不治	https://www.hk01.com/%E7%AA%81%E7%99%BC/877266/%E5%B1%B1%E9%A0%82%E5%87%8C%E9%9C%84%E9%96%A3%E5%A5%B3%E5%AD%90%E5%A2%AE%E6%A8%93-%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91%E5%BE%8C%E4%B8%8D%E6%B2%BB		-
 2023-03-14	山頂淩霄閣女子墮樓 送院搶救後不治	https://www.hk01.com/article/877266?utm_source=01articlecopy&utm_medium=referral		-
 2023-03-15	麗晶花園女生學業問題墮樓 送院不治	https://hk.on.cc/hk/bkn/cnt/news/20230315/bkn-20230315155904051-0315_00822_001.html		-
-2023-04-10	特斯拉自撞分隔島 知名設計師送醫搶救不治	https://news.ltn.com.tw/news/society/breakingnews/4266011		-
 2023-04-14	91歲癌父沒化療病逝！金鐘影后「不願爸爸臨終插管」 牽手陪伴到最後- 營養好食	https://health.tvbs.com.tw/nutrition/338994		-
 2023-05-01	(代理師為猝死同事作證疑遭秋後算帳 教團要求懲處濫權校長)	https://www.8world.com/world/student-nurse-delayed-treatment-dies-2019811		-
 2023-05-01	剖析2022年共38涉結業危機老店/場所 是死於「時代巨輪」抑或另有兇手？	https://liber-research.com/%E3%80%90%E6%AD%BB%E5%9B%A0%E7%A0%94%E8%A8%8A%E3%80%91%E5%89%96%E6%9E%902022%E5%B9%B4%E5%85%B138%E6%B6%89%E7%B5%90%E6%A5%AD%E5%8D%B1%E6%A9%9F%E8%80%81%E5%BA%97-%E5%A0%B4%E6%89%80%E3%80%80%E6%98%AF/		-
@@ -769,7 +768,6 @@ var DATA_0000 = `
 2023-10-13	新北垃圾車疑擦撞機車騎士送醫搶救不治| 三立新聞網	https://today.line.me/tw/v3/article/vX2DmjE		-
 2023-10-25	57歲日樂隊主音櫻井敦司腦出血猝逝- 20231025	https://ol.mingpao.com/ldy/showbiz/news/20231025/1698167390605/57%E6%AD%B2%E6%97%A5%E6%A8%82%E9%9A%8A%E4%B8%BB%E9%9F%B3%E6%AB%BB%E4%BA%95%E6%95%A6%E5%8F%B8%E8%85%A6%E5%87%BA%E8%A1%80%E7%8C%9D%E9%80%9D		-
 2023-10-26	知名潛水員失蹤逾半個月 遺體打撈上岸	https://hk.on.cc/hk/bkn/cnt/cnnews/20231026/bkn-20231026091922043-1026_00952_001.html		-
-2023-10-26	聖言中學男生疑高處墮下不治 (17:28) - 20231026 - 港聞	https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20231026/s00001/1698305436345/%E8%81%96%E8%A8%80%E4%B8%AD%E5%AD%B8%E7%94%B7%E7%94%9F%E7%96%91%E9%AB%98%E8%99%95%E5%A2%AE%E4%B8%8B%E4%B8%8D%E6%B2%BB		-
 2023-11-08	被AI誤認成紙箱 工人遭夾爪壓死 上半身嚴重變形	https://www.8world.com/singapore/dr-tor-lam-huat-passed-away-at-age-87-2927476		-
 2023-11-09	仲尼去世｜男網紅峇厘遇溺亡生日變死忌 烏克蘭妻卡琳娜傷心痛哭	https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/959773/%E4%BB%B2%E5%B0%BC%E5%8E%BB%E4%B8%96-%E7%94%B7%E7%B6%B2%E7%B4%85%E5%B3%87%E5%8E%98%E9%81%87%E6%BA%BA%E4%BA%A1%E7%94%9F%E6%97%A5%E8%AE%8A%E6%AD%BB%E5%BF%8C-%E7%83%8F%E5%85%8B%E8%98%AD%E5%A6%BB%E5%8D%A1%E7%90%B3%E5%A8%9C%E5%82%B7%E5%BF%83%E7%97%9B%E5%93%AD		-
 2023-11-09	陸百萬網紅仲尼溺斃「妻嚎哭緊抓遺體」鼻酸畫面曝！ 死在兩人初次相遇海灘	https://star.ettoday.net/news/2619218		-
@@ -779,10 +777,8 @@ var DATA_0000 = `
 2023-11-22	基隆72歲翁成功停車場墜樓身亡 9月同地點被勸下……	https://news.ltn.com.tw/news/society/breakingnews/4498635		-
 2023-11-27	愛子猝逝4週年！高以翔爸爸也走了	https://hk.news.yahoo.com/愛子猝逝4週年-高以翔爸爸也走了-005932233.html		-
 2023-12-04	雲林莿桐鄉3車對撞 2受傷、1不治	https://news.ltn.com.tw/news/society/breakingnews/4509863		-
-2023-12-05	荔枝角收押所58歲還押男因病留院不治 將進行死因研訊	https://www.hk01.com/article/968292?utm_source=01articlecopy&utm_medium=referral		-
 2023-12-13	周海媚病逝友證實罹「紅斑性狼瘡」！醫示警禁吃3類食物以免惡化病情- 營養好食	https://health.tvbs.com.tw/nutrition/343880		-
 2023-12-13	寶達邨女子墮樓送院不治 (10:44) - 20231213 - 港聞	https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20231213/s00001/1702435787995/%E5%AF%B6%E9%81%94%E9%82%A8%E5%A5%B3%E5%AD%90%E5%A2%AE%E6%A8%93%E9%80%81%E9%99%A2%E4%B8%8D%E6%B2%BB		-
-2023-12-18	油塘七旬翁海面載浮載沉 消防蛙人落水救起後證實不治	https://www.hk01.com/article/972505?utm_source=01articlecopy&utm_medium=referral		-
 2023-12-25	砂樁機翻覆 高雄軍區工地1人斷肢搶救不治	https://news.ltn.com.tw/news/society/breakingnews/4531492		-
 2023-12-25	超速又闖紅燈 騎士拋飛身亡	https://www.taiwanhot.net/news/1054816/%E8%B6%85%E9%80%9F%E5%8F%88%E9%97%96%E7%B4%85%E7%87%88+%E9%A8%8E%E5%A3%AB%E6%8B%8B%E9%A3%9B%E8%BA%AB%E4%BA%A1		-
 2023-12-30	西營盤男子墮樓壓毀冷氣機 倒臥行人路身亡	https://hk.on.cc/hk/bkn/cnt/news/20231230/bkn-20231230105506277-1230_00822_001.html		-
@@ -1015,7 +1011,6 @@ var DATA_0000 = `
 2025-08-22	龍翔道3車相撞 往觀塘方向交通一度受阻			A
 2025-08-23	11岁男童遭垃圾车撞毙 司机仅判社区服务及停牌1年			A
 2025-08-23	90歲女子遭倒車校巴撞死 72歲女司機涉危駕致他人死亡被扣查			A
-2025-08-23	保母車倒車撞斃九旬婦 - 20250823 - 圖片看世界			A
 2025-08-23	女童戲水池溺斃 排水口隔網斷裂釀禍	https://hk.on.cc/hk/bkn/cnt/news/20250823/bkn-20250823070237003-0823_00822_001.html		-
 2025-08-23	快訊／三峽翁不治亡！妻兒今抵醫院相驗 全身包緊緊、 不發一語	https://www.msn.com/zh-tw/news/national/%E5%BF%AB%E8%A8%8A-%E5%8F%B0%E4%B8%AD%E5%8F%B0%E7%81%A3%E5%A4%A7%E9%81%93%E8%BB%8A%E7%A6%8D-%E8%BD%8E%E8%BB%8A%E9%97%96%E7%B4%85%E7%87%88%E6%92%9E%E5%BE%85%E8%BD%89%E5%8D%80%E6%A9%9F%E8%BB%8A-28%E6%AD%B2%E7%94%B7%E9%A8%8E%E5%A3%AB%E7%A0%B4%E9%A0%AD%E6%85%98%E6%AD%BB/ar-AA1L3spK?cvid=D795639DF039431EBFBE8486AAF0AEA5&ocid=hpmsn		-
 2025-08-23	快訊／美國在台協會工安意外 工人遭C 型鋼重壓送醫不治			A
@@ -1228,7 +1223,6 @@ var DATA_0000 = `
 2025-10-06	香港「1劏8 」劏房火警1死6傷 拖七年未遵從強制驗樓令			A
 2025-10-06	高以翔「心因性猝死」驟逝意外險賠不賠？專家：有爭議| 討論牆			-
 2025-10-06	黃大仙豪苑商場男子捱斬 腹部中刀送院 涉案女兇徒被捕			A
-2025-10-07	印尼寄宿學校倒塌搜救結束 增至67人死亡	https://www.stheadline.com/realtime-world/3506273/印尼寄宿學校倒塌搜救結束-增至67人死亡		-
 2025-10-07	將軍澳40歲男子疑吸毒後墮樓亡 醫生指過量吸食某些毒品易致幻覺	https://news.tvb.com/tc/local/68e52f3b50e07596eb299209/港澳-將軍澳40歲男子疑吸毒後墮樓亡-醫生指過量吸食某些毒品易致幻覺		-
 2025-10-07	將軍澳男子疑服用危險藥物拆除窗花後墮樓 送院後不治	https://news.tvb.com/tc/local/68e4eff250e07596eb277f4d/港澳-將軍澳男子疑服用危險藥物拆除窗花後墮樓-送院後不治		-
 2025-10-07	將軍澳男疑抹窗失足墮樓傷重昏迷不治- 港聞	https://www.dotdotnews.com/a/202510/07/AP68e4cdcde4b08d2905396202.html		-
@@ -1294,7 +1288,6 @@ var DATA_0000 = `
 2025-11-02	傳在謝侑芯猝死房內持毒被捕 黃明志反擊了「我被勒索」	https://www.worldjournal.com/wj/story/121478/9112955		-
 2025-11-02	安禧街地盤工墮斃｜死者有戴安全帶遺雙親 房協要求承建商交報告	https://www.hk01.com/%E7%AA%81%E7%99%BC/60290803/%E5%AE%89%E7%A6%A7%E8%A1%97%E5%9C%B0%E7%9B%A4%E5%B7%A5%E5%A2%AE%E6%96%83-%E6%AD%BB%E8%80%85%E6%9C%89%E6%88%B4%E5%AE%89%E5%85%A8%E5%B8%B6%E9%81%BA%E9%9B%99%E8%A6%AA-%E6%88%BF%E5%8D%94%E8%A6%81%E6%B1%82%E6%89%BF%E5%BB%BA%E5%95%86%E4%BA%A4%E5%A0%B1%E5%91%8A		-
 2025-11-02	生前與黃明志共處一室！謝侑芯猝逝內幕曝光 雪碧：我確定她沒吸毒	https://www.setn.com/news/1745571		-
-2025-11-02	謝侑芯猝逝黃明志驚爆在場 疑跟「護理系女神」有性行為 爆「4種毒品陽性反應」	https://www.stheadline.com/film-drama/3514099/謝侑芯猝逝黃明志驚爆在場-疑跟護理系女神有性行為-爆4種毒品陽性反應		-
 2025-11-03	快訊／冷氣工18樓墜落亡！遺體爆頭卡天井...2樓露臺戶才剛交屋	https://www.ettoday.net/news/20251103/3061247.htm		-
 2025-11-03	拖車技工疑沒扣安全帶墮下被飛機輾斃 公司否認3罪 司機稱車程短沒時間戴安全帶	https://thewitnesshk.com/%E6%8B%96%E8%BB%8A%E6%8A%80%E5%B7%A5%E7%96%91%E6%B2%92%E6%89%A3%E5%AE%89%E5%85%A8%E5%B8%B6%E5%A2%AE%E4%B8%8B%E8%A2%AB%E9%A3%9B%E6%A9%9F%E8%BC%BE%E6%96%83-%E5%85%AC%E5%8F%B8%E5%90%A6%E8%AA%8D3%E7%BD%AA/		-
 2025-11-03	謝侑芯酒店猝死｜黃明志4種毒品呈陽性被捕！警方疑2人有性行為	https://www.hk01.com/即時娛樂/60290799/謝侑芯酒店猝死-黃明志4種毒品呈陽性被捕-警方疑2人有性行為		-
@@ -1429,10 +1422,8 @@ var DATA_0000 = `
 2025-12-16	王友群：「血債幫」要員宋平順自殺身亡	https://www.ntdtv.com/b5/2025/12/16/a104047362.html		-
 2025-12-17	峇里島名勝公園大樹突然倒冧 2女遊客走避不及被壓死｜有片	https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20251217/s00001/1765938888509/%E4%B9%9D%E6%97%AC%E7%BF%81%E7%B1%B3%E5%9F%94%E9%81%AD%E7%A7%81%E5%AE%B6%E8%BB%8A%E6%92%9E%E6%96%83-%E5%8F%B8%E6%A9%9F%E6%B6%89%E5%8D%B1%E9%A7%95%E8%A2%AB%E6%8D%95		-
 2025-12-17	石崗軍營油漆女工高處墮下不治 疑放工後失聯 工權會促徹查交代	https://tw.news.yahoo.com/%E6%A5%8A%E6%A2%856%E6%97%AC%E5%A9%A6%E9%A8%8E%E6%A9%9F%E8%BB%8A%E9%81%AD%E6%9B%B3%E5%BC%95%E8%BB%8A%E8%BC%BE%E6%96%83-%E5%AE%B6%E5%B1%AC%E6%B1%82%E8%A1%8C%E8%BB%8A%E7%B4%80%E9%8C%84%E5%99%A8%E7%9B%BC%E9%82%84%E5%8E%9F%E8%BB%8A%E7%A6%8D%E9%81%8E%E7%A8%8B-075214322.html		-
-2025-12-17	黃大仙竹園南邨44歲男猝斃床上 母親揭發惜為時已晚	https://www.hk01.com/突發/60304562/黃大仙竹園南邨44歲男猝斃床上-母親揭發惜為時已晚		-
 2025-12-18	大學生在校內溺亡 疑遊戲時不慎墮湖	https://hk.on.cc/hk/bkn/cnt/news/20251218/bkn-20251218080029484-1218_00822_001.html		-
 2025-12-18	往希臘船隻沉沒埃及人釀14死13失蹤 埃及籲勿偷渡歐洲			A
-2025-12-19	廣東27歲女子因「胃萎縮」不治離世 生前體重僅剩17公斤	https://www.hk01.com/article/60305106?utm_source=01articlecopy&utm_medium=referral		-
 2025-12-19	醫療意外 男子打顯影劑暴斃			B
 2025-12-19	高鐵西九上蓋工傷｜助移位斷繩索 1.2噸玻璃幕牆壓斃53歲男工	https://www.881903.com/news/international/2610881		-
 2025-12-20	婦離奇死亡 男友載屍趴趴走			C
