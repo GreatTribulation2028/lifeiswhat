@@ -1,6 +1,7 @@
-// 第四次工業革命 | 由 htnl_build_news_js.py ＋htnl_semantic_reroute.py 生成 | 共 452 條
+// 第四次工業革命 | 由 htnl_build_news_js.py ＋htnl_semantic_reroute.py 生成 | 共 453 條
 var DATA_TECH = `
 2026-12-01	快訊／中國附醫疑遭駭客攻擊 當機2.5小時…診間外病患塞爆	https://www.ettoday.net/news/20261201/3281468.htm	駭客網攻	-
+2026-12-01	CFETS數字人民幣交易迎突破 澳門中銀成功落地本澳首批業務	https://news.google.com/rss/articles/CBMiU0FVX3lxTE05U0JfMThjbk1LMnROTDdyVFJMNkhicFdySDJsUklPM0U1czBYaXJDcG9FUUJSR1c2b2tnRXJ4dmx2UzVRbFk2Y0lZbjkyRFV4TFRz?oc=5	CBDC數字貨幣	-
 2026-11-30	日本敲定 AI 修法概要 擬強制高性能 AI 企業通報重大事故	https://news.google.com/rss/articles/CBMidEFVX3lxTFBRY1F4UDY5RDlPZzBHTDJZRWZCYTZzZnhpN1huNXd5Z3dmOEcwcjdveXJRTGdVZWE4OTJaei1KWEVkLV9BeWxvT2U3Q0NuVjM1LTVmNER0OTZ0Z1R4RE1NWWNsQUxtQTFlM3dsOVctQXlIRU14?oc=5	未分類	-
 2026-11-30	廣電運通(002152.SZ)：在數字人民幣方面，公司具備紮實的落地積澱與技術儲備，推出數字人民幣外幣兑換機、硬錢包自助終端等成熟產品	https://news.google.com/rss/articles/CBMiakFVX3lxTFB1VG9zclN6NF9EdmV4bmJMcnUwclQ5aS02QUF6bDFlZ1QzX0JmNW5QMTRuZUF1clJKd2F2TWJlWXZnYXJ3V245WXNndDh6ODVQSXNvRUNmZlhMWk5jMlBLeWhTUWx2cGkwb3c?oc=5	CBDC數字貨幣	-
 2026-11-29	老工業城市打造腦機接口產業	https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LVk1hSjBtM2w2TEY1ZGYzSnlzakFUcERFeTZHU2FtSDNDdmRxSW5pOVpMS3p0ZU12Z0FiOXg2aW1VT2xhU0R0b0Q2LXlyRXlIandVaFN0WE5mNkx4Z0VFVDZFa3ljY2JD?oc=5	未分類	-
