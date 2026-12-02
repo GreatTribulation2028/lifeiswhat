@@ -6,14 +6,13 @@ var DATA_TODAY = `
 2026-12-01	54歲婦猝逝留4幼子！夫扛喪葬費陷困 枋寮警募8萬元渡難關	https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RMEtWMjNaLS04RmpjRmxGTEZIYTNhb09FQVJ3RmNiMTMzeE5xOU4yOEZjbE1STm1SRUFNZWtRTGsyRGFZN2piek1GckRlR0Z3RXprYnRGcVZnUGl1MnfSAUtBVV95cUxQbEJWblpnd29veE9lWFV2RE5UbjJjeDlwVnI4REhpakhzMFZGeGtreVRKeTNraHhpdi1udHRuVXFpdW1pSDRkbzFtM00?oc=5	心腦猝死
 2026-11-30	電腦前突倒下無心跳！白色恐怖受難者呂昱心肌梗塞猝逝 兒臉書悲痛證實	https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GZXNuV0dBc3RvN0w4NjBOZzlzaXFnaERqd25xZ0lIQ083NnV3VHJLTnUwWjlVamoxWWFlR2ptZlI1Nzg5UGt5Ri16Rm9rMXRpWm9R?oc=5	心腦猝死
 2026-11-30	醫療室｜心因性猝死可分兩大類 心律不正較普遍	https://news.google.com/rss/articles/CBMitwJBVV95cUxPNFJId2k4RjV0bXMyT2ZEU3lqbS02clI5NmkyWTl4RFV2U2lkT0pUN3NiSndqaVFuOUFEM3lGM2tUYmRlVlp2VmV5SFhBdUJuZUZ6ZWNxVlY3OWRTbEFFWFMwTmhPSnQ4N2JlVkctWmJYMTkxelFVS2IyVVY5d1JoTWRCZmVLWkEydm90aDJVeHQ3TktkQU1iRUpoR2stVUtod3N3UndqRnhIOXl2ZjIyZGtmTzlKWE5wRXpRR1ZXdmx4bEFLVV9aNkNhOWJpMFlNQ3AxeEJ5emNXZWNmTEFoRWplRldfOVdDUkNGUjJlV0dfdF9xNGN4a1JGSmhJNmdjY0Q1X2JfazFPVmNITDFrMnhTRGZxSFZFNlFTd0ZOQ01JV2U0c3pjcjZvUWdaLV93dnRSZHFJNA?oc=5	心腦猝死
-2026-11-30	赤柱紅山半島52歲法籍銀行家網球場上暈倒 送院不治	https://news.google.com/rss/articles/CBMi6gJBVV95cUxPT0t5aV9xRnpxWEtmNnhSYVJGZEoyUFB6V1YxRkF6QWd0LUJraFNhWWRXVTlEdlJra1B5bkhDNjFnUHYyVXFxR3ZueFZTN2ota2dLX2pDdDdqNzFwdUM5T1dEYjR4WXAyT2xrOE9xWDctTDFxaWRIdXhUeW1QZnZFaFgxa1hRMzNSVXFzUnpyS01tRlByMlZzd1RfaTBSeHd3OWlMRnlBOWdReGRFdE50dXZLVzhYM25aSFRFVHk1V3htMi1heXpZbmtGRmZiM2pQbHA0cmJqLWF5TjJiZEZoQ09jSGhPNGp5ZXRWVi03YW9jZE9sZjN2TF9odnlWS1hWSzRld0o0R0JwYld0NktUM1ViZnRCWXhrcmVwcDhpQkF2ZW5nekNCMWlKRDVCSGFnYzJOeUZnT05sSlBlV1pzTmRmcTFZR2dUejB0UFNzd3BLa1pYS21oVHdLU0pDRlFlTFowQ0E1SVJYdw?oc=5	心腦猝死
+2026-11-30	赤柱紅山半島52歲法籍漢打網球猝死 據悉死者為國際金融公司高層	https://news.google.com/rss/articles/CBMisgNBVV95cUxPSFNQVTNfYWxYZ3d3RUZUcHBZYnd0Z2dHeWdtOVl2TTYwSGJFdlpELXBoT1lvOHZvWkZ6dG1mZlJZZHc5RjVhZVRSbkVjem5SQ2FOTVFQdVVLN2xfaUZpMWVVQnNhU3dEXzFnV1JrOXpDZXBaRG9hMk5pQ1FHRlgzczJfM3hHZnBvQU9OT1JETUM2bW1UZmstMTlRM0ExV043VjVSOGN6bVJDbC1nTlk4UllncVd0R0w4NXhRNzFPdU52QVNVWk04VGNQVC1YZURWQ0pFemMwSi1Dbno0VzBSaDhMWFhURmcwTzVSRlg3ZnRhQlVjWFhfYkNEZmNHc2JVRHJmNkk2cEhuSkF2bFg4MXVkR0NxNVhNREJpazdHQmJOMXJzeGlNLWxENF9nY2RYTXJTcHZGWk1hS002TGdTZ2s1WlZpZWVqUXJGd1VSZVlwXzNRRjF3cFdzaHJibUQtbVJpV3BoaFBUR1NIbHJROEZxSVNGbnV1Y1FPUFhxbTV6eVktdWVieUR5MW90bmhuZVBMYTRmM2JMWC02bWdmMXJHRzQxb3VqbFEwaGMwaGp1UQ?oc=5	心腦猝死
 2026-11-30	納閩住宅散發濃烈屍臭味, 五旬外籍男倒臥屋內證實猝死	https://news.google.com/rss/articles/CBMiigNBVV95cUxOak92ZVNxZHFhdk9DNkgwcndvVFRBWFIzamFqbzFlR2ZfaEZvNHAwc19GUENuYnJ2V2RlM2RVY190ZHlEWV9xeFUtQldGcVpOaFNtMjZ4OTBBUkFDajJfX2NOa18wSk5rUnlfUE93UHlXTE11cENUeHlWdjZob1JIcFVXTnNTUW5pSjhFSExSRnVHMGtwaDN2Tmg0WHgzVGhNVVhlemdCelJiYmE3ci1LcklHOFU1ZW1CNEVKdVRrNmlyNzdKSGl2eW5Ub3d6LXFmM09wZFQwcXpaSlZEemhoX21VQjBuX00tZ1BweE9JaWZCRWhDajlrRmp4Sm9nSTF5MElzbkdOd3lLUmhCWEVpNXVBMDdJQkNTUTBPX0NWaU5tYlRXWmthTC1ZODFpZ1lvMHc0Z3UzbUFORkRKN3hPVWZfWmlsUWExQVhBNWdFUTFXVHZETThqQWZVQ1pFZmI2ZnphWmxYVVZhYVFzT2Q1Y2I5TUxTb1N5cEFxUlB6aHk3emJrbmJPMXlR?oc=5	心腦猝死
 2026-11-30	男子從國三高架橋墜落 送醫不治	https://news.ltn.com.tw/news/society/breakingnews/5657949	其他猝死
 2026-11-30	獨家》慟！新莊舊牆崩塌活埋愛子 包商父徒手挖土天人永隔	https://news.ltn.com.tw/news/society/breakingnews/5658835	未分類
 2026-11-30	澎湖隘門國小校長因病猝逝 教務主任代理校政	https://news.google.com/rss/articles/CBMiZEFVX3lxTE00MGVqYV8ydnd6ZXEteDlPU2dNU2E0TUFJZnIxQTBSSUEtMW5qOGU3ZnQxZ3F3RHd5ZjlBaVNVWUxSUTVaTlRJMjJ1RHhnT3JqMnhTTldidFBTUjl1NXNqMmVBZHPSAWpBVV95cUxOaHRlaW9URXplX0x5dWtsT25xNUdCNmxnSDMtWE0xaVJqYjZXYWVTb3RSNlNmOE9nQmtaNV9ORFg5Tk4yNWsxVG4zWVY5LUFHcUs4WGdmbHkxa09FVFZ4X2N1MnFXclQ1VzV3?oc=5	猝死
 2026-11-30	深井裝修工人昏迷 送院後不治	https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdW51MXF6aEVzdmFFazdPZjZaV2xYLUhfbWRjNEhldXQtUFB3NXZEVkF4c3JhQm14RDZvMnUwUjRPbWdreEtwanhxYVd3c2ttUDAwSFl2X0NrMElCRlJjX2tUVGY2eDI5bkVvZXB3TFdOZ21wSmlUSTZubXhscGx1WmdZMlByWnR4QW04?oc=5	其他猝死
 2026-11-30	東涌富東邨56歲婦人住所暈倒 丈夫發現已太遲	https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN2xXdUs3eFNsdm1uQkpzR01iUnhVUzQ3TlNKbXBqSXFGd09TNk1SVGxaUXA4ajdiSUtMc09PRTVPOGNKZjMwNWpBaG5QR1NRdV9idEQ1cC1BS1c5bmtEVzlCVWxzRDJSRFNWcnpKOVJ3OUJQT0g0bGlMb0xlTEdlc1BpejZoeHdST2Z3?oc=5	心腦猝死
-2026-11-30	東涌富東邨56歲女子單位內暈倒 丈夫報警送院搶救不治	https://news.google.com/rss/articles/CBMi9AJBVV95cUxOd3R3NzljalYyZ2NJcklwdk4zN1B2YlBGQlctbFRzTWRiQmlneXF6TlpCd3Y1M2NEdFM1V2xwVlNvN1dlYkRHNTI4T2lFQkNGQ1d1NUZ5WlV3ZEdidGtsazVIRVVWMjVKX3c2Q0tNanpNYlItRjBUSWhJLWRsYzRGU3RjWUtvd184ZW03NXNaSnVqWXN4V25XcDlYdmE2aFN0QnE5V1JSMldCNHhuNTE1eHQ4TTZ3bi1wZjRVRU9zR2lXZTNRc0IydDJubjFOOUhJUFphQld2Y2lmT2Z3dFM0el9hWThXbkhmclN0blhWVktENngzUzc2aTV6S3o1dzUxNlRMbzdQUDlkYmtCcHVBY1BwTl9HbmFlWHlfZjBRU2FkTklWbUhScEs3RDd0VTRPUlBkQkFwMk9KQ1FOZmN6OFp6VnNTeXgtUlhGUk9yUEx2WElCblBlenZVOGpqOTBzTGdZQ2FfODJpMkdxOUdMWV85MlM?oc=5	心腦猝死
 2026-11-30	屯門蝴蝶灣泳灘八旬翁岸邊暈倒 送院搶救後不治	https://news.google.com/rss/articles/CBMi2wJBVV95cUxQMmZSLU53bW1lb2huX0FpV25YSGZWVzItcy1wU2hNVkR6Q1o2NU5WMy1QYnZoVU1wNWNJLWhFNm5aUXJ4c0JkYlVHbVl0by1wM25wWlQ5WmQzY2IzcXI2OU5Ja2FRR2U3amxucDhTYm1SeWNwZTU0RVB1MVNUOUVhdmZ1bG1XUVZULW4yQkVGTGptQWppOUI5WTVXX1V4RjJubDFodXVUV3V2WERGZmpRTG5hZkhFRGpGMmMydHppc29ZQTQ4YUdMQ2hrX3lRRGNRTnYzRnVlOVZJWmlKY0dxSGN4blkxTTVTWVZuSmttVU5mNzRPZlM4bkxwdlAyX3NKdk9XaURoSW4wMDBhQWY3N0w2T2RVWE1ZeVVfbFBmclp2Qm96Y1EtVDRQMWZyMVJmU0VORFNFSEdxdm5TWENKN0xld2JlT3hTM0ZJVHpoUkgtcW1jMVAyY1FVSQ?oc=5	心腦猝死
 2026-11-30	少年暴斃拘留所 中心涉嚴重超收	https://news.google.com/rss/articles/CBMif0FVX3lxTFBoTGcyUEtScmRuRF9HdGVHdFZtTHlHelFkbnVzRTZ1OWZBWkFZVEw4WnNZTlhCbzZaX0YzNE5jVUdiWW50a2JlTlNkODZ6Zm8weWdhaDR4WTZXNnJNa2VtekRrM09WZ3J0bjR4VHlHR2V1R09oQjRHSHBTU29VaE0?oc=5	心腦猝死
 2026-11-30	多倫多七旬婦遭TTC街車撞倒 傷勢危殆送院	https://news.google.com/rss/articles/CBMi9AJBVV95cUxPcFk3eE1YUmVaaVc3WnZHTHdRdFZFSW0xbi1jLUUwRDF1NW9HMjFPMVFrX0VBS1FnZGp6X1BidjBsRDc3MVMxTXdKZDl6MW9jVFJ1MFBPaFlnX1NkVkJXeG00VThnMXYtZUs2QnpDb1pGLXBTb0lUZlYyNElrUnRweUw4Ti1NekxIUWl5M3YyRnVfeVZvaVJtcTFwcTc2WDltMW1iSDcwZnNCdl9xUld6emtPTjdRSXBxcUhPanpUVUN1T09tcHVrd3BfV1NjeXcxaVlMTHlvNUpMS0hfdC1mdEloZER1VHpCYjR3dGhydEVvYWVLOTlCanVnYUtYLXM2NzQwbExBbDNFVVFhdllVdHdkYm5QbFNPV0E4TXRXZVRKU3FSc2dVcDNrTzRuYkZDd0pXaXViM0NtWFFXaG9IZkVrNks5cWlTM3Z3OTBtUGxOeUxqS2Z5cm1MaXI4ZmFBYUpyeXBqWkRHVjRBV2JILUVOUErSAYoBQVVfeXFMUE15UklGMlpwOEliU19HX0xzcm5pZHZ1QW1KajVHSU1CdlFwNG9oRWltbDlBOFhOYS0xMEJJY1pOREdoSC1FOXhDT0xhemgwZG5ETElIcnpwSFVEVW5nMmMyWHZtdEx4MFFBcjJQOTkxck4xZFEyN29MYnJQUGZiOVFyaWd2Tm1EaUVR?oc=5	其他急症
@@ -80,7 +79,6 @@ var DATA_TODAY = `
 2026-11-17	元朗朗屏邨36歲女家中暈倒 家人揭發惜回天乏術	https://news.google.com/rss/articles/CBMi0gJBVV95cUxPWElMRXdEVzJRaEhrMG11S0haeFdQbVowN2JJQnBadERxT0I2eVUzNzNoUjIzdGpzMnBHZ29sVHplRTg0WGZHNkt4R2hXVEV5VDdLa3pZbFdrMWtVUGdqSVdqTy1XN01EUkVtWmlzTDFUTFlZMnB1TmZ3XzlweXFXcmMydUNqdkd4ZjJZTkNCbFpHUVNPVGdfbDJFQnRudWNYaFhIT3I1OXN0WEJsSWZPOW5lQldlcnJ2OV90WUJzaldFT0Vqb0g0N01VcE5SeDgxZ1VJYkRPeTY0MWR5akxHSUlaRGRmLWJYNEY2LTJVMldodVdyOEZ0S2pmZldlX2U2bDZuaXNOclhSeTlGSTVSRDR0OVlOSjh0dzBOcE9jRnRha2xtaTVKX3d5Mlg1Z255NTMyZEl2STNsb2k5OTBpdDNsSFBVRThYaWYtb1Z3NW1Rdw?oc=5	心腦猝死
 2026-11-17	中年男重訓後心梗！「這類人」劇烈運動易猝死：外表看似健康	https://news.google.com/rss/articles/CBMiTEFVX3lxTE5RMjdYYk55MU1LdzlsSERFdGRHanBlc01lWGlhV0Y2OFY0cUExRFdfSk1oQ29tbDI4U0dwNlBUeVRLNjZXX0ZCMW5SSlI?oc=5	心腦猝死
 2026-11-17	15歲美國高中生體育課心臟驟停不治 家屬忍痛捐出器官延續生命	https://news.google.com/rss/articles/CBMi8AJBVV95cUxQTldSd1gxTy1VY1I1OUptSXY2aE40emlydjM2OG9yU2lQTVN4Tk1DV2hjZEJBemRwSU5XTHJRc3hmc19oaUFvcmFUSEFKRlJiSlZDdVdBSVN4NnhjODE2VnJ4aVpWSEhWakU0Y2RURURSckp1c2I5UFJtOHdDNzBsSHB3cktpOTlJTkFSN1NVUHhWWlg4clRyUkxSYzBqWERZekxMcXBOWGUtUjZoeGY3UHhYV19PcG10a1FMRVlOR2JWM3B5dU9ZcFRvejZtaWNEcGZlc1Fudl83UVV1NEhaV213WW1rS3k3VGY1SzhjeUFHNzVXaVEwbkRRNDlNTElRR3hMaGN1UXRsVXAxYUVyZjVuTndEUTJKM0JIYlNvd0pIWEdEQ2Q1YmlHTjZTN1VWRW5JZXpKQzJxZHJhYXVjY0tfVUc3UEZGTzJaMnVhazNwenAtRzE5YVhFbEExQThEekloYW80ZzYwejNZN2Z2MQ?oc=5	心腦猝死
-2026-11-16	清晨4、5點還在滑手機！20歲男大生心臟缺氧猝逝 醫揭熬夜代價 糖尿病風險也增	https://news.google.com/rss/articles/CBMiU0FVX3lxTE5oc1dQMUFPUnR3RjJVY1dTSTFiaHp3bjd3cGl2Q2o5U0FvUm92T1NIQ21vQXVnSUlmd2dJZDlhMlVCSG5LTEdyMkltbzdCcF9RRF9v?oc=5	心腦猝死
 2026-11-16	柯志恩旗山造勢支持者身體不適猝逝 家屬還原事發經過感謝柯團隊 | 中廣新聞網	https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nV0g1TnNrWjUwaXJic2Y1b05HdkVjbFZvaFl1aU9qZ3B5ZXJSdWFuMi05NGpzUFI2aDFlX3k0eEVXTHppQ0NDU0VqejVlSmNKQzBkWDln?oc=5	心腦猝死
 2026-11-16	中科廠挖土機翻覆30歲工人不治！ 美光表遺憾：已自主停工	https://news.google.com/rss/articles/CBMiU0FVX3lxTE93WC12RXN5ZDJmYjdaVTg4bmlTbFN3V2pvX19CVVFNZ194MmRvN0NZR00yQnJ5QmVCRlBVYXBDVmNTXzQ1VjFqLWIzRElmZGtCYV9J?oc=5	交通意外死
 2026-11-16	三高男「胸悶痛到後背」竟是突發心肌梗塞急打119搶命- 健康新聞	https://news.google.com/rss/articles/CBMikwFBVV95cUxQcnRfLW1PNVFPWS1YRkpwclA3YTQ2bTJmdGNVVmRuWnNIWXkzY0E4NFYyVFVjUTVmSjl6T3hRUWJxSFVmVUtlOU9OYW55V1drOTY0Skl3UUlUUmVaLWNrbHppeW5obWN4dTRWbThkRkQ1R2YwNnBtN1BYZFNYTS1SY1hxc0hlcEh3VFQ1bVNOYkJsZjg?oc=5	其他急症
@@ -104,9 +102,7 @@ var DATA_TODAY = `
 2026-11-14	彰化村長夫妻離奇雙亡！約好去拜票無預警猝逝…兒悲痛還原搶救過程	https://news.google.com/rss/articles/CBMisgNBVV95cUxNY1piVTNMSEZkSGhOblBRUTV4LWU2M3kxUE1HLS1PTEpsZmRyM2ttc2liNVZsTW4xYThLRUs0dkFWdG1XbnVqckdvdUdTNHR6a1VtU2d4V2hNakJrTG1GLXU0N0JGZTVUaUd2bkR3aVRWdkZDZ2V2ZnJNdWpfS3hoSG84b0NjMGlJcTMzMVJVSEZ5cG54NmpRQTljNmdLVnI2R0hsVWc3VXZLaGlPRzB6Z05DQzAzM2tVR0tjQzlSRjctOThTQVhGTzlfZVpZRVZmUmRBM3ZsazFKRlJoQVdZdmZJaklfUVA5YWFyNkhQdXZvZnQwWHlaLUJLS2tOdjYtX09abGlqamFTQTg1dVVDc0FXRFM3cXJiR0o2SDhydTNiV1hFTG9rUW1vVUJOaGJOeUx1UDNlMEJwaXdfQVNxNEVMc0ptY2tfUUl3aC0ybE43WldScWF2Yy01MUJ5aWRNNVBVYlZSdGhSRVBWUFEwQkVuRDdfaFc1dXhSeHA3VmhtRW1paEw5cGxOb2FsUEtvcDZDTGNXc1hvdkpwVEM4N0tpSlBJbTJzQi1VRTRGUWZGUQ?oc=5	心腦猝死
 2026-11-13	網紅“小馬哥”飲酒過量猝死	https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwSVJCWnhub09NX3NVWUZ1Ni1ub2lULTF5UU50M21UTXB6MWhMYkJxN0t1UWVoelhwaTJkcWloeWtrVF85Wl9tLWwyWWdUS1hKYkRpeHNHbTdRcG8ybExHTENtMFdwVHkt?oc=5	心腦猝死
 2026-11-13	疑突發疾病！五股男駕車一路滑向騎樓 撞倒5車受困命危	https://news.google.com/rss/articles/CBMi4AJBVV95cUxPX0xGRjdiR1dURWlxS050VDlTR3Z3OEllZW4xVmd4dVJBMnVWSG95MjktVnFibks2eTJKY2c3QnlUcFJRM0pvMVlrNUx5d3VuYk1FNGc5RlEwTThlcklwS2cwckVvejNtTlBWNDB5NjdsV2JGU3VYUFpzZmN1R2NiZzRYRkY4TUN0cTZBR3A1dU85QllvaHgtNjV5eUxXOFBfZlJObXMwaXkwRkJmOGdmWmY0UnFiT1dLRjVWVUIyclpWczNJMlJLZHQ0bEpTWjJJS29uNmo4YVJISThib0tmQTVrVktzbWMyY19fOHJ0OG5RY05rZUVfYkxfbUdYX3VDdjFOay1EZVZsY0ZOdk4waFhqUjNGWWhOYVVXNTdGRndDT016MTByTDJqS2NtWmIxWE1JeVVlUkk3cTNmX2pNMlp6aW5WcVpBb1NBRzJGUUp4Y2IzM0tjbEEwOFUxaWZN?oc=5	其他急症
-2026-11-13	疑突發疾病釀禍！新北三重里長候選人開車逆向撞進騎樓不治	https://news.ltn.com.tw/news/society/breakingnews/5639510	其他猝死
 2026-11-13	男搭飛機突暴斃 與卡痛葉有關	https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FTERLZmVrN3FBRUk0UmlSYWRVMkpRcXlMNzNyeE80NXdsMWlOcm85Ymx6ejR6UXF3aVJIdGcxMzN0bW9fZF9GZmd1V2FxRFNpN3NscTJuQ1Voa092eTV0eTJB0gFnQVVfeXFMTzJvVEpPU3I2TVZTaU9ySWtwRXpuLW5mQjFQMXZjRW9HY3NURTVQc3BrRWdBa3N0X1R1QTR1dEFIOGliQndBSFRWYTFuV09MR0tHdWZRSTgxOVJ1UE9oTWVGTnhXNlZlYw?oc=5	心腦猝死
-2026-11-12	玩命換流量 網紅連喝20瓶酒中途猝死	https://news.google.com/rss/articles/CBMiiwFBVV95cUxPamk1aEYxVHJYR1h5UGY0MkxFRm93S3daVmkwbEZZSUV6MVpvajhBU2d1VF85N0lhYUdvUzNZclVYV3RNVW1SdXN3MV91dUNiNmVUUUNsajRZRklubTZIeGxSN1VUNDNCY1pEYlBCTGNRbG5yYmdTNFJUSVhEZmtIOGxWWENlYko0LTJJ?oc=5	心腦猝死
 2026-11-12	為流量喪命！抖音直播主被刺激「PK狂罐20瓶酒」猝死	https://news.google.com/rss/articles/CBMibkFVX3lxTE9sa0hRaE1wWUtvYnc2aHZJSkFSa1NLb1JmbHJHUHZydEtZZ05fQmR6MGswM0Zna1diRVNnMlktM0I2NmZlSFNmNnFQZGVUcFFfLVRNUkt0SGNkelE4MlI4VWM4SGhpLWJTU0FJRHdB?oc=5	心腦猝死
 2026-11-12	沙田女子家中暈倒 母親報案送院後不治	https://news.google.com/rss/articles/CBMiigFBVV95cUxPTTEtYndKZnA5V25UTWJMWlRyY1E0Q0htWTUxaXB6QVA1bHQtMF84WnVrUUh4QnpHT1RNcnJGNUY3NHd0Yjl4cDZSLXFGN1J0ektWX1A1TFl3bDZZUXZQbGF1cThJQ3FqOUttYUxBbkJESnZuN0lBcUhuX1NIX1Bzbzh2QUY3U3laY1E?oc=5	心腦猝死
 2026-11-12	新北中學生刺頸案17歲傷者不治 石一佑：與楊承勳父持續關注	https://news.ltn.com.tw/news/society/breakingnews/5638105	其他猝死
@@ -117,14 +113,12 @@ var DATA_TODAY = `
 2026-11-12	人夫與小三開房猝死！妻向小三及旅館索償百萬 全數駁回原因曝光	https://news.google.com/rss/articles/CBMiyANBVV95cUxNMlkwX0hwdG1oQk5lbEplWVphYVNlc04xQkxKNkhwSmYxN1dpTGRnWTlGZ3ktWWhxQVMxUEk4bWhFNW9ER0k0Q1V4aDFQVXlJOTJBV1Mza3hFXzdUZ0ZUQm9rOVdMUFVGN3dNX1pTMC0xLWlqTjNaZUpsekhLbm1DXzd5TlNwNmxYaW82SkVXVmNFTkh4MVB6VkQyaGwwdG5fRUtDT0hvSXk2ZFNkc1R0bF84TjlaR2gxQmFRVENvMWZpb3NKYUtEMEZ6MVlGNDRXVFo5Q2F5cF9NNG1iS1pDRU8wVXNXbl95MEV0R2hvMlFBWHpCaGJ6aWNPeTV0QklUYWxQeFlVM2pzajJsdElQWFJQX0RSMFVVaTBTZEJsMXAwZTBwVHJ2QWtwY09aRGJVWEFpWnBMRnZQRTMxd0c5ZzhWTDQyQjNnLWtQQkxncGVUbEVUbkpqSlVUQ1NROHRfZ24xYjhLb3hWa2hwYlVjd0RhM29UMGp3R3h1eldOUjFVNmlzQnlwdFBfejZtR3Q2LXVZdWxNSjBSelBqVk5VUmFyVmFCekdLQUVuVC1TTThmakNDSkZsS25JMmNtNFcxZk1kdlZMMkI?oc=5	心腦猝死
 2026-11-12	【今日當年】江一帆車內昏迷離世 曾與夏萍訂婚一年後解除婚約	https://news.google.com/rss/articles/CBMisANBVV95cUxPWGNyZnFWWmJXSkhiYXhmZjhhUEFiVEFZcWJJcVZvM3lDNmxZVUpkemE1TkkyTFQ0RktUdi1CT0R1NHpEVGpDSU5fS3NEbU5lWGVqUnkzZ1Y3WDY1Q0htTXV2ZDNWdTNTYTU1ZnBkUWFEbFpoZkJCMWJiS01NRVpqUHNhNFl6US1vSXJ0NWE3c1JNTlF6X016eFpUbnhRZWVTZ1JVaU42QTV1YnR3d0NZeXZ0Z2V5MWNCNVR1Sk1LRmg1bnJWVTV1MUtBckd1S0dKQ2s5ZmhJdjRFNENsZ1FlZzFoNFlLZEZnVDZDSldvUkxBNnN4ekZrUnprYTg2WGc0MWg4ZmF3VlV1YW0wVXpTZEpaOGJrY3BsRXF1eTd4dldMUlY4R3h3V3pMbU9sb0VGS2ppOVBRakNZNU1CUE5WYkh5OTN2eFBQb3FSTEpvaXVBeVF1eFpoaHB6ZE1MUXJxZ2dzQ3c2SkxyUTg0TEh0WWw5bHdCaENYODRPVTFFOWg4OGw3UVBJMHBXTnNsdDB3aDlydEs5OXpoOGE3ZnQtenpWOFNIWGE4WFF4WE5sQ1c?oc=5	猝死
 2026-11-12	20瓶烈酒換千元賞金！27歲陸帥網紅直播狂灌...猝死鏡頭前	https://news.google.com/rss/articles/CBMiU0FVX3lxTE5XVGhqV1hNZjZoWTVlb3FTbnh5cFI3OUkzS2FMUWtzOFYxM2JtY2EtMzVtVjNDd0JEY2huWk04b0pES1JOQzEwZkpHeFF4RWpyS19n?oc=5	心腦猝死
-2026-11-12	17歲高三生遭刺頸不治身亡 新北教育局：深切哀悼並陪伴家屬	https://news.google.com/rss/articles/CBMihANBVV95cUxQT2R5LVdYLTNTMnBvZ0xremR1OERMbkFKNy1DSTd2T25wSHhaUklsOURrcTZBV2VuN2VvQW1WSTVzSWZ4LWRrVWhnc19wak9VdG1adzE1Zm1ndDN2UVRPN2lDRDlhX0h1TmhuUGNDNW9mOG1kWXAtM3FlRldUbnFGVW52S2I1M080MENuRFFmMHBMTFFtQU5oc2pnTWdfZUlGSUI4eG9TM195YjFZN1F1b1hxOEJXZVRWdXFUNTJxQzhZRC1zMzhpVkJzVDE0SVhYOGpBNkZjVVVtQU5GSDBCRjFrbXdkYWI4SGxrdkNLYkE2aU1DZzczSnRMOWJCQ19BYlFBVVdKeU5adzdQWDBFMmx5VDVNYldqUWY0VUVNS0V3WmFka1Y4TWZxYWd4cGN0SEt5TVRVNEhlYnhvNE5GUWFvLWVOWFNUVmRPRTh5eG5LdW9aVWZnS1R0eUg3ZFpFNm9vYU9Cc0FIeXp2NTJGMm5KM1pJdkFfXy13VHVlUnhCM25k?oc=5	其他猝死
 2026-11-11	闖江蕙家中搶劫、打人 歹徒被關多年「驚傳獄中心梗猝逝」	https://news.google.com/rss/articles/CBMiSEFVX3lxTE1zX2xSQ0U4OVpNdXNsTFkwVlJSbGcteDFGN3MtNF8wczdBWjV2dVhvMTFRbFdSeklVWW1EZEZOYUk3NVF0ZUtKc9IBTEFVX3lxTE5RV3Q4TndCTEw0dEdzTUpvZ3JYdmt0OWZFS2F4alJsZ2lrLWpwU3VMbWRGWmZrX3BzN0kxME5HYXJ4X0V4azNBbjUzYmg?oc=5	心腦猝死
 2026-11-11	男子喝整瓶黃酒加白酒與情人開房猝死 元配索賠逾百萬被法院一審駁回訴求 - 東張+	https://news.google.com/rss/articles/CBMitwRBVV95cUxQekN1cUxjV2lIMVlfOW5jTll5bWZ6QlhGcnJZZDc0azBlNHpGTFdsUDNuSlJkYjdjODJ1OVFmZlVIcWYtaXJXNlVVcF9qTXBSNmV3WExFYlVwR01rX3YtQm44NWlrYW5NcDVkMUxPeF8wcG9xSnZRRjZjN1dRb3d1Um1SUWJEdzNBRkoxaVAtR0g4Z2NoNlppOEZoZ3BZME5YMVNHbWlvSWYyWUU3WHVfdUNnZ3pVRHk2M2FGRHA5NHVKMkd1cEVzTjBfWDJWS3lycFpsSDhCX1ROcWFXUkZxczEwV1VmZVpCaldaUlBhMHVxR0lFa2tKcXctY1dPNy1xVThOcVo2d2pTT0xXZVFYc3cwNVpQZ09UeEV3My0zNkJWVTQ3bFhodDBQYWZnVFk4b29EeTEtY281Z3pUMDdsZlJZLWdJeWZXVGlIaW51RFFnSktuWnpwOFdsVGoyMXB1NkM2clM1WF9BX245cTF5cXB4Wmd4UjY1ZWhXNmt4bXRxRzZhTlBMbkZGNm1aaXlMbFJlNlU0NG5xUzhSOHJybzNreG1fUElwRE9JMnBpLVFrdUI2TGpGRFVQQWNzcjJPT3U4LVhJdVh5U2xBU3BIbkk2SVhqeXFmWEFsOENXOWxZNGsyNDduTDNiYVdiTDdKMG5LR3oxR3NwQjJIV001SGZBZnd4OVQyTGoxeWVFRHlFQWZTMGNqb3JxMjQ5ejc5WDJHQWNDZGlrTFZqWU9OdW9ZTjZJa1k?oc=5	心腦猝死
 2026-11-11	搶江蕙家遭判7年半 陳金標心肌梗塞獄中猝逝	https://news.google.com/rss/articles/CBMiV0FVX3lxTFBUUjA2MU9LVnZzdDRzZkx2ZnJGdkpHREEwY3NJSk1mYUYxaWVvb3cyaDB3dXowSDVWUXdiSGZfRkJXVThBQjlwMHZHQ241TWtwUWd2dElhMA?oc=5	心腦猝死
 2026-11-11	中山附醫55歲重症名醫猝逝！同事淚崩追憶：再也吃不到你發的泡麵	https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lUG1ZWXdEdGxNbkRUanNSWllmVVlpOUViS0RBVHRydGFfVng1ZTZkenhGMGJRbUZoQ25JbzhDRmlqSnJPa1JnMGlvTDB1UW8zS2lqQS1DV3BDZHV6aGdpRjZSVnc?oc=5	心腦猝死
 2026-11-11	不倫戀命案︱已婚男私會情婦開房後猝死 妻子提告索貼百萬官司出爐	https://news.google.com/rss/articles/CBMivANBVV95cUxQMnFuMmNFZTlaWFFVNmV2b09Ea3hkV3lLUzRHRFhXZTNmLWNZQmw4WS1VN0ZZU2VPaEV4UHp1M2c3TzBIdHVVM3dmdm5LSFVwd3RvSV91OWE4NmdkbEY3WWVOSEx2QjhWVGFlNUlqUFhWZ21JbEF3YjNPaTJTc19aaTJINldwNUJKY3dSZktuX1Nya254ZlFkb3MtWUFWeDV4b0szR0JUTWNFMDFtdmczMkRrRjV1VFBBSkpYLVBsNWxnTGNaR2l4TUU0amlXVGtsQk1ocTgtRGNDMjU5bnNzN0pmU1RWRzBwaE5jUzVDbXc1Ym5oa2pmazFJOFY2NHFtOHozNHBaTHVZUmJ2RXBPYllhMjRtczhGNW9vZnR3SG1kaS1uOXlVcjd4cmRINFZPUlVtLVNKNGItSmFwZmE0Y3VKT2ZFUzgwUmlSU2NEZFdVOUVZVkZVZkk3M0pwdnB2SXdLSEE5Z3RneTdyZFZYQWMzbE9WVWhIaUoya21QNVVWRm5oSmhjR3JlbjVwT0dtMm8yVWFnbVhQN01SSU5uLTlRRHZyRnV5ZFpFTkJkTEFGY21oNDdvVjE2MWg?oc=5	心腦猝死
 2026-11-11	「ICU大樹倒下了」中山附醫心臟內科名醫55歲離世同仁悲痛不捨| 醫藥健康	https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xWVNkX2dfTUpuMnpacldmb2hEQ2RvXzVDZlFYNG1jUVJZSzNWaVlGVjBVbWczalhFV1lBVzJuTDVvbW1ad0lSaGtOeEx5WTRZRDJlMWpSZ0JLSVpq?oc=5	猝死
-2026-11-11	55歲心臟名醫莊維元猝逝！疑流感併發心肌炎：醫師揭「心肌炎5大警訊」	https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QdlBiQ003eGJkeDRpTTJvMlZDSmhlalJKMEtEZXVHVHM1T05mNm1iSUZSZ3lveWw3S3Vlc3RpMmN1SnQ3YkpHYlcxaHd1bVp4Y2Fv?oc=5	猝死
 2026-11-10	男子暴斃超商騎樓 疑心血管疾病致死	https://news.google.com/rss/articles/CBMiV0FVX3lxTE1DcG5MVGlJbmF1S3lwd3B6LWlOR0RySVNxTzBDT2RkRUk1RHg5RXBtQWRNVHRyS1NSaEJadnlFQS00cm1EQlhEYmY2Y20yVkFxbVFqa2Zkbw?oc=5	心腦猝死
 2026-11-10	氣溫陡降！咖啡喝一半竟成最後一口 台中男坐超商外「抱胸熟睡」猝死	https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fTktLa0Nsa1FWM1d6bWxpNVFjR3JGMW9pU2hDc1dXTHNLRS1YRVBMQ09BM0NldVp1UXZQWVk0SmNBOWVQN3AxdnFnU2k2aGhwSlE?oc=5	心腦猝死
 2026-11-10	死狀離奇！男超商喝咖啡「單手抱胸」暴斃戶外座位區	https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fRGtVZnRodnllcC1wWUdfamw4VGJUbVVld1JQejNRU1dsY1lLLS1pcnYyV2h3OUZtZUl1VkZ5cllfV0NRblYyeEZ0ZjE2OEhVTnBj?oc=5	心腦猝死
@@ -134,6 +128,7 @@ var DATA_TODAY = `
 2026-11-10	土瓜灣單位男子暈倒 家人發現已太遲	https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSkF5UU42NE5GS1hFOGplN1FhSWNsTlZrLXdWOWpFRzhKQ3JiWEszYkRKeHM5cXpySHlVdm91dG9keTZvQ05iMnpYc0dUTnIyUUx3cG5XNVBjbi02ZmFuWWNPbE5ZNHQwblhvWTFRN3cyMkw4d3JqdUxpblhmb0RENk1pR3BaLVh1YjAw?oc=5	心腦猝死
 2026-11-10	台中某超商前男子「一手抱胸」猝死！桌上咖啡還沒喝完	https://news.google.com/rss/articles/CBMiVkFVX3lxTE50N0RMTG5uOTluQzV0WE5ySnFxM2ZVbnV0ZzBROHBTNlRYMHgxRnJleHgzb25OdFo4d2Y0ZnBheWR4Ym43eDlTWVJYMDd3cFNmOWtOOTdn?oc=5	心腦猝死
 2026-11-09	父親柬埔寨猝逝！美女律師連辦3場喪禮 心碎告白：想直接消失	https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wa25Za1V2QlVhd2p6LVhManZqM2NfS2hUSWRDMW1WX3d3QjRQT1Y5MnY0RUxIZTE4LTZLVjBoQ3dPc0dYd1RmUEg2OU8wZXU0cmNPbUdveGhwSGYz0gFiQVVfeXFMTzRKVldpUEp1bDB2LVU3a1FjNmltMTRzNy1FUlhjYVpISzY5cUFfYTkyOVV5TTc0VDdxa1lYWVA3Nkdsb0MzRll0dFV6azRhQ2FVVVo4RExlWk9ia1JYaks4c2c?oc=5	心腦猝死
+2026-11-08	食波餅昏迷｜27歲IT男「省」中胸口一度心跳驟停 情況轉為穩定	https://news.google.com/rss/articles/CBMi0AJBVV95cUxOUEticDhEMjhhTHFZeU9BN0ltQ0lJaEo1ZklUSUxMREtvS2RlUmh3OWo4OUVEbDJYQk1yaUtUOWZXakRfTWN6RTFCcEYyU3NiTFZ6d3NHNHF0VVl3SlBYcVE2X0c5WUliOFNjZmFuQjN3T0tBbm0zOThwd2tPZERJMnZDT3pkLUgyN19lTTVORTZDeEFBMWxRWWU0QXNzc1lnMThLNHR6QmVQdUlnRm51dm41clJuWWdadlpvU2hJT256SmlZWk9BNDhOVExjaWhXX3Z2ZXluaDFhSExqTXNzRE1BTjZEMFdhX1czX1Y2cGlKdGtCU1B1dzBGZnNEbzZVNWRxTTViWUZ0dUJaSWdMRnJmcWo4SHRsTVVVTTBXS1Y4ZG13UGNKZzNUMVNYR2FOVjRxU0p1bDh5dkZ2aTJWdHlGMzBOSUVvNEVBbGJYczTSAYwBQVVfeXFMTjJSOEtGZUZKMmRnTVpMT2NJejc1MzBpWDZPLWRJVkRsUDNfQ1Zqa1NDbjdzNi1xZDhuTmtaQ0lCNzQzbHRfU1U3cFJVa3QybnhOVi0xT0ZlWHdjajR1VFJsd25xZG9sOU1rQ3ZWcmNjclphX2RmNDRBMnJacjk5dDZTZ1VQYTdWYVh4aGI?oc=5	未分類
 2026-11-08	男子獨攀滴水山失聯3天未歸 搜救人員尋獲已身亡	https://news.ltn.com.tw/news/society/breakingnews/5633695	其他猝死
 2026-11-08	旺角建興大廈對開 42歲內地漢暈倒 昏迷送院搶救後不治	https://news.google.com/rss/articles/CBMi9wJBVV95cUxQaHZPS1N3aWRDMndWQjkzWUJ2SmxJWmRwOFJuTzRDdVFwaU1heTAwZWZueUwxVmxhbVBSTGVnWVAtNEZiUkkxMEpYUmJSNkpKdlY5Tl9lYU1CWVdpcVBUZTJEVXJEMXdNWnNGbFJIZHpDTlJhWnd6a0lreXdfdXJCaWFyWUJCNzRyZHcweDlSQ25SSGZway1VTXBzR3RoaDJ0WWszOXJEZ0NFWkpQZWtlRnZVejRzZDA1b2MzQ0lxazdEa3g5LUU3ekhQQ2RINnZFbElzNlVDYWJvM3lhYkR2cmotbGZOdW9SRUJHcHB6T0NXY0otM3plbTJ1YllhS28zX19oN3ljOVp6X1dzZEYzMzhhRWkzVzlRdlh5WGFqd2l6MFZNU1JZem5BeEhoN25YRlVRZnZQWXZSX0dXbVFQOFd4VzFseTFmeFRjenBETy1LenhOaXhQanZVZTg3ZGxMakdwQWxfN2I0ZG9KREdXcVZmRzRiZjA?oc=5	心腦猝死
 2026-11-08	嘉湖山莊單位起火67歲女戶主昏迷送院不治 疑香薰蠟燭引燃雜物	https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zdjhTZFVnNUJOQ3FGR2dHdGlaQ0J3Wml5ZVYwV3lKZFF1WDBETlZIdVZ3ZUtaSG5yMFBBamkzRUxJcHA3a0w1OXY0Qm1udmJQVnZlTURBTWJUcVh4cnhv?oc=5	猝死
@@ -143,9 +138,9 @@ var DATA_TODAY = `
 2026-11-08	26歲女墜4層樓高大甲溪橋 吊掛上橋已身亡報檢方相驗	https://news.ltn.com.tw/news/society/breakingnews/5633980	其他猝死
 2026-11-07	爬樓梯會喘眼前發黑 家族有猝死史當心遺傳心肌病變	https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qa0taV3ByNDZNbklSMEdseUtkYUVTUE85MmFCWHRkY0x1cjhjT1dza2o2Z19aajFpbE9OZjdaX2Q4czVNaHlhMWl2cWdCdERZM3MtcFJQcFpCMWlTMUlkVlZ30gFnQVVfeXFMTW12dVpzUjg3TnMtUFBGbDl4NW85TkQ0TU4yejI4Nk1GVmw4SDhFV3JzUC1hNkN6X1JVTkRxcHNuUnU3NUhibWRXdEw2dFRaTFJIMVFEUnJQTmhNd1g0VlJRSWI4YjBBNA?oc=5	心腦猝死
 2026-11-07	上海男月台猝死車站阻路人施救 距AED僅1分鐘稱｢只有志願者會用｣	https://news.google.com/rss/articles/CBMitgNBVV95cUxOdE5EUC1vN2lnX09pbGl4MVpBUEt0VThsOWxtbHhCQkJzZTFGZ2VvbUU4QWVhOXFpdFFfdlFhYVdRNWs0UFZVMjc5d1NsS2JyMjBnVkx5Z1lkQUtRMlJiOVBCdmVkX3A4czM3REx6azFkdDQ2RWlmVlgtakpyZnY3OU0wUDU2RUFDai1hZ3h5VnQtSU5QamNtTVFlXzB1ekE2RU9NQzkzVVdqTW5iUmZvOTF4Y3FQQXh0VkNldHFwVE85YXU5cGcteXdiV3RhOHIta2pfZU9wMmhLREIwdURSM050LXREZzRpU1JZZjVWdnFNV3pSckdqU3A1S2hvY3lzdjJFV3IwRmYxTEVCT1Q0T01IWXducHBqWFB4WWpKX2otT2xrYnozOWNpeVhmUzMtRzh1MHB3LUxBZktYMzRNQ1pZWllydGxHVllOZjl5Z1RiU1BjWW5TaGJPQm5xSnZnVEhkQjRZZGtUWFlvMFFyeHdzZ2ZzVUoya056cVc5eXRsdDBKY3BKVWZpekpJNkJ0ZkxOZUtqN1B4Z1hEMWtvd3FZNUhGX0RJVTMwc2w5SVJPNHRtUWc?oc=5	心腦猝死
-2026-11-07	一路好走 蕾娜睡夢中離世 男友悲痛證實	https://news.google.com/rss/articles/CBMiSkFVX3lxTE5TZ05fNWl3ck1LaVVBQXNmQzZuSl9IdnBoNml3aFNyQUNrZWVsdm5zcjVFTGRjd3gzMnFWRTkwakhSRmE4M0xVMlpn?oc=5	未分類
 2026-11-06	李博偉醫師驚爆病逝 3年輕良醫接連猝逝！醫嘆：忙救人卻忘了這件事最致命	https://news.google.com/rss/articles/CBMizANBVV95cUxPN0Q4WEFkcVZLSnZIc1FjRTVoS1U0TjdiV0xZSnNDSlc2eGgwRDNvZDVlZjk0NnRIeWVfVlZpVnhPSnY4NzE1YkFjNXNDSkhrNmdtcG93VDdOZ1djRDdUd1daSzdSTWhERVR0d1dYQnBSdmlkWWluN0ZvbmhFT1VqbWx1RWlRUjdqSmREUVZUWW1SMThMTllVMFMzTDdzRWZndTcxOTdTZ0E1QjU3X3dFdXF3ZDNVekx1WFJpOTNxQlZlRnlUNklUaHVpU0FUTGQ1Z1dFLXk5MmE1bjBKTEFWd2pzemJUV0d3aU9QaXI1X18wanFaSDJVQUxFUEdXblRRTUJhM3RvLVZiQjRYM3Vkd3JwNFNmQ2hGUl9ZTElyQlRBSzE5TC1DVFFHWDQ1VDNqZkJPOW9nWll4WE9qdGZteUVOMFpHQ21GNGRqZFhsMUZ2akltZkk3VFNDTUwxTlJzMF92bFhGVEJaZjUzVTRCYm9Qa24zNGxWUTVLNk5GeDU0VTdpWWVrbzZYZWFLcWUzZXF4Ny0zd0s0bThXSlFScWtkZ1FiNk1MUmY3ZHFaR1BadFpCRlNJMXQwRWRYQVBDcUtDUmh0Q0ZBSktM?oc=5	猝死
 2026-11-06	在食品廠洗豬內臟感染「致命病菌」男子3天猝逝！公司不想賠償 竟提告死者家屬	https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wTDZfcEtpaVJlNzNsc1otTFhhVzBnN2FDWk56Q2RaejZtTGZGV2l4U2pIVmE4aUZIWGswVVZrekYyLVRVVkpVc0VhWFZQTGtFMnc?oc=5	心腦猝死
+2026-11-06	印度33 歲男星睡夢中癲癇發作猝逝母見遲遲未起床查看驚揭已無呼吸心跳	https://news.google.com/rss/articles/CBMi5gJBVV95cUxQY2gwV2ZUNjdtY0NFUTBhWVJIbWFlUzZoMGNjZmd4U3FYT09ELTdyODlrbmd3QlRkeG9VZERyTWg5djI2Z0tSVF9PbE1zWUxrc1Nna3JjUDJEZTZFRGZUX09QaGVmUEpVLXVPM25RMlV3MG1jS3F3cVFIdXNPOFl6MDdhM0tVSTYxczJVMm9yN2pnQS11NkNBaE5yWDVBejdNTUJXYmRfWkIxTlQ0N2Fja0U2RUUyUURNenEtZHM2S3RPSEZ3MUZUV2xRLTZGMFJpdFpkSEFiLVpRR2U4UlNLaU9CejdXN0txbzhTNE16MF8zbDBsYkYyMWlRN1VxSHc1SU5hblJMN2NmemFFRzZpMjRuV195OU84THJQWDM2WGR1bEhIZnpZZVQ3VG9sU3dXdlpUcmxBdnpmYkx5WU5GcUlOTVowYmhaRWliekVRRTMtZTJzQlBVYW5RSjR1SzN6STRtM1NB?oc=5	心腦猝死
 2026-11-05	馬拉松｜24歲前運動員首戰馬拉松猝逝 終點前約3公里倒地不治 父悲揭死因：疑劇烈運動造成	https://news.google.com/rss/articles/CBMiwgRBVV95cUxPcHFDNE9tQURwbUtaalBpNFpuYVp4V0pBNGxjanlnSm8taGN5XzRDQkkxbFdTUEZUZTQzY29RSFZ5UWZ3d0NiZ2E2NnkyR2tPN0czckhVdF9wa3V1VUhsa0dlNlZFUVQ1VG9kczQ3Q1UzLVhFRmg5a01pT1FpN0VlNFNKSzJuRTk2TW1jTE9OaFdPSWU1aDNOcXlqU0tnREdYTHJCVkd5WDdfamE1ak5MVmNJaWdmME1ETDhPWk1uQzFCa0xJZjRtM1RxUUN1Wi1UZjZNWkhfUG03M0JHYWxvX2g2eVRVNXNKWHdHV3J5eFh2NkFHcEpDZWxZZEVHeVJvUnh5elAyM3RnRnBxcHZXS01OWGVEVU5LaGlDMGgwQ0d6aktVRWxlUFhLQWgxX0c2a0NRMnJfc0Y0dXVGRHFuaFJDWHBOdFpCUjVBclhZU3Ftcm9WOUczQ2R6N2g2YkZrenBXZ0ZiblF3bW9IRnU1SjRLcG1QR2xEWDZHOVdGRTVSdFpsS0pySVhxMnhfbl9rRk5sRzU4UzQ0emZQQ1ZLeFhicEc2Q28teXpVdDJxaHh3YkpjWC1WY0V2ekpvZ2hYaUxqZ1pLZmItRmNLeTg2dmh1VnluUElkVDdZNzZMVFpxeUxWSUxQbXp2SXZPY1Z1YkRTMmV6TTNNMHM4dElHb1RGeUZzcjdwZjAyZmR0SWVUSXF3ZzlyY1U2OW12U1N3R1MwNVVnX2tRVHM0Y1psU2NGRGJsTHlRN3RJSV83MnhPUQ?oc=5	心腦猝死
 2026-11-04	金門慈湖驚見數千魚屍！惡臭飄散影響遊客 暴斃原因不明	https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3X3RKMzY4LWRCREg1ZGRqSXlISUZOMmdCbC0yWkc4cEt0OU9LMnJFYjQ4OXFxUEVtUUpKdVQ1RnRDenlWUXV6ZUVaUnFXQ0pjOUdNbldvc2V1UUR0V2fSAUtBVV95cUxNc1V1N2pyYjJLU2FkVHlNRTVGOEFPRTQ1N0NUZHgxVExVZHoxUTV4bkwxT3RWcjVWelJ6U1VmUzF6a0xDcUlCOFFyaEk?oc=5	心腦猝死
 2026-11-04	足球賽場離奇憾事！西甲乙級前鋒遭撞昏迷 搶救一夜仍傷重離世 | TVBS	https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iNjlKTVB5SDdBVHNmVGZzb3dDVnNVMHQ5T2JEYWFaZjlQV0ZLYUI2RlZsQlRPU2tCaGZpUG1EUi1wTmUxNHNqV1lzQmdyMDk3N0hKRWxR?oc=5	猝死
@@ -196,7 +191,6 @@ var DATA_TODAY = `
 2026-10-18	跑者柳智媛7天前猝死！ 男星「前一天才吊點滴」硬撐跑馬拉松出事	https://news.google.com/rss/articles/CBMiowNBVV95cUxQTGpEM3ZkZENpY1hnajI0VGZ4MGJlQnl4aTd3eVpEdTdiMWNheWVEZHpsM1dWdW91NEp2emRobVRwdmt4QXFMOGhBS1p2cmpHRHFOdkoyR2d5anowbVVnbHJRSF9abm5zRDR3ZENTdi03cS1MOVZWa0FKejFOOGM0Y0paNEZUYnRKU0tCZXJSVzBRMUkwT0p4elVEUDJrbzljeFZQenA1cVB3cmR6NkJyNXBVZnFKYkVkS19YUWxVbXdFdEJNVWV1UnVJOGl4c041Nlpna2NHeExwVjJ0MjRYbmZNb0xDT2ZuVUhTdU8xSXhmQU1KRnliWXN2VE8tTW9zLXNRdFVFTEYtc09KSjRveXF6QWhoSnU1OVlZYllRYzJGajdITi12Z0l2UzZXTHdRczZvUFFPX0Rsa3I2NkpxR1gtdkdYeHlNYi16MDNwMjk2a2E2R3Y5eUpSbGkzMlpGRTcwSzRmdXdJcGFCamFvbFl1Yld1QXhMSG5wcVQ3VWUzSkFlYmpIYm5tU3lIY2RwMkFtM2F6WTJfNmhOZXFCeDFPQQ?oc=5	心腦猝死
 2026-10-16	富川工廠火災，消防員1人心跳驟停等8人受傷| 東亞日報	https://news.google.com/rss/articles/CBMiZkFVX3lxTE44dEc1YkFkSzVZV285UEY4RDRfRC1HczhDWVAzcTFlczRuLXpBbm1EU2RlbkVqeTF6NmlOQ3BZMUZuZVJLbTN5ZmljSF93UkdjOFpQdUFDZ2JFYXFtOTllRTQtTnpjZw?oc=5	猝死
 2026-10-16	女子突發心跳驟停逝世 死前兩天曾胸悶	https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTm8zSFY0Z0VmY3RoZGo3WlIzOGVvUG45ejBDNlVOUkRmMTdCMldxczF3ZXlKZkx6UzNnUWM2bzlJNmNOeVd1RVRvV25vLXh1alNfRm9xcjQ1YTIydE9IYkJZS1lIanBsUWJEOHJFNXhqN1NIelpmUFJCcDlJWjR1UW5jMk1WNHZoQkVZ?oc=5	未分類
-2026-10-16	南韓京畿道金屬零件塗裝廠大火 最少7傷有消防員心臟驟停	https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Vc1pjdVFEQ1lUZS1DLW5nT3lHMjZoRmF6b2J6RDhsemt2VE4wMG5HcGNPQ1RCZG1TSS1SUGhCRXk4WUFsdDdybXk4LWtEbEdxVUhfaTRvT29HM3BpaWfSAWNBVV95cUxOZWxKX1o0NnRSQnV0QzdzVU45eDRYb1M4OG9PcXJjdlV0V1VWcUM4S2FEQjVmMUE4RHFWb09pQnN3S18zRDNrdzVDZU45UzUwOVZkeU1Oek85TlBtVDd3MTdpOHM?oc=5	猝死
 2026-10-15	倒在終點前 25歲學霸跑半馬猝死 醫勸：有2習慣別硬練	https://news.google.com/rss/articles/CBMibkFVX3lxTE1SQjVWdi1NZXM3OHIwLWl4TFFNdEFDbHF0SnFIUUFSY3IteGs4dEMyd29PN1R1dko3b1VVUGRlUV9wb3ZlLXpQT28tT3NkR001YlRoNzFvVDBrSjFyOXlNUFJBUmlyV1pWT3I4Q3FB?oc=5	心腦猝死
 2026-10-15	24歲女白天面試「晚上猝死」！醫嘆「5警訊」不能忽略	https://news.google.com/rss/articles/CBMiTEFVX3lxTFBTb3NGWnRJQ25UMGFJaFVENzFBbE44dTM1S3o5ZjZRT3ZLZS1MSEhLSGpUdWFhMmtDeTZpRElHX0l0MjJyUGpMUmdkTDg?oc=5	心腦猝死
 2026-10-14	辛蒂克勞馥兒沾毒猝逝！25歲妹妹「活在地獄21天」 食不下嚥憔悴惹心疼	https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YVVFFU3dUSlFzMHAxZ1NuTEd3RkFtbFo0ZzUwNHozTnVyUm9uVW1ubGhZYUg4V0pXUExDQTA0R2JsdVp2NEZvTG55ODgwekF1eWZMdm1ldnY4TFE?oc=5	心腦猝死
@@ -282,7 +276,6 @@ var DATA_TODAY = `
 2026-09-10	啟德猝死｜女嬰患先天性心臟及腦疾病 上周曾留院 與父母同睡	https://www.hk01.com/突發/60388595/啟德猝死-女嬰患先天性心臟及腦疾病-上周曾留院-與父母同睡	心腦猝死
 2026-09-09	英網紅赴泰國曼谷陰莖增大術 注射玻尿酸引發栓塞猝逝	https://www.4gtv.tv/article/2026090901000018	心腦猝死
 2026-09-09	美40歲知名健美選手猝逝 離世前5日才勉勵粉絲： 別把生命視為理所當然	https://www.bastillepost.com/hongkong/article/16619373-離世前5日才勉勵粉絲「別把生命視為理所當然」-美	心腦猝死
-2026-09-09	男子熬夜猝死 生前账号名“早些睡” 深夜悲剧敲响警钟	https://news.china.com/socialgd/10000169/20260909/49730139.html	心腦猝死
 2026-09-09	深夜赴男同事住处 泰国女子服药后猝死	https://atvnewsonline.com/world/深夜赴男同事住处-泰国女子服药后猝死/	心腦猝死
 2026-09-09	泰國43歲女網約男同事 深夜赴約服藥後猝逝 警方介入調查	https://www.hk01.com/即時國際/60388165/泰國43歲女網約男同事-深夜赴約服藥後猝逝-警方介入調查	心腦猝死
 2026-09-09	一口氣吃掉70顆皮蛋！網紅「干飯瑩瑩」猝逝	https://www.ntdtv.com/b5/2026/09/09/a104131428.html	心腦猝死
@@ -295,7 +288,6 @@ var DATA_TODAY = `
 2026-09-07	福華集團第三代 55歲廖國宏腦中風猝逝	https://www.worldjournal.com/wj/amp/story/121223/9739226	心腦猝死
 2026-09-05	火人祭「性愛帳篷」回歸 1男突暴斃 警狂掃34毒販	https://tw.news.yahoo.com/火人祭-性愛帳篷-回歸-1男突暴斃-警狂掃34毒販-063300151.html	心腦猝死
 2026-09-05	外籍按摩师坠楼 警以猝死角度调查 （新山5日讯）“女子避捕坠楼1死1伤“案；警方证实，36岁外籍女死者为无执照按摩院的按摩师，事发时因试图逃避新山市政局执法人员取缔，不慎从店屋4楼坠下，...	https://www.chinapress.com.my/20260905/%E5%A4%96%E7%B1%8D%E6%8C%89%E6%91%A9%E5%B8%88%E5%9D%A0%E6%A5%BC-%E8%AD%A6%E4%BB%A5%E7%8C%9D%E6%AD%BB%E8%A7%92%E5%BA%A6%E8%B0%83%E6%9F%A5/	心腦猝死
-2026-09-04	男子双溪槟榔某公寓车内逝世 警列猝死案	https://guangming.com.my/男子双溪槟榔某公寓车内逝世-警列猝死案	心腦猝死
 2026-09-04	【全國新聞】中國籍男子在移民局拘留設施內被發現失去知覺 送院後不治（視頻）	https://news.google.com/rss/articles/CBMid0FVX3lxTE1NS2p2VUFKYzdiYmtSSFg5bHlJeXI5SEZqUWk2dmM2T0kwVGNEOU5CVjdSUS0xSTRFaE85Q2VHbTRxbEFubUlKTU9rS0t3T01sMDUxRE1oZUM3emZGa1gwX2xNdWZSdXVrN0lnejViUHYxWHNpZ213?oc=5	其他猝死
 2026-09-03	華男拘塞班島數小時猝死 洛中領館嚴正促美查真相	https://www.singtaousa.com/2026/09/03/news/usa/chinese-man-dies-saipan/	心腦猝死
 2026-09-03	25岁足球员突发心脏骤停猝死 医生拆解隐性心律不整3主因	https://www.chinapress.com.my/20260903/25岁足球员突发心脏骤停猝死-医生拆解隐性心律不/	心腦猝死
@@ -340,7 +332,6 @@ var DATA_TODAY = `
 2026-08-18	密西沙加女子被湖水卷走後送醫不治：仍未找到死者家屬	https://www.chinesepress.com/2026/196412.html	其他猝死
 2026-08-18	"彰化女嬰猝死悲歌! ""人生1/3住貨車"" 生母.繼父躲過收押"	https://tw.news.yahoo.com/彰化女嬰猝死悲歌-人生1-3住貨車-生母-繼父躲過收押-092052397.html	心腦猝死
 2026-08-17	马桶猝死｜39岁设计师公司马桶猝死一个原因申请工伤遭拒完成供楼遗下妻儿无缘去旅行- 东张+	https://www.mytvsuper.com/sc/scoopplus/healthcare/health/17869382270176/馬桶猝死-39歲設計師公司馬桶猝死-一個原因申請工傷遭拒-完成供樓遺下妻兒無緣去旅行	心腦猝死
-2026-08-17	藍田德田邨男子猝死 不排除因病所致	https://hk.on.cc/hk/bkn/cnt/news/20260817/bkn-20260817150652274-0817_00822_001.html	心腦猝死
 2026-08-17	獨居男猝死！兒靠「祖傳密碼」解鎖保險箱 驚見2把槍、70發子彈	https://www.setn.com/news/1891074	心腦猝死
 2026-08-17	36岁美国女星突然离世，疑药物过量猝死	https://www.wenxuecity.com/news/2026/08/17/socialnews-268556.html	心腦猝死
 2026-08-16	江蘇39歲兒科醫生騎車時猝死最後留言：好累啊| 年輕醫生猝死| 年輕人猝死| 過勞死| 新唐人电视台	https://www.ntdtv.com/b5/mkt_ipad/2026/08/16/a104124558.html	心腦猝死
@@ -404,7 +395,6 @@ var DATA_TODAY = `
 2026-07-21	大陸三天四名中年官員教授音樂人猝死	https://hk.epochtimes.com/news/2026-07-21/83877302	心腦猝死
 2026-07-21	18歲無照保母黑歷史曝! 搬家繼續違法收托 男童猝死住處遭蛋洗	https://www.msn.com/zh-tw/news/national/18%E6%AD%B2%E7%84%A1%E7%85%A7%E4%BF%9D%E6%AF%8D%E9%BB%91%E6%AD%B7%E5%8F%B2%E6%9B%9D-%E6%90%AC%E5%AE%B6%E7%B9%BC%E7%BA%8C%E9%81%95%E6%B3%95%E6%94%B6%E6%89%98-%E7%94%B7%E7%AB%A5%E7%8C%9D%E6%AD%BB%E4%BD%8F%E8%99%95%E9%81%AD%E8%9B%8B%E6%B4%97/ar-AA286iiG	心腦猝死
 2026-07-20	油麻地庇利金街中年男子猝死單位內 死因有待驗屍確定	https://www.hk01.com/突發/60371835/油麻地庇利金街中年男子猝死單位內-死因有待驗屍確定	心腦猝死
-2026-07-20	喝完喜酒猝死!家屬怒告新人索賠170萬	http://www.msn.com/zh-tw/食物與飲料-/一般/喝完喜酒猝死-家屬怒告新人索賠170萬/ar-AA267AOq?apiversion=v2&domshim=1&noservercache=1&noservertelemetry=1&batchservertelemetry=1&renderwebcomponents=1&wcseo=1	心腦猝死
 2026-07-20	52歲中國音樂人馬山虎猝死 生前5小時還在直播	https://www.ntdtv.com/b5/2026/07/20/a104116900.html	心腦猝死
 2026-07-18	的士撞欄司機猝死 遺升小兒子 - 20260718 - 港聞	https://news.mingpao.com/pns/港聞/article/20260718/s00002/1784309300721/的士撞欄司機猝死-遺升小兒子	心腦猝死
 2026-07-18	男倒廟廟後猝死！嘉義暖警載家屬相驗 還幫付喪葬費	https://www.ettoday.net/news/20260718/3203464.htm	心腦猝死
@@ -427,7 +417,6 @@ var DATA_TODAY = `
 2026-07-13	剛結束訪烏行就暴斃！葛蘭姆之死冒陰謀論 FBI要查	https://tw.news.yahoo.com/剛結束訪烏行就暴斃-葛蘭姆之死冒陰謀論-fbi要查-020556872.html	心腦猝死
 2026-07-13	共和黨「鷹派」議員 特朗普密友猝死	https://www.wenweipo.com/a/202607/13/AP6a53f6abe4b0b49ad1c31850.html	心腦猝死
 2026-07-13	伊戰推手格雷厄姆突發疾病猝死- 國際	https://epaper.tkww.hk/a/202607/13/AP6a53f60fe4b04773b0723a52.html	心腦猝死
-2026-07-12	屯門友愛邨24歲男屋內猝死 朋友揭發惜太遲	https://www.hk01.com/%E7%AA%81%E7%99%BC/60369034/%E5%B1%AF%E9%96%80%E5%8F%8B%E6%84%9B%E9%82%A824%E6%AD%B2%E7%94%B7%E5%B1%8B%E5%85%A7%E7%8C%9D%E6%AD%BB-%E6%9C%8B%E5%8F%8B%E6%8F%AD%E7%99%BC%E6%83%9C%E5%A4%AA%E9%81%B2	心腦猝死
 2026-07-11	石硤尾白田邨女子猝死 胞姊揭發報案惜太遲	https://www.hk01.com/突發/60368856/石硤尾白田邨女子猝死-胞姊揭發報案惜太遲	心腦猝死
 2026-07-10	廣州32歲程序員猝死揭細節 底薪才3千 開源項目「反996」	https://www.worldjournal.com/wj/amp/story/121344/9619726	心腦猝死
 2026-07-07	河南老人離奇被控組織賣淫 重審期猝死 遺體被撞	https://www.ntdtv.com/gb/2026/07/06/a104112904.html/amp	心腦猝死
@@ -448,7 +437,7 @@ var DATA_TODAY = `
 2026-06-28	彰化離奇命案！豆花伯擺攤「坐躺椅」叫不醒 竟已猝死	https://tw.news.yahoo.com/彰化離奇命案-豆花伯擺攤-坐躺椅-叫不醒-竟已猝死-232800906.html	心腦猝死
 2026-06-26	高雄某高中校長訊息未讀！倒臥廁所猝逝 師生悲痛	https://news.ebc.net.tw/news/society/558299	心腦猝死
 2026-06-26	高雄中正高中校長趴臥辦公室廁所猝逝！ 額頭有傷今相驗- 社會	https://news.ltn.com.tw/news/society/breakingnews/5484461	心腦猝死
-2026-06-26	高雄中正高中校長猝死辦公室！妻淚曝健檢無異狀 校方緬懷：奉獻教育到最後一刻	https://news.pchome.com.tw/living/crwant/20260626/index-78246782731104316009.html	心腦猝死
+2026-06-26	高雄中正高中校長倒臥校內廁所猝逝 校方不捨發聲	https://tw.news.yahoo.com/高雄中正高中校長倒臥校內廁所猝逝-校方不捨發聲-065700015.html	心腦猝死
 2026-06-26	前一天才發文開團購…44歲「第一代網紅」驚傳猝逝 粉絲震驚：不敢相信	https://www.mnews.tw/story/amp/mm-20260626edi042	心腦猝死
 2026-06-26	優山美地奪命意外 男子沖下瀑布身亡	https://www.singtaousa.com/2026/06/26/news/usa/yosemite-waterfall-accident-death/	其他猝死
 2026-06-26	20歲男食隔夜意粉猝死！室溫放5日再翻熱 揭炒飯症候群致命真相	https://www.hk01.com/熱爆話題/60356489/20歲男食隔夜意粉猝死-室溫放5日再翻熱-揭炒飯症候群致命真相	心腦猝死
@@ -465,7 +454,6 @@ var DATA_TODAY = `
 2026-06-16	資深檢察官陳俊秀驚傳猝死! 退休前不到2 個月臨終前仍掛念開庭	https://www.msn.com/zh-tw/news/national/%E8%B3%87%E6%B7%B1%E6%AA%A2%E5%AF%9F%E5%AE%98%E9%99%B3%E4%BF%8A%E7%A7%80%E9%A9%9A%E5%82%B3%E7%8C%9D%E6%AD%BB-%E9%80%80%E4%BC%91%E5%89%8D%E4%B8%8D%E5%88%B02%E5%80%8B%E6%9C%88-%E8%87%A8%E7%B5%82%E5%89%8D%E4%BB%8D%E6%8E%9B%E5%BF%B5%E9%96%8B%E5%BA%AD/ar-AA25G0iW	心腦猝死
 2026-06-16	琉球國中代理師過勞猝死 校長涉職場霸凌遭正式解職	https://news.pts.org.tw/article/813230	心腦猝死
 2026-06-16	「才女音樂師」疑過勞猝死案延燒琉球國中校長遭監院糾舉解職- 政府消息新聞- PChome Online 新聞	https://news.pchome.com.tw/public/pronews/20260616/index-78160690737925353016.html	猝死
-2026-06-16	29歲女老師過勞猝死！校長遭控「施壓證人」下場曝	https://tw.news.yahoo.com/29歲女老師過勞猝死-校長遭控-施壓證人-下場曝-092248406.html	心腦猝死
 2026-06-13	陳敏兒離世｜半個月前陷昏迷 黃日華對廖啟智夫婦先後離開感唏噓	https://www.am730.com.hk/娛樂/1035903/陳敏兒離世-半個月前陷昏迷-黃日華對廖啟智夫婦先後離開感唏噓	猝死
 2026-06-13	金澤猝死疑雲！前女友爆他遭高層「潛規則」 生前對話疑曝光	https://tw.news.yahoo.com/%E9%87%91%E6%BE%A4%E7%8C%9D%E6%AD%BB%E7%96%91%E9%9B%B2-%E5%89%8D%E5%A5%B3%E5%8F%8B%E7%88%86%E4%BB%96%E9%81%AD%E9%AB%98%E5%B1%A4-%E6%BD%9B%E8%A6%8F%E5%89%87-%E7%94%9F%E5%89%8D%E5%B0%8D%E8%A9%B1%E7%96%91%E6%9B%9D%E5%85%89-070141341.html	心腦猝死
 2026-06-13	于朦朧翻版？中國男神猝死「生前爆遭潛規則」！驚見「被咬拖上床」畫面流出	https://tw.news.yahoo.com/%E4%BA%8E%E6%9C%A6%E6%9C%A7%E7%BF%BB%E7%89%88-%E4%B8%AD%E5%9C%8B%E7%94%B7%E7%A5%9E%E7%8C%9D%E6%AD%BB-%E7%94%9F%E5%89%8D%E7%88%86%E9%81%AD%E6%BD%9B%E8%A6%8F%E5%89%87-%E9%A9%9A%E8%A6%8B-%E8%A2%AB%E5%92%AC%E6%8B%96%E4%B8%8A%E5%BA%8A-073350275.html	心腦猝死
@@ -593,7 +581,6 @@ var DATA_TODAY = `
 2026-03-29	那些因猝死，骤然离世的名人(美中報道）	http://www.uschinews.com/static/content/JDHT/RWCQ/2026-03-29/1487913171644715008.html	心腦猝死
 2026-03-29	新營太子宮驚傳猝死案！1男倒臥金爐旁 信徒查看嚇傻： 沒有呼吸	http://www.msn.com/zh-tw/news/other/新營太子宮驚傳猝死案-1男倒臥金爐旁-信徒查看嚇傻-沒有呼吸/ar-AA1GiqTO?apiversion=v2&domshim=1&noservercache=1&noservertelemetry=1&batchservertelemetry=1&renderwebcomponents=1&wcseo=1	心腦猝死
 2026-03-29	大馬57歲男掃墓喊累「明年不來了」 話講完就猝逝	https://tw.news.yahoo.com/大馬57歲男掃墓喊累-明年不來了-話講完就猝逝-044600098.html	心腦猝死
-2026-03-28	【禁聞】張雪峰猝死 引爆內捲與焦慮討論	https://www.ntdtv.com/b5/2026/03/27/a104080516.html	心腦猝死
 2026-03-27	爆曾注7針中國產疫苗！名師張雪峰「跑步」猝死	https://tw.news.yahoo.com/爆曾注7針中國產疫苗-名師張雪峰-跑步-猝死-023808221.html	心腦猝死
 2026-03-26	疑上廁所「太用力」暴斃！台灣主持人猝死	https://www.teepr.com/1877572/karinalu/主持人猝死/	心腦猝死
 2026-03-26	大陸兩名中年大咖猝死 于東來生死感言引熱議	https://www.epochtimes.com/b5/26/3/26/n14727334.htm/amp	心腦猝死
@@ -635,7 +622,6 @@ var DATA_TODAY = `
 2026-03-12	直播帶貨突劇烈頭痛！女網紅鏡頭前求救仍不治 醫界：疑腦出血	https://tw.news.yahoo.com/直播帶貨突劇烈頭痛-女網紅鏡頭前求救仍不治-醫界-疑腦出血-064051762.html	其他猝死
 2026-03-12	七名青中年警察接連猝死 全是中共黨員	https://www.epochtimes.com/b5/26/3/11/n14716861.htm/amp	心腦猝死
 2026-03-11	老翁聚餐後猝死 家屬索償牌友34萬人民幣	https://hk.on.cc/hk/bkn/cnt/news/20260311/bkn-20260311080347110-0311_00822_001.html	心腦猝死
-2026-03-10	西半山豪宅中年婦猝死 原因待查	https://hk.on.cc/hk/bkn/cnt/news/20260310/bkn-20260310201202512-0310_00822_001.html	心腦猝死
 2026-03-10	47歲大研生醫張家銘猝逝 醫警告：7種人容易「睡著就走了」、年輕人猝死5大警訊	https://tw.news.yahoo.com/47歲大研生醫張家銘猝逝-醫警告-7種人容易-睡著就走了-年輕人猝死5大警訊-023900641.html	心腦猝死
 2026-03-09	#生活# 32岁猝死程序员双休也带工作回家，说过自己好累好想被炒掉	https://m.sohu.com/a/979423189_121347613/?pvid=000115_3w_a	心腦猝死
 2026-03-08	曾醉駕摑警 法官包致金49歲侄女猝死	https://www.worldjournal.com/wj/story/121341/9366466	心腦猝死
@@ -697,7 +683,6 @@ var DATA_TODAY = `
 2026-02-04	苗栗南苗市場持刀案！遭警開槍制伏 40歲鍾男宣告送醫不治	https://tw.news.yahoo.com/最新-苗栗南苗市場持刀案-遭警開槍制伏-40歲鍾男宣告不治身亡-035522003.html	其他猝死
 2026-02-04	女星近況︱TVB前小花87歲父猝逝悲痛發文「沒能好好道別」 曾贏台慶百萬獎金轉戰做美容界老闆娘	https://topick.hket.com/article/4080073/女星近況︱TVB前小花87歲父猝逝悲痛發文「沒能好好道別」 曾贏台慶百萬獎金轉戰做美容界老闆娘	心腦猝死
 2026-02-03	馬如龍49歲兒子在家猝逝！為什麼無法開立死亡證明？死因恐與「這些事」有關 | 林家群 | 全解析	https://www.storm.mg/article/11100334	心腦猝死
-2026-02-03	詭異！7人一氧化碳中毒前 同住女童莫名猝死無外傷｜#鏡新聞	https://tw.news.yahoo.com/詭異-7人-氧化碳中毒前-同住女童莫名猝死無外傷-鏡新聞-055148722.html	心腦猝死
 2026-02-03	悚！新北男暴斃家門口 大白天被發現時已屍僵	https://tw.news.yahoo.com/悚-新北男暴斃家門口-大白天被發現時已屍僵-044501616.html	心腦猝死
 2026-02-03	土城7口一氧化碳中毒！11歲女童離奇猝死 檢相驗遺體：口吐白沫	https://www.ettoday.net/news/20260203/3112559.htm	心腦猝死
 2026-02-02	食道癌奪命太快…男星63歲猝逝演員妻還原「斷氣瞬間」 痛喊：短暫到令人憤怒	https://tw.news.yahoo.com/食道癌奪命太快-男星63歲猝逝演員妻還原-斷氣瞬間-痛喊-短暫到令人憤怒-043300936.html	猝死
@@ -705,7 +690,6 @@ var DATA_TODAY = `
 2026-02-02	洛杉磯市長候選人22歲女兒猝死公路邊 警查近一月仍未定案	https://www.singtaousa.com/2026/02/02/news/usa/the-22-year-old-daughter-of-a-los-angeles-mayoral-candidate-suddenly-died-on-the-side-of-the-highway-the-police-investigation-has-not-concluded-the-case-for-nearly-a-month/	心腦猝死
 2026-02-02	如厕猝死男子有3个孩子要养 家庭陷入困境	https://news.china.com/socialgd/10000169/20260202/49215971.html	心腦猝死
 2026-02-02	中國26歲健美網紅夢中猝逝 生前血管暴起嘴唇黑紫	https://www.ntdtv.com/b5/2026/02/02/a104062478.html	心腦猝死
-2026-02-02	(男子猝死跑車內 遺體未發現傷口)	https://news.mingpao.com/ins/港聞/article/20260202/s00001/1770023825080/男子被發現在迪欣湖面漂浮-送院搶救不治	心腦猝死
 2026-02-01	（有片）日本多地大雪成災青森積雪達176厘米有老翁遭掩埋不治- 國際	https://www.dotdotnews.com/a/202602/01/AP697f6cb2e4b0c32d4f67ac11.html	其他猝死
 2026-01-31	程式員猝死後爭議言論曝光 公司HR已辭職	https://hk.on.cc/hk/bkn/cnt/news/20260131/bkn-20260131081242867-0131_00822_001.html	心腦猝死
 2026-01-30	對猝死​程序員家屬稱「死在熱愛的崗位上沒有遺憾」 涉事HR據稱已離職	https://www.orangenews.hk/china/V9ke3VF/對猝死-程序員家屬稱-死在熱愛的崗位上沒有遺憾--涉事HR據稱已離職.shtml	心腦猝死
@@ -718,7 +702,6 @@ var DATA_TODAY = `
 2026-01-26	女模離奇猝死！ 男友錄嘴塞襪、窗簾綑綁影片｜#鏡新聞	https://tw.news.yahoo.com/女模離奇猝死-男友錄嘴塞襪-窗簾綑綁影片-鏡新聞-052049976.html	心腦猝死
 2026-01-26	大圍教友猝死｜死者生前任職食環署督察 署方：深感哀痛	https://std.stheadline.com/breaking-news/3538860/大圍教友猝死死者生前任職食環署督察-署方深感哀痛	心腦猝死
 2026-01-25	#其它# 六旬老人跟团游时猝死#老年人的生活 #老年人旅行安全问题	https://m.sohu.com/a/979862963_121443915	心腦猝死
-2026-01-24	女童染B19病毒併發心肌炎猝逝引發關注！專家籲：家長提高警覺但勿恐慌	https://tw.news.yahoo.com/女童染b19病毒併發心肌炎猝逝引發關注-專家籲-家長提高警覺但勿恐慌-022939087.html	猝死
 2026-01-24	中共兵科院64歲副院長猝死多日 官方沉默引猜測	https://www.ntdtv.com/b5/2026/01/23/a104059539.html/amp	心腦猝死
 2026-01-24	(過勞或猝死 高雄案例)	https://www.facebook.com/am730hk/posts/rip%E5%BB%A3%E5%B7%9E-%E7%A8%8B%E5%BC%8F%E5%93%A1-%E9%81%8E%E5%8B%9E-%E7%8C%9D%E6%AD%BB-am730/1366896135477985/	心腦猝死
 2026-01-23	獨自扛7人份工作！猝死程式設計師「底薪僅13K」還須全天待命	https://www.ettoday.net/news/20260123/3106093.htm	心腦猝死
@@ -768,11 +751,13 @@ var DATA_TODAY = `
 2025-12-28	北海道滑雪場奪命! 5歲男童跌倒捲入魔毯「母急按停」45 分鐘後拉出不治	https://tw.news.yahoo.com/%E5%8C%97%E6%B5%B7%E9%81%93%E6%BB%91%E9%9B%AA%E5%A0%B4%E5%A5%AA%E5%91%BD-5%E6%AD%B2%E7%94%B7%E7%AB%A5%E8%B7%8C%E5%80%92%E6%8D%B2%E5%85%A5%E9%AD%94%E6%AF%AF-%E6%AF%8D%E6%80%A5%E6%8C%89%E5%81%9C-45%E5%88%86%E9%90%98%E5%BE%8C%E6%8B%89%E5%87%BA%E4%B8%8D%E6%B2%BB-211500096.html	其他猝死
 2025-12-28	儿子猝死、老公离世，87岁老戏骨梁爱搬入养老院，离世后将做大体老师	https://kan.china.com/article/6746875.html	心腦猝死
 2025-12-28	58岁女子睡觉猝死，生前每天注重睡眠，检查后：6个坏毛病要命	https://kan.china.com/article/5319473.html	心腦猝死
+2025-12-27	秀茂坪男子從高處墮下 昏迷送院搶救最終不治 (14:00) - 20251227 - 港聞	https://news.mingpao.com/ins/港聞/article/20251227/s00001/1766815493614/秀茂坪男子從高處墮下-昏迷送院搶救最終不治	其他猝死
 2025-12-26	廣達副理室內衝浪染阿米巴原蟲猝死 家屬求償1400萬吞敗原因曝	https://www.ettoday.net/news/20251226/3090516.htm	心腦猝死
 2025-12-24	泰山摩鐵爆雙屍！女友吸毒暴斃 男友打給她閨密後也喪命	https://www.knews.com.tw/news/ABFBC1A581F1D89F1E252F9EFDE0BE0B	猝死
 2025-12-24	摩鐵雙屍內幕曝！26歲女疑混毒全裸猝死 他傳訊閨蜜「隨後跟上」	https://www.ettoday.net/news/20251224/3089592.htm	心腦猝死
 2025-12-23	荔枝角33歲還押男昨昏迷送院不治 死因庭將進行研訊	https://hk.on.cc/hk/bkn/cnt/news/20251223/bkn-20251223100331137-1223_00822_001.html	其他猝死
 2025-12-23	今年118人工作期間喪生 當中64宗非猝死個案 破工權會紀錄	https://hk.on.cc/hk/bkn/cnt/news/20251223/bkn-20251223123554660-1223_00822_001.html	心腦猝死
+2025-12-23	23岁硕士川西徒步去世 知情人发声 或因心源性猝死	https://news.china.com/socialgd/10000169/20251223/49100109.html	心腦猝死
 2025-12-22	陸客金門猝死 家屬今攜骨灰返陸感謝各界協助	https://money.udn.com/money/story/5603/9219566?from=edn_next_story	心腦猝死
 2025-12-22	琉球國中老師猝死、遭霸凌！監察院怒提糾舉 校長蘇傳桔官位不保	https://tw.news.yahoo.com/琉球國中老師猝死-遭霸凌-監察院怒提糾舉-校長蘇傳桔玩完了-041128954.html	心腦猝死
 2025-12-22	23岁硕士生徒步猝死事发地系封闭区域 违规进入引发悲剧	https://news.china.com/socialgd/10000169/20251222/49099087.html	心腦猝死
@@ -784,9 +769,12 @@ var DATA_TODAY = `
 2025-12-19	廣東27歲女子因「胃萎縮」不治離世 生前體重僅剩17公斤	https://www.hk01.com/article/60305106?utm_source=01articlecopy&utm_medium=referral	其他猝死
 2025-12-19	國盾量子董事長呂品 辦公室內突昏迷不治	https://hk.on.cc/hk/bkn/cnt/news/20251219/bkn-20251219220111000-1219_00822_001.html	其他猝死
 2025-12-18	傳中共最年輕上將被抓後猝死 百度將其「銷戶」	https://www.ntdtv.com/b5/2025/12/17/a104047666.html	心腦猝死
+2025-12-18	30歲陸「健美冠軍」突猝死 友人嘆：生前得流感，仍做高強度訓練	https://www.ettoday.net/news/20251218/3086214.htm	心腦猝死
 2025-12-17	黃大仙竹園南邨44歲男猝斃床上 母親揭發惜為時已晚	https://www.hk01.com/突發/60304562/黃大仙竹園南邨44歲男猝斃床上-母親揭發惜為時已晚	未分類
 2025-12-17	賴佩霞女婿「換心失敗」猝逝！ 哀痛首露面了	https://news.tvbs.com.tw/entertainment/3075468	猝死
+2025-12-17	竹園南邨44歲男子猝死 原因待查	https://hk.on.cc/hk/bkn/cnt/news/20251217/bkn-20251217185129160-1217_00822_001.html	心腦猝死
 2025-12-16	中學生接連出事 石家莊又有高中生跑操後猝死	https://www.ntdtv.com/b5/2025/12/15/a104047091.html	心腦猝死
+2025-12-15	葵湧葵盛東邨男子猝死 女兒揭發惜太遲	https://www.hk01.com/%E7%AA%81%E7%99%BC/60303568/%E8%91%B5%E6%B6%8C%E8%91%B5%E7%9B%9B%E6%9D%B1%E9%82%A8%E7%94%B7%E5%AD%90%E7%8C%9D%E6%AD%BB-%E5%A5%B3%E5%85%92%E6%8F%AD%E7%99%BC%E6%83%9C%E5%A4%AA%E9%81%B2	心腦猝死
 2025-12-15	葵涌葵盛東邨男子猝死 女兒揭發惜太遲	https://www.hk01.com/突發/60303568/葵涌葵盛東邨男子猝死-女兒揭發惜太遲	心腦猝死
 2025-12-13	吳亦凡服刑4年傳暴斃慘死！「獄中暴肥照」 流出網揭驚人真相	https://www.msn.com/zh-tw/entertainment/news/%E5%90%B3%E4%BA%A6%E5%87%A1%E6%9C%8D%E5%88%914%E5%B9%B4%E5%82%B3%E6%9A%B4%E6%96%83%E6%85%98%E6%AD%BB-%E7%8D%84%E4%B8%AD%E6%9A%B4%E8%82%A5%E7%85%A7-%E6%B5%81%E5%87%BA-%E7%B6%B2%E6%8F%AD%E9%A9%9A%E4%BA%BA%E7%9C%9F%E7%9B%B8/ar-AA1QdD31?apiversion=v2&domshim=1&noservercache=1&noservertelemetry=1&batchservertelemetry=1&renderwebcomponents=1&wcseo=1	心腦猝死
 2025-12-12	姊弟的報恩！父猝死沒錢下葬好心人助安葬 她考上國立大學展新生	https://tw.news.yahoo.com/姊弟的報恩-父猝死沒錢下葬好心人助安葬-她考上國立大學展新生-050200085.html	心腦猝死
@@ -797,7 +785,6 @@ var DATA_TODAY = `
 2025-12-11	名人直播中 突全身癱軟猝死..主持人大喊「帶他走」	https://news.ebc.net.tw/news/world/526598	心腦猝死
 2025-12-11	又有“孤独死” 57岁华裔中年在家猝死	https://penang.chinapress.com.my/20251211/%E5%8F%88%E6%9C%89%E5%AD%A4%E7%8B%AC%E6%AD%BB-57%E5%B2%81%E5%8D%8E%E8%A3%94%E4%B8%AD%E5%B9%B4%E5%9C%A8%E5%AE%B6%E7%8C%9D%E6%AD%BB/	心腦猝死
 2025-12-10	香港仔男子疑往釣魚失足 孭背囊海面載浮載沉 獲救昏迷送院不治	https://www.ohpama.com/992425/%E7%94%9F%E6%B4%BB%E7%86%B1%E8%A9%B1/%E7%94%9F%E6%B4%BB%E7%86%B1%E8%A9%B1/%E9%86%AB%E7%A7%91%E7%94%9F-%E9%85%92%E9%A7%95-%E7%84%A1%E7%89%8C%E9%A7%95%E9%A7%9B-%E8%BB%8A%E7%A6%8D-%E7%88%B6%E8%A6%AA-%E5%8F%B0%E7%81%A3/	其他猝死
-2025-12-09	香港仔石排灣邨單位傳異味 揭53歲男戶主猝死	https://hk.on.cc/hk/bkn/cnt/news/20251209/bkn-20251209190342504-1209_00822_001.html	心腦猝死
 2025-12-09	東頭懲教所60歲還押男昏迷送院後不治 死因庭將進行研訊	https://hk.on.cc/hk/bkn/cnt/news/20251209/bkn-20251209105010717-1209_00822_001.html	其他猝死
 2025-12-09	印尼男子倒斃工友宿舍 警方列猝死案	https://news.seehua.com/post/1372180	心腦猝死
 2025-12-09	54岁男子脑梗猝死，每天坚持午睡，医生无奈叹息：5 个坏毛病要命	https://www.msn.com/zh-cn/news/other/54%E5%B2%81%E7%94%B7%E5%AD%90%E8%84%91%E6%A2%97%E7%8C%9D%E6%AD%BB-%E6%AF%8F%E5%A4%A9%E5%9D%9A%E6%8C%81%E5%8D%88%E7%9D%A1-%E5%8C%BB%E7%94%9F%E6%97%A0%E5%A5%88%E5%8F%B9%E6%81%AF-5%E4%B8%AA%E5%9D%8F%E6%AF%9B%E7%97%85%E8%A6%81%E5%91%BD/ar-AA1Mft0P?cvid=AEBA831CFD7649BB8C5420B73EC24EFD&ocid=hpmsn	心腦猝死
@@ -805,17 +792,16 @@ var DATA_TODAY = `
 2025-12-08	任務結束了！台中56歲資深義警「執勤中猝逝」 兒痛心：您是英雄	https://www.nownews.com/news/6762531	心腦猝死
 2025-12-07	快訊／疑失溫猝死 基隆驚見男子陳屍土地公廟	https://news.ebc.net.tw/news/society/525955	心腦猝死
 2025-12-07	影/疑天冷猝死！七堵遊民陳屍土地公廟躺椅 嚇壞參拜民眾	https://news.pchome.com.tw/society/ctinews/20251207/index-76508310850577309002.html	心腦猝死
-2025-12-06	新清水灣道天橋男子墮下 昏迷送院不治	https://hk.on.cc/hk/bkn/cnt/news/20251206/bkn-20251206134954405-1206_00822_001.html	猝死
 2025-12-05	氣溫驟降！北車天橋7旬列冊街友猝死街頭	https://tw.news.yahoo.com/氣溫驟降-北車天橋7旬列冊街友猝死街頭-032946326.html	心腦猝死
 2025-12-05	「嘴角溢奶、手腳冰冷」未滿2月男嬰猝死 嘉檢下周解剖釐清死因	https://udn.com/news/amp/story/7320/9184892	心腦猝死
 2025-12-04	重病男童肺炎亡 官裁死於自然 望家屬理解醫院已盡力	https://www.hk01.com/社會新聞/60300638/重病男童肺炎亡-官裁死於自然-望家屬理解醫院已盡力	未分類
 2025-12-04	观塘男子工厦猝逝 死因待查	https://hk.on.cc/hk/bkn/cnt/news/20251204/bkn-20251204000250411-1204_00822_001_cn.html?refer=hn2	心腦猝死
 2025-12-04	爆肌網紅心臟衰竭猝死年僅30歲 專家揭死因與這「健身挑戰」有關	https://www.hk01.com/人氣話題/60300364/爆肌網紅心臟衰竭猝死年僅30歲-專家揭死因與這-健身挑戰-有關	心腦猝死
 2025-12-03	观塘工厦男子猝死 保安揭发惜太迟	https://global.hk01.com/突发/60300315/观塘工厦男子猝死-保安揭发惜太迟	心腦猝死
+2025-12-03	4个月日均工作逾13小时 25岁工程师猝死 公司数举动急卸责	https://www.chinapress.com.my/20251203/4个月日均工作逾13小时-25岁工程师猝死-公司数举动急/	心腦猝死
 2025-12-02	阿北「腿抽筋送醫」10分鐘猝死！遺體返家「心臟不見了」家屬悲憤	https://tw.news.yahoo.com/阿北-腿抽筋送醫-10分鐘猝死-遺體返家-心臟不見了-095616299.html	心腦猝死
 2025-12-02	英国老翁海外猝死 遗体返国惊见心脏“不翼而飞”	https://atvnewsonline.com/world/英国老翁海外猝死-遗体返国惊见心脏不翼而飞/	心腦猝死
 2025-12-02	救不回來！台南湯德章紀念公園男遊民暴斃	https://news.pchome.com.tw/society/ctinews/20251202/index-76465437278478309002.html	心腦猝死
-2025-12-02	「我感覺快掛了！」25歲工程師上班爆吐隔日猝死 公司秒寄「離職通知」挨批冷血	https://tw.news.yahoo.com/我感覺快掛了-25歲工程師上班爆吐隔日猝死-公司秒寄-離職通知-挨批冷血-050300333.html	心腦猝死
 2025-12-01	港島中半山中年漢猝死 原因待查	https://hk.on.cc/hk/bkn/cnt/news/20251201/bkn-20251201163418268-1201_00822_001.html	心腦猝死
 2025-11-30	工作时长超17小时，导演猝死	https://news.qq.com/rain/a/20251130A06RNN00	心腦猝死
 2025-11-30	14岁初中生在校体测后猝死，山东威海通报	https://finance.sina.cn/2025-11-30/detail-infzcxve7840614.d.html?vt=4&pos=108&his=0	心腦猝死
@@ -838,8 +824,8 @@ var DATA_TODAY = `
 2025-11-24	失聯23年父猝死廈門！房間悲擺全家福 兒拒認「冰屍16天」	https://news.pchome.com.tw/society/ctinews/20251124/index-76397719922097309002.html	心腦猝死
 2025-11-24	台人猝死中國！兒稱「失聯23年」拒認屍 遺體冰存廈門陷僵局	https://tw.news.yahoo.com/台人猝死中國-兒稱-失聯23年-拒認屍-遺體冰存廈門陷僵局-021619970.html	心腦猝死
 2025-11-23	湖北43歲知名律師猝死 知情人士曝死因	https://www.ntdtv.com/b5/2025/11/23/a104040870.html/amp	心腦猝死
+2025-11-23	屯門良景邨中年婦猝死 原因待查	https://hk.on.cc/hk/bkn/cnt/news/20251123/bkn-20251123125402915-1123_00822_001.html	心腦猝死
 2025-11-23	尖沙咀奢侈品店銷售經理猝死 日前曾嚴重頭痛及感冒未求醫	https://www.stheadline.com/breaking-news/3520345/尖沙咀奢侈品店銷售經理猝死-日前曾嚴重頭痛及感冒未求醫	心腦猝死
-2025-11-23	佐敦76歲老翁疑食麵鯁喉 送院後不治｜本地｜商業電台 881903	https://www.881903.com/news/local/2606798	其他猝死
 2025-11-20	發動車子背後毛毛的... 一轉頭驚見後座有陌生男屍 疑躲車內避寒猝死	https://news.ttv.com.tw/news/11411200028100N	心腦猝死
 2025-11-20	旺角劏房印尼籍女子猝死 鄰居揭發報警	https://www.hk01.com/article/60295953?utm_source=01articlecopy&utm_medium=referral	心腦猝死
 2025-11-20	保七刑警大隊長登八通關猝逝 搜救隊徒步2日「把他帶回家」	https://udn.com/news/amp/story/7320/9153125	心腦猝死
@@ -884,7 +870,6 @@ var DATA_TODAY = `
 2025-10-27	韓國人氣貝果店員工疑過勞死 調查指曾連續工作21小時 公司否認	https://www.hk01.com/article/60289170?utm_source=01articlecopy&utm_medium=referral	未分類
 2025-10-25	紅磡老翁天橋墮下 昏迷送院不治	https://hk.on.cc/hk/bkn/cnt/news/20251025/bkn-20251025162836316-1025_00822_001.html	猝死
 2025-10-23	峇都眼东义山不明腐尸 疑似失联老翁 警列猝死案处理	https://www.kwongwah.com.my/20251023/峇都眼东义山不明腐尸-疑似失联老翁-警列猝死案/	心腦猝死
-2025-10-23	啟德工業意外｜體育園地盤工人猝逝 遺孀悲痛欲絕：我要返個老公！	https://sunmedia.tw/news/collaborative/wvdCXiJith4rq778xwJkHzxrdaet6mBoHz2oTkMmWlsB1X4TDsaAZ7NVixfoQlyludFJmv	猝死
 2025-10-23	《這就是街舞5》30歲選手頭部重創昏迷！ 搶救無效驟逝家屬悲痛證實	http://www.msn.com/zh-tw/entertainment/news/%E9%80%99%E5%B0%B1%E6%98%AF%E8%A1%97%E8%88%9E5-30%E6%AD%B2%E9%81%B8%E6%89%8B%E9%A0%AD%E9%83%A8%E9%87%8D%E5%89%B5%E6%98%8F%E8%BF%B7-%E6%90%B6%E6%95%91%E7%84%A1%E6%95%88%E9%A9%9F%E9%80%9D-%E5%AE%B6%E5%B1%AC%E6%82%B2%E7%97%9B%E8%AD%89%E5%AF%A6/ar-AA1Nvu5x?cvid=68dbc644fef84b97a70d2eee5d1dc548&apiversion=v2&domshim=1&noservercache=1&noservertelemetry=1&batchservertelemetry=1&renderwebcomponents=1&wcseo=1	心腦猝死
 2025-10-22	羽球场再传悲剧！ 35岁华青猝死 AED也救不回	https://www.chinapress.com.my/20251022/%E7%BE%BD%E7%90%83%E5%9C%BA%E5%86%8D%E4%BC%A0%E6%82%B2%E5%89%A7%EF%BC%81-35%E5%B2%81%E5%8D%8E%E9%9D%92%E7%8C%9D%E6%AD%BB-aed%E4%B9%9F%E6%95%91%E4%B8%8D%E5%9B%9E/	心腦猝死
 2025-10-22	母重病猝死！網紅婉晴「遭公審虐母」神隱2日首露面：我承認我做過	https://star.setn.com/news/1739611	心腦猝死
@@ -899,6 +884,7 @@ var DATA_TODAY = `
 2025-10-20	台中太平拆除工程意外 男子2 樓墜落腦部出血不治	https://newtalk.tw/news/view/2025-10-20/1000079	其他猝死
 2025-10-20	中國「世紀嬰兒」驚傳猝死！25 歲驟逝網唏噓	https://www.msn.com/zh-tw/news/world/%E4%B8%AD%E5%9C%8B-%E4%B8%96%E7%B4%80%E5%AC%B0%E5%85%92-%E9%A9%9A%E5%82%B3%E7%8C%9D%E6%AD%BB-25%E6%AD%B2%E9%A9%9F%E9%80%9D%E7%B6%B2%E5%94%8F%E5%99%93/ar-AA1BxI7D?apiversion=v2&noservercache=1&domshim=1&renderwebcomponents=1&wcseo=1&batchservertelemetry=1&noservertelemetry=1	心腦猝死
 2025-10-18	獅子山男子疑墮崖昏迷 直升機營救當場不治		其他猝死
+2025-10-18	消拯接投报破门 揭老妇猝死屋内	https://www.kwongwah.com.my/20251018/消拯接投报破门-揭老妇猝死屋内/	心腦猝死
 2025-10-18	学生猝死	https://atvnewsonline.com/tag/%E5%AD%A6%E7%94%9F%E7%8C%9D%E6%AD%BB/	心腦猝死
 2025-10-17	涉120億韓元愛情陷阱！韓美魔女赴柬埔寨做詐騙 猝死4個月無人知	https://www.ettoday.net/news/20251017/3052070.htm	心腦猝死
 2025-10-16	老妇擦她毛荫荫的玥户 费中字高清53岁男子性交易前猝死，家属诉卖淫者索赔131万元，一审判了	https://www.aconbio.com/wap/article/20251016_LRDOa.shtml	心腦猝死
@@ -959,6 +945,7 @@ var DATA_TODAY = `
 2025-09-29	古洞北工人猝死｜遺八旬父母孤寡 遺孀哭訴丈夫爬18層樓沒水喝	https://www.hk01.com/突發/60280844/古洞北工人猝死-遺八旬父母孤寡-遺孀哭訴丈夫爬18層樓沒水喝	心腦猝死
 2025-09-29	古洞北地盤文職猝逝4日內第3宗猝死事件(22:29) - 20250929 - 港聞- 即時新聞	https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20250929/s00001/1759150794012/%E5%8F%A4%E6%B4%9E%E5%8C%97%E5%9C%B0%E7%9B%A4%E6%96%87%E8%81%B7%E7%8C%9D%E9%80%9D-4%E6%97%A5%E5%85%A7%E7%AC%AC3%E5%AE%97%E7%8C%9D%E6%AD%BB%E4%BA%8B%E4%BB%B6	未分類
 2025-09-29	古洞北地盘男绘图员厕所晕倒当场不治 一周内第三宗地盘猝死事件	https://global.hk01.com/突发/60280912/古洞北地盘男绘图员厕所晕倒当场不治-一周内第三宗地盘猝死事件	心腦猝死
+2025-09-28	工大生军训猝死｜尸检医生来自新山？律师指卫生总监说谎	https://www.chinapress.com.my/20250928/工大生军训猝死｜尸检医生来自新山？律师指卫生/	心腦猝死
 2025-09-28	【後備軍猝死案】駁斥衛生部屍檢說法 代表律師：願公開辯論｜光華網	https://www.kwongwah.com.my/20250928/%E3%80%90%E5%90%8E%E5%A4%87%E5%86%9B%E7%8C%9D%E6%AD%BB%E6%A1%88%E3%80%91%E9%A9%B3%E6%96%A5%E5%8D%AB%E7%94%9F%E9%83%A8%E5%B0%B8%E6%A3%80%E8%AF%B4%E6%B3%95-%E4%BB%A3%E8%A1%A8%E5%BE%8B%E5%B8%88%EF%BC%9A/	心腦猝死
 2025-09-28	【后备军猝死案】驳斥卫生部尸检说法 代表律师：愿公开辩论	https://www.kwongwah.com.my/20250928/【后备军猝死案】驳斥卫生部尸检说法-代表律师：/	心腦猝死
 2025-09-28	16歲男在校高溫工作猝死 校方回應了｜東森新聞	https://news.ebc.net.tw/news/world/514422	心腦猝死
@@ -975,15 +962,13 @@ var DATA_TODAY = `
 2025-09-26	屯門寶田邨男子暈倒家中 送院返魂乏術	https://www.hk01.com/突發/60280090/屯門寶田邨男子暈倒家中-送院返魂乏術	心腦猝死
 2025-09-26	【后备军学员猝死案】调查结束之前 国防部不会再发声	https://www.kwongwah.com.my/20250926/【后备军学员猝死案】调查结束之前-国防部不会再/	心腦猝死
 2025-09-26	(57歲科索沃男子在黑山Moraca河被卡車撞落水身亡)	https://guangming.com.my/30%E5%B2%81%E9%A9%AC%E6%8B%89%E6%9D%BE%E5%90%8D%E5%B0%86-%E9%98%BF%E8%8E%B1%E5%86%85%E8%AE%AD%E7%BB%83%E5%90%8E%E7%8C%9D%E6%AD%BB	交通意外死
-2025-09-25	連上3周夜班 湖北20歲實習生心臟性猝死？ 家屬：是過勞 ｜ 世界新聞網	https://www.worldjournal.com/wj/story/121344/9028480?from=wj_catelistnews&zh-cn	心腦猝死
 2025-09-25	屯門工廈23歲男租客昏迷猝死 女友發現送院惜太遲	https://www.singtao.ca/7282779/2025-09-25/news-%E5%B1%AF%E9%96%80%E5%B7%A5%E5%BB%8823%E6%AD%B2%E7%94%B7%E6%98%8F%E8%BF%B7%E7%8C%9D%E6%AD%BB%E3%80%80%E5%A5%B3%E5%8F%8B%E7%99%BC%E7%8F%BE%E9%80%81%E9%99%A2%E6%83%9C%E5%A4%AA%E9%81%B2/	心腦猝死
 2025-09-23	行駛中突停路中央 亞庇男子暴斃車內	https://news.seehua.com/post/1377619	心腦猝死
 2025-09-23	【禁聞】學生猝死頻發 中國軍訓制度癥結何在? ｜ 廣東培正學院 ｜ 單縣職業中專 ｜ 上海交大附中 ｜ 新唐人電視臺	https://www.ntdtv.com/gb/2025/09/22/a104022383.html	心腦猝死
 2025-09-23	(33歲歌舞伎町名人涉強姦少女 東京拘留所猝死)	https://info.51.ca/articles/1468400?wyacs=info-article-list	心腦猝死
-2025-09-22	青年疑遭索賄途中猝死 警方：死因急性心肌梗塞 ｜ 中國報 China Press	https://www.chinapress.com.my/20250922/%E9%9D%92%E5%B9%B4%E7%96%91%E9%81%AD%E7%B4%A2%E8%B4%BF%E9%80%94%E4%B8%AD%E7%8C%9D%E6%AD%BB-%E8%AD%A6%E6%96%B9%EF%BC%9A%E6%AD%BB%E5%9B%A0%E6%80%A5%E6%80%A7%E5%BF%83%E8%82%8C%E6%A2%97%E5%A1%9E/	心腦猝死
+2025-09-22	青年疑遭索贿途中猝死警方：死因急性心肌梗塞	https://www.chinapress.com.my/20250922/青年疑遭索贿途中猝死-警方：死因急性心肌梗塞/	心腦猝死
 2025-09-22	34歲正妹網紅猝逝！「急性腦梗塞」送醫亡 單親媽獨留2幼兒	https://www.msn.com/zh-tw/entertainment/news/34%E6%AD%B2%E6%AD%A3%E5%A6%B9%E7%B6%B2%E7%B4%85%E7%8C%9D%E9%80%9D-%E6%80%A5%E6%80%A7%E8%85%A6%E6%A2%97%E5%A1%9E-%E9%80%81%E9%86%AB%E4%BA%A1-%E5%96%AE%E8%A6%AA%E5%AA%BD%E7%8D%A8%E7%95%992%E5%B9%BC%E5%85%92/ar-AA1Gc5tN?apiversion=v2&noservercache=1&domshim=1&renderwebcomponents=1&wcseo=1&batchservertelemetry=1&noservertelemetry=1	心腦猝死
 2025-09-21	連3晚應酬聚餐！三星電子主管「酒精中毒」猝死 韓法院裁定職災要賠 ｜ FTNN 新聞網	https://www.ftnn.com.tw/news/485616	心腦猝死
-2025-09-19	香爐乾屍1／女護理師染毒暴斃！ 佛牌滿屋、床頭插香詭異破表 - 社會新聞 - PChome Online 新聞	https://news.pchome.com.tw/society/crwant/20250919/index-75823280028320316002.html	心腦猝死
 2025-09-19	陰莖手術釀病患暴斃 醫師丁斌煌獲百萬交保喊沒錢！2度降保「拿拐杖小跑步離開」	https://www.mnews.tw/story/amp/mm-20250919edi009	心腦猝死
 2025-09-19	巴西20岁女子长途大巴上突然昏迷后死亡，身上竟粘有26部iPhone	https://www.msn.com/zh-cn/news/national/%E5%B7%B4%E8%A5%BF20%E5%B2%81%E5%A5%B3%E5%AD%90%E9%95%BF%E9%80%94%E5%A4%A7%E5%B7%B4%E4%B8%8A%E7%AA%81%E7%84%B6%E6%98%8F%E8%BF%B7%E5%90%8E%E6%AD%BB%E4%BA%A1-%E8%BA%AB%E4%B8%8A%E7%AB%9F%E7%B2%98%E6%9C%8926%E9%83%A8iphone/ar-AA1JNN0n?cvid=71B8C72AF1FD48439F73EF8460270493&ocid=hpmsn&apiversion=v2&domshim=1&noservercache=1&noservertelemetry=1&batchservertelemetry=1&renderwebcomponents=1&wcseo=1	其他猝死
 2025-09-19	女暴斃靠乾燥劑防腐！他伴屍月餘 床頭插香求心安｜東森新聞	https://news.ebc.net.tw/news/society/512794	心腦猝死
@@ -1010,6 +995,7 @@ var DATA_TODAY = `
 2025-09-14	牛頭角樂華南邨43歲男住客暈倒家中 送院搶救後返魂乏術	https://www.hk01.com/突發/60276322/牛頭角樂華南邨43歲男住客暈倒家中-送院搶救後返魂乏術	心腦猝死
 2025-09-14	屯门小坑村壮汉猝死 原因有待调查	https://hk.on.cc/hk/bkn/cnt/news/20250914/bkn-20250914121511561-0914_00822_001_cn.html?view=d	心腦猝死
 2025-09-14	將軍澳六旬漢扒龍舟昏迷 送院搶救後不治	https://hk.on.cc/hk/bkn/cnt/news/20250914/mobile/bkn-20250914130051694-0914_00822_001_cn.html?view=d	其他猝死
+2025-09-13	將軍澳有男子扒龍舟後昏迷送院不治 初步相信死因無可疑	https://news.tvb.com/tc/794912-%E5%B0%87%E8%BB%8D%E6%BE%B3%E6%9C%89%E7%94%B7%E5%AD%90%E6%89%92%E9%BE%8D%E8%88%9F%E5%BE%8C%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2%E4%B8%8D%E6%B2%BB%E5%88%9D%E6%AD%A5%E7%9B%B8%E4%BF%A1%E6%AD%BB%E5%9B%A0%E7%84%A1%E5%8F%AF%E7%96%91	其他猝死
 2025-09-12	男子通过“摇一摇”加好友，与女子车内发生关系猝死9天后被发现，女子未打120并拿走手机，法院：判赔13.8万	https://news.sina.cn/2025-09-12/detail-infqfstf7532149.d.html?cre=tianyi&mod=wuc&loc=3&r=0&rfunc=31&tj=cxvertical_wap_wuc&tr=182	心腦猝死
 2025-09-12	男子被發現死於出租屋，保險按意外傷害還是猝死理賠？法院這樣判	https://finance.sina.com.cn/jjxw/2025-09-12/doc-infqfhci0791651.shtml	心腦猝死
 2025-09-12	有冷氣技工疑觸電昏迷不治 機電署調查指事主非註冊電業工程人員	https://news.tvb.com/sc/794742-%E6%9C%89%E5%86%B7%E6%B0%A3%E6%8A%80%E5%B7%A5%E7%96%91%E8%A7%B8%E9%9B%BB%E6%98%8F%E8%BF%B7%E4%B8%8D%E6%B2%BB%E6%A9%9F%E9%9B%BB%E7%BD%B2%E8%AA%BF%E6%9F%A5%E6%8C%87%E4%BA%8B%E4%B8%BB%E9%9D%9E%E8%A8%BB%E5%86%8A%E9%9B%BB%E6%A5%AD%E5%B7%A5%E7%A8%8B%E4%BA%BA%E5%93%A1	其他猝死
@@ -1022,31 +1008,26 @@ var DATA_TODAY = `
 2025-09-09	重庆罕病女子拒婚免拖累 前男友猝逝捐积蓄助她圆梦	https://www.8world.com/greater-china/chongqing-woman-with-rare-disease-rejects-marriage-and-late-ex-boyfriend-2899031	心腦猝死
 2025-09-09	橫店爆「男女主角雙雙猝死」！ 疑拍攝短劇趕工過勞警方急出面回應了	https://www.msn.com/zh-tw/entertainment/news/%E6%A9%AB%E5%BA%97%E7%88%86-%E7%94%B7%E5%A5%B3%E4%B8%BB%E8%A7%92%E9%9B%99%E9%9B%99%E7%8C%9D%E6%AD%BB-%E7%96%91%E6%8B%8D%E6%94%9D%E7%9F%AD%E5%8A%87%E8%B6%95%E5%B7%A5%E9%81%8E%E5%8B%9E-%E8%AD%A6%E6%96%B9%E6%80%A5%E5%87%BA%E9%9D%A2%E5%9B%9E%E6%87%89%E4%BA%86/ar-AA1I1NRX?apiversion=v2&noservercache=1&domshim=1&renderwebcomponents=1&wcseo=1&batchservertelemetry=1&noservertelemetry=1	心腦猝死
 2025-09-09	台積電外包商男猝死麥當勞廁所 父淚訴「每天早7晚8」⋯檢解剖查過勞	https://tw.news.yahoo.com/台積電外包商男猝死麥當勞廁所-父淚訴-每天早7晚8-檢解剖查過勞-113200528.html	心腦猝死
+2025-09-09	台中反罷造勢晚會驚傳意外！80歲老翁「吃便當嗆到」 送醫不治	http://www.msn.com/zh-tw/news/national/%E5%BF%AB%E8%A8%8A-%E5%8F%B0%E4%B8%AD%E5%8F%8D%E7%BD%B7%E9%80%A0%E5%8B%A2%E6%99%9A%E6%9C%83%E9%A9%9A%E5%82%B3%E6%84%8F%E5%A4%96-80%E6%AD%B2%E8%80%81%E7%BF%81-%E5%90%83%E4%BE%BF%E7%95%B6%E5%97%86%E5%88%B0-%E9%80%81%E9%86%AB%E4%B8%8D%E6%B2%BB/ar-AA1IUdBz?apiversion=v2&noservercache=1&domshim=1&renderwebcomponents=1&wcseo=1&batchservertelemetry=1&noservertelemetry=1	其他猝死
 2025-09-09	53岁华商疑心脏病发猝死沙滩上| 即时 | 国内 | 2025-09-09	https://guangming.com.my/53岁华商疑心脏病发-猝死沙滩上	心腦猝死
 2025-09-09	21歲高校男生宿舍玩手游猝死，家屬質疑校方急救不到位，校方回應 校醫疑未使用除顫儀_新聞頻道_中華網	https://news.china.com/socialgd/10000169/20250909/48802765.html	心腦猝死
 2025-09-09	13 歲埃及少年跟風 TikTok 挑戰生吃即食麵 30 分鐘後急性腸道阻塞猝死	http://www.msn.com/zh-hk/lifestyle/gadget-gift-guide/13-%E6%AD%B2%E5%9F%83%E5%8F%8A%E5%B0%91%E5%B9%B4%E8%B7%9F%E9%A2%A8-tiktok-%E6%8C%91%E6%88%B0%E7%94%9F%E5%90%83%E5%8D%B3%E9%A3%9F%E9%BA%B5-30-%E5%88%86%E9%90%98%E5%BE%8C%E6%80%A5%E6%80%A7%E8%85%B8%E9%81%93%E9%98%BB%E5%A1%9E%E7%8C%9D%E6%AD%BB/ar-AA1LzbbX?cvid=073ac9ff6e34490396d7793da712c52a&apiversion=v2&noservercache=1&domshim=1&renderwebcomponents=1&wcseo=1&batchservertelemetry=1&noservertelemetry=1	心腦猝死
 2025-09-08	独居悲歌！新北林口男子猝逝 因未到班同事报警发现	https://www.chinatimes.com/cn/realtimenews/20250908004077-260402	心腦猝死
 2025-09-08	巫裔男子疑轻生 警列猝死案处理	https://www.chinapress.com.my/20250908/巫裔男子疑轻生-警列猝死案处理/	心腦猝死
-2025-09-05	工大生军训猝死｜吁耐心等验尸结果 防长促勿作揣测	https://www.hk01.com/社會新聞/60273409/貨運公司違安全例判罰6萬元-貨倉保安員去年墜地亡	心腦猝死
 2025-09-04	马国小贩出门90分钟后猝死 家属盼在新加坡工作涉案男子现身	https://inews.setn.com/news/1715350	心腦猝死
 2025-09-04	狂抹痠痛藥膏運動選手中毒暴斃亡| 討論牆	https://m.tech.china.com/redian/2025/0904/092025_1725850.html	心腦猝死
 2025-09-04	新莊63歲女派遣工獨居猝逝 房東聞惡臭報警揭悲劇	https://today.line.me/tw/v3/article/YavZpLN	心腦猝死
-2025-09-03	醫生猝逝年僅34歲 家屬：工作勞累過度 ｜ 國際	https://www.orientaldaily.com.my/news/international/2025/09/03/758994	心腦猝死
 2025-09-03	广州年轻医生猝死 家属维权不受重视	https://www.kwongwah.com.my/20250903/广州年轻医生猝死-家属维权不受重视/	心腦猝死
-2025-09-02	沙田6個月大女嬰 睡覺時疑被兄長意外壓至昏迷 送院後不治		其他猝死
+2025-09-02	沙田愉翠苑六個月大女嬰昏迷床上 送院不治 (10:45) - 20250902 - 港聞	https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20250902/s00001/1756780470827/%E6%B2%99%E7%94%B0%E6%84%89%E7%BF%A0%E8%8B%91%E5%85%AD%E5%80%8B%E6%9C%88%E5%A4%A7%E5%A5%B3%E5%AC%B0%E6%98%8F%E8%BF%B7%E5%BA%8A%E4%B8%8A-%E9%80%81%E9%99%A2%E4%B8%8D%E6%B2%BB	其他猝死
 2025-09-02	工大生軍訓猝死｜資深律師：完成第二份驗屍報告 才可申請開死因庭 ｜ 中國報 China Press	https://www.chinapress.com.my/20250902/%E5%B7%A5%E5%A4%A7%E7%94%9F%E5%86%9B%E8%AE%AD%E7%8C%9D%E6%AD%BB%EF%BD%9C%E8%B5%84%E6%B7%B1%E5%BE%8B%E5%B8%88%EF%BC%9A%E5%AE%8C%E6%88%90%E7%AC%AC%E4%BA%8C%E4%BB%BD%E9%AA%8C%E5%B0%B8%E6%8A%A5%E5%91%8A/	心腦猝死
-2025-09-02	人蛇拐8印尼女來台「逼賣淫還試車」 她接客到一半心臟病猝死	https://www.i-cable.com/新聞資訊/385705/九龍城南亞裔男子15樓天台睡覺-疑身體失重心墮樓	心腦猝死
-2025-08-30	葵湧邨23歲男家中猝死 繼父揭發惜太遲	https://www.hk01.com/article/60271470?utm_source=01articlecopy&utm_medium=referral	心腦猝死
 2025-08-30	時間到遲未發車台鐵司機員猝死駕駛室| 討論牆	https://hkcourtnews.com/精神分裂症男子縱火自殺誤殺鄰居 精神科報告指/	心腦猝死
-2025-08-30	48歲女露宿者猝死通州街公園社協籲死者家人聯絡| 討論牆	https://www.chnfund.com/article/AR2e374269-f466-0f99-fb30-3a1c0236f61a	心腦猝死
 2025-08-29	【後備軍猝死案】警今挖掘三蘇哈裡斯遺體 送隆中央醫院驗屍	https://news.seehua.com/post/1365674	心腦猝死
 2025-08-28	討論牆 | 《于氏王后》39歲韓星宋再臨猝逝 陳屍寓所死因未明	http://www.msn.com/zh-tw/entertainment/news/昔因實境節目爆紅-日本29歲企業家-急性心臟衰竭-暴斃-家屬悲痛證實/ar-AA1HWTEh?cvid=54406353EAEC43169902666BFCFC5095&ocid=hpmsn&apiversion=v2&noservercache=1&domshim=1&renderwebcomponents=1&wcseo=1&batchservertelemetry=1&noservertelemetry=1	心腦猝死
-2025-08-28	泰女搭長途巴士猝死！ 同車乘客「伴屍3小時」完全沒發現│TVBS新聞網	https://news.tvbs.com.tw/world/2973518	猝死
 2025-08-28	泰國婦人搭乘長途巴士途中猝死 「到站不起身」才知全車伴屍3小時 | CTWANT	https://hk.epochtimes.com/news/2025-08-28/25002848	心腦猝死
 2025-08-28	员工被查出血管瘤，“熬夜上班可能会猝死”，公司：开除！法院判了	https://www.msn.com/zh-tw/news/national/%E5%8F%B0%E4%B8%AD%E9%80%80%E8%AD%A6%E7%8C%9D%E6%AD%BB%E8%B6%85%E5%95%86%E9%A8%8E%E6%A8%93-%E7%94%9F%E5%89%8D%E6%9A%96%E5%BF%83%E4%BA%8B%E8%B9%9F%E6%9B%9D-%E5%8A%A9%E8%BF%B7%E9%80%9490%E6%AD%B2%E9%98%BF%E5%AC%A4%E5%9B%9E%E5%AE%B6-%E7%8D%B2%E8%A1%A8%E6%8F%9A/ar-AA1LeLU5	心腦猝死
 2025-08-28	丈夫飛機座位上猝死 妻子看著他停止呼吸 - 國際 - 帶你看世界	https://www.sinchew.com.my/news/20250828/international/6820313	心腦猝死
 2025-08-27	選前1個半月新竹市里長參選人浴室猝死| 討論牆	https://www.arch-web.com.tw/科學技術/南極研究基礎的威脅可能會導致月球問題。/28500/	心腦猝死
-2025-08-27	過勞死｜電梯技工連續開工 59 小時後猝死 遺孀索償無門		心腦猝死
+2025-08-27	過勞死｜電梯技工連續開工 59 小時後猝死 遺孀索償無門 - 集誌社	https://thecollectivehk.com/%E9%81%8E%E5%8B%9E%E6%AD%BB%E9%9B%BB%E6%A2%AF%E6%8A%80%E5%B7%A5%E9%80%A3%E7%BA%8C%E9%96%8B%E5%B7%A559%E5%B0%8F%E6%99%82%E5%BE%8C%E7%8C%9D%E6%AD%BB%E9%81%BA%E5%AD%80%E7%B4%A2%E5%84%9F%E7%84%A1%E9%96%80/	心腦猝死
 2025-08-27	律師李怡貞父突心梗住命危！醫揪「長久1病」釀禍：很多人中 | 三立新聞網	https://hk.finance.yahoo.com/news/孝順與生活的平衡-奉養金怎麼給才不兩難-061411774.html	其他急症
 2025-08-27	屯門鳴琴路49歲男踩滑板車落天橋 撞壆昏迷送院 留醫2日不治	https://www.hk01.com/%E7%AA%81%E7%99%BC/60270756/%E5%B1%AF%E9%96%80%E9%B3%B4%E7%90%B4%E8%B7%AF49%E6%AD%B2%E7%94%B7%E8%B8%A9%E6%BB%91%E6%9D%BF%E8%BB%8A%E8%90%BD%E5%A4%A9%E6%A9%8B-%E6%92%9E%E5%A3%86%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2-%E7%95%99%E9%86%AB2%E6%97%A5%E4%B8%8D%E6%B2%BB	猝死
 2025-08-27	別亂學！狂吞3包「生泡麵」 13歲少年腹痛嘔吐猝死...屍檢報告曝光| 醫藥健康	https://star.setn.com/news/1710622	心腦猝死
@@ -1056,35 +1037,28 @@ var DATA_TODAY = `
 2025-08-27	26歲女食麻辣火鍋後猝死！喉嚨痛搶救10分鐘後不治 會厭炎同傷風有咩分別？	https://www.hk01.com/教煮/60270559/22歲女喉嚨痛入icu-5日離世-5高危族包括年輕人-護喉5湯水7食物	心腦猝死
 2025-08-27	19縣市低溫特報跌破10度 全台各地猝死北市3天19人	https://www.am730.com.hk/國際/16歲少年向chatgpt尋-自殺指導-後自縊亡-恐怖對話曝光-父母入稟痛訴/593513	心腦猝死
 2025-08-27	(獨居老翁暴斃住家房 警暫以猝死角度處理)	https://www.arch-web.com.tw/%E7%A7%91%E5%AD%B8%E6%8A%80%E8%A1%93/%E5%8D%97%E6%A5%B5%E7%A0%94%E7%A9%B6%E5%9F%BA%E7%A4%8E%E7%9A%84%E5%A8%81%E8%84%85%E5%8F%AF%E8%83%BD%E6%9C%83%E5%B0%8E%E8%87%B4%E6%9C%88%E7%90%83%E5%95%8F%E9%A1%8C%E3%80%82/28500/	心腦猝死
-2025-08-26	高雄超商前突倒地暴斃！「退休警」身分曝光 暖心助人曾獲表揚	https://today.line.me/tw/v3/article/2DjpZxj	心腦猝死
 2025-08-26	討論牆 ｜ 紐約40歲慈善家猝死 生前捐款一查「全是偷來的」得手超過7.5億 ｜ LINE TODAY	https://today.line.me/tw/v3/posts/list/article/60n0356	心腦猝死
 2025-08-26	淡水2個月大男嬰猝死！母與前男友報案 無外傷將解剖釐清	https://www.ettoday.net/news/20250826/3022407.htm	心腦猝死
 2025-08-26	工大生军训猝死｜再一宗！ 高庭批准死者母亲申请 挖坟进行二度验尸	https://johor.chinapress.com.my/20250826/工大生军训猝死｜再一宗！-高庭批准死者母亲申请/	心腦猝死
 2025-08-26	大太陽下跑400m！12歲男童「測完體適能猝死」 操場上曝曬3分鐘不治 ｜ 易軍堯 ｜ 全解析	https://www.storm.mg/article/11057269	心腦猝死
-2025-08-26	北市驚傳「自主管理男」超商外猝死 檢警明解剖釐清死因 ｜ 討論牆 ｜ LINE TODAY	https://today.line.me/tw/v3/reposts/article/MkQa0z	心腦猝死
-2025-08-26	上海便利店女顧客猝死案宣判 店員冷漠成關鍵證據_新聞頻道_中華網	https://news.china.com/socialgd/10000169/20250826/48758464.html	心腦猝死
 2025-08-26	62岁大娘猝死真相，吃药多年血压稳，3 个坏习惯却要了命	https://www.msn.com/zh-cn/news/other/62%E5%B2%81%E5%A4%A7%E5%A8%98%E7%8C%9D%E6%AD%BB%E7%9C%9F%E7%9B%B8-%E5%90%83%E8%8D%AF%E5%A4%9A%E5%B9%B4%E8%A1%80%E5%8E%8B%E7%A8%B3-3%E4%B8%AA%E5%9D%8F%E4%B9%A0%E6%83%AF%E5%8D%B4%E8%A6%81%E4%BA%86%E5%91%BD/ar-AA1KZKDH	心腦猝死
-2025-08-25	屯門男子倒臥橋底 救護員到場證實死亡	https://www.hkcd.com.hk/hkcdweb/content/2025/08/25/content_8710461.html	其他猝死
 2025-08-25	女賓客婚禮上台熱舞「突暴斃」！ 倒地瞬間畫面曝	https://www.ettoday.net/news/20250825/3021397.htm	心腦猝死
 2025-08-25	【新聞】28歲男子加班途中猝死 ｜ 醫生指【可能與過度勞累有關】公司處理方式引家屬不滿！	https://www.goody25.com/mind13136092	心腦猝死
 2025-08-24	赤柱大街七旬婦猝死 屋內堆滿雜物	https://hk.on.cc/hk/bkn/cnt/news/20250824/bkn-20250824193558148-0824_00822_001.html	心腦猝死
-2025-08-24	赤柱大街七旬妇猝死 屋内堆满杂物	https://hk.on.cc/hk/bkn/cnt/news/20250824/mobile/bkn-20250824193558148-0824_00822_001_cn.html	心腦猝死
+2025-08-23	快訊／高雄漫畫店命案！男客「消費7日」 突暴斃陳屍包廂內	http://www.msn.com/zh-tw/news/other/%E5%BF%AB%E8%A8%8A-%E9%AB%98%E9%9B%84%E6%A9%9F%E8%BB%8A%E6%92%9E%E9%80%B2%E5%90%8A%E8%BB%8A%E8%BC%AA%E7%B8%AB-%E8%BB%8A%E9%A0%AD%E6%B6%88%E5%A4%B1-18%E6%AD%B2%E9%A8%8E%E5%A3%AB%E6%90%B6%E6%95%91%E4%B8%8D%E6%B2%BB/ar-AA1KLT3R?apiversion=v2&noservercache=1&domshim=1&renderwebcomponents=1&wcseo=1&batchservertelemetry=1&noservertelemetry=1	心腦猝死
 2025-08-22	精神病漢酒駕被拘留4日猝死 上級督察部門介入調查	https://hk.on.cc/hk/bkn/cnt/news/20250822/bkn-20250822190255076-0822_00822_001.html	猝死
 2025-08-22	田灣工廈保安巡樓時猝死梯間 同事揭發	https://www.singtaousa.com/2025-10-02/田灣工廈保安猝死梯間-同事揭發/5344751	心腦猝死
-2025-08-22	火炭穗禾苑8歲男童昏迷 現場證實不治	https://www.singtaousa.com/2025-11-22/%E7%81%AB%E7%82%AD%E7%A9%97%E7%A6%BE%E8%8B%919%E6%AD%B2%E7%94%B7%E7%AB%A5%E6%98%8F%E8%BF%B7-%E7%8F%BE%E5%A0%B4%E8%AD%89%E5%AF%A6%E4%B8%8D%E6%B2%BB/5384429	其他猝死
 2025-08-22	法網紅受虐博流量 直播中途猝死	https://www.hkej.com/dailynews/international/article/4171878/法網紅受虐博流量+直播中途猝死	心腦猝死
 2025-08-22	未按時服藥又愛喝煲湯！47歲高血壓女子腦出血不治 ｜ 中天新聞網	https://ctinews.com/news/items/MyWkyGJpx6	其他猝死
 2025-08-22	恐怖鬼娃「安娜貝爾」，真的殺人了？調查員巡展時猝死，結果法醫卻說⋯⋯	https://www.singtaousa.com/5322605	心腦猝死
-2025-08-22	吸入過多沼氣！鶯歌下水道傳工安意外 2移工昏迷1人送醫不治	https://tw.news.yahoo.com/%E5%90%B8%E5%85%A5%E9%81%8E%E5%A4%9A%E6%B2%BC%E6%B0%A3-%E9%B6%AF%E6%AD%8C%E4%B8%8B%E6%B0%B4%E9%81%93%E5%82%B3%E5%B7%A5%E5%AE%89%E6%84%8F%E5%A4%96-2%E7%A7%BB%E5%B7%A5%E6%98%8F%E8%BF%B71%E4%BA%BA%E9%80%81%E9%86%AB%E4%B8%8D%E6%B2%BB-131900010.html	猝死
+2025-08-22	吸入過多沼氣！鶯歌下水道傳工安意外 2移工昏迷1人送醫不治 | 三立新聞網	https://www.setn.com/news/1708232	猝死
 2025-08-22	何文田男子梯間墮下昏迷送院不治	https://www.singtaousa.com/2022-09-19/何文田男子梯間墮下-昏迷送院不治/4271522	猝死
 2025-08-22	16歲女學生「感冒」頭痛3日猝死 驗屍才知真正病因 專家指病情不尋常	https://www.singtaousa.com/2023-11-10/16歲女學生「感冒」頭痛3日猝死-驗屍才知真正病因/4663396	心腦猝死
 2025-08-21	為爭舞獅隊名額拚命訓練，老人意外猝死誰擔責？|《現在宣判》	https://portal.sina.com.hk/news-china/sina/2025/08/21/1275147/為爭舞獅隊名額拚命訓練，老人意外猝死誰擔責？/	心腦猝死
 2025-08-21	業主醉酒猝死在社區，親屬向物業索賠11萬餘元，法院判了	https://tt.jxnews.com.cn/news/2781042	心腦猝死
-2025-08-21	快訊／高雄漫畫店命案！男客「消費7日」突暴斃陳屍包廂內 | TVBS	https://today.line.me/tw/v3/article/YavymGp	心腦猝死
-2025-08-21	員警淩晨執行選務猝死 ｜ 中華日報 ｜ LINE TODAY	https://today.line.me/tw/v3/article/ZaoB30j	心腦猝死
+2025-08-21	員警凌晨執行選務猝死	https://www.cdns.com.tw/articles/1272954	心腦猝死
 2025-08-21	62歲殿堂級歌后猝逝 千禧年代憑多首金曲紅遍中港台 曾成已婚作曲家小三為愛赴內地發展後離婚	https://www.stheadline.com/film-drama/3492213/62歲殿堂級歌后猝逝-千禧年代憑多首金曲紅遍中港台-曾成已婚作曲家小三為愛赴內地發展後離婚	心腦猝死
 2025-08-21	23歲足球員遊意6 米高懸崖跳水頭撞岩石身亡居民批跳水挑戰影片誤導害人	https://www.bastillepost.com/hongkong/article/15190226-23%E6%AD%B2%E8%B6%B3%E7%90%83%E5%93%A1%E9%81%8A%E6%84%8F6%E7%B1%B3%E9%AB%98%E6%87%B8%E5%B4%96%E8%B7%B3%E6%B0%B4%E9%A0%AD%E6%92%9E%E5%B2%A9%E7%9F%B3%E8%BA%AB%E4%BA%A1-%E5%B1%85%E6%B0%91%E6%89%B9	其他猝死
-2025-08-20	技工連續工作59小時後亡 遺孀質疑「過勞死」｜本地｜商業電台 881903	https://www.881903.com/news/local/2592751	未分類
 2025-08-20	慟！62歲絕美玉女千百惠猝逝 小三成正宮情史曝 ｜ 噓！星聞	https://stars.udn.com/star/story/10092/8952380	心腦猝死
 2025-08-20	名導連拍7天猝死！女星揭劇組「血汗黑幕」：躺下去人就沒了	https://tw.news.yahoo.com/名導連拍7天猝死-女星揭劇組-血汗黑幕-躺下去人就沒了-053700333.html	心腦猝死
 2025-08-20	上海交大女生軍訓猝死 官方封鎖消息輿論沸騰(組圖) - 新聞 上海 - 看中國新聞網 - 海外華人 歷史秘聞 社會百態 -	https://www.secretchina.com/news/b5/2025/08/20/1086961.html	心腦猝死
@@ -1092,6 +1066,7 @@ var DATA_TODAY = `
 2025-08-20	28歲單親媽媽在家猝逝2歲兒子伴屍多日被鄰居發現	https://www.ohpama.com/966125/生活熱話/生活熱話/28歲單親媽媽在家猝逝-2歲兒子伴屍多日被鄰居發現/	心腦猝死
 2025-08-18	電梯工過勞死｜香港不承認過勞死 落後日本台灣 家屬索償困難	https://www.hk01.com/%E7%AA%81%E7%99%BC/60267147/%E9%9B%BB%E6%A2%AF%E5%B7%A5%E9%81%8E%E5%8B%9E%E6%AD%BB-%E9%A6%99%E6%B8%AF%E4%B8%8D%E6%89%BF%E8%AA%8D%E9%81%8E%E5%8B%9E%E6%AD%BB-%E8%90%BD%E5%BE%8C%E6%97%A5%E6%9C%AC%E5%8F%B0%E7%81%A3-%E5%AE%B6%E5%B1%AC%E7%B4%A2%E5%84%9F%E5%9B%B0%E9%9B%A3	未分類
 2025-08-18	電梯工過勞死｜酷熱下趕救困𨋢客猝死 公司拒認工傷 妻泣訴無良	https://www.hk01.com/突發/60267143/電梯工過勞死-酷熱下趕救困𨋢客猝死-公司拒認工傷-妻泣訴無良	心腦猝死
+2025-08-18	連做59小時猝死「非意外」 電梯工遺孀索償被拒 - 20250818 - 要聞	https://news.mingpao.com/pns/%E8%A6%81%E8%81%9E/article/20250818/s00001/1755454410609/%E9%80%A3%E5%81%9A59%E5%B0%8F%E6%99%82%E7%8C%9D%E6%AD%BB%E3%80%8C%E9%9D%9E%E6%84%8F%E5%A4%96%E3%80%8D-%E9%9B%BB%E6%A2%AF%E5%B7%A5%E9%81%BA%E5%AD%80%E7%B4%A2%E5%84%9F%E8%A2%AB%E6%8B%92	心腦猝死
 2025-08-18	猝死｜韓星旅行心臟驟停離世！醫生揭心臟驟停4大常見徵狀＋2大高危人士一動作測心臟＋腦血管健康	https://www.tvb.com/varietynews-c/%E7%8C%9D%E6%AD%BB-%E9%9F%93%E6%98%9F%E6%97%85%E8%A1%8C%E5%BF%83%E8%87%9F%E9%A9%9F%E5%81%9C%E9%9B%A2%E4%B8%96-%E9%86%AB%E7%94%9F%E6%8F%AD%E5%BF%83%E8%87%9F%E9%A9%9F%E5%81%9C4%E5%A4%A7%E5%B8%B8%E8%A6%8B%E5%BE%B5%E7%8B%80-2%E5%A4%A7%E9%AB%98%E5%8D%B1%E4%BA%BA%E5%A3%AB-%E4%B8%80%E5%8B%95%E4%BD%9C%E6%B8%AC%E5%BF%83%E8%87%9F-%E8%85%A6%E8%A1%80%E7%AE%A1%E5%81%A5%E5%BA%B7-1008087	心腦猝死
 2025-08-16	重症名醫高國晉59歲猝逝 他揭醫護人員「5大害命兇手」	https://www.msn.com/zh-tw/health/other/%E9%87%8D%E7%97%87%E5%90%8D%E9%86%AB%E9%AB%98%E5%9C%8B%E6%99%8959%E6%AD%B2%E7%8C%9D%E9%80%9D-%E4%BB%96%E6%8F%AD%E9%86%AB%E8%AD%B7%E4%BA%BA%E5%93%A1-5%E5%A4%A7%E5%AE%B3%E5%91%BD%E5%85%87%E6%89%8B/ar-AA1IXMpF?apiversion=v2&noservercache=1&domshim=1&renderwebcomponents=1&wcseo=1&batchservertelemetry=1&noservertelemetry=1	心腦猝死
 2025-08-16	男子深夜腰痛以为腰闪了，两天后猝死，医生惋惜：又是被耽误的	https://cj.sina.cn/articles/view/7879996653/1d5af34ed02001bj4s?froms=ggmp	心腦猝死
@@ -1100,7 +1075,6 @@ var DATA_TODAY = `
 2025-08-13	66歲阿伯外遇！啪啪啪完馬上風猝死 陸法院判小三要賠25萬 - 警政時報	https://www.tcpttw.com/other/other_internation/2025/08/13/190199/	心腦猝死
 2025-08-12	高雄66歲臥床女疑猝死！臉部有瘀青 同居人稱「拍臉求回應」遭警帶回｜知新聞	https://knews.com.tw/news/A52952831FB50AC61459F2E57DB01341	心腦猝死
 2025-08-12	世界運動會2025︱義大利定向選手逾30度高溫作賽暈倒 4日後離世	https://www.hk01.com/article/60265823?utm_source=01articlecopy&utm_medium=referral	猝死
-2025-08-11	黃大仙男工猝斃｜家屬黯然認屍 工權會促徹查事件	https://www.hk01.com/article/60265419?utm_source=01articlecopy&utm_medium=referral	未分類
 2025-08-11	路政署外判工人工作時猝死 家屬黯然認屍 工權會促勞工處徹查 (14:07) - 20250811 - 港聞	https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20250811/s00001/1754889442774/%E8%B7%AF%E6%94%BF%E7%BD%B2%E5%A4%96%E5%88%A4%E5%B7%A5%E4%BA%BA%E5%B7%A5%E4%BD%9C%E6%99%82%E7%8C%9D%E6%AD%BB-%E5%AE%B6%E5%B1%AC%E9%BB%AF%E7%84%B6%E8%AA%8D%E5%B1%8D-%E5%B7%A5%E6%AC%8A%E6%9C%83%E4%BF%83%E5%8B%9E%E5%B7%A5%E8%99%95%E5%BE%B9%E6%9F%A5	心腦猝死
 2025-08-10	男子足浴店按摩时猝死，遗体检出精液，家属诉称店家提供非法性服务	https://www.sohu.com/a/941802032_121384220?scm=10001.325_13-325_13.0.0.5_32	心腦猝死
 2025-08-10	他猝死！家属见遗体察觉不对劲 惊喊“没脖子”…	https://info.51.ca/articles/1473141	心腦猝死
@@ -1108,7 +1082,6 @@ var DATA_TODAY = `
 2025-08-08	秀茂坪順緻苑21歲青年家中猝死 姨姨揭發報案	https://www.hk01.com/article/60264915?utm_source=01articlecopy&utm_medium=referral	心腦猝死
 2025-08-08	深水埗欽州街共用旅舍39歲男猝斃 職員報案揭發	https://www.hk01.com/article/60264961?utm_source=01articlecopy&utm_medium=referral	未分類
 2025-08-06	北角受傷七旬翁暈倒大廈樓梯 送院返魂乏術	https://hk.on.cc/hk/bkn/cnt/news/20250806/bkn-20250806195005774-0806_00822_001.html	心腦猝死
-2025-08-01	上水停車場男子高處墮下 昏迷送院不治	https://hk.on.cc/hk/bkn/cnt/news/20250801/bkn-20250801090344083-0801_00822_001.html	其他猝死
 2025-07-30	柯士甸道單位傳異味 揭男子猝死 身旁遺性玩具潤滑劑	https://hk.on.cc/hk/bkn/cnt/news/20250730/bkn-20250730213910934-0730_00822_001.html	心腦猝死
 2025-07-30	大埔林村河男子漂浮 送院不治	https://www.stheadline.com/breaking-news/3485864/%E5%A4%A7%E5%9F%94%E6%9E%97%E6%9D%91%E6%B2%B3%E7%94%B7%E5%AD%90%E6%BC%82%E6%B5%AE-%E9%80%81%E9%99%A2%E4%B8%8D%E6%B2%BB	其他猝死
 2025-07-27	少年疑吸「太空油」昏迷送院不治	https://www.stheadline.com/daily-hongkong/3477056/%E5%B0%91%E5%B9%B4%E7%96%91%E5%90%B8%E5%A4%AA%E7%A9%BA%E6%B2%B9%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2%E4%B8%8D%E6%B2%BB	其他猝死
@@ -1116,6 +1089,8 @@ var DATA_TODAY = `
 2025-07-21	離奇意外！佩戴金項鍊闖MRI 男子遭強大磁吸「疑勒斃」 不幸身亡	https://www.msn.com/zh-tw/news/other/離奇意外-佩戴金項鍊闖mri-男子遭強大磁吸-疑勒斃-不幸身亡/ar-AA1IXFNl?apiversion=v2&noservercache=1&domshim=1&renderwebcomponents=1&wcseo=1&batchservertelemetry=1&noservertelemetry=1	其他猝死
 2025-07-17	觀塘凱德大廈男住客家中暈倒 家人報警惜回天乏術	https://www.hk01.com/article/60257792?utm_source=01articlecopy&utm_medium=referral	心腦猝死
 2025-07-17	女童入院猝死 醫院承諾若有錯必負責	https://hk.on.cc/hk/bkn/cnt/news/20250717/bkn-20250717040558085-0717_00822_001.html	心腦猝死
+2025-07-16	中區餐廳菲律賓廚師後巷暈倒 同事發現惜返魂乏術	https://hk.on.cc/hk/bkn/cnt/news/20250716/bkn-20250716005013025-0716_00822_001.html	心腦猝死
+2025-07-14	大角咀海桃灣女子猝死家中 同事揭發惜太遲	https://www.hk01.com/article/60256578?utm_source=01articlecopy&utm_medium=referral	心腦猝死
 2025-07-13	廣州足球隊翻譯猝死 生前疑被日籍教練職場霸淩 妻子發文維權	https://www.hk01.com/article/60256259?utm_source=01articlecopy&utm_medium=referral	心腦猝死
 2025-07-10	黃大仙停車場校巴司機猝死車內 同行惋惜：好難得嘅好夥記	https://www.hk01.com/article/60255602?utm_source=01articlecopy&utm_medium=referral	心腦猝死
 2025-07-10	女子坐11小時飛機 疑肺動脈栓塞猝死	https://hk.on.cc/hk/bkn/cnt/news/20250710/bkn-20250710050738300-0710_00822_001.html	心腦猝死
@@ -1123,8 +1098,8 @@ var DATA_TODAY = `
 2025-07-09	學生體育考試猝死 家屬斥未及時施救	https://hk.on.cc/hk/bkn/cnt/news/20250709/bkn-20250709010513474-0709_00822_001.html	心腦猝死
 2025-07-08	山西15歲少年跑步考試時猝死 官方：學校未按要求配備醫護人員	https://www.hk01.com/article/60254502?utm_source=01articlecopy&utm_medium=referral	心腦猝死
 2025-07-07	拳館教練猝死│Bresson Brel十三年前奪世界拳王 與曹星如屬好友	https://www.hk01.com/article/60254174?utm_source=01articlecopy&utm_medium=referral	心腦猝死
-2025-07-05	西灣河男子倒臥寓所門口 送院證實不治 (20:34) - 20250705 - 港聞	https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20250705/s00001/1751715500336/%E8%A5%BF%E7%81%A3%E6%B2%B3%E7%94%B7%E5%AD%90%E5%80%92%E8%87%A5%E5%AF%93%E6%89%80%E9%96%80%E5%8F%A3-%E9%80%81%E9%99%A2%E8%AD%89%E5%AF%A6%E4%B8%8D%E6%B2%BB	其他猝死
 2025-07-03	清潔工猝死｜死者父悲痛認屍 已接觸僱主 工權會促當局介入調查	https://www.hk01.com/article/60253185?utm_source=01articlecopy&utm_medium=referral	心腦猝死
+2025-07-01	沙田碩門邨男子客廳猝死 家人揭發惜太遲	https://www.hk01.com/article/60252576?utm_source=01articlecopy&utm_medium=referral	心腦猝死
 2025-06-27	14歲女童突心肌炎亡３周前曾接種疫苗 裁死於自然 家屬稱或上訴	https://www.hk01.com/article/60251483?utm_source=01articlecopy&utm_medium=referral	猝死
 2025-06-15	生日變死忌！人妻與孩子捧蛋糕送驚喜慶生 悲揭丈夫喚不醒猝死	https://www.hk01.com/article/60247420?utm_source=01articlecopy&utm_medium=referral	心腦猝死
 2025-06-13	尖沙咀緬甸臺男子猝死 原因待查	https://hk.on.cc/hk/bkn/cnt/news/20250613/bkn-20250613213525831-0613_00822_001.html	心腦猝死
@@ -1142,7 +1117,6 @@ var DATA_TODAY = `
 2025-06-10	58岁男登山途中猝死 案列自然猝死案	https://news.seehua.com/post/1373839	心腦猝死
 2025-06-10	16岁中学生赛中猝死 教长:健康允许才可参赛	https://www.8tvnews.my/localnews/16suizhongxueshengsaizhongcusi-jiaozhangjiankangyunxucaikecansai/	心腦猝死
 2025-06-09	許其亮猝死布滿疑雲 葬禮被指現異常	https://www.epochtimes.com/b5/25/6/9/n14527254.htm	心腦猝死
-2025-06-09	7旬翁搭公車突猝死 司機交班才發現 ｜ 討論牆 ｜ LINE TODAY	https://today.line.me/tw/v3/reposts/article/mBPoB2	心腦猝死
 2025-06-07	【禁聞】許其亮「猝死」踩中敏感點 引爆討論	https://www.ntdtv.com/b5/2025/06/06/a103993500.html	心腦猝死
 2025-06-04	網紅女歌手爆腦溢血「搶救14天身亡」 恩師痛揭她過勞養家	https://news.tvbs.com.tw/entertainment/music/2891354	心腦猝死
 2025-06-01	大圍女子與朋友失聯 被揭住所內猝死	https://hk.on.cc/hk/bkn/cnt/news/20250601/bkn-20250601224537595-0601_00822_001.html	心腦猝死
@@ -1156,11 +1130,10 @@ var DATA_TODAY = `
 2025-05-15	女童突急性心肌炎亡 專家認為與接種疫苗無關 裁死於自然	https://www.hk01.com/article/60238324?utm_source=01articlecopy&utm_medium=referral	猝死
 2025-05-13	小隊長頻繁加班後猝死 消防局承認人力不足	https://hk.on.cc/hk/bkn/cnt/news/20250513/bkn-20250513010428985-0513_00822_001.html	心腦猝死
 2025-05-13	中暑危機｜體育女將36℃高溫參加CrossFit比賽被熱暈 送院不治年僅24歲	https://topick.hket.com/article/3948589	其他猝死
-2025-05-13	67歲超靚聲歌王恩師心臟驟停猝逝 十年前6次試管誕寶貝女兒 年輕妻子痛哭留遺憾	https://www.stheadline.com/realtime-entertainment/3454891/67%E6%AD%B2%E8%B6%85%E9%9D%9A%E8%81%B2%E6%AD%8C%E7%8E%8B%E6%81%A9%E5%B8%AB%E5%BF%83%E8%87%9F%E9%A9%9F%E5%81%9C%E7%8C%9D%E9%80%9D-%E5%8D%81%E5%B9%B4%E5%89%8D6%E6%AC%A1%E8%A9%A6%E7%AE%A1%E8%AA%95%E5%AF%B6%E8%B2%9D%E5%A5%B3%E5%85%92-%E5%B9%B4%E8%BC%95%E5%A6%BB%E5%AD%90%E7%97%9B%E5%93%AD%E7%95%99%E9%81%BA%E6%86%BE	心腦猝死
 2025-05-12	沙田禾輋邨富和樓男住戶家中暈倒 社工報案惜終返魂乏術	https://www.hk01.com/article/60237674?utm_source=01articlecopy&utm_medium=referral	心腦猝死
 2025-05-01	元朗雜物屋女子猝死 消防偕食環清走雜物 4人身穿防護衣	https://www.hk01.com/article/60234425?utm_source=01articlecopy&utm_medium=referral	心腦猝死
 2025-04-28	工作過勞｜26歲連鎖機構男員工傳加班18天猝死 親屬悲慟：原定5月結婚	https://topick.hket.com/article/3942038	心腦猝死
-2025-04-25	「猿輔導」26歲員工連續加班18天猝死 親屬：他過幾天就要辦婚禮	https://www.hk01.com/article/60232809?utm_source=01articlecopy&utm_medium=referral	心腦猝死
+2025-04-26	女子堅尼地城家中身亡 家人報案惜太遲	https://www.hk01.com/article/60233071?utm_source=01articlecopy&utm_medium=referral	其他猝死
 2025-04-25	13歲兒猝逝！母控同儕霸凌、廁所餵毒 解剖出爐終釐清「死亡真相」	https://www.storm.mg/lifestyle/5362867	心腦猝死
 2025-04-22	「網紅洋媳婦」猝逝20天！家人阿根廷赴華奔喪 丈夫機場下跪道歉	https://www.hk01.com/article/60231608?utm_source=01articlecopy&utm_medium=referral	心腦猝死
 2025-04-20	牛頭角上邨婦人單位內昏迷 現場證實不治	https://www.hk01.com/article/60231165?utm_source=01articlecopy&utm_medium=referral	其他猝死
@@ -1199,17 +1172,15 @@ var DATA_TODAY = `
 2025-01-11	現場有不明白粉！北市豪宅雙屍命案 高大成： 同時吸毒暴斃機率不大	http://www.msn.com/zh-tw/news/national/%E7%8F%BE%E5%A0%B4%E6%9C%89%E4%B8%8D%E6%98%8E%E7%99%BD%E7%B2%89-%E5%8C%97%E5%B8%82%E8%B1%AA%E5%AE%85%E9%9B%99%E5%B1%8D%E5%91%BD%E6%A1%88-%E9%AB%98%E5%A4%A7%E6%88%90-%E5%90%8C%E6%99%82%E5%90%B8%E6%AF%92%E6%9A%B4%E6%96%83%E6%A9%9F%E7%8E%87%E4%B8%8D%E5%A4%A7/ar-AA1Pc5vp?apiversion=v2&domshim=1&noservercache=1&noservertelemetry=1&batchservertelemetry=1&renderwebcomponents=1&wcseo=1	猝死
 2025-01-10	男遊客「猝死香港迪士尼」！ 玩設施中途突昏迷妻驚恐目睹	https://www.msn.com/zh-tw/news/other/%E7%94%B7%E9%81%8A%E5%AE%A2-%E7%8C%9D%E6%AD%BB%E9%A6%99%E6%B8%AF%E8%BF%AA%E5%A3%AB%E5%B0%BC-%E7%8E%A9%E8%A8%AD%E6%96%BD%E4%B8%AD%E9%80%94%E7%AA%81%E6%98%8F%E8%BF%B7-%E5%A6%BB%E9%A9%9A%E6%81%90%E7%9B%AE%E7%9D%B9/ar-AA1Lz5FI?cvid=2C82D3DDD54E4C09ABAB8AA0F0F1B4A6&ocid=hpmsn&apiversion=v2&domshim=1&noservercache=1&noservertelemetry=1&batchservertelemetry=1&renderwebcomponents=1&wcseo=1	心腦猝死
 2025-01-09	討論牆 ｜ 中國羽球17歲張志傑比賽中猝死 裁判疑阻止教練接近 親姊質疑未及時搶救 ｜ LINE TODAY	https://today.line.me/hk/v3/posts/list/article/x2wkkQ1	心腦猝死
-2025-01-09	聯發科工程師寒舍艾美泳池猝死 家屬提告飯店董座等9人結果出爐 ｜ 討論牆 ｜ LINE TODAY	https://today.line.me/tw/v3/reposts/article/x2l5L3r	心腦猝死
 2025-01-09	微軟35歲印度工程師疑似加班猝死，生前多次向人訴苦“壓力大”，熱愛踢足球 ｜ 極目新聞	https://www.ctdsb.net/c1679_202509/2524073.html	心腦猝死
 2025-01-09	【後備軍猝死案】總檢察署待第二次屍檢報告 評估是否召開驗屍庭	https://news.seehua.com/post/1367075	心腦猝死
 2025-01-08	東區醫院90歲男病人被發現衣物纏頸 其後不治 個案呈死因庭跟進	http://www.hk01.com/article/1092107?utm_source=01articlecopy&utm_medium=referral	其他猝死
 2025-01-04	24歲男吃完煲仔飯外賣猝死 法醫指吃太飽堵住氣管 家屬要求屍檢	http://www.hk01.com/article/1090780?utm_source=01articlecopy&utm_medium=referral	心腦猝死
 2024-12-29	昆州男子與家人釣魚時被鯊魚襲擊 不幸身亡	https://www.epochtimes.com/b5/24/12/29/n14400333.htm	其他猝死
-2024-12-23	薄扶林道中年漢猝死 父親揭發報警	https://www.hk01.com/article/1087353?utm_source=01articlecopy&utm_medium=referral	心腦猝死
-2024-12-13	為考試日睡4小時！17歲女熬夜溫書頭痛 昏迷送院中風腦出血猝逝	https://www.hk01.com/article/1083460?utm_source=01articlecopy&utm_medium=referral	心腦猝死
 2024-12-09	馬拉松猝死機率高 ? 醫：40歲左右男性特別留意 - i-meihua.com	https://www.i-meihua.com/Article/Detail/18392	心腦猝死
 2024-12-09	新婚悲劇！夫婦度蜜月 23天後妻子突昏迷死亡 調查驚揭悲慘內情	https://www.hk01.com/article/1081893?utm_source=01articlecopy&utm_medium=referral	其他猝死
-2024-11-19	獨家》草屯鎮長簡景賢猝死辦公室 地方震驚	https://news.ltn.com.tw/news/politics/breakingnews/4867099	心腦猝死
+2024-12-03	32歲男演員外遊期間心臟驟停猝逝 弟弟發文證實死訊	https://www.hk01.com/article/1081354?utm_source=01articlecopy&utm_medium=referral	心腦猝死
+2024-11-26	16歲少年染流感3天後猝死 母：他幾乎從未生病 專家籲接種疫苗	https://www.hk01.com/article/1037463?utm_source=01articlecopy&utm_medium=referral	心腦猝死
 2024-11-18	張志傑猝死球場促羽聯改革 醫療應急允許無裁判指示直接入場	https://www.hk01.com/article/1077094?utm_source=01articlecopy&utm_medium=referral	心腦猝死
 2024-11-18	天水圍天耀邨耀民樓一小時揭兩宗猝死 兩單位男住客不治均30多歲	https://www.hk01.com/article/1077147?utm_source=01articlecopy&utm_medium=referral	心腦猝死
 2024-11-17	吳克群爺爺腦溢血逝世96歲吳鐘靈叱吒高雄政壇曾任議長| 政治	https://newtalk.tw/news/view/2024-11-18/945104	自然離世
@@ -1222,8 +1193,8 @@ var DATA_TODAY = `
 2024-10-29	1歲女童伴屍大哭 家人開門驚見「34歲媽離奇猝死」	https://tw.news.yahoo.com/1歲女童伴屍大哭-家人開門驚見-34歲媽離奇猝死-041254135.html	心腦猝死
 2024-10-25	德克士炸雞｜河南18歲學生兼職傳過度加班猝死 店方回應......	https://std.stheadline.com/realtime/article/2031589/%E5%8D%B3%E6%99%82-%E4%B8%AD%E5%9C%8B-%E5%BE%B7%E5%85%8B%E5%A3%AB%E7%82%B8%E9%9B%9E-%E6%B2%B3%E5%8D%9718%E6%AD%B2%E5%AD%B8%E7%94%9F%E5%85%BC%E8%81%B7%E5%82%B3%E9%81%8E%E5%BA%A6%E5%8A%A0%E7%8F%AD%E7%8C%9D%E6%AD%BB-%E5%BA%97%E6%96%B9%E5%9B%9E%E6%87%89	心腦猝死
 2024-10-25	《皇后的品格》資深演員金守美75歲猝逝 才因工作太忙暫停活動	https://tw.news.yahoo.com/皇后的品格-資深演員金守美75歲猝逝-才因工作太忙暫停活動-050803392.html	心腦猝死
-2024-10-18	猝死危機｜日打3份工養一家5口 32歲外賣員日做12.5小時心臟75%阻塞疑過勞猝死	http://topick.hket.com/article/3843625?r=cpsdlc	心腦猝死
 2024-10-17	傳女生上課跑步猝死 官方澄清在場教師即時施救	https://hk.on.cc/hk/bkn/cnt/news/20241017/bkn-20241017071147083-1017_00822_001.html	心腦猝死
+2024-10-13	高三男生校內猝死 校方稱家長對死因無異議	https://hk.on.cc/hk/bkn/cnt/news/20241013/bkn-20241013050648256-1013_00822_001.html	心腦猝死
 2024-10-06	深井屯門公路女子墮橋倒臥引水道 送院不治	https://hk.on.cc/hk/bkn/cnt/news/20241006/bkn-20241006134246908-1006_00822_001.html	其他猝死
 2024-10-02	快訊／疑吸毒猝死！18歲酒店女公關陳屍出租套房搜出喪屍煙彈| TVBS	https://today.line.me/tw/v3/article/mWG5p9r	心腦猝死
 2024-10-02	中年「好爸爸」家中接觸清潔用品後猝死	https://www.singtao.ca/6881863/2024-10-02/news-中年「好爸爸」家中接觸清潔用品後猝死/?variant=zh-hk	心腦猝死
@@ -1238,9 +1209,7 @@ var DATA_TODAY = `
 2024-09-07	中國男足慘敗創紀錄 鐵桿老球迷猝死引猜測	https://www.epochtimes.com/b5/24/9/7/n14325935.htm	心腦猝死
 2024-09-02	曾與瑪莉亞卡裡合作 饒舌男歌手Fatman Scoop演出期間猝死	https://hk.on.cc/hk/bkn/cnt/entertainment/20240902/bkn-20240902110100554-0902_00862_001.html	心腦猝死
 2024-09-01	機場地勤男職員廁格暈倒 送院搶救後返魂乏術	https://www.hk01.com/article/1053350?utm_source=01articlecopy&utm_medium=referral	心腦猝死
-2024-08-30	富國銀行員工猝死辦公室！4天後才被發現	https://tw.news.yahoo.com/富國銀行員工猝死辦公室-4天後才被發現-044104218.html	心腦猝死
 2024-08-27	48歲男下班後猝死公司內 生前被拖欠工資	https://hk.on.cc/hk/bkn/cnt/cnnews/20240827/bkn-20240827030049098-0827_00952_001.html	心腦猝死
-2024-08-12	24歲韓男來台旅遊猝死！遊高美濕地後搭計程車突無呼吸心跳…送醫不治	https://tw.news.yahoo.com/24歲韓男來台旅遊猝死-遊高美濕地後搭計程車突無呼吸心跳-送醫不治-070506644.html	心腦猝死
 2024-08-10	休旅車駕駛猝死衝撞北市松山區土魠魚羹店 畫面曝光(翻攝畫面)	https://video.ltn.com.tw/article/IxHHuCKjV_I/PLI7xntdRxhw0r6oz4YWJY9xRScLkoe0Wi	心腦猝死
 2024-08-09	將軍澳唐明苑裝修工猝死 一家頓失支柱 工權會籲捐款助度難關	https://www.hk01.com/article/1046283?utm_source=01articlecopy&utm_medium=referral	心腦猝死
 2024-07-30	油塘「观塘鱼类批发市场」对开海面 船长船上晕倒昏迷证实死亡 - 东张+	https://www.mytvsuper.com/sc/scoopplus/news/headlines/13647255955274/油塘-觀塘魚類批發市場-對開海面-船長船上暈倒昏迷證實死亡	其他猝死
@@ -1255,13 +1224,14 @@ var DATA_TODAY = `
 2024-07-02	獨居華裔女子久未出家門 被揭猝死廁所內數日	https://news.seehua.com/post/1115935	心腦猝死
 2024-07-02	中國羽毛球小將猝死引爭議 印尼羽總解釋事件：一切按規定及指引	https://www.hk01.com/article/1034095?utm_source=01articlecopy&utm_medium=referral	心腦猝死
 2024-07-01	印尼羽毛球亞青賽 中國小將不幸猝死	https://www.dw.com/zh-hant/%E5%8D%B0%E5%B0%BC%E7%BE%BD%E6%AF%9B%E7%90%83%E4%BA%9E%E9%9D%92%E8%B3%BD-%E4%B8%AD%E5%9C%8B%E5%B0%8F%E5%B0%87%E4%B8%8D%E5%B9%B8%E7%8C%9D%E6%AD%BB/a-69527560	心腦猝死
-2024-06-29	疑高溫下高強度訓練 台軍士官猝死	https://hk.on.cc/hk/bkn/cnt/cnnews/20240629/bkn-20240629010117768-0629_00952_001.html	心腦猝死
+2024-06-18	科大訊飛38歲高級工程師在家猝死 家屬阻塞公司大門冀認定為工傷	https://www.hk01.com/article/1030116?utm_source=01articlecopy&utm_medium=referral	心腦猝死
 2024-06-18	大嶼山滑翔傘意外│救援隊花5小時抬昏迷七旬翁落山 送院後不治	https://www.hk01.com/%E7%AA%81%E7%99%BC/1029729/%E5%A4%A7%E5%B6%BC%E5%B1%B1%E6%BB%91%E7%BF%94%E5%82%98%E6%84%8F%E5%A4%96-%E6%95%91%E6%8F%B4%E9%9A%8A%E8%8A%B15%E5%B0%8F%E6%99%82%E6%8A%AC%E6%98%8F%E8%BF%B7%E4%B8%83%E6%97%AC%E7%BF%81%E8%90%BD%E5%B1%B1-%E9%80%81%E9%99%A2%E5%BE%8C%E4%B8%8D%E6%B2%BB	其他猝死
+2024-06-02	船員猝死美裡酒店 警證實死因無可疑	https://news.seehua.com/post/1115702	心腦猝死
 2024-05-28	沖繩藍洞潛水意外 50歲女下水15分鐘後昏迷送院不治	https://www.hk01.com/article/1023632?utm_source=01articlecopy&utm_medium=referral	其他猝死
+2024-05-28	國宴名廚入院80天猝死 醫師：肺炎期間心肌梗塞風險增6、7倍	https://news.nextapple.com/life/20240528/13FC9148C1EBB97DD332D85B7A1163D1	心腦猝死
 2024-05-25	西貢甕缸洲內地男船員漁船跌倒昏迷 由直升機吊起送院不治	https://www.hk01.com/article/1022719?utm_source=01articlecopy&utm_medium=referral	其他猝死
 2024-05-23	12歲女生學校短跑倒地昏迷 留院20多天離世 家長質疑校醫不專業	https://www.hk01.com/article/1022143?utm_source=01articlecopy&utm_medium=referral	猝死
 2024-05-19	男面試到一半突趴下！「尿失禁、瞳孔放大」猝死 面試官：上份工作常加班	https://tw.news.yahoo.com/男面試到-半突趴下-尿失禁-瞳孔放大-猝死-071313357.html	心腦猝死
-2024-05-18	黃大仙下邨內地翁疑食叉燒鯁喉 昏迷送院延至今晨不治	https://www.hk01.com/article/1020669?utm_source=01articlecopy&utm_medium=referral	其他猝死
 2024-05-17	屯門老翁倒臥大廈出入口 當場不治死因待查	https://hk.on.cc/hk/bkn/cnt/news/20240517/bkn-20240517110149610-0517_00822_001.html	其他猝死
 2024-05-16	屯門的士司機猝死 家人改機票回港 惜未能見最後一面	https://www.hk01.com/article/1019997?utm_source=01articlecopy&utm_medium=referral	心腦猝死
 2024-05-10	華爾街銀行家猝死！他生前「1周工作100小時」 同事怒嗆擬罷工	https://www.ctwant.com/article/336013	心腦猝死
@@ -1272,7 +1242,6 @@ var DATA_TODAY = `
 2024-04-16	吉林醫專女生被禁早操請假致發病 傳校方阻學生急救終猝死	https://std.stheadline.com/realtime/article/1993219/即時-中國-吉林醫專女生被禁早操請假致發病-傳校方阻學生急救終猝死	心腦猝死
 2024-04-16	42歲日本樂團最帥貝斯手猝逝 最後發文成絕響引粉絲哭喊	https://tw.news.yahoo.com/42%E6%AD%B2%E6%97%A5%E6%9C%AC%E6%A8%82%E5%9C%98%E6%9C%80%E5%B8%A5%E8%B2%9D%E6%96%AF%E6%89%8B%E7%8C%9D%E9%80%9D-%E6%9C%80%E5%BE%8C%E7%99%BC%E6%96%87%E6%88%90%E7%B5%95%E9%9F%BF%E5%BC%95%E7%B2%89%E7%B5%B2%E5%93%AD%E5%96%8A-083905067.html	心腦猝死
 2024-04-15	深圳知名行山目的地 男子七娘山徒步猝死	https://hk.on.cc/hk/bkn/cnt/cnnews/20240415/bkn-20240415170701463-0415_00952_001.html	心腦猝死
-2024-04-15	吉林醫校患病女生被強迫做早操猝死 家屬遭打壓(視頻)	https://www.ntdtv.com/b5/2024/04/15/a103871454.html	心腦猝死
 2024-04-10	將軍澳65歲婦人疑食餅乾鯁喉 昏迷送院搶救10小時後不治	https://www.hk01.com/article/1009049?utm_source=01articlecopy&utm_medium=referral	其他猝死
 2024-04-03	港七旬翁澳門外港碼頭離境大堂疑跌倒昏迷 送院後不治	https://www.hk01.com/article/1006607?utm_source=01articlecopy&utm_medium=referral	其他猝死
 2024-03-29	19歲「正妹舞蹈生」集訓時因心肌炎猝死 家屬收遺物被校方毆打	https://www.hk01.com/article/1005455?utm_source=01articlecopy&utm_medium=referral	心腦猝死
@@ -1286,12 +1255,12 @@ var DATA_TODAY = `
 2024-03-13	陸29歲網紅驚傳猝死 2天沒跟母聯繫…上門驚見已「側臥床上」亡	https://tw.news.yahoo.com/陸29歲網紅驚傳猝死-2天沒跟母聯繫-上門驚見已-側臥床上-亡-103222167.html	心腦猝死
 2024-03-12	80歲阿伯猝死 女友偕同黨搬屍去銀行提款 後續咁棄屍超衰終被捕	https://www.hk01.com/article/999057?utm_source=01articlecopy&utm_medium=referral	心腦猝死
 2024-03-09	打羽毛球期間突然倒地 中年男急送院暴斃 警調查案件證死因是…	https://www.hk01.com/article/997854?utm_source=01articlecopy&utm_medium=referral	心腦猝死
-2024-03-08	李影離世｜麗的花旦李影上月猝逝 喪禮已在溫哥華低調舉行	https://www.am730.com.hk/娛樂/李影離世-麗的花旦李影上月猝逝-喪禮已在溫哥華低調舉行/435718	猝死
+2024-03-08	李影離世｜麗的花旦李影上月猝逝 喪禮已在溫哥華低調舉行 ｜ am730	https://www.am730.com.hk/%E5%A8%9B%E6%A8%82/%E6%9D%8E%E5%BD%B1%E9%9B%A2%E4%B8%96-%E9%BA%97%E7%9A%84%E8%8A%B1%E6%97%A6%E6%9D%8E%E5%BD%B1%E4%B8%8A%E6%9C%88%E7%8C%9D%E9%80%9D-%E5%96%AA%E7%A6%AE%E5%B7%B2%E5%9C%A8%E6%BA%AB%E5%93%A5%E8%8F%AF%E4%BD%8E%E8%AA%BF%E8%88%89%E8%A1%8C/435718	猝死
 2024-03-05	今年首見兒童新冠死亡！2個案最小僅1歲 1例確診「心臟驟停」當日病逝	https://www.healthnews.com.tw/article/61072	心腦猝死
 2024-02-24	竊賊猝死派出所！疑警棍捅擊釀胰臟破裂 恆春3警涉案1收押	https://news.ltn.com.tw/news/society/breakingnews/4588125	心腦猝死
 2024-02-23	39歲網紅猝逝 被遊客灌下一斤半白酒 表演完坐地休息後再沒醒來	https://www.hk01.com/article/993623?utm_source=01articlecopy&utm_medium=referral	心腦猝死
 2024-02-14	荃威花園女子疑酒後昏迷睡房內 母揭發送院惜太遲	https://www.hk01.com/article/990929?utm_source=01articlecopy&utm_medium=referral	未分類
-2024-02-07	爬山時突然呼吸困難 52歲婦女 當場猝死 ｜ 中國報 China Press	https://www.chinapress.com.my/20240207/%E7%88%AC%E5%B1%B1%E6%97%B6%E7%AA%81%E7%84%B6%E5%91%BC%E5%90%B8%E5%9B%B0%E9%9A%BE-52%E5%B2%81%E5%A6%87%E5%A5%B3-%E5%BD%93%E5%9C%BA%E7%8C%9D%E6%AD%BB/	心腦猝死
+2024-02-07	爬山时突然呼吸困难 52岁妇女 当场猝死	https://www.chinapress.com.my/20240207/爬山时突然呼吸困难-52岁妇女-当场猝死/	心腦猝死
 2024-02-07	失聯4天鄰居嗅到臭味 獨居華婦猝死廁所	https://guangming.com.my/失聯4天鄰居嗅到臭味-獨居華婦猝死廁所	心腦猝死
 2024-02-07	(失聯3天飄異味 獨居男子房間暴斃)	https://guangming.com.my/%E5%A4%B1%E8%81%AF4%E5%A4%A9%E9%84%B0%E5%B1%85%E5%97%85%E5%88%B0%E8%87%AD%E5%91%B3-%E7%8D%A8%E5%B1%85%E8%8F%AF%E5%A9%A6%E7%8C%9D%E6%AD%BB%E5%BB%81%E6%89%80	心腦猝死
 2024-02-06	(20歲男星酒店更衣室猝死)	https://www.chinatimes.com/realtimenews/20240206000897-260404?chdtv	心腦猝死
@@ -1311,7 +1280,6 @@ var DATA_TODAY = `
 2024-01-17	觀塘九旬翁跌倒 昏迷送院不治	https://hk.on.cc/hk/bkn/cnt/news/20240117/bkn-20240117184253542-0117_00822_001.html	其他猝死
 2024-01-17	美女YouTuber驚傳35歲猝逝 才新婚4個月「疑心臟驟停」	https://stars.udn.com/star/story/10090/7715336	心腦猝死
 2024-01-16	常拍片科普醫學 網紅醫生凌晨猝死 死後漲粉2萬表惋惜	https://guangming.com.my/常拍片科普醫學-網紅醫生凌晨猝死-死後漲粉2萬	心腦猝死
-2024-01-12	葵湧安蔭邨42歲男猝死 妻子揭發惜太遲	https://www.hk01.com/article/980295?utm_source=01articlecopy&utm_medium=referral	心腦猝死
 2024-01-12	啟德承富里兩地盤分別有男工送院 其中一人昏迷搶救不治	https://mtgamer.com/%E9%81%8B%E5%8B%95%E7%9A%84/%E9%9B%B7%E6%96%87%E6%96%AF%E7%9A%84%E5%BA%AB%E7%8F%80%C2%B7%E6%8B%89%E4%BB%80%E5%93%80%E5%98%86rams%E6%AD%A3%E5%9C%A8%E5%BE%92%E6%AD%A5%E8%87%AA%E6%AE%BA%E4%BB%A5%E6%B8%9B%E5%B0%91rams/42175/	猝死
 2024-01-12	啟德地盤工人昏迷 送院搶救不治	https://hk.on.cc/hk/bkn/cnt/news/20240112/bkn-20240112122802087-0112_00822_001.html	猝死
 2024-01-09	6廳官黨校宿舍豪飲7枝白酒醜態盡露 隔日1人猝死 1人砸門呼救	https://www.hk01.com/article/979203?utm_source=01articlecopy&utm_medium=referral	心腦猝死
@@ -1327,8 +1295,8 @@ var DATA_TODAY = `
 2023-12-26	保六總隊男警寢室身亡 不排除天冷猝死	https://tw.news.yahoo.com/保六總隊男警寢室身亡-不排除天冷猝死-023657958.html	心腦猝死
 2023-12-24	雞排妹親家姐寒冬猝死「親歷喪親之痛」呼籲大眾學一件事救人一命	https://www.hk01.com/article/974610?utm_source=01articlecopy&utm_medium=referral	心腦猝死
 2023-12-22	六旬司機猝死客貨車	https://news.mingpao.com/pns/港聞/article/20231222/s00002/1703182171175/六旬司機猝死客貨車	心腦猝死
-2023-12-18	油塘七旬翁海面載浮載沉 消防蛙人落水救起後證實不治	https://www.hk01.com/article/972505?utm_source=01articlecopy&utm_medium=referral	其他猝死
 2023-12-18	全台急凍2天81人猝死 明起再降溫	https://hk.on.cc/hk/bkn/cnt/cnnews/20231218/bkn-20231218130541925-1218_00952_001.html	心腦猝死
+2023-12-17	青衣長康邨中年漢疑猝死在床 家人發現惜為時已晚	https://www.hk01.com/article/972360?utm_source=01articlecopy&utm_medium=referral	心腦猝死
 2023-12-17	蘇州電子廠青年工人過勞猝死 再證《勞動法》不過廢紙一張	https://chinaworker.info/zh-hant/2023/12/18/42243/	心腦猝死
 2023-12-17	臺北新北氣溫急降 兩日總共13人猝死	https://hk.on.cc/hk/bkn/cnt/cnnews/20231217/bkn-20231217170246609-1217_00952_001.html	心腦猝死
 2023-12-16	馬來西亞「帥總」蔡文傑45歲猝死 熱愛健身常Show肌	https://www.singtao.ca/6490698/2023-12-16/news-馬來西亞「帥總」蔡文傑45歲猝死++熱愛健身常Show肌/?variant=zh-hk	心腦猝死
@@ -1338,7 +1306,6 @@ var DATA_TODAY = `
 2023-12-06	司機暴斃車內 交警只顧及開罰單捱批	https://hk.on.cc/hk/bkn/cnt/cnnews/20231206/bkn-20231206040330603-1206_00952_001.html	心腦猝死
 2023-12-04	猝死｜馬鞍山33歲男子家中昏迷不醒 母親叫喚不果揭猝死	https://www.hk01.com/article/966497?utm_source=01articlecopy&utm_medium=referral	心腦猝死
 2023-12-04	日本大叔澳門笨豬跳猝死 事前簽生死狀 遺屬無權追究營運商？	https://www.hk01.com/article/967975?utm_source=01articlecopy&utm_medium=referral	心腦猝死
-2023-12-03	日籍男子在澳門玩笨豬跳後無呼吸心跳 送院搶救不治 (22:09) - 20231203 - 港聞	https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20231203/s00001/1701612591179/%E6%97%A5%E7%B1%8D%E7%94%B7%E5%AD%90%E5%9C%A8%E6%BE%B3%E9%96%80%E7%8E%A9%E7%AC%A8%E8%B1%AC%E8%B7%B3%E5%BE%8C%E7%84%A1%E5%91%BC%E5%90%B8%E5%BF%83%E8%B7%B3-%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91%E4%B8%8D%E6%B2%BB	其他猝死
 2023-12-02	從屏東開車到澄清湖 婦人落水身亡	https://news.ltn.com.tw/news/society/breakingnews/4508207	其他猝死
 2023-11-23	奪命吻痕！17歲仔性交後同日猝死 因25歲女友吮頸留「咖哩雞」？	https://www.hk01.com/article/943626?utm_source=01articlecopy&utm_medium=referral	心腦猝死
 2023-11-21	大學生通宵直播5晚後猝死 公司稱沒強迫熬夜	https://hk.on.cc/hk/bkn/cnt/cnnews/20231121/bkn-20231121090033605-1121_00952_001.html	心腦猝死
@@ -1353,13 +1320,11 @@ var DATA_TODAY = `
 2023-11-09	車長猝死｜藍田廣田邨總站九巴車長司機位上猝死 事發時剛上班	https://skypost.hk/article/3649142/%E8%97%8D%E7%94%B0%E5%BB%A3%E7%94%B0%E9%82%A8%E7%B8%BD%E7%AB%99%E4%B9%9D%E5%B7%B4%E8%BB%8A%E9%95%B7%E5%8F%B8%E6%A9%9F%E4%BD%8D%E4%B8%8A%E6%9A%88%E5%80%92-%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91%E4%B8%8D%E6%B2%BB	心腦猝死
 2023-11-09	床蝨｜英國夫婦埃及5星酒店狂嘔暴斃 死因疑與滅蝨有關	https://www.hk01.com/article/959920?utm_source=01articlecopy&utm_medium=referral	心腦猝死
 2023-11-09	中壯年猝死主因！55歲運將胸痛「3條冠狀動脈塞住」 醫示警：年輕化了	https://www.setn.com/news/1380513	心腦猝死
-2023-11-09	29歲辣模抽脂手術失敗 「心臟驟停4次」搶救不治	https://ent.ltn.com.tw/news/breakingnews/4484838	心腦猝死
 2023-11-08	桃園4樓民宅失火2死！阿嬤、阿祖不幸身亡 8歲孫送醫搶回	https://news.ltn.com.tw/news/society/breakingnews/4484241	其他猝死
 2023-11-07	日本31歲新銳指揮家猝逝 最後演出獻給故鄉宮崎縣	https://tw.news.yahoo.com/日本31歲新銳指揮家猝逝-最後演出獻給故鄉宮崎縣-024201637.html	心腦猝死
 2023-11-06	英年早逝｜35歲女懷孕8個月產檢 突猝死醫院剖腹救出胎兒 生前攻讀醫學博士家人悲慟	https://skypost.ulifestyle.com.hk/article/3646521/英年早逝-35歲女懷孕8個月產檢-突猝死醫院剖腹救出胎兒-生前攻讀醫學博士家人悲慟	心腦猝死
 2023-10-29	九龍塘女子墮軌 送院搶救不治 (23:17) - 20231029 - 港聞	https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20231029/s00001/1698572667992/%E4%B9%9D%E9%BE%8D%E5%A1%98%E5%A5%B3%E5%AD%90%E5%A2%AE%E8%BB%8C-%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91%E4%B8%8D%E6%B2%BB	其他猝死
 2023-10-26	葵湧華員邨八旬婦疑食粥鯁喉 昏迷送院不治	https://www.hk01.com/article/955341?utm_source=01articlecopy&utm_medium=referral	其他猝死
-2023-10-16	廠長猝死家屬質疑過勞 六和機械：非工殤再調查	http://www.msn.com/zh-tw/news/living/%E5%A3%AB%E6%9E%97%E8%8F%AF%E6%A6%AE%E5%B8%82%E5%A0%B4%E7%94%9C%E4%B8%8D%E8%BE%A3%E5%BA%97%E8%80%81%E9%97%86%E9%A9%9F%E9%80%9D-%E5%9C%A8%E5%9C%B0%E4%BA%BA%E6%9B%9D%E6%94%A4%E5%AD%90%E6%9C%80%E6%96%B0%E6%83%85%E6%B3%81-%E5%8F%B0%E7%81%A3%E7%9C%9F%E6%9C%89%E4%BA%BA%E6%83%85%E5%91%B3/ar-AA1Ki6ez?cvid=DCF5ED5CDD1E4091A52071E88706E6A7&ocid=onepro&apiversion=v2&domshim=1&noservercache=1&noservertelemetry=1&batchservertelemetry=1&renderwebcomponents=1&wcseo=1	心腦猝死
 2023-10-16	六和廠長猝死中國宿舍 家屬控訴公司咬死徐男「自己有病」	https://news.ltn.com.tw/news/life/breakingnews/4459929	心腦猝死
 2023-10-13	幫兒洗澡一半！36歲女星「心臟驟停」 搶救2天不治	https://ent.ebc.net.tw/movie/386612	心腦猝死
 2023-10-04	路旁溝渠驚現男屍 警以猝死角度調查 ｜ 社會	https://www.orientaldaily.com.my/news/society/2023/10/04/601213	心腦猝死
@@ -1373,6 +1338,7 @@ var DATA_TODAY = `
 2023-09-10	科學園38歲男電工疑維修電箱觸電昏迷 送院搶救不治	https://www.hk01.com/%E7%AA%81%E7%99%BC/939387/%E7%A7%91%E5%AD%B8%E5%9C%9238%E6%AD%B2%E7%94%B7%E9%9B%BB%E5%B7%A5%E7%96%91%E7%B6%AD%E4%BF%AE%E9%9B%BB%E7%AE%B1%E8%A7%B8%E9%9B%BB%E6%98%8F%E8%BF%B7-%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91%E4%B8%8D%E6%B2%BB	其他猝死
 2023-09-09	48歲工廠保安猝死：家屬稱其超過190天未被安排休息 每月上班360小時	https://portal.sina.com.hk/news-china/sina/2023/09/09/514447/48歲工廠保安猝死：家屬稱其超過190天未被安排休息/	心腦猝死
 2023-09-06	33歲巴西健身網美心臟驟停猝逝 運動「胸悶、胸痛冒冷汗」快就醫	https://ctinews.com/news/items/kYaDXppVa9	心腦猝死
+2023-09-04	酷熱警告下37歲男子九龍仔公園跑步猝死	https://fitz.hk/news/%E7%86%B1%E8%AD%A6%E5%91%8A%E4%B8%8B37%E6%AD%B2%E7%94%B7%E5%AD%90%E4%B9%9D%E9%BE%8D%E4%BB%94%E5%85%AC%E5%9C%92%E8%B7%91%E6%AD%A5%E7%8C%9D%E6%AD%BB/	心腦猝死
 2023-09-04	快訊/30歲中尉女軍醫猝死 軍人節前夕赫見陳屍宿舍	https://tw.news.yahoo.com/快訊-30歲中尉女軍醫猝死-軍人節前夕赫見陳屍宿舍-045757236.html	心腦猝死
 2023-09-03	將軍澳澳南海岸會所19歲救生員抽搐墮泳池 一度回復清醒惜終不治	https://www.hk01.com/%E7%AA%81%E7%99%BC/936924/%E5%B0%87%E8%BB%8D%E6%BE%B3%E6%BE%B3%E5%8D%97%E6%B5%B7%E5%B2%B8%E6%9C%83%E6%89%8019%E6%AD%B2%E6%95%91%E7%94%9F%E5%93%A1%E6%8A%BD%E6%90%90%E5%A2%AE%E6%B3%B3%E6%B1%A0-%E4%B8%80%E5%BA%A6%E5%9B%9E%E5%BE%A9%E6%B8%85%E9%86%92%E6%83%9C%E7%B5%82%E4%B8%8D%E6%B2%BB	其他猝死
 2023-09-03	保全連上42天班猝死…81歲母淚提告 公司辯「他本來就有病」 法官判決曝光	https://tw.news.yahoo.com/保全連上42天班猝死-81歲母淚提告-公司辯-他本來就有病-法官判決曝光-091416233.html	心腦猝死
@@ -1383,7 +1349,6 @@ var DATA_TODAY = `
 2023-08-27	彌陀南寮漁港暗夜人車落海 1男子搶救不治	https://news.ltn.com.tw/news/society/breakingnews/4408979	其他猝死
 2023-08-27	参加羽球比赛 华男猝死【内附音频】	https://www.chinapress.com.my/20230827/参加羽球比赛-华男猝死/	心腦猝死
 2023-08-27	19岁健壮学霸小伙猝死！加拿大父母哭求家长们一定为孩子做这件事	https://info.51.ca/articles/1238787	心腦猝死
-2023-08-23	九龍塘小學保安員昏迷 送院搶救不治	https://hk.on.cc/hk/bkn/cnt/news/20230823/bkn-20230823065128247-0823_00822_001.html	其他猝死
 2023-08-22	花蓮特搜小隊長瑞士受訓猝死 消防局公布善心捐款專戶	https://news.ltn.com.tw/news/society/breakingnews/4404032	心腦猝死
 2023-08-22	五彩緋夏｜萌爆美妝網紅猝逝！擁85萬粉絲早前曾吐露「已到極限」	https://www.stheadline.com/entertainment-hot/3265500/五彩緋夏萌爆美妝網紅猝逝擁85萬粉絲早前曾吐露已到極限	心腦猝死
 2023-08-21	遊客未聽勸告後猝死 旅遊公司負60%賠償責任	https://hk.on.cc/hk/bkn/cnt/cnnews/20230821/bkn-20230821080205378-0821_00952_001.html	心腦猝死
@@ -1407,7 +1372,6 @@ var DATA_TODAY = `
 2023-03-16	【熬夜傷身】27歲兩孩媽長期熬夜玩手機猝死 奶奶：死時眼仍望住手機螢幕	https://topick.hket.com/article/3483818/%E3%80%90%E7%86%AC%E5%A4%9C%E5%82%B7%E8%BA%AB%E3%80%9127%E6%AD%B2%E5%85%A9%E5%AD%A9%E5%AA%BD%E9%95%B7%E6%9C%9F%E7%86%AC%E5%A4%9C%E7%8E%A9%E6%89%8B%E6%A9%9F%E7%8C%9D%E6%AD%BB%20%20%20%20%E5%A5%B6%E5%A5%B6%EF%BC%9A%E6%AD%BB%E6%99%82%E7%9C%BC%E4%BB%8D%E6%9C%9B%E4%BD%8F%E6%89%8B%E6%A9%9F%E5%B1%8F%E5%B9%95	心腦猝死
 2023-03-15	深水埗女子猝死家中 兒子返家揭發救唔返	https://www.stheadline.com/breaking-news/3209739/%E6%B7%B1%E6%B0%B4%E5%9F%97%E5%A5%B3%E5%AD%90%E7%8C%9D%E6%AD%BB%E5%AE%B6%E4%B8%AD-%E5%85%92%E5%AD%90%E8%BF%94%E5%AE%B6%E6%8F%AD%E7%99%BC%E6%95%91%E5%94%94%E8%BF%94	心腦猝死
 2023-03-09	60歲長期病男子家中猝逝 據悉曾做回收家中多雜物	https://www.stheadline.com/breaking-news/3207411/60%E6%AD%B2%E9%95%B7%E6%9C%9F%E7%97%85%E7%94%B7%E5%AD%90%E5%AE%B6%E4%B8%AD%E7%8C%9D%E9%80%9D-%E6%93%9A%E6%82%89%E6%9B%BE%E5%81%9A%E5%9B%9E%E6%94%B6%E5%AE%B6%E4%B8%AD%E5%A4%9A%E9%9B%9C%E7%89%A9	心腦猝死
-2023-03-08	大圍新翠邨九旬老婦 進食鯁喉送院不治	https://www.hk01.com/article/875215?utm_source=01articlecopy&utm_medium=referral	其他猝死
 2023-03-07	美田邨棚架男工失足墮平台 留醫一日情況危殆	https://www.gazetaexpress.com/zh-TW/%E7%91%9E%E5%A3%AB%E5%8F%B8%E6%A9%9F%E9%80%86%E8%A1%8C%E8%87%B423%E6%AD%B2%E7%94%B7%E5%AD%90%E6%AD%BB%E4%BA%A1/	其他急症
 2023-03-06	新娘猝死 家人接下来的操作震碎三观	https://info.51.ca/articles/1190383	心腦猝死
 2023-03-06	三重外送員半路猝死！生前騎車「左右晃動兩度停下」 初判死因出爐	https://tw.news.yahoo.com/三重外送員半路猝死-生前騎車-左右晃動兩度停下-初判死因出爐-100508773.html	心腦猝死
@@ -1416,7 +1380,7 @@ var DATA_TODAY = `
 2023-02-26	杭州錢江晚報記者丁原波猝死 年僅42歲	https://www.ntdtv.com/b5/2023/02/26/a103657498.html	心腦猝死
 2023-02-25	新北女裸癱浴缸暴斃 送醫測出新冠陽性	https://tw.news.yahoo.com/新北女裸癱浴缸暴斃-送醫測出新冠陽性-090100101.html	心腦猝死
 2023-02-23	深圳外賣員送餐猝死樓道 附近商戶稱拼命跑上6樓 警：並非累死	https://www.hk01.com/article/870657?utm_source=01articlecopy&utm_medium=referral	心腦猝死
-2023-02-22	新冠康復後連踩16日返工 28歲男宿舍內暴斃 公司：死者申請加班	https://www.hk01.com/article/870139?utm_source=01articlecopy&utm_medium=referral	心腦猝死
+2023-02-22	副機師空中猝死 機師降落才知「伴屍飛行」：以為在假睡│TVBS新聞網	https://news.tvbs.com.tw/world/2049398	心腦猝死
 2023-02-22	26歲台大畢業工程師獨爬步道墜谷山谷送醫搶救不治- 社會	https://news.ltn.com.tw/news/society/breakingnews/4219044	其他猝死
 2023-02-21	浙江60歲速遞員工淩晨猝死崗位 年齡成工亡賠償阻礙？中通回應	https://www.hk01.com/article/869621?utm_source=01articlecopy&utm_medium=referral	心腦猝死
 2023-02-21	入住酒店41天 重慶男被發現在房內暴斃 屍體腐爛死因未明	https://www.hk01.com/article/869747?utm_source=01articlecopy&utm_medium=referral	心腦猝死
@@ -1430,9 +1394,7 @@ var DATA_TODAY = `
 2023-01-18	灣仔大王西街地產舖東主猝死 職員發現報警	https://www.hk01.com/article/858513?utm_source=01articlecopy&utm_medium=referral	心腦猝死
 2023-01-18	悲！3歲女兒被困洗衣機送院不治 5寶爸崩潰 初步調查死因係咁	https://www.hk01.com/article/857942?utm_source=01articlecopy&utm_medium=referral	其他猝死
 2023-01-18	坐在一米深泳池內突昏厥 七旬翁「下沉又浮起」送醫死亡	https://news.tvbs.com.tw/local/2021287	其他猝死
-2023-01-18	兩兄弟瑣事爭執變互毆 哥哥突倒地暴斃	https://hk.on.cc/hk/bkn/cnt/cnnews/20230118/bkn-20230118000556267-0118_00952_001.html	心腦猝死
 2023-01-17	華航機師起飛前猝死機艙 父控「過勞」求償250萬元又輸	https://udn.com/news/story/7321/6916385?from=udn-catelistnews_ch2	猝死
-2023-01-17	【病毒感染】5個月大女嬰染腸病毒 腦損傷昏迷搶救近兩周不治	https://topick.hket.com/article/3443887/【病毒感染】5個月大女嬰染腸病毒 腦損傷昏迷搶救近兩周不治	猝死
 2023-01-16	鼻涕狂流36小時！28歲男器官全衰竭 2次心臟驟停猝逝	https://tw.news.yahoo.com/%E9%BC%BB%E6%B6%95%E7%8B%82%E6%B5%8136%E5%B0%8F%E6%99%82-28%E6%AD%B2%E7%94%B7%E5%99%A8%E5%AE%98%E5%85%A8%E8%A1%B0%E7%AB%AD-2%E6%AC%A1%E5%BF%83%E8%87%9F%E9%A9%9F%E5%81%9C%E7%8C%9D%E9%80%9D-031437063.html	心腦猝死
 2023-01-16	日本「傳奇妖婦」讓6男愛到卡慘死 14年後離奇暴斃獄中	https://tw.news.yahoo.com/日本-傳奇妖婦-讓6男愛到卡慘死-14年後離奇暴斃獄中-092755972.html	心腦猝死
 2023-01-16	地盤工團年飯醉倒酒樓 翌晨被揭猝逝	https://www.stheadline.com/article/3188556/地盤工團年飯醉倒酒樓-翌晨被揭猝逝	猝死
@@ -1460,7 +1422,7 @@ var DATA_TODAY = `
 2023-01-04	今爆17死！打過三劑40歲女赴中國重複感染 返台三天猝死家中	https://tw.news.yahoo.com/今爆17死-打過三劑40歲女赴中國重複感染-返台三天猝死家中-061352185.html	心腦猝死
 2023-01-04	4旬婦二度確診 自陸返台在家猝逝	https://tw.news.yahoo.com/4旬婦二度確診-自陸返台在家猝逝-061639343.html	猝死
 2022-12-30	男外傭暈倒慧景軒單位 住戶發現救唔番	https://hk.on.cc/hk/bkn/cnt/news/20221230/bkn-20221230162331432-1230_00822_001.html	心腦猝死
-2022-12-30	曾參與土崩搜尋行動 局長心臟病猝死 ｜ 中國報 China Press	https://www.chinapress.com.my/20221230/%E6%9B%BE%E5%8F%82%E4%B8%8E%E5%9C%9F%E5%B4%A9%E6%90%9C%E5%AF%BB%E8%A1%8C%E5%8A%A8-%E5%B1%80%E9%95%BF%E5%BF%83%E8%84%8F%E7%97%85%E7%8C%9D%E6%AD%BB/	心腦猝死
+2022-12-30	曾參與土崩搜索行動，局長心脾病猝死。	https://www.chinapress.com.my/20221230/曾参与土崩搜寻行动-局长心脏病猝死/	心腦猝死
 2022-12-30	峇冬加里土崩，搜救指揮官猝死，得年49歲。	https://guangming.com.my/峇冬加里土崩-搜救指揮官猝死-得年49歲	心腦猝死
 2022-12-29	髮廊老闆猝死租屋處，母控房東擅自將遺物丟棄。	https://tw.news.yahoo.com/髮廊老闆猝死租屋處-母控房東擅自將遺物丟棄-032600694.html	心腦猝死
 2022-12-29	街友300元被偷報案後猝死，警替他完成這遺願。	https://www.chinatimes.com/realtimenews/20221229004240-260402?chdtv	心腦猝死
@@ -1468,7 +1430,7 @@ var DATA_TODAY = `
 2022-12-28	「雷鬼樂之父」巴布馬利孫子猝逝，年僅31歲。	https://udn.com/news/story/6811/6871635	心腦猝死
 2022-12-25	寒流襲!，新北17人發生心跳停止（OHCA）醫:中壯年比例增。	https://tw.news.yahoo.com/寒流襲-新北17人ohca-醫-中壯年比例增-041400573.html	其他急症
 2022-12-25	俄主要造船廠總經理突然離世 死因不明	https://www.hk01.com/article/850613?utm_source=01articlecopy&utm_medium=referral	自然離世
-2022-12-23	樂極生悲︳美斯勇奪世界盃26歲球迷興奮猝死生前留最後遺言：最美好的一天︳拆解心碎綜合症。	https://skypost.ulifestyle.com.hk/article/3427952/樂極生悲︳美斯勇奪世界盃 26歲球迷興奮猝死 生前留最後遺言：最美好的一天︳拆解心碎綜合症	心腦猝死
+2022-12-23	樂極生悲︳美斯勇奪世界盃 26歲球迷興奮猝死 生前留最後遺言：最美好的一天︳拆解心碎綜合症	https://skypost.ulifestyle.com.hk/article/3427952/%E6%A8%82%E6%A5%B5%E7%94%9F%E6%82%B2%EF%B8%B3%E7%BE%8E%E6%96%AF%E5%8B%87%E5%A5%AA%E4%B8%96%E7%95%8C%E7%9B%83%E3%80%8026%E6%AD%B2%E7%90%83%E8%BF%B7%E8%88%88%E5%A5%AE%E7%8C%9D%E6%AD%BB%20%20%E7%94%9F%E5%89%8D%E7%95%99%E6%9C%80%E5%BE%8C%E9%81%BA%E8%A8%80%EF%BC%9A%E6%9C%80%E7%BE%8E%E5%A5%BD%E7%9A%84%E4%B8%80%E5%A4%A9%EF%B8%B3%E6%8B%86%E8%A7%A3%E5%BF%83%E7%A2%8E%E7%B6%9C%E5%90%88%E7%97%87	心腦猝死
 2022-12-23	冷死人！街友低溫猝死新莊公所：前日曾訪視深感遺憾。	https://www.chinatimes.com/realtimenews/20221223003306-260402?chdtv	心腦猝死
 2022-12-23	全球文獻首例！52歲男這部位離奇冒瘀青 「住院14天」大量出血猝逝 | 吳哲宜 | 全解析	https://www.storm.mg/article/4669001	心腦猝死
 2022-12-21	嘉義4個月大女嬰猝死！解剖驗屍排除受虐 採檢送驗釐清死因	https://www.ettoday.net/news/20221221/2406186.htm	心腦猝死
@@ -1478,6 +1440,7 @@ var DATA_TODAY = `
 2022-12-15	尿急衝廁所,少女10分鐘後猝死！母聞死因崩潰	https://www.teepr.com/1644426/karinalu/尿急猝死/	心腦猝死
 2022-12-15	冷氣團發威「凍未條」,北市2天22起猝死意外	https://tw.news.yahoo.com/冷氣團發威-凍未條-北市2天22起猝死意外-010542417.html	心腦猝死
 2022-12-15	世界盃2022｜美國記者採訪荷阿戰猝死,遺孀撰文指死因無可疑	https://www.hk01.com/article/847175?utm_source=01articlecopy&utm_medium=referral	心腦猝死
+2022-12-13	日警虐待失業男且「拘留逾100小時」 失去呼吸心跳送醫不治 - 國際 - 自由時報電子報	https://news.ltn.com.tw/news/world/breakingnews/4153341	其他猝死
 2022-12-13	世盃快遞：卡塔爾記者採訪猝死	https://news.mingpao.com/pns/體育/article/20221213/s00015/1670864181939/世盃快遞-卡塔爾記者採訪猝死	心腦猝死
 2022-12-13	57歲婦8年前心梗放支架 久未回診復發 猝死救回昏迷 - 自由健康網	https://health.ltn.com.tw/article/breakingnews/4153035	心腦猝死
 2022-12-12	警長6年前座駕上猝死 事件紀錄已銷毀 死因庭促消防交代	https://hk.on.cc/hk/bkn/cnt/news/20221212/bkn-20221212165110436-1212_00822_001.html	心腦猝死
@@ -1494,13 +1457,14 @@ var DATA_TODAY = `
 2022-12-02	聯發科工程師寒舍艾美泳池猝死 家屬提告飯店董座等9人結果出爐 - 社會 - 自由時報電子報	https://news.ltn.com.tw/news/society/breakingnews/4142792	心腦猝死
 2022-11-30	快訊/選戰後無緣當裡長！ 高雄楠梓落選人「謝票完」猝死宮廟樹下	https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E9%81%B8%E6%88%B0%E5%BE%8C%E7%84%A1%E7%B7%A3%E7%95%B6%E9%87%8C%E9%95%B7-%E9%AB%98%E9%9B%84%E6%A5%A0%E6%A2%93%E8%90%BD%E9%81%B8%E4%BA%BA-%E8%AC%9D%E7%A5%A8%E5%AE%8C-%E7%8C%9D%E6%AD%BB%E5%AE%AE%E5%BB%9F%E6%A8%B9%E4%B8%8B-041647644.html	心腦猝死
 2022-11-26	印度67歲富商偷吃人妻 心臟病發暴斃床上 ｜ 國際	https://www.orientaldaily.com.my/news/international/2022/11/26/529569	心腦猝死
+2022-11-26	世足》62歲威爾斯球迷到卡達看球 送醫不治身亡 - 自由體育	https://sports.ltn.com.tw/news/breakingnews/4136847	其他猝死
 2022-11-23	譚艾珍老公午睡中猝逝！醫警告「睡眠隱形殺手」：別小看睡覺打呼很危險	https://health.tvbs.com.tw/medical/336381	猝死
 2022-11-23	男用餐喝750毫升白酒暴斃 店家好心幫忙「反遭家屬索賠」…判決出爐了	https://tw.news.yahoo.com/男用餐喝750毫升白酒暴斃-店家好心幫忙-反遭家屬索賠-判決出爐了-140721231.html	心腦猝死
 2022-11-23	40多歲男無慢性病史 倒臥家中猝死	https://tw.news.yahoo.com/40%E5%A4%9A%E6%AD%B2%E7%94%B7%E7%84%A1%E6%85%A2%E6%80%A7%E7%97%85%E5%8F%B2-%E5%80%92%E8%87%A5%E5%AE%B6%E4%B8%AD%E7%8C%9D%E6%AD%BB-060933627.html	心腦猝死
 2022-11-22	日漫畫家在家暴斃！死前最後發文「我要死了快救我」讓人發毛	https://tw.news.yahoo.com/日漫畫家在家暴斃-死前最後發文-我要死了快救我-讓人發毛-225012741.html	心腦猝死
 2022-11-22	抗議天王柯賜海 心因性休克猝逝	https://news.ltn.com.tw/news/society/paper/1552879	心腦猝死
-2022-11-19	悲！79歲長者投票後 車上猝死【內附音訊】 ｜ 中國報 China Press	https://www.chinapress.com.my/20221119/%E6%82%B2%EF%BC%8179%E5%B2%81%E9%95%BF%E8%80%85%E6%8A%95%E7%A5%A8%E5%90%8E-%E8%BD%A6%E4%B8%8A%E7%8C%9D%E6%AD%BB/	心腦猝死
 2022-11-19	來不及投票當監計票員 戴志煒猝死車內	https://guangming.com.my/來不及投票當監計票員-戴志煒猝死車內	心腦猝死
+2022-11-19	79歲長者投票後 車上猝死	https://www.chinapress.com.my/20221119/悲！79岁长者投票后-车上猝死/	心腦猝死
 2022-11-17	曼哈頓下東城雙屍案 兒子暴斃 九旬母親無法自理隨後亡	https://tw.news.yahoo.com/曼哈頓下東城雙屍案-兒子暴斃-九旬母親無法自理隨後亡-205319937.html	心腦猝死
 2022-11-17	今增77死！40多歲男路倒猝逝 送醫才知確診	https://tw.news.yahoo.com/今增77死-40多歲男路倒猝逝-送醫才知確診-061600011.html	猝死
 2022-11-14	男子參與彰化田中馬拉松猝逝 醫師疾呼：空污嚴重不要拼命運動	https://tw.news.yahoo.com/男子參與彰化田中馬拉松猝逝-醫師疾呼-空污嚴重不要拼命運動-052441322.html	心腦猝死
@@ -1528,7 +1492,6 @@ var DATA_TODAY = `
 2022-10-16	51歲資深演員「猝死車內」！同劇女星悲痛發聲 淚喊：留下妻兒怎麼過？	https://www.setn.com/news/1193288	心腦猝死
 2022-10-14	快訊/「天然氣金童」猝逝!俄羅斯能源會副主席驚傳確診新冠死亡	https://tw.news.yahoo.com/快訊-天然氣金童-猝逝-俄羅斯能源會副主席驚傳確診新冠死亡-093443251.html	猝死
 2022-10-14	17秒驚悚影片！醫院電梯突下墜 病患「倒頭栽急摔」猝死	https://times.hinet.net/news/24194547	心腦猝死
-2022-10-13	男子喂女兒吃兩口飯後猝死 小女孩以為爸爸睡著了	https://www.kwongwah.com.my/20221013/男子喂女儿两口饭后猝死-小女孩以为爸爸睡着。。/	心腦猝死
 2022-10-13	男子喂女兒兩口飯後猝死 小女孩以為爸爸睡著叫不醒｜光華網	https://www.kwongwah.com.my/20221013/%E7%94%B7%E5%AD%90%E5%96%82%E5%A5%B3%E5%84%BF%E4%B8%A4%E5%8F%A3%E9%A5%AD%E5%90%8E%E7%8C%9D%E6%AD%BB-%E5%B0%8F%E5%A5%B3%E5%AD%A9%E4%BB%A5%E4%B8%BA%E7%88%B8%E7%88%B8%E7%9D%A1%E7%9D%80%E3%80%82%E3%80%82/	心腦猝死
 2022-10-10	掌管營收近三分之二的華為 高管丁耘長跑28公里後猝死	https://udn.com/news/story/7333/6674938	心腦猝死
 2022-10-08	嘉縣出生7天女嬰疑猝死解剖釐清死因	https://udn.com/news/story/7320/6672399	心腦猝死
@@ -1547,23 +1510,22 @@ var DATA_TODAY = `
 2022-09-20	癌父猝逝！小兄妹「半月沒洗澡」吃飯上學、父喪費成問題 ｜ 蕃新聞	https://n.yam.com/Article/20220920344383	猝死
 2022-09-17	「金隆成18號」船長關島海域猝死 7漁工無人會開船...載屍漂流中	https://www.ettoday.net/news/20220917/2340030.htm	心腦猝死
 2022-09-16	確診男童屯院猝逝 醫生認曾餵食疑「濁親」 惟死因仍待查	https://hk.on.cc/hk/bkn/cnt/news/20220916/bkn-20220916160915276-0916_00822_001.html	猝死
-2022-09-16	猝逝前線！ 馬防部副參謀長倒臥寢室送醫不治 ｜ 中廣新聞網 ｜ LINE TODAY	https://today.line.me/tw/v2/article/aG11a66	心腦猝死
+2022-09-16	(馬防部副參謀長 寢室猝死)	https://guangming.com.my/%E8%B7%9F%E5%9C%98%E5%88%B0%E5%9C%9F%E8%80%B3%E5%85%B6%E6%97%85%E9%81%8A-2%E4%BA%BA%E5%9B%9E%E7%A8%8B%E9%80%94%E4%B8%AD%E7%8C%9D%E6%AD%BB	心腦猝死
 2022-09-15	勾女友開房「詭倒廁所猝逝」！24歲男不治死因成謎…家屬怒討百萬：急救不夠快	https://tw.news.yahoo.com/勾女友開房-詭倒廁所猝逝-24歲男不治死因成謎-家屬怒討百萬-急救不夠快-232806342.html	心腦猝死
 2022-09-15	6旬男突然「聲音嘶啞」竟差一點暴斃！7.7公分大主動脈瘤壓到神經	https://times.hinet.net/news/24138310	心腦猝死
 2022-09-14	太極師傅猝死	https://www.chinapress.com.my/20220914/太极师傅表演后猝死-家人没见到最后一面/	心腦猝死
 2022-09-14	七旬婦城門河獅子橋墮河 送院後不治	https://www.hk01.com/sns/article/814691?utm_source=01articlecopy&utm_medium=referral	其他猝死
 2022-09-12	高雄大寮幫派火拚 26歲男頭部中彈搶救23天拔管不治	https://today.line.me/tw/v2/article/oqkg8y5	其他猝死
-2022-09-12	露宿者猝死柴灣貨物裝卸區公廁旁 海事處職員揭發報警	https://hd.stheadline.com/news/realtime/hk/2391683/%E5%8D%B3%E6%99%82-%E6%B8%AF%E8%81%9E-%E9%9C%B2%E5%AE%BF%E8%80%85%E7%8C%9D%E6%AD%BB%E6%9F%B4%E7%81%A3%E8%B2%A8%E7%89%A9%E8%A3%9D%E5%8D%B8%E5%8D%80%E5%85%AC%E5%BB%81%E6%97%81-%E6%B5%B7%E4%BA%8B%E8%99%95%E8%81%B7%E5%93%A1%E6%8F%AD%E7%99%BC%E5%A0%B1%E8%AD%A6	心腦猝死
 2022-09-12	墨西哥足球运动员雷耶斯心脏病猝死	https://www.trt.net.tr/chinese/ti-yu-dong-tai/2022/09/12/mo-xi-ge-zu-qiu-yun-dong-yuan-lei-ye-si-xin-zang-bing-cu-si-1878681	心腦猝死
 2022-09-11	麗城花園女子單位內猝死	https://www.hk01.com/sns/article/813706?utm_source=01articlecopy&utm_medium=referral	心腦猝死
 2022-09-11	荃灣村屋男子家中猝死 堂弟登門揭發	https://www.hk01.com/sns/article/813763?utm_source=01articlecopy&utm_medium=referral	心腦猝死
 2022-09-11	男子倒斃天橋底下警暫列猝死案處理	https://guangming.com.my/男子倒斃天橋底下-警暫列猝死案處理	心腦猝死
 2022-09-10	痛惜！53岁知名企业高管猝死，刚刚跑了28公里…	https://k.sina.com.cn/article_1989020644_768e0be4019017rif.html#/	心腦猝死
 2022-09-10	中秋回鄉廁所內猝死	https://www.chinapress.com.my/20220910/回乡庆中秋变忌日-女郎暴毙厕所內/	心腦猝死
-2022-09-07	樂極生悲？55歲嘉義男外遇37歲女性交時猝死 家屬對死因無異議	https://www.hk01.com/sns/article/812194?utm_source=01articlecopy&utm_medium=referral	心腦猝死
 2022-09-05	荃灣梨木樹邨女子猝死 兒子發現報警	https://www.hk01.com/sns/article/811428?utm_source=01articlecopy&utm_medium=referral	心腦猝死
 2022-09-01	斬竹灣男子遊艇落海游水久久未回 同船友人報警 送院不治	https://www.hk01.com/sns/article/810237?utm_source=01articlecopy&utm_medium=referral	其他猝死
 2022-08-29	火炭駿景園58歲男子猝死	https://www.hk01.com/sns/article/808975	心腦猝死
+2022-08-29	入住防疫旅館沒領餐！63歲男猝死浴室 警初步排除他殺│TVBS新聞網	https://news.tvbs.com.tw/local/1891036	心腦猝死
 2022-08-29	(過勞猝死 廣州程序員案例)	https://www.tbnewswatch.com/local-news/sudden-death-investigation-is-underway-5750975	心腦猝死
 2022-08-28	亲戚喂猫惊见诗巫男子手握哮喘喷雾猝死客厅	https://news.seehua.com/?p=869329	心腦猝死
 2022-08-28	21歲男突發心梗猝死,取出10塊血栓	https://www.gucheng.com/hot/2022/4264481.shtml	心腦猝死
@@ -1590,6 +1552,7 @@ var DATA_TODAY = `
 2022-07-08	鴻海前發言人丁祈安腦溢血離世！防中風醫師建議4飲品：血液循環好3成-第3頁	https://edh.tw/articles/qQ6qDPP/3	自然離世
 2022-07-08	豫高考601分女生被殺 哥哥控凶嫌有背景也傳身亡	https://www.ntdtv.com/b5/2022/07/07/a103473835.html	其他猝死
 2022-07-03	彰化縣64歲花壇鄉代曾文志猝逝 陳屍自家臥室	https://news.ltn.com.tw/news/society/breakingnews/3980163	心腦猝死
+2022-06-29	上環商廈7旬保安員昏迷 送院返魂乏術	https://hk.on.cc/hk/bkn/cnt/news/20220629/bkn-20220629051655262-0629_00822_001.html	未分類
 2022-06-23	黃大仙西貢兩小時內兩女傭昏迷 其中一人僱主家中猝死	https://www.hk01.com/sns/article/784725	心腦猝死
 2022-06-12	香港仔男子猝死家中	https://www.hk01.com/sns/article/780541	心腦猝死
 2022-06-10	菲傭猝死死因研訊 法醫指解剖後找不到死者致命傷勢	https://hk.on.cc/hk/bkn/cnt/news/20220610/bkn-20220610172153654-0610_00822_001.html	心腦猝死
@@ -1598,7 +1561,7 @@ var DATA_TODAY = `
 2022-05-30	跨境司機口岸候查猝死車上 消息指遺體已運抵本港	https://hk.on.cc/hk/bkn/cnt/news/20220530/bkn-20220530221027984-0530_00822_001.html	心腦猝死
 2022-05-30	大埔36歲財困男公廁內膠袋笠頭 送院搶救不治	https://hk.on.cc/hk/bkn/cnt/news/20220530/bkn-20220530080545193-0530_00822_001.html	其他猝死
 2022-05-25	27歲健身網紅猝死離世，生前極度自律，體脂率常年保持5%	https://www.163.com/dy/article/H875H5BT05148PF4.html	心腦猝死
-2022-05-24	香港大球場女保安猝死	https://news.mingpao.com/ins/港聞/article/20220524/s00001/1653365846899/香港大球場女保安猝死	心腦猝死
+2022-05-24	(香港大球場女保安猝死)	https://tw.news.yahoo.com/%E9%A6%AC%E9%98%B2%E9%83%A8%E5%89%AF%E5%8F%83%E8%AC%80%E9%95%B7-%E5%AF%A2%E5%AE%A4%E7%8C%9D%E6%AD%BB-215354309.html	心腦猝死
 2022-05-23	澎湖花火節女遊客猝死！搭遊艇出海突癱軟返港搶救不治	https://tw.appledaily.com/local/20220523/SZGQRXE7ZBERLJVOURL3MYH334/	心腦猝死
 2022-05-11	西環獨居男子疑猝死屋內 死因待調查	https://hk.on.cc/hk/bkn/cnt/news/20220511/bkn-20220511113746406-0511_00822_001.html	心腦猝死
 2022-05-07	巴士男乘客猝死 車長檢查車廂揭發	https://www.hk01.com/sns/article/767714	心腦猝死
@@ -1608,12 +1571,10 @@ var DATA_TODAY = `
 2022-04-22	廣源邨樓層大堂男子昏迷 送院搶救不治	https://hk.on.cc/hk/bkn/cnt/news/20220422/bkn-20220422100809174-0422_00822_001.html	其他猝死
 2022-04-20	迎東邨維修升降機男技工 猝死管理處廁所內	https://hk.on.cc/hk/bkn/cnt/news/20220420/bkn-20220420141312558-0420_00822_001.html	心腦猝死
 2022-04-03	no link 51歲男病人腦出血送院兩日後不治		其他猝死
-2022-03-28	只睡4小時健身練成「魔鬼筋肉人」 猛男網紅心臟衰竭猝逝	https://www.setn.com/news/1091923	心腦猝死
 2022-03-16	秀茂坪妙齡女膠袋笠頭昏迷 送院搶救不治	https://hk.on.cc/hk/bkn/cnt/news/20220316/bkn-20220316113436655-0316_00822_001.html	其他猝死
 2022-03-07	疫情｜西環8歲女童疑染疫後發燒昏迷 送院搶救後不治	https://www.hk01.com/%E7%AA%81%E7%99%BC/743830/%E7%96%AB%E6%83%85-%E8%A5%BF%E7%92%B08%E6%AD%B2%E5%A5%B3%E7%AB%A5%E7%96%91%E6%9F%93%E7%96%AB%E5%BE%8C%E7%99%BC%E7%87%92%E6%98%8F%E8%BF%B7-%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91%E5%BE%8C%E4%B8%8D%E6%B2%BB	猝死
 2022-03-06	慈正邨單位廚房失火 八旬戶主送院不治	https://hk.on.cc/hk/bkn/cnt/news/20220306/bkn-20220306042518151-0306_00822_001.html	其他猝死
 2022-03-05	沙田沙角邨48歲女染疫單位內昏迷後不治	https://www.hk01.com/突發/743393/奪命新冠-紅磡沙田兩染疫女子在家暈倒-其中一人死亡	猝死
-2022-03-05	【染疫送院】沙田40多歲染疫女子家中昏迷 送院搶救後不治	https://topick.hket.com/article/3195471/%E3%80%90%E6%9F%93%E7%96%AB%E9%80%81%E9%99%A2%E3%80%91%E6%B2%99%E7%94%B040%E5%A4%9A%E6%AD%B2%E6%9F%93%E7%96%AB%E5%A5%B3%E5%AD%90%E5%AE%B6%E4%B8%AD%E6%98%8F%E8%BF%B7%E3%80%80%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91%E5%BE%8C%E4%B8%8D%E6%B2%BB	猝死
 2022-02-22	天寒南投急診量多2成 又傳3起猝死	https://news.ltn.com.tw/news/life/breakingnews/3837365	心腦猝死
 2022-02-16	台灣史上最大詐騙案主腦沈長聲 廈門檢疫酒店內猝死	https://www.stheadline.com/realtime-china/3038695/%E5%8F%B0%E7%81%A3%E5%8F%B2%E4%B8%8A%E6%9C%80%E5%A4%A7%E8%A9%90%E9%A8%99%E6%A1%88%E4%B8%BB%E8%85%A6%E6%B2%88%E9%95%B7%E8%81%B2-%E5%BB%88%E9%96%80%E6%AA%A2%E7%96%AB%E9%85%92%E5%BA%97%E5%85%A7%E7%8C%9D%E6%AD%BB	心腦猝死
 2022-02-12	01獨家｜4歲童疑染新冠猝死 鄰居女童曾結伴玩耍 家長急帶檢測	https://www.hk01.com/sns/article/734877	心腦猝死
@@ -1650,7 +1611,6 @@ var DATA_TODAY = `
 2021-05-24	凱撒飯店防疫旅館6旬婦猝死 北市衛局︰正在查證	https://news.ltn.com.tw/news/society/breakingnews/3544403	心腦猝死
 2021-05-23	大埔61歲男子偕友行九龍坑山 送院搶救後不治	https://www.hk01.com/%E7%AA%81%E7%99%BC/628522/%E5%A4%A7%E5%9F%9461%E6%AD%B2%E7%94%B7%E5%AD%90%E5%81%95%E5%8F%8B%E8%A1%8C%E4%B9%9D%E9%BE%8D%E5%9D%91%E5%B1%B1-%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91%E5%BE%8C%E4%B8%8D%E6%B2%BB	其他猝死
 2021-05-21	貝殼創始人左暉猝逝 年僅50歲身家1300億	https://www.ntdtv.com/b5/2021/05/21/a103124417.html	心腦猝死
-2021-05-12	美心食品廠男工猝死 家屬黯然認屍	https://www.hk01.com/%E7%AA%81%E7%99%BC/624008/%E7%BE%8E%E5%BF%83%E9%A3%9F%E5%93%81%E5%BB%A0%E7%94%B7%E5%B7%A5%E7%8C%9D%E6%AD%BB-%E5%AE%B6%E5%B1%AC%E9%BB%AF%E7%84%B6%E8%AA%8D%E5%B1%8D	心腦猝死
 2021-05-11	日打兩份工 顧家男首天美心食品廠上班 工作期間猝死	https://www.hk01.com/%E7%AA%81%E7%99%BC/623348/%E6%97%A5%E6%89%93%E5%85%A9%E4%BB%BD%E5%B7%A5-%E9%A1%A7%E5%AE%B6%E7%94%B7%E9%A6%96%E5%A4%A9%E7%BE%8E%E5%BF%83%E9%A3%9F%E5%93%81%E5%BB%A0%E4%B8%8A%E7%8F%AD-%E5%B7%A5%E4%BD%9C%E6%9C%9F%E9%96%93%E7%8C%9D%E6%AD%BB	心腦猝死
 2021-04-29	永和翁疑遭違停車開門擊落搶救不治里長、親友急徵畫面- 社會	https://news.ltn.com.tw/news/society/breakingnews/3515715	其他猝死
 2021-04-18	老翁偷2顆雞蛋猝死！家屬「兩度」怒告超市：求償165萬	https://www.setn.com/news/927030	心腦猝死
@@ -1668,7 +1628,6 @@ var DATA_TODAY = `
 2021-02-09	無因果關係！少女玩雲霄飛車猝死高院更審︰六福村免賠- 社會	https://news.ltn.com.tw/news/society/breakingnews/3437075	心腦猝死
 2021-02-07	痛心！37歲重案組探員警總晚飯後猝死- 香港	https://www.tkww.hk/a/202102/07/AP601f256ee4b0661d556e2cbd.html	心腦猝死
 2021-01-25	常暴飲暴食！19歲網紅驚爆「腦溢血猝死」網驚：沒快樂了	https://star.setn.com/news/887361	心腦猝死
-2021-01-19	馬鞍山女子高處墮下倒臥平台 昏迷送院不治	https://hk.on.cc/hk/bkn/cnt/news/20210119/bkn-20210119175617374-0119_00822_001.html	其他猝死
 2021-01-12	【過勞死】拼多多員工加班猝死 無解的拼搏與拼命｜01周報	https://www.hk01.com/%E6%B7%B1%E5%BA%A6%E5%A0%B1%E9%81%93/573405/%E9%81%8E%E5%8B%9E%E6%AD%BB-%E6%8B%BC%E5%A4%9A%E5%A4%9A%E5%93%A1%E5%B7%A5%E5%8A%A0%E7%8F%AD%E7%8C%9D%E6%AD%BB-%E7%84%A1%E8%A7%A3%E7%9A%84%E6%8B%BC%E6%90%8F%E8%88%87%E6%8B%BC%E5%91%BD	心腦猝死
 2021-01-09	1天前才回粉絲「一起參與2021」 27歲小雅機上猝死…生前作息曝光	https://star.ettoday.net/news/1894911	心腦猝死
 2021-01-05	拼多多年輕員工「996」加班後猝死 官方賬號「冷血」回復引發眾怒	https://www.bbc.com/zhongwen/trad/chinese-news-55542433	心腦猝死
@@ -1690,8 +1649,6 @@ var DATA_TODAY = `
 2020-11-15	疫情下考體能試 救護員操練後猝死遺妻子3小孩 同僚望取消考試	https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/549107/%E7%96%AB%E6%83%85%E4%B8%8B%E8%80%83%E9%AB%94%E8%83%BD%E8%A9%A6-%E6%95%91%E8%AD%B7%E5%93%A1%E6%93%8D%E7%B7%B4%E5%BE%8C%E7%8C%9D%E6%AD%BB%E9%81%BA%E5%A6%BB%E5%AD%903%E5%B0%8F%E5%AD%A9-%E5%90%8C%E5%83%9A%E6%9C%9B%E5%8F%96%E6%B6%88%E8%80%83%E8%A9%A6	心腦猝死
 2020-11-15	【抗疫英雄】疫情下被「揸盡」休班繼續加操 救護員猝死遺妻兒 同僚盼取消體能考試	https://skypost.hk/article/2803408/%E6%8A%97%E7%96%AB%E8%8B%B1%E9%9B%84-%E7%96%AB%E6%83%85%E4%B8%8B%E8%A2%AB-%E6%8F%B8%E7%9B%A1-%E4%BC%91%E7%8F%AD%E7%B9%BC%E7%BA%8C%E5%8A%A0%E6%93%8D-%E6%95%91%E8%AD%B7%E5%93%A1%E7%8C%9D%E6%AD%BB%E9%81%BA%E5%A6%BB%E5%85%92-%E5%90%8C%E5%83%9A%E7%9B%BC%E5%8F%96%E6%B6%88%E9%AB%94%E8%83%BD%E8%80%83%E8%A9%A6	心腦猝死
 2020-11-11	科技大廠工程師6萬薪月加班100小時 過勞心肌梗塞猝死	https://www.businesstoday.com.tw/article/category/80392/post/202011110002/	心腦猝死
-2020-11-02	六旬保安猝死 頓失家庭經濟支柱 遺孀徹夜難眠：佢好愛錫仔女	https://www.hk01.com/%E7%AA%81%E7%99%BC/543392/%E5%85%AD%E6%97%AC%E4%BF%9D%E5%AE%89%E7%8C%9D%E6%AD%BB-%E9%A0%93%E5%A4%B1%E5%AE%B6%E5%BA%AD%E7%B6%93%E6%BF%9F%E6%94%AF%E6%9F%B1-%E9%81%BA%E5%AD%80%E5%BE%B9%E5%A4%9C%E9%9B%A3%E7%9C%A0-%E4%BD%A2%E5%A5%BD%E6%84%9B%E9%8C%AB%E4%BB%94%E5%A5%B3	心腦猝死
-2020-11-01	紅磡六旬男保安更亭內昏迷 同事揭發惜送院搶救不治	https://www.hk01.com/%E7%AA%81%E7%99%BC/542994/%E7%B4%85%E7%A3%A1%E5%85%AD%E6%97%AC%E7%94%B7%E4%BF%9D%E5%AE%89%E6%9B%B4%E4%BA%AD%E5%85%A7%E6%98%8F%E8%BF%B7-%E5%90%8C%E4%BA%8B%E6%8F%AD%E7%99%BC%E6%83%9C%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91%E4%B8%8D%E6%B2%BB	其他猝死
 2020-11-01	家庭支柱頂硬上 六旬保安員猝死 孝順仔睹物思人：舊水樽都唔掉	https://www.hk01.com/%E7%AA%81%E7%99%BC/543129/%E5%AE%B6%E5%BA%AD%E6%94%AF%E6%9F%B1%E9%A0%82%E7%A1%AC%E4%B8%8A-%E5%85%AD%E6%97%AC%E4%BF%9D%E5%AE%89%E5%93%A1%E7%8C%9D%E6%AD%BB-%E5%AD%9D%E9%A0%86%E4%BB%94%E7%9D%B9%E7%89%A9%E6%80%9D%E4%BA%BA-%E8%88%8A%E6%B0%B4%E6%A8%BD%E9%83%BD%E5%94%94%E6%8E%89	心腦猝死
 2020-10-15	為川普絕食祈禱的印度粉絲猝死：曾為他建神龕- 紐約時報中文網	https://cn.nytimes.com/world/20201015/india-trump-fan-dies/zh-hant/	心腦猝死
 2020-09-25	年輕選手運動後猝死 心肌肥厚奪命	https://www.uho.com.tw/article-51943.html	心腦猝死
@@ -1723,7 +1680,6 @@ var DATA_TODAY = `
 2020-03-02	長沙灣15歲仔高處墮下 昏迷送院不治	https://hk.on.cc/hk/bkn/cnt/news/20200302/bkn-20200302204830353-0302_00822_001.html	其他猝死
 2020-03-02	最美趙敏息影嫁牧師 猝死3天才曝光	https://tw.news.yahoo.com/%E6%9C%80%E7%BE%8E%E8%B6%99%E6%95%8F%E6%81%AF%E5%BD%B1%E5%AB%81%E7%89%A7%E5%B8%AB-%E7%8C%9D%E6%AD%BB3%E5%A4%A9%E6%89%8D%E6%9B%9D%E5%85%89-081004638.html	猝死
 2020-02-18	疫症陰霾下 口罩男九巴上猝死	https://orientaldaily.on.cc/cnt/news/20200218/mobile/odn-20200218-0218_00176_054.html	心腦猝死
-2020-02-07	清水灣二灘女子載浮載沉 送院搶救不治	https://hk.on.cc/hk/bkn/cnt/news/20200207/bkn-20200207092221196-0207_00822_001.html	其他猝死
 2020-02-04	紅磡碼頭七旬輪椅婦昏迷 面部染血送院不治	https://www.hk01.com/%E7%AA%81%E7%99%BC/429947/%E7%B4%85%E7%A3%A1%E7%A2%BC%E9%A0%AD%E4%B8%83%E6%97%AC%E8%BC%AA%E6%A4%85%E5%A9%A6%E6%98%8F%E8%BF%B7-%E9%9D%A2%E9%83%A8%E6%9F%93%E8%A1%80%E9%80%81%E9%99%A2%E4%B8%8D%E6%B2%BB	其他猝死
 2020-02-02	樂富UNY生活創庫中年漢昏迷 送院後不治 商場﹕會緊密跟進	https://www.hk01.com/%E7%AA%81%E7%99%BC/429122/%E6%A8%82%E5%AF%8Cuny%E7%94%9F%E6%B4%BB%E5%89%B5%E5%BA%AB%E4%B8%AD%E5%B9%B4%E6%BC%A2%E6%98%8F%E8%BF%B7-%E9%80%81%E9%99%A2%E5%BE%8C%E4%B8%8D%E6%B2%BB-%E5%95%86%E5%A0%B4-%E6%9C%83%E7%B7%8A%E5%AF%86%E8%B7%9F%E9%80%B2	其他猝死
 2020-01-16	警員疑工作過勞猝死 市民籌款贈遺孀	https://hkcd.com/content/2020-01/16/content_1174749.html	心腦猝死
@@ -1739,15 +1695,13 @@ var DATA_TODAY = `
 2019-11-27	超帥男模高以翔驚傳猝死！微博湧入粉絲哀悼	https://www.setn.com/news/643348	心腦猝死
 2019-11-27	台35歲男星高以翔浙江猝逝 生前只留4字	https://www.ntdtv.com/b5/2019/11/27/a102716738.html	心腦猝死
 2019-11-27	【高以翔猝死】心因性猝死 台灣每年3萬人為此喪命	https://www.mirrormedia.mg/story/20191127ent013	心腦猝死
-2019-11-27	35歲高以翔驟逝！心因性猝死年奪4萬台人性命，救命警訊別漏接	https://edh.tw/articles/wNqrLFb	心腦猝死
 2019-11-26	【高以翔猝死】死前連續工作17小時 高以翔臉露疲態道別粉絲「最後一面」	https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SRnNyMTNRaXdrVFAzWnB2U0RRRHJaMG1hZC0yRGxRN0t3NkdmNURBOHloeGFsT2NiMk51aTdDYW84OTF0N2FreWFHNnFyU00xYlBjWkVFUk1GR2vSAWBBVV95cUxPdE5uTm9nU2c5RUh6dFRVSmxYdTJiM2h0TTZVUGpqODVfc2luejE2c0ZkYndMdFQteWlHbGRjR0pMNGxvSGlHUmNWQmtyWVRqb2ZJMnAwcUFCRmhzUlE0Zkc?oc=5	心腦猝死
 2019-11-26	【獨家】【高以翔猝死】高以翔爆出祕婚 22歲妻趕赴大陸處理喪事	https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HcF9wWlhycXZwQlNqMHZQUFV6UzZpeUJLSDUtM0RSeHJaUjVxS0JLZEVyTFVCd2k1VzJCZFZTVHV0OVpkSE9lVUdFMDB6X1BkNGdXQm5uakZlX1HSAWBBVV95cUxPb1dXVHlOTkpvUnNaczcwSUpRWnU1N1hzYVp0TmVqZmJleC1kVE9UUXIxY1NBbEZtR2tSUGRlSTV3Ylc2MEJ0ZUJCbUcyaVRuUERsOGNXdERtdVQtZzF2X2w?oc=5	心腦猝死
 2019-11-21	學生暱稱永宗哥忠明高中校長猝死家中全校錯愕- 生活	https://news.ltn.com.tw/news/life/breakingnews/2985590	心腦猝死
 2019-11-21	不捨！昨才巡視校園中市忠明高中校長今被發現猝死家中- 社會	https://news.ltn.com.tw/news/society/breakingnews/2985325	心腦猝死
 2019-11-17	台東轉運站疑街友猝死公廁- 社會	https://news.ltn.com.tw/news/society/breakingnews/2980668	心腦猝死
 2019-10-30	痛心！香港桌球小將潘正潮訓練期間猝死	https://hk.on.cc/hk/bkn/cnt/sport/20191030/bkn-20191030215844270-1030_00882_001.html	心腦猝死
-2019-10-18	祖父、父親皆在里長任內猝逝 24歲第3代決參加補選	https://news.ltn.com.tw/news/politics/breakingnews/2950607	心腦猝死
-2019-10-12	秀茂坪邨女嬰昏迷 送院搶救不治	https://hk.news.yahoo.com/%E7%A7%80%E8%8C%82%E5%9D%AA%E9%82%A8%E5%A5%B3%E5%AC%B0%E6%98%8F%E8%BF%B7-%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91%E4%B8%8D%E6%B2%BB-061000927.html	其他猝死
+2019-10-12	秀茂坪4個月大女嬰昏迷送院後不治 列作虐兒案處理	https://www.stheadline.com/article/1972630/%E7%A7%80%E8%8C%82%E5%9D%AA4%E5%80%8B%E6%9C%88%E5%A4%A7%E5%A5%B3%E5%AC%B0%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2%E5%BE%8C%E4%B8%8D%E6%B2%BB-%E5%88%97%E4%BD%9C%E8%99%90%E5%85%92%E6%A1%88%E8%99%95%E7%90%86	其他猝死
 2019-10-09	觀光局官員開會後猝死林佳龍：從優撫卹- 政治	https://news.ltn.com.tw/news/politics/breakingnews/2941024	心腦猝死
 2019-10-03	北市洛陽停車場一男子自8樓墜落 送醫不治	https://news.ltn.com.tw/news/society/breakingnews/2935098	其他猝死
 2019-09-30	保五代訓學員 跑完1500公尺猝死	https://news.ltn.com.tw/news/society/breakingnews/2931846	心腦猝死
@@ -1777,7 +1731,6 @@ var DATA_TODAY = `
 2019-04-02	清潔工垃圾站外猝死	https://orientaldaily.on.cc/cnt/news/20190402/mobile/odn-20190402-0402_00176_057.html	心腦猝死
 2019-04-02	托嬰中心男嬰猝死案家長控保母壓嬰19分鐘害命- 社會	https://news.ltn.com.tw/news/society/breakingnews/2746744	心腦猝死
 2019-03-21	飛魚猝逝 杜敬謙女友悼念「承認他走了確很痛」	https://orientaldaily.on.cc/cnt/news/20190321/mobile/odn-20190321-0321_00176_051.html	猝死
-2019-03-20	飛魚杜敬謙猝死	https://orientaldaily.on.cc/cnt/news/20190320/00176_033.html	心腦猝死
 2019-03-20	26歲港飛魚杜敬謙 別了奧運夢 在美習訓時猝死	https://skypost.hk/article/2301675/26	心腦猝死
 2019-03-18	【體育堂猝死】中四仔患心臟病踱步猝死 母痛哭﹕學校知不可運動	https://www.hk01.com/%E7%AA%81%E7%99%BC/307592/%E9%AB%94%E8%82%B2%E5%A0%82%E7%8C%9D%E6%AD%BB-%E4%B8%AD%E5%9B%9B%E4%BB%94%E6%82%A3%E5%BF%83%E8%87%9F%E7%97%85%E8%B8%B1%E6%AD%A5%E7%8C%9D%E6%AD%BB-%E6%AF%8D%E7%97%9B%E5%93%AD-%E5%AD%B8%E6%A0%A1%E7%9F%A5%E4%B8%8D%E5%8F%AF%E9%81%8B%E5%8B%95	心腦猝死
 2019-03-16	男子海洋公園酒店猝死 警查原因	https://hk.on.cc/hk/bkn/cnt/news/20190316/bkn-20190316023917806-0316_00822_001.html	心腦猝死
@@ -1786,7 +1739,6 @@ var DATA_TODAY = `
 2019-03-04	中環四季酒店住客倒斃房內 美籍中年漢猝死	https://www.hk01.com/%E7%AA%81%E7%99%BC/302011/%E4%B8%AD%E7%92%B0%E5%9B%9B%E5%AD%A3%E9%85%92%E5%BA%97%E4%BD%8F%E5%AE%A2%E5%80%92%E6%96%83%E6%88%BF%E5%85%A7-%E7%BE%8E%E7%B1%8D%E4%B8%AD%E5%B9%B4%E6%BC%A2%E7%8C%9D%E6%AD%BB	心腦猝死
 2019-03-03	瑪嘉烈男護猝死 同事忍痛緊守崗位 倦透呻「唉好攰呀」	https://orientaldaily.on.cc/cnt/news/20190303/mobile/odn-20190303-0303_00176_009.html	心腦猝死
 2019-03-03	【護士猝死】追命更一行60年 更表揭返完早更 同日晚上要踩通宵	https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/301479/%E8%AD%B7%E5%A3%AB%E7%8C%9D%E6%AD%BB-%E8%BF%BD%E5%91%BD%E6%9B%B4%E4%B8%80%E8%A1%8C60%E5%B9%B4-%E6%9B%B4%E8%A1%A8%E6%8F%AD%E8%BF%94%E5%AE%8C%E6%97%A9%E6%9B%B4-%E5%90%8C%E6%97%A5%E6%99%9A%E4%B8%8A%E8%A6%81%E8%B8%A9%E9%80%9A%E5%AE%B5	心腦猝死
-2019-03-01	經常「追更」工作壓力大 瑪嘉烈醫院男護士猝死家中	https://hk.on.cc/hk/bkn/cnt/news/20190301/bkn-20190301025903352-0301_00822_001.html	心腦猝死
 2019-03-01	【護士猝死】頻頻追更 28歲醫院男護旺角倒斃 友人：佢成日話攰	https://www.hk01.com/%E7%AA%81%E7%99%BC/300826/%E8%AD%B7%E5%A3%AB%E7%8C%9D%E6%AD%BB-%E9%A0%BB%E9%A0%BB%E8%BF%BD%E6%9B%B4-28%E6%AD%B2%E9%86%AB%E9%99%A2%E7%94%B7%E8%AD%B7%E6%97%BA%E8%A7%92%E5%80%92%E6%96%83-%E5%8F%8B%E4%BA%BA-%E4%BD%A2%E6%88%90%E6%97%A5%E8%A9%B1%E6%94%B0	心腦猝死
 2019-03-01	【護士猝死】死者收工約八小時後即再開工 護協李國麟：冇追更	https://www.hk01.com/%E7%AA%81%E7%99%BC/301040/%E8%AD%B7%E5%A3%AB%E7%8C%9D%E6%AD%BB-%E6%AD%BB%E8%80%85%E6%94%B6%E5%B7%A5%E7%B4%84%E5%85%AB%E5%B0%8F%E6%99%82%E5%BE%8C%E5%8D%B3%E5%86%8D%E9%96%8B%E5%B7%A5-%E8%AD%B7%E5%8D%94%E6%9D%8E%E5%9C%8B%E9%BA%9F-%E5%86%87%E8%BF%BD%E6%9B%B4	心腦猝死
 2019-02-26	男子玉蓮臺升降機內昏迷 送院不治	https://hk.news.yahoo.com/%E7%94%B7%E5%AD%90%E7%8E%89%E8%93%AE%E8%87%BA%E5%8D%87%E9%99%8D%E6%A9%9F%E5%85%A7%E6%98%8F%E8%BF%B7-%E9%80%81%E9%99%A2%E4%B8%8D%E6%B2%BB-234300991.html	其他猝死
@@ -1809,6 +1761,7 @@ var DATA_TODAY = `
 2017-10-31	14歲嫩模走秀猝死…經紀公司撇「奴工」 曝光6關鍵死因	https://www.setn.com/news/309943	心腦猝死
 2017-10-13	台5歲女童機上發燒猝死 彰檢相驗有「腸阻塞」	https://www.setn.com/news/304147	心腦猝死
 2017-01-19	男子大埔新娘潭疑失足墮崖昏迷 送院後不治	https://news.tvb.com/sc/1021266-男子大埔新娘潭疑失足墮崖昏迷送院後不治	其他猝死
+2016-10-17	郭金發心肌梗塞猝死 哪些中藥可顧心血管？	https://www.uho.com.tw/article-55289.html	心腦猝死
 2015-11-25	長榮航空台灣飛雅加達25歲台灣男子抽搐後暴斃| 社會	https://www.setn.com/news/108392	心腦猝死
 2015-03-31	震驚校園！「成績優異乖乖女」竟嗑藥猝死	https://www.setn.com/news/68261?p=0	心腦猝死
 2015-02-25	獨／高監又出包？受刑人猝死竟不解剖家屬疑事有蹊蹺| 社會	https://www.setn.com/news/62987	心腦猝死

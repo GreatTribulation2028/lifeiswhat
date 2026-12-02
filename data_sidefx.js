@@ -1,4 +1,4 @@
-// 藥物副作用 | 由 htnl_build_news_js.py ＋htnl_semantic_reroute.py 生成 | 共 46 條
+// 藥物副作用 | 由 htnl_build_news_js.py ＋htnl_semantic_reroute.py 生成 | 共 45 條
 var DATA_SIDEFX = `
 2026-12-01	沈伯洋落選「洋流仍舊外溢中」！支持者喊「沒空罷免蔣萬安」10大副作用一次看	https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkdWFXc2h3MmtaOExWU0NvZGQ3TnJPbnRTcVBJdnVIZzhpM0QyeDZpdGZsY2lOUkRUZ1BZYjA1azE1LUVNVlhwSkJhbGFQam9XRFVFbFI1d1ZjYTM1aGkydA?oc=5	生殖其他	-
 2026-11-30	瘦瘦針驚傳意外副作用！使用者嗅覺竟變敏銳 掀香水收藏熱	https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDRGh5d3Q4ZWppbDlzNDY5Qi1qd3htWGRlUUZLODNsZTBaZ2Fxclh4LTNfb1FTWjRFdmlMY3hucTlrdjMzTHR5V3JzbFJnUjN1?oc=5	生殖其他	-
@@ -11,7 +11,6 @@ var DATA_SIDEFX = `
 2026-11-15	標題 : 諾和諾德公佈CagriSema追加分析：68週快速反應者平均減重25.4%，但胃腸副作用高達79.6%	https://news.google.com/rss/articles/CBMijgFBVV95cUxOUUkxMlFZWFVGNXV0TXFIU2NBeUhPLTZwWTY1V3E0TmstcGtEV1BILTFHaFVZQ3VwUXh1UDI4TUhTTmhiUkJXN01sbUpNaEdfNk90ZS1LOVNkUWlOa2U1RC1hbGZVQmFSNDFiUlRPTi1HZnd3WVo0R1U3M0FXZ3dRU2xCckl1MWlXd0FQcEx3?oc=5	生殖其他	-
 2026-11-12	瘦瘦針恐增失明風險？美國FDA示警「罕見副作用」台灣也傳疑似案例	https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHcXZscko5MVFIQU02YWRlVkduNEdNa1dFbVNCT2swbXpzbG4yLXBma0lMRXcwT1Y0bTdjc3hIRnZQNzMwWktmeUM2eUVNcjJHc2NR?oc=5	生殖其他	-
 2026-11-12	瘦瘦針害失明首例引恐慌！醫曝「減重劑量」風險：副作用恐增加| 醫藥健康	https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWQm9zZFdPWU1pZTFFblQ5X0xYOXZBak9ELWgxQjhuSUoyMzZLWkNsMHRKaWVhUEpyakxaaWx3Rk03dnBlcTVlcUM3OEZGcnNsU1NlVXFoYi03SW56?oc=5	生殖其他	-
-2026-11-12	FOCUS全球新聞／瘦瘦針熱潮！美兒少也搶打藥 副作用掀營養補品亂象	https://news.google.com/rss/articles/CBMiT0FVX3lxTFA2S2xIWnM2TWFXMFZtYXFqeWpwaVFpODFOZHd5b0ZxTV9xSng2OEx5SXI0WXRrVDI4TFlyeUNlYTRUeTdxVFpGUHFlREdIeEU?oc=5	生殖其他	-
 2026-11-11	瘦瘦針本年接獲63宗異常個案！胰臟炎、腸阻塞、噁心等／官方警告非罕見副作用	https://news.google.com/rss/articles/CBMi3gNBVV95cUxPemlsZ3hZVzBqd1czZk9LMEd5SFJhRjhHdS1Pa2VPS3EyQ01wNnRhSDBHQ3hEckw2V1lGcXV3d0p0NjF2a2JsVXRLaGJibVRZSGlqYXNtUUhibjg1Wmx6amsycjU0bVZyamRaN1VvZUt4UWV6MU96UGEzMUw2VDZ3cG1qWUFucHRWYnBzWGcta290QXEyMWtfVmgyQ3dUc3FMWldIbm1jX3JIWnJWRXZGRU1pdFFGMEQzN3lFMHhsM2l2cW9UOFF0R2hob1hwNzNDQmVQQTZQaXA4WEUyYmZJWm9kcVl0VXk3UkJKaEkxWUtwTmJNY2stRTFTVHZkM2FKNFptMFdtbFhzTkxndzBfclhDcTBocFloOGhpaWJubTk5OWJiaXJVanpONDRjRms2d3gyMGxqSGlpLVYtcGdBUDIwSUpmZXNLYWtjc1BCR2tzd1AwZmJRbXNzUVNFMm05U2kwMGtmZHdyTFdyajFOc3IxOU11OXNTVkQtMzI4TGp4SllDZlpacmU1MHJmdzRhRFRPeC1OTklpYUlVaWVXS28tLXJKTGItd1RGUEh3X3NLRmM1SVpCRVV5ZlZnMVZabkM5RlhUVXhsb2FTQldGdzBjYVd6d0NBV1JYRTFn?oc=5	生殖其他	-
 2026-11-11	瘦瘦針恐有嚴重副作用，若有減重需求你的態度是？	https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJbW5hemU4Z0M0MFhhQXp5MHpxT3NzemU1aWYxdzU5YTlrMlZfd0ExbTRCTTlaWUhuLUpmMUNPN3F6amdZWm14YlhCNG8xX0dKVWc?oc=5	生殖其他	-
 2026-11-11	痘痘反覆長、吃藥怕副作用？戰痘雷射治療新突破 醫：波長是關鍵	https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XZnVNN202OEhMbURBVTBwaElKV01waGZleFh1RTlkRUpJa0h5Y201Y2FiQUZlNDdCSEdGSC1LWDZBZVFTOFBhWnVHRVk0TEp1TFZJ?oc=5	生殖其他	-

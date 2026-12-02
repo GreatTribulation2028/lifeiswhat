@@ -1,4 +1,4 @@
-// 離世 | 由 htnl_build_news_js.py + htnl_suicide_split.py ＋htnl_semantic_reroute.py 生成 | 共 1810 條
+// 離世 | 由 htnl_build_news_js.py + htnl_suicide_split.py ＋htnl_semantic_reroute.py 生成 | 共 1803 條
 var DATA_DEPARTURE = `
 2026-12-02	著名投資者巴菲特離世 享年96歲	https://news.rthk.hk/rthk/ch/component/k2/1879983-20261202.htm	自然離世	-
 2026-12-02	英國著名演員米高堅逝世 終年93歲	https://news.rthk.hk/rthk/ch/component/k2/1879987-20261202.htm	自然離世	-
@@ -15,7 +15,6 @@ var DATA_DEPARTURE = `
 2026-11-30	離世女孩遺愛千名病童！ 台大兒醫行動加護病房「惟惟號」接力守護生命	https://news.google.com/rss/articles/CBMib0FVX3lxTE9qSWhVUVJUUXJKRk5abTl3Mlh2Y3RjNjRjN0FfMDJiOU9qamVFWGZpcEdIWkpYcVkyRUhtcHIxVDMxMnNvQUVpZ09UTzFvV0J0eTJlOUxaSzVjRkRZVC1oYW1tVVl6bEtTSnVLWGdYOA?oc=5	自然離世	-
 2026-11-30	鋼琴名家列夫席茲離世| 雜誌	https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IM190NkdDeUc3MHh3bUZ3MHJTTEJ0aVUxSFk4aF9jcC1NTUxRVzJ6anl1c1hUZ3N0ZUVheE9laDlIaDdPTmRQbDh3N2VnVDhWblE?oc=5	自然離世	-
 2026-11-30	牙醫離世…植牙找不到醫師接手？關鍵竟是植體品牌不同	https://news.google.com/rss/articles/CBMiU0FVX3lxTE84VUhXS2dJNl9OYi1JN01yQUhHalRxeUI0X2FXYWF0RnQwcFhMOWpaenM2bGNyaWt1VHo1eWthNVdfTWV1Q3lMejRqTWExdzBHSEpV?oc=5	自然離世	-
-2026-11-30	年初才知罹癌！資深女星高橋洋子病逝 經紀公司發聲證實	https://news.google.com/rss/articles/CBMi9gJBVV95cUxNSERRblFWYjZoVENBa0IxWnRuVUdDLW1EMnQyNGZVSlMyVEZJRGpVazVfUWRVVzJnNjhZb0JsWGNqb2VZb2NXX21QTG9PMmFpeDVDTkdqcU5JbnEwdlh3cUtLUDlrU2kwNUFodDhmMUVWaUtlTXk4TkM4ZTlKWnhWMWk0bVY5U0l5dmg0T3RId2ZhdmdselhmYzAzOXUzV3dKNjNSX2ZYaUtteS11QndNSnoxZ04zRC02aTg2ZW5sVE9Ua2M5UlUwa2ZNS0VtTHlZcG52ZUJJTTNaWTNHNFdaQ3JYSzFFN3M2RG5KbDJ4MnNPTm13ZWwzTkFYUnRUUko4a3BRUDBwenhEN2dwOVZsSlNLS0liT3BpeHl2SUJmR3NOZ0prb0wxRXY1ci1SbmFqQURiSUV2Z291VUs5UFp1cUV6TU9JbTZwX0hxd2Y4ZWNzai1hY2tzZzAxejZLeWlzb2FLcjVydkY1N2ttajVCNE14clVaUQ?oc=5	自然離世	-
 2026-11-30	巡演只唱3晚急喊卡「後續全取消」 傳奇男星證實離世…川普慟發聲	https://news.google.com/rss/articles/CBMiTkFVX3lxTE1tcUc5MWpjclVRd3hsbEExQThNb1hBMlpodjZYMDljSVJnZ1BnTC0zRWtVNndLQ0dyZEp3MjdfYzI0eTNIY283ZVlnckRSZ9IBTEFVX3lxTE94clRHb1l6aGhORE9fZkpsTlVLOXlibTAtYWhJMnYzeU52VnYyX2x6VXN5SWJselE4RkpzM2VGaURUVlNLTnFFTjJEVnE?oc=5	自然離世	-
 2026-11-30	尚泰集團繼承人Phoom Chirathivat離世 享年37歲 生前主導CPN酒店事業	https://news.google.com/rss/articles/CBMibkFVX3lxTE5TakpBaDBHeXMyVzJkNnNQVTJPdGo4MGwzakhIS203dlQ4NTJtaUM2bkhCSGNpbnV0NFJWa1hMWkdMcUNMc3BsRC02M3lNMkZEdVlUNGd5V1ZaMi1yT3pfQmwwRTBqeUd1Qm5zc0Fn?oc=5	自然離世	-
 2026-11-30	喊「靠退休金不麻煩女兒養」 父親離世一看存摺愣住了	https://news.google.com/rss/articles/CBMiS0FVX3lxTE9idVQ5Q0dlbXh5OUxPaERETVoyb0N6ODZkejk2N0RMS3podXZaRUhacktCRlh5Q2RZdGN6RnpENDFzV3JOQkVtUDZTaw?oc=5	自然離世	-
@@ -130,15 +129,14 @@ var DATA_DEPARTURE = `
 2026-11-17	愛妻離世化大愛！李錫榮捐20萬關懷金門家扶兒少 | 勁報	https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DUEptLU9MME9RRnBSSVd5ZlJFbFJZWTlnd0gyQXROTXFVcUVwU2ZHXzhKMnE4V0tUSEhSV1U2UlRlczBtdkNJOGNqa2FqX0dBVmI3TW9n?oc=5	自然離世	-
 2026-11-17	度蜜月第2天接外婆離世噩耗！丁文琪吐心中遺憾 認羨慕四代同堂	https://news.google.com/rss/articles/CBMia0FVX3lxTE9SdTJ3QVJiTzdkWkVSTHR5NWJXMVlkcXFmZUtBU01Bc3hXZzE4TFIxMzdkU1BKWmZ3MzI0ajFjdUpCMG1laWNVUGpKR21JLXkxUndLcUFZUUIyVjRXUGl0WkZXdW9wZUliY19v0gFfQVVfeXFMTktGVDZGNXVPTFl6Q0t0QWhvRk5FRDBvYzJTZVVSR0NxbWgzMjFOdXUtOF9PV1FxXzNtM1RVS1IzOTRmT09lUVRUQVJJRkgwVllRT0RBYXFSN1ZUczE5YTQ?oc=5	自然離世	-
 2026-11-17	【流感一週增37死！6旬婦染病「插管上葉克膜」仍病逝】 大家要照顧好身體。 （#起啵）	https://news.google.com/rss/articles/CBMiygNBVV95cUxNYlJkcU5FcVBzQXpvLXY2Q19RMDdfZnM2b3h2eFBNUi1BZ3Z3TnFSTXdIejFZZnhsRjJCMkY4a1BYZmp2dUJGWEJLbHNzQUdudGFaR3MwenlXLW9NOTFrU0Q0cmFyTmFZSlVCd2lBNDhDUVRrak9DdzUyTXRKN2ZjQnZBbFQyajFkVUU0SnVQY2Vzd0tfODNGUkVKOHBFQlVSakx0SXRnUVZpM05xc29Ia1hkR09IS2xOTWQxdkhLaXJxOTlKSVpMLWpFMGRoTzlPY2JnX1AtMGp6dTBVQ0FRNmZwS3k5eWNFSnZvNnZuOURhM0JId2ZJU3hJVXRzZGRRWVBpQ0JBOE9hbk85WjhSX3NlYTBVNkh4bktfZmJaVkVQSHM2aTdRM19XTFpQcEFHanBoai1xWXlodXdFMGNhUTJ3Wk9iNEJacW1YRTY4UUtHd1ZYNDdyUHRCaWFHTFRTTUVpcXFZMDZoZWtKOXFPbEJLSVNXdUNXUlZpZ25VY1BzRjFyS3pWalFRTXpaYmMxWE9OT0tHNkFCTUZmUXROdFBkamU2Z0h6cUlPN3d4cWhFM0plTVJfcmJSaS1MZ0ZJU0xjWEIzNDRwUQ?oc=5	離世	-
-2026-11-16	預言金正恩會在2年內離世？ 女巫放話「不準就送千萬韓元」	https://news.google.com/rss/articles/CBMibkFVX3lxTE5VczV6eTJPNGN3MGxUVFVzbWl4OEFZRllCUGEzXzNsQkFkbUdDY3M4Ujh2WXFfYWdYd2prWURUaTBkVE5KVktYVktJVGIwWlppWlF5Sl9hS09EV2kxcVZ0SnZFRDZlTnA2aG15Z0FR?oc=5	自然離世	-
 2026-11-16	歷經母失智、父病逝 楊婷婭認陷憂鬱低潮	https://news.google.com/rss/articles/CBMibkFVX3lxTE5oMWhMLVgwN0I0NlVscXZ3YXBmc0lXVksteXp6X3JwUnNBU1hfTS1SZGJnMWYtZnQtODVZVnkwbURpX3Z6R3BoY19hMk9hLWZjSzA4c21KdmVQSHpzTy1TOFlvZk1PWlJwYTNzbGt3?oc=5	自然離世	-
 2026-11-16	楊婷婭歷經父親病逝、母親失智與憂鬱，為旺旺發聲！動保遊行昨在大安森林公園舉行| 影劇星聞	https://news.google.com/rss/articles/CBMiS0FVX3lxTE1WMG9Pb3FsUjVLQVp5UXllTUpjSU5PWUlfX3ZEMDBoWlA3VlNrSmhDYWhxMVc2cnZKR2lZNHRJVHJqTXBpclhtN2VuYw?oc=5	自然離世	-
 2026-11-16	明金成離世4年！遺孀堅強扶養龍鳳胎 黃小柔暖心陪伴曝身教	https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3aW9tRFRoaDVpQTFqMk1LVHlDZEVFMkZINTRRRTh5eEpQUk13THRrOEFDR0JMcFB4M25iemZRazcxbjhLY3lqLXlwVzd0UWRoZWJuYzVzVDB4UDBPMEpGbTRkYkc?oc=5	自然離世	-
+2026-11-16	墨西哥大毒梟軟禁中病逝 - 20261117 - 國際	https://news.google.com/rss/articles/CBMikwJBVV95cUxQRjl4bG9ZcG9aOTVTWmFxYXVPSFR1RVVSTE5xUnQ2bDVFYlNScE1FYnpkQ3NFMU1HY3FvcjVWbzkzM1NqV0xKRWVMYnloclRnU2pQNVVQVkxqamM2M0hGVGhwZlpBU2tldVNPVC1BNDJmbFpqSm1VUmdaVm1Yb3dCd2k4UXR4eXM1czBINGhkendNZ0ZrRFJJTGstbEo3VGhhRElWZGtjWFN2cGJpeGNQWElyZkNJX0hFSDF2aVR6RlhNNFRhcUY1ZEpzaWc5dEczSWNwbzZCOWxNMU5Mc0M4dWlzTUJ5UTV0YXBESTk2cm9pZ2NodldNSTZHX0hFYUdwZE9oT2sxbEZ0aEdwNDNjMURMOA?oc=5	自然離世	-
 2026-11-16	台東金峰鄉代驚傳病故！同額競選不足額 選委會發聲了	https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1OXF6MWhrYzZvOXk0Z3gtMmNBdGktOTRlZDJBeUFNLVNMelVUQmdUbGxHOUdkY0xhZ1N2c09md24zbkVSa2c5MWRHN3hMdU0?oc=5	自然離世	-
 2026-11-16	公婆相繼離世清出滿屋遺物 媳婦感嘆：生前珍藏最終都被帶走	https://news.google.com/rss/articles/CBMiYkFVX3lxTE93NUpfQ3RGMjdseVlqcDZYZ2xrZDVjZXRLVDV6NkNOZnZPd3ZBR200WDFvdklFc3RiSmpSNWlva2FRQUlTa2MtcmVVYWNiNExudEJ2N21wNWFjZUJyM3VFLWxR0gFnQVVfeXFMTWxzX05FZnZpdlJpbXJHOUw0bEFGdV9haHJEUVpTYkxrS0J2UVVFZUVUYkd3d2xuYk10YVpFTGowWVdicGxQMzR5cFJIZDhPOC05ODNyYmR2LXprR2NUSzdpUURSdUxkUQ?oc=5	自然離世	-
 2026-11-16	中環大牌檔陳泗記休業兩個月 據指牌主離世 區會將討論繼承牌照	https://news.google.com/rss/articles/CBMiyANBVV95cUxPbmtONnBwTF9ZTFktM2hON0tsX0s0cTdYTjJQcFRLSG5ON2QxVkRZaUw2NmVvb2sxVERLaFZFMzVvVmt3d05Ualo3LXBaVzFNQ1BoZGNud3RGU2NyNFk3Q3BpczRPSjFRT2xwaTdfRTZYYzZrX3I3elNXODhrZmZOY1R1TU5PTzR2Rm9DX3ZSSnkxMFBpR2QxTEZzQlZ6OGpfN0VfdVEtdlJEZUxDT3N2RXhNMUk5WmEtd2ZQTGl6a2dKajREZlVvNGJwNXVOOHlqT2NvNEtEUGNPdGdxZmlBbmZSODliRXUxVnRJa1RqcUcwbEo0QkRNeERGbFY0NmJzWTA5LUdWX1BxZkFXNkQtWXJRNDVTb1ZjWERpclVrY0RvM1R6ejh3QzBuNjVrVldPZUdXM2EyUk0za2tqME9YdlBaNmlWUFJ5NzRpbGhvaDBEODUtdzg2LWpNMDdEV0lab1ZmbkRtdm1MSlFwMy1nSTU2Qi1qOXpiSGxva1J2Vi1qYXBfeVZmanR1bC0zWVkyWl9ZMkxWM2dMSjk3UU9FVFBETVUyZEVKU3NGUy01VFpVcWZoTnRUV1NUd3hQd29oRVViaGZMT0s?oc=5	自然離世	-
 2026-11-16	【被問Toyz落淚原因曝！柯文哲還原北所生活：父親病逝兩天才知道】 真的很難過。 （#起啵）	https://news.google.com/rss/articles/CBMi7wNBVV95cUxQRmJ5aHZlNW1sVDh3SXRFMTdleG9ubGgzNEFqWk5sTGcta0pLUTF4b0ljVDhKb3ZmR1JGVXhsN2hHU2E2TDdTWDE0dHZ1a0JXal9USHlUTGl6VUdvSERpVzQ5TURhaGcwb2pqZ0hpaW1wd1VwWmp4SzNBUXpnX3NkRkZMUVhudUlQUHVUZ2xwTlBzRzhLSXZFLTB6RGM2blFTbW85WUx6aHhYeUJOY1I0Q2lKMlUyNGtKeXFrQXh4dW16c1RBZzBkTkRrbXpmLU1sYk9uR3B6LTRWdlhSY3RkUHAyNlhoQTVldENyN0hCbEs4eDI5V3J5RENPQ0pFckFTUjRKdlNXZFpUc3ROMVBFWVAyOHg1LXBSdi1RekpfdnpIbDhNRUFpbEpEZ2JDR3Q4aVNBRnV6S2xyNWY1cW5GeVdDNXFpQmFKczNOU2xid2NIdnNKTGE3aFdnczZYNUg4UGVkU05HM2d2NGNyYm1HOFVmdlNpb3pTcmxraTQ3REVBa0pHQTRMUjgzejBFQlJRTTFGYXBpNnJKVkszVi1LaENvaWtHNGExTGR0b0NybEg0dlQ2dlFRbjVJdkFCWDJwQ2hoTjFEV2ZReTNFYUdIRG5vODZHb185MFJZN1FiSDVub3NKRUJ0Z3I4U2NjaU0?oc=5	自然離世	-
-2026-11-16	《超人力霸王》女星23歲離世 最後發文讓粉絲不捨	https://news.google.com/rss/articles/CBMiZkFVX3lxTE80V25XMmVEWFpJYmVvLVc0TWVrSWxhTncyRzJiR25OenNLVG5NT2hSYlNoQVFkQ0xKUGpCb2NKM3psR2o2SVB5a3BvcnR5NkVEOWJ6OUxMak5tT3VTclQyRTRxc1l4dw?oc=5	自然離世	-
 2026-11-16	80歲墨西哥販毒教父蓋亞多病逝 曾涉殺美探員遭定罪	https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FY2hKU0tZQmJ6dDVua0dwQ0NpalpzUC1NNWJ6bEdMVHFNa3duaXdiLTZRNzFGcl9nQkJOMWg0VVF2Q0w3VzFwRXl0alZndVBIdHJpXzlNd1F6Z9IBX0FVX3lxTE8yWjQxNHBZZjdiQXV6YllFdTY4WWwxWjR1SV9qYlFld0Z1Y3NkZkVvSExhYU5LV1lBNW5famNUeHE1YVVLVE9kTVVqX3FKMllhOVNXTUFTRTlGdWZxamRj?oc=5	自然離世	-
 2026-11-15	傳朴樹離世 親哥闢謠：不可能	https://news.google.com/rss/articles/CBMifkFVX3lxTE1tTVp3ZXRLUVk1bFAzVTd6U3FuR0x6NzBBUjVHUFBHRUpkMlBFUHgxbE5jREd3VjR0ekY1MndPaHlyR05kcnRBZVZ3UG9UaUhFNDdWYXNMYmtlV09lOVJkZWNjRzFoekF2R2Y4bThxRVFrR3czdW5JQWxJV3ItUQ?oc=5	自然離世	-
 2026-11-15	911病逝索償破萬 九成三個案涉癌症	https://news.google.com/rss/articles/CBMihgFBVV95cUxQeWlTWWdfdUhTVjhLNnUyWmJ6OFlJNW80ZVRubDNNbVRDWXByTUw5ampPTHpkRGtMb2lEaVdXOUcyUXNMQVJYZWhHSXQtdno2VXhrQ052RHUzM1BvTVA2Mk9WdU1YOGx2dFAyT3AxZFctTG95X1UzdjQ4bmFWRUlrLUZwRlZ0QQ?oc=5	自然離世	-
@@ -155,7 +153,6 @@ var DATA_DEPARTURE = `
 2026-11-13	白宮附近發生槍擊！致1死4傷，嫌疑人躲入公寓後自盡（美中报导）	https://news.google.com/rss/articles/CBMijgFBVV95cUxQbWJQOHliVmc3N01SYzdpLUF2aUtUNGZYSlJPNmJxck5FUFVzTmxJMjdjTUg4N3BKMTJiblRfU1FsLTZhcDBiWjZXSzBfMElkV1RTTGRVOExMbEZCLTdjQVFsT1VtLTJ6cWFQdWFKdmxoQjJxUm9nY3dRWUJnbFhmYXNTalJsZkhEa1dadERR?oc=5	離世	-
 2026-11-13	獨／徐暐翔「摯愛」急性肺水腫離世！骨灰放房間 崩潰哭一天	https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIb0dWd1JXTXZUYWh5TnBUdU9FYWlBaUZaZTktcUNPSnBISENtcG9ic3p2aXNrbFlHbk5JcDBaNmRhdVNIRWYtRDFmMzNxOXlTNEF6aDlPQUl2T19IaDVhbGVn?oc=5	自然離世	-
 2026-11-13	彰化選戰再傳噩耗！伸港鄉代柯峯茗驟逝 選前已有3選將辭世	https://news.google.com/rss/articles/CBMic0FVX3lxTE9RaUJJbGtTNGZyX0YzTW9ueHU0cE9KWXgzTUhzNW5FX01lN2cyYjh4MWVCTkRWRldJSldDUXRfRkVGMFFXa0hKeXk3Ym9fcS1aZi16bGxLZUhJS1M0NHZJdTFMOFE4U24xRU5oQnc2RlFXZDA?oc=5	自然離世	-
-2026-11-13	大咖歌王病逝生前「拒切膀胱」 遺孀痛揭死因抗癌內幕	https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UYlZoc1FVYXdnY3Q2WVVnOFFPa21ZbTVkbDFydG5zQjBsSTFjajBiN0VaUmlGTmJxR1lwSlFtWU5tclBVUGlPblJQUFQ0SkliUjlVMDVyTmFYak9o0gFiQVVfeXFMUFJiQlJFVWZiZnA3enRESDk1TjdwWVFhRVRQQlZnRll1aWhiVnQ3dWtiY3ZFckRZOWdUbG1QcXFMbFgtdncydXhCR0E1anc0QUVVQl9XSEJQUk9WQXVxSkxON0E?oc=5	自然離世	-
 2026-11-13	多年飽受多發性硬化症折磨 荷里活女星圖基史密斯驚傳離世 終年74歲	https://news.google.com/rss/articles/CBMi7wJBVV95cUxNTXBQLUFuSEJPT1RrREdJWmdOUXpQd25wWVRKTzgtU1ExSlNaV1ltRkl1aU1rOUIwNGlrdjZjUFR6aDA1NTlUYWMyX0JHQXFXMVFlOVJFV3dXSk1CWGZtZkphVEdseU1BQ3hMekNYQURvNGRkTXNKTi1OdG9qeTl5anlPSDVYdU45VVFHb0JoUzlMV09oQ0hmelVrSkdydVFwb2g4a2RYUjhxdDRqb3VETEZfTXdrQTlwNU96aEs3bDhRcTZ5VDBjZklkNmZ1UG9LNmgzTGtwNjdpUWdSMXJ5bktVOTJnQTBFSEx2Rm9IcEFLdTd6b0hZcmV6U08zd1pKMklUdVA3blJfSXFuekF0TTl0aFFSa01HdHc4RE94alRGaUhtLU1TVldSTllBZ1hPeHRscXIyd1BCZzFHdHRQdlFNUzlOZUJQOG5sOGVkcXUyRHVOU2JPa0wwbVNpdHR2WjNlX3c4QWNaOFB6SU1B?oc=5	自然離世	-
 2026-11-13	功夫演員黃正利離世！享壽81歲 昔演出《醉拳》紅遍全亞洲	https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6eDJfVjZBUFlHcUZsemlWM25nbDFMVVRuTzFzSVo0Ul96cGxKd25qd0FSUVhkSTRnZWNONVBKRGtmRE5WVGdHVXY1clg2Ym9mbTJn?oc=5	自然離世	-
 2026-11-13	劉歡突病逝安葬長城下 遺孀駁罹患「不死癌症」曝真實死因	https://news.google.com/rss/articles/CBMihgFBVV95cUxNRDJocHc2STJta3p5b3hhQm5yMWNkUjhQQnJ2Z0RfeWF3bkoyeFNkdXVWNHdVbzNVQ3RwN1ZIZ09UcUN1UjFqVTd0S2hzRFlrcHdVYy1nbjBmXzRPcFpKQ3V5YWdXWkVUVlR5NVhuWnJra0VtdFhIcVUtNU9hRGxGREE0Rk13dw?oc=5	自然離世	-
@@ -191,6 +188,7 @@ var DATA_DEPARTURE = `
 2026-11-11	抗生素也擋不住？2歲童染肺炎鏈球菌一週離世，幼兒帶菌率竟高達5成！	https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPemJSX0hCOGdVT1ktZ1BlWXRTZlhVVVV1dFNJUVV5Y0wzZlRGWW11UHpTUTJYWFNzdjZqU1RtQlpRUEpQSnZkYzNtTGdjRUFBcEt2WDNNSEJIemVN?oc=5	自然離世	-
 2026-11-11	婆婆、丈夫相繼離世！陸配「取得台身分證」繼承股票、房地遺產 夫家爭產1原因吞敗	https://news.google.com/rss/articles/CBMiyAJBVV95cUxQSUd6Z2R3aDNKcl9zNDVFaXJhQjNHTDlxMzlCbFRYZnFSVmNnam1XeUdhVXBxS3g1MXc3LWR5SDJVMFlkNVY3b1R0aDFISG1RbHNheWpEWGpfWG80MGs3NTJ1YjRIaFNndl9IYWxqQkxKWnZIVkNhOWtKWWdQYmRadGFsQ0xTZGZKUEI5LUhqU1llYWhFdDhZejZDTHo3UnB3Ty1HLXVjTkZBWU00T0F5VUhRbFFtMDhpdGR2M1ZobUI5WU52al9DTGtTSXM4cTNXNlc4cnJITHF3TktQcWM4c1pCMUxLNHQwRUdUaGE0VFdnUXlKbkhpWjZYUWFXRlQ2Y2I2T1NyZ0FxNEEzcUQzcHJmRmJfaW9CX3IzOUxoQ0ZNWjJkazVqZkJrc0RuWFRDOEwwNDUxenhNX0ZSTkZObTduWkJmT3Vv?oc=5	自然離世	-
 2026-11-11	嘉義六腳鄉代黃英文病逝 衝擊選情與代表會生態	https://news.google.com/rss/articles/CBMiakFVX3lxTE1wLXZjWF9yVVNtRktuLUlhU244U2JGRW05eVBZQzNwbTVjOVlmajRrLXc5ZVNOdjlOZnQ1bXQ0UWdnY2lZMVBjMGV3MmVVMDVJSC1DWE9PWXdWUExVTDM4clMxcF9Nd1RVSGfSAW9BVV95cUxNeWhVMkZ5UXZLbnNjWHIxQkdIQ2w4eE5FMXRKUnBFek1DTm1GOFV2TDdESnNMYTZpa3dwdzFNdW82TC1PajE3Yi1JTUtZMTVKdnBRUHVFZEp6Y2MwT2hTaE03cVhFaE15bld4RXRKM00?oc=5	自然離世	-
+2026-11-11	中山附醫心臟科醫師莊維元離世！病患不捨悼念	https://news.google.com/rss/articles/CBMiU0FVX3lxTE5EYkZGWlR5Q0dHVGlVVWE5QjVIbDFhV1BWM0M2UXZrM1Vhc3JGNzhUMHBMdk9nR3ZWSGtXN3owNFJLRGpmdWFpdTlHbHV2NkpwWENR?oc=5	自然離世	-
 2026-11-10	金門教師離世案真相未明 教育部出手助聘「校外調查委員」	https://news.google.com/rss/articles/CBMia0FVX3lxTE9RWUJ3RVRaSS1YbkdfZlFDZ01JbnFETXF4TUsyR0dlNkVUQnNLd2ZJc1g4UjFza09EeGxWVW9pTmdMcElyRkVFa2MtMnQzb3h2enhLVnRtaTNTc2cwdjRxdVFBdlZ4dnRXWWFR?oc=5	自然離世	-
 2026-11-10	金門教師疑遭霸凌離世！死後仍被羞辱家屬悲喊：想知道真相- 生活	https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tUldNYXJLcHVLakNza1E4andkR082c3ZibDdsbjdFUnJvQ2FHbHRINkdRa01WU3BRYlRnaDJlOEVyeXAyTmN4U2ptVWxIRzVRQmpqREtQS1hTLVFCdkhr?oc=5	自然離世	-
 2026-11-10	金城國中代理教師離世疑遭言語羞辱 家屬盼查明真相：還弟弟公道	https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OMW50eEROUmlsS1NQTDFPanY0cDh5SEpiMzh2b01tY1Bmb25URHpteTloSlBNNDRQbDd3TW8zWjYwVEJvN0FRekwyN193dk5G0gFWQVVfeXFMUEFxUGtPYWViSExvWE81RVQ5bjlRU3RZOEc0Q0wtaHFfWXNzZjAzTW1mcFRjdFdUT3RXc2ZIV25aMzdhVWJtZlVQTDMwRzd0SnlEak1jWFE?oc=5	自然離世	-
@@ -205,6 +203,7 @@ var DATA_DEPARTURE = `
 2026-11-10	彰化選情添變數！鄉代候選人驚傳離世 選委會回應了	https://news.google.com/rss/articles/CBMiV0FVX3lxTE54MDMyTS1fTmxya1BmUFI4US1BQVFkN25WNEVvbzZpcEpWNzNiZzhfXzVXZkNwNTltS1huOWZsSG5jR0NQNnBsYnF5bFRyeFBPaVBKVEx4OA?oc=5	自然離世	-
 2026-11-10	Rexdale社區中心附近發生槍擊 男事主當場死亡	https://news.google.com/rss/articles/CBMivgJBVV95cUxNQnU5SmV3ZHUzYVdBTl9qU0paLUh6V2ZkclM4WTZsTXU2bVJJajlnR09uOU4xLU93N0gxOWd2UC1vR1h6YXpQSmJpQjBsR2tXR0Y5cFc5Szdka0o0NjQ3cmVGalA1MGx1bnA1QVZ6R2ItQXBicmdiLXpYOWFVVG43WTA2UHc4QjVMRW5aaGJDZWFDSFpMdER3My0xQVJIX0d6anRXUGc5WnFMVlVoaGVRSG95Uk5RdEJRODJzYk04VV9xQW1OOHhlNVcwUmFUZEMtMWpnbFRKOHJqM2JRWHFlZ2pxTEgzVWNxSEl4bEZjZkp6UnZLM056SDkyejdXcHBRUXhhTnFVeW9MNkFCQlNXalRhcUpVSnFCRUZOb3VBSGs1bS1oMDJycjVlNjByTC1jRDNrbWw0N1dJLXQwVXfSAYwBQVVfeXFMUEtoYVhXdmd1VFdkV2VyM1RNTTYyYmx3RVU2NnhMa0lieWZVSEhTQXVaMHFjTmNuUHpmY1F4SkxVLS1reDZWNmNOeGg2ZHNHUlZSemtlTkxTcVY1aDFOR1pycjVyYVh1RzhBTXlWbVZ4V3ZOeWtSY3dkd3NST3NpVC1kRXhHSG54TkJyMXk?oc=5	自然離世	-
 2026-11-09	老公失蹤找不到人一周後聞異味 高雄女報警在頂樓發現夫已死亡	https://news.google.com/rss/articles/CBMiUEFVX3lxTE51QnNzZHdXOWo4Y2ExX2dVYnY2UW9aUExaZkg2b0xTTlZ2NW92M0lRMmNEWVFlc3JYcF9HVXdmdzRZNzhjOVlkMldUOWkyeWFr0gFWQVVfeXFMTkpoZmlDekhCQmNsOG9IUG16VHNOTmVKT2NKd1VtQWlPdFF4WE03Sm1zcWh5T0lSY0tHVk00ZmtFN3REQmlLYVFjdkpyWmRINTRtLUlROHc?oc=5	自然離世	-
+2026-11-09	波蘭克拉科夫槍擊事件槍手死亡	https://news.google.com/rss/articles/CBMie0FVX3lxTE41MmhoUW02dG1HYUk0aU1PZXRPenN0dTRaazBmdWRONmVCOExoOVlyN1ctQ3FnNl9iT1ZJNTc1aHpocjBLSlRWSWkwTzEwejlSd0txaXdhMTRCNHdqX2t2ZXM1aVduaE9jUHgtRXptRG5hbllhVDEzX0o2SQ?oc=5	自然離世	-
 2026-11-09	杏林憾事｜台3位醫生一個月內接連離世 兒科天使李博偉病逝 同業痛訴致命盲點：能醫不自醫	https://news.google.com/rss/articles/CBMiywRBVV95cUxNcG1sd0VMejJkbm5sZ3FrRFpMLTlKVGpweDJBV2w4M0hjeHpqREt5dk9ic1VyOElkWjBId2hMSklnSy1nMFdxckNYNXBDaThONVRGWUhFNjdzc2dvOF9KWmlpemlUcmFLLXhtWG13NW1pclVNa0VEVVF6VzhCdm1xcHBDVnNSSWFfR25mS05sNWZIMEJqOVJ0NjBUMmxFMWpTNEZaS3lTaURQcmZyQzFKZ2g1Y1ZPeUFiTnQ2SUNwcWtWWnhTQTJBMEUzazJ0UDV5QVZjZUt5OEF1U1lSWWxQVGM5NDdRZnM3dE1qRi1XemxuVzRTNzlpZDNmLWs3RlJMUGRGeXRYS0VPRmRaSlV5U0Jhc0l6RDhOREwwM0lBeGMyeFJ3NkJQZTlURWtxNGRsV1RZNjRub3BCMkVBeWdvaXI0NDdYYzlHUm1pSnM4dElJZ2xoZENkSDBVUjVkVE5OMGJuLWpiM1pOVnhSakgzM2MyQkxuTTF1NGY2cmJCeVFkdlpjRzBhU05pazZDckt5MGVUT3pGblktWFh0NG5lNjZaaEdESHVLUl80Umo4aUVUb0plU0pWbDlFUVJQU1pwbW1QTXYzOVVXNmJkTzFPZnVFM3JialhPTzN1OVZ3Z29pbVc2OUUySmhYekVLNU10eGQ3dVBMbFdzTEhPTVo5eGQ3bWpDSzZxOHQ0bW8yQkZqdDZ6aDJ2TU1LSlF5T0JKMDUxanNZN2NkTWhfemZPRHl0eE84N0kycU1lRUNjcHBoZGlzS2l6SFhydw?oc=5	自然離世	-
 2026-11-09	日本強震！ 最新死亡數據出爐	https://news.google.com/rss/articles/CBMiU0FVX3lxTE50QldDRzByRjQ4c2NqZHlxVTRpVUNqX19FTFZwTHJjZ3JzZWEtY0ZCTDE5NE9fNzRFMkZvelA0bGRFeUNYMzFpaFRZaU5MVVlYTmNv?oc=5	離世	-
 2026-11-09	方大同病逝逾一年！抱病心血淪斂財工具 最後遺作炒至「6位數天價」	https://news.google.com/rss/articles/CBMiSkFVX3lxTFBTMmRaZ0dqcUVWak9xZ2dERjczMUtYbE1vdUxWSVBBcUFBeHpPX2FaQURSbmVNMGptcHQyTjZoUXRDeUVlT2E5VlBR0gFfQVVfeXFMT3ozcFFzR1BWenRiektUOWJWd2RXRW44aVFiU1ZsTTNpRTFoQjB6UEQzSXEwbzZ0c0FUQ2RBbHl2QUJ3VzJhdlVHNVdJcEFTbGtkN3d5WDRLOTUwT0pmdHc?oc=5	自然離世	-
@@ -241,6 +240,7 @@ var DATA_DEPARTURE = `
 2026-11-06	驚！攻城獅董事長「Lisa姐」驟然離世 球團悲痛發聲	https://news.google.com/rss/articles/CBMigAFBVV95cUxNUGFpc1lCUXl6ZEpiTnYzbDhDekVyUmZHTkRSMUxRa2pzaHpxN1IteUo3eHM5YmxaNnQ4STJ3MXhDWHR0NXpRN05OOVJYSEY4aEZNQ1NUbDVteVhKandQZnJOaVlaMHdPcFQ4T0cyNnZWSmdZaGlMN2JPY05pcmVPZg?oc=5	自然離世	-
 2026-11-06	行車糾紛變恐怖車禍！暴怒騎士兩度「自殺式」衝撞單車	https://news.google.com/rss/articles/CBMif0FVX3lxTFBzZ241ZmFTLVBMUTBrWl9DQ0hBY1ZqVk85NEpzX0piZDk1SkFkNFlMVnlYSFBLTmdFTGUxUk53Q3YzVGl4dFp5UUo4SE9HbG5RX1NBbzVRNVpYZ0JmYWo2cHRHaVQ0Sk12WnpGcExYQjFnc0F2Ykh6VE9KOVdCU0E?oc=5	離世	-
 2026-11-06	美國知名三胞胎樂團35歲主唱乳癌離世！一度抗癌成功又轉移惡化，兩胞妹悲痛證實	https://news.google.com/rss/articles/CBMiWEFVX3lxTE1McXREVk5mQmRadmhub2U4Y1BTUE9EdjZ3N0hUNmljaER0RUNWZmMzMkVtZnE1Y2Jyc3lfV3RwQkl2TC1Wb2VDNThoa3VRWmVoUDdqbVZ5N2s?oc=5	自然離世	-
+2026-11-06	美國女生與電腦內置AI聊自殺 父母控Google	https://news.google.com/rss/articles/CBMi5AJBVV95cUxQckd0ck9QUWVBQ0RfWWRUWFhVUldMTl95aDUtQk1XcGVSZUc0Z2wwM0E1T0F6eVdfTURsQ05EcnRXM3I4UFFTT3lXR25mWHBkSmFrLURQVlNYT2d0YXo0WTdNbTROa2pPalVKYl95dldqZDdPdnp5VnJHRVg5NkRnT2RzQUVmWG1aTDNUUThyenFvaFZKaDRHQTNSLV9sMVgwVm9WWWxScWhSSmtlN08wMEpNLWZvTEZ1bk1SMlZOLTlwSWp3VGRBWVlMVHBWUDRzZFZWakNtRHRLTjVScmZuUVdBSk5NOTN0NmcwRTQ2cWYxMGRtRXN2b0h2bklDMFZMallqNXk1VkZBdnFpcndOREgzOU5TbEZua3hTM0swek5PT190blo4S1NORDVSVnhFbVp4eDdRZ3dIRUNzR2pjY2l6bVZidGtKUGFrR2U5UjdtMWxZdGdBMTBCVnh0M3VVOUdObQ?oc=5	離世	-
 2026-11-06	給同母異父姑姑當養子養母病逝拿遺產秒切割要回本家- 社會	https://news.google.com/rss/articles/CBMibkFVX3lxTE9WZDFBSjdZbWJtUXhyZUZYY3R5b1lIQ2gwVTlpMVBfdUdoNThQX2dxazI4dDJrNE54alhpb0EtTWdfSWx2ZWk2MzMwcl9FWDEtM01PaVVBS0xSWWFrTTI1c1ZLb09lWFNMeUdLOUt3?oc=5	自然離世	-
 2026-11-06	海獺迷淚崩︱日本高齡海獺Kira因呼吸衰竭離世！館方暫停展出及網絡直播	https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DWVlmNUlLbUZpMXp5V2lhQmNoQkZHYW5VSXg0bE9FcFc2dGpUVnBtVUQ4aC1WbEVIYmxaTmRTUFRqMTVkaXI5T25fRlpMVjNfOVcta01BMWhZYVRlRHFGQQ?oc=5	自然離世	-
 2026-11-06	慶生跳完「活著」 97歲翁猝然離世	https://news.google.com/rss/articles/CBMihgFBVV95cUxNS2hpMGx3Q2Q3cmRZRzFaQ0hnRExQaEhUeU1aNi1uWlhweTBpd19zQzZtTENFamFabm16aV9Md1NyVUs2R0FQQ0R2cWx0NzcyR3o2NE5vb1E0TmhVV0ZtRkR6WHpXZVJfVURLWWt0ZHNONDlMa0R1TElKOHFzdFRkbkFaeGJ1Z9IBZ0FVX3lxTE5QZXJvb3hMTVRsaE5lbHFvczl4SVNGWkluajBjMHQ1XzQ4Y3M0Njc3YW9UTERkNE94NXdtNGJPMzJiMThDQVBZbTc4VHhtMjlZNS1oY0QxVXNmMkxDd2hlcEkxWUVETU0?oc=5	自然離世	-
@@ -253,6 +253,7 @@ var DATA_DEPARTURE = `
 2026-11-06	TPBL》Lisa姐離世！高國豪懊悔痛哭 我真的對不起攻城獅太多了...	https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YYl82RG95ZjVqODYwSnJHR19CMEp4N0NOYlM5UGk3VE5BX0duVDloZzNfcTdqaFM5bkJ5aWZlS3FIdTZCVVZOdmlDTVFuLVhBUGFtQWxiVQ?oc=5	自然離世	-
 2026-11-05	顧安生只說「很累」平靜離世 胡錦淚憶最後2天：他都規劃好了	https://news.google.com/rss/articles/CBMiXkFVX3lxTE55OWZFaXZSUlFvN0g0NGZ2RnYtVlN5QjZIc3JFN2p2WE1OcTZrbXBDOUFNNmtEckZrVHljZ3JJYmtGR1pSQU5xTUdPeVlLcndrV2lERG10SzJxSURYMkHSAUtBVV95cUxPNjB5SFNZSVVwa2ppTGZZcTZPSGxsakpzNU50QXJyck82NmplOFZPY3l5aldJUm9GTlcyRHBxZ0RMZ251RGJDek00dkU?oc=5	自然離世	-
 2026-11-05	臨終前僅吐「2字」後平靜離世！顧安生留1祕密筆記本 胡錦淚崩還原最後時刻 | 鏡週刊	https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TTFlSZ1NvS200Z2xWcjY0ZlRoRUpHVWs2MEVXWldDcHZCWk1JaVdMN0NJQTQ5XzR6bjhRMTdIYUlScTE1YVVrdElJU2RJOHFuOVY4Z2xB?oc=5	自然離世	-
+2026-11-05	獨家》顧安生病逝胡錦陷悲痛！鄧美芳心疼吐暖心承諾	https://news.google.com/rss/articles/CBMi3gJBVV95cUxPeHJPU2JTaFdnekNlX1lFektzWGFwNUhjMkNobzV2QVVoUmVOeWM4NFBlVzVIcXA0UnVHWFFMRlhEQ2JMOVBMZ0FHc2ZOdnZXVURUNkJiTFFqUXN3OXJhRGNaSHdyMFlMWG5OS18ySFJyZTZDOTJtXzRTZlBBZTFWOGVGcUtQejY4VWltdnpIWW9OcFdCeldMci1PV3FZWm5UdjU2ZjQyOWRIdDd5YmVYSEVQNm5ab2FFeVluOFB1c2dZTkZWYXBOMW56NFR2by1wRlBORFpFQXZpTkZzUUdLeHBnLTNNczJlWkk0U09sUU8xaXl2OXFFRHVWSTRRYk5VbzRPTUhtbjhINHI3UkdfSWk2UkxNSkphOFFuWlg1c1JPcUR2My1zUWJ3eVRZUDMtVmVTcjJfeUhPZE9PVGZhUnpaWW1veDZsYzdHVlBPdnZqN3ZCaVowVkxLRzJpQQ?oc=5	自然離世	-
 2026-11-05	獨家》凌峰為《八千里路》翻桌絕食！ 顧安生嘆「2人心結未解」抱憾離世	https://news.google.com/rss/articles/CBMibkFVX3lxTE0xUXdHdnM3TXpDMHZOTWUtMzljb3ZMcDNDMW9uWDRkaUFMTlVFbkFNSzVSYjVqSGI0M0xfQ0F5RFl4bkJMMkYyVjhPQ3o4N0dxX1pqVVJVT2RuLXA4YTc0Y1Z6YWg4REhLMnJXOER3?oc=5	自然離世	-
 2026-11-05	沙田路近博康邨修路女工人捱貨車撞 當場死亡 往馬鞍山慢線封閉	https://news.google.com/rss/articles/CBMisANBVV95cUxObmstVlFDblljNU1GcmhDYl82NFVrOWJhY09nOUNSWnJMSTNVYUtRYUp0bndxbFcwQ1dKZDVTMGU4NkpaWjJmM2FKeGRKRlFicEJPS2hlaHF1cEVoTzIwUUtqQ1A0WkRfMmktalM5b2hvbVI0YmpHOXdUVWkzeGhWTDMwRjVJRUtUSU5USHMydUZDWjdOOWNSblQ1ZWJUcTdFLUNEY1pPNWUtVjVmZnFwVHVjZTE2SE1wTDZEbGNJeS1jbXZESzRSMldEdVg3SnBQVVRzQ2FCVkUtaFVwa21yd1BYOHRtemxhUUZHTkZrUXR5Z2syVDFYLUhDaE9IcVFobDRnRUZzNTYzdWNpNTBLZTB5Qkh2YnV2YUpPUDUzSXoybkZrRUJ1alZqcGRidzN6dGdzUmhFcHhqd1NuZS12bU9ZWUJreUtyb3Vqb3VoN3hQaGNiRkUweXJDbHQ4Wm4wVWt3NVBuTC1pWUVYQ3RNSkE3Q2NENXBsd0xPRHZtS0JMMjdJVThTQ2RaQjhkaFFZT29lUi1qM2hEeGZZZXJITGczVHRJN2otWG5heUFFM24?oc=5	離世	-
 2026-11-05	曾奪3座金鐘！視帝離世10年突與「上古許光漢」林煒湊對成CP 女兒驚見「老老公」畫面不忍發聲了	https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OZUhvU3pJWVAwVzJpU1pZTGRQVDFyaGxxWEpMeEw1N05mNndUZGxXLXluV3d0V2xiUjBadTFZTC1vTHBMWi02RlJlQnFnamJza1E?oc=5	自然離世	-
@@ -266,7 +267,6 @@ var DATA_DEPARTURE = `
 2026-11-05	8歲兒腦中風離世 媽突提「一大袋玩具」回診間惹醫鼻酸	https://news.google.com/rss/articles/CBMiUEFVX3lxTE1wdVlDdkNsemlFY3lLZmpLVTc0TjN1NDFRby13N1NWXzRmczhKTnJBQVZNYzMwZmhReHl3V1lkOTlTaGp6NHpxR0FvZ0RwYnRQ0gFPQVVfeXFMTkFtb2s4RURyZzRocnZxNUpzMnRSY1BqTW5qdHZtUktha2I0VjhyaUFZc3BJYzJieGtsd3VBNnZyWllNXzN3bmxqR05JYmctcw?oc=5	自然離世	-
 2026-11-04	麥可傑克森離世17年 女兒提告追討6億遺產信託	https://news.google.com/rss/articles/CBMiYkFVX3lxTE9UR3ZzTzFEWnNEOGxKNW9YaGM5VWhwdVJidjlzaVpUbUFMeERYcnFWZDBVZnlBZTV6RjBBa09HdjNBTXB2MGFld1ExdmhtR2hJamdoYThjZ0V1R0VvYllJTjVR0gFnQVVfeXFMTWFiaXphSTZEb0NxcjdHbFNDZ2xjRVJMRzZucHFieDRmYzduS1pDRnU5dm96Zkg5RERSWi1pWkN0Z19xb1Fqa3dKYXZLVEdBdURSZE13Z0d6UUlEVTRpSGVwdHhxYUhRdw?oc=5	自然離世	-
 2026-11-04	高海寧親人連續離世：受到嚴重打擊遭心理創傷	https://news.google.com/rss/articles/CBMivAJBVV95cUxNZjlISHdfVzRDOUhOTEtQY3dobUpRRnF1MnBkeVJWYzNjS3IxaU51am9yREx4RGZycG85QUJzdDV3VjZVMHNvc3BNVkdxQzJDVHY3RlNOM1BoSjA3Qml0N2VHdHZwVTlnd2p4RDhLOG9QVEgyZGdmSGJCOFJGb2p1NVVXemZ5a3NKclVPWWZWdk9VUTBXR1R4S0R0Nm9xX01MSEZ1WG9JbzNWR2xQTC1PdVZxZVNTWjAwWDZIcmxIel9ORHdfdWlDdThiYk5VckVVRzdtUTB2d1NCWF9pNWRsdGcydHVNNldScEZRZFBiQ1pOZzFXa1BKQzRuMEUzRUlJR2VLbmM2YU5aVU1uMldrUUVEb19kUk5BTjBqOW9tMDk5dVl1cERRTWktbDhKUEFvZDFJTkhFUW9hSzdC?oc=5	自然離世	-
-2026-11-04	顧安生病逝！胡錦悲吐他最後一句話 早寫好身後事	https://news.google.com/rss/articles/CBMiigFBVV95cUxQbDBKa1hsQjhDamx4UG5RdnBBQUtLamFubjJVVFpBUUxwREtfU2paQjRtQm1FNWdnQm52R1NoRmJfOXFEcWZtdzJ0b2hGbFNVd1RMVVY0eVdON2dfSmw2WExZQnFNUm9KOEVKVUVCc08zTVhZa3YxT2RfZ1dSOHE5Y2xwZklRY1M2OVE?oc=5	自然離世	-
 2026-11-04	集體死亡！上萬屍體漂慈湖	https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnTURTaHNzRnhua1FUeU12dXFVa2NyY3kzQ0VJcWwyS0VSYkJwRlptWWxyRGljemJ2UkNxQ3NWQW9uMnh3WGJOaW5mVEUzODdEQm1kNg?oc=5	自然離世	-
 2026-11-04	陝西延安大學副教授白保國離世 網傳遺書指考核造假	https://news.google.com/rss/articles/CBMikwFBVV95cUxPNVJad01qclJtd3VQUnRFVmMxSDd2cjE5SlhCMlpWekJMQ2ozMTlsV0N6Z2Rtc21ya1VXMGlyZHVhRi11M01vQU1fRDlpTlJsTkJjTjdxeTRCaHZBbktiYzFlNDdZc1drVjBSSUU1Y3Nsdlk0eXRvNkJjUnpVUy1ZWTBMeW1fenVSVF9CSk1acTVTdFU?oc=5	自然離世	-
 2026-11-04	長輩腰痠背痛別輕忽！骨髓瘤發生率20年來翻倍3成高齡病友「走不到第二線治療就離世」 | 黃天如 | 新聞	https://news.google.com/rss/articles/CBMiTkFVX3lxTE5JSVR5WGx2ZjRZLU42TUpkUTNUNlduMTIxdk9tOEdOa2VtS0RxbFd1VkRFWXJmaExCeTdCU3Y3dFhfcjVId0k2OHRpX2RBQQ?oc=5	自然離世	-
@@ -285,6 +285,7 @@ var DATA_DEPARTURE = `
 2026-11-03	貴州新郎結婚當天去醫院看病離世 官方公布死因	https://www.ntdtv.com/b5/2026/11/02/a104147355.html/amp	自然離世	-
 2026-11-03	解放軍中將汪致遠病逝 父親為海協會首任會長汪道涵	https://news.google.com/rss/articles/CBMiiwFBVV95cUxPS3hlb3BDM2JBNWV3Szd6dWF6UVV5UmhNRUhnUGg2RzVmVmJ2OHhIcmNQZm5OZHdOdGQ5dzRQdlVMZ1I1MC1vd0p3ZjRRVkRja1E1Sm51NHBEMVd2QU5oNDJ1S0lGUEM0aGtEWTR6S1lwdkRNdmhQemJ2U09JSVVPZFgyNXZBbnJfUEww?oc=5	自然離世	-
 2026-11-03	葛萊美提名男星驚傳離世！「信差合唱團」創始團員全落幕	https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRQmZkOVgweHRfOEZzSTdyemU5SmNIcXFWU0pXYjVudDREcXdXMUI0cElNV3pDdGw0QU44U2JfOS1XdU53eXdDNnZQZlNEdkRodXllR2wyaTdDZ9IBX0FVX3lxTFBjNVZOZW9SU3g4VzZ4ZE8tUjVQLVVNekFHbkdpYjJHVk11Vmt3OHpGdmJPTzZrc0hqS1J3VDVhUTRza3R6d1o0TG55Y1dmVEUtY3VBdkZYUEdkdmxoelAw?oc=5	自然離世	-
+2026-11-03	腸胃及肝臟科專科醫生張世華離世 病人紛留言悼念：世上痛失一個非常好的仁醫	https://news.google.com/rss/articles/CBMi7wNBVV95cUxNR3RwNkFuRjZ3R3R5RFFjYnoxLWVEZlp3amdkNm1tU2FnVUVMaENkTFRQTGNiM2oweXN6WGNzREtOMHNGc0dOUVNiZTc4cHBnbkhtelFPTFRZNF93T2ZKU1d3Nm1BUzNJRTFwMTd6UDFYVzk5bHpmU3F3ZlhCNHF5M0RNeFRORTYwcEJrcWxYNlJxTVBsR2pLWEg5QmxjV2plUVVrS2d4VmNBbnZzaDl0Z2ZxdmFieHIwX0RwdjF3ODkwSUpRbU5Ec1V0VHpBTks2ZEFoQl9NUEk0VnRTVXFoUVBrYkxFM2NBbFdSVWZHVGlsMGZFbEVSakJ5eEN4SERwMnd0cGgxWkVUaWwzT2pfbXRiOUt6R0k0T3NmS0lVV0FtNm4xNWpIUDM2ZWdDVENmZHpPSTlJRE9haDVxNGRQXzhWQklvc295c2JWOGJxUE1HOTdGRmJfSDNGQ3JpRHhabm16YklEdml2ekR6Nm1sdGREN0kyMlExelB1RFFJc3FDM2UwQ21TSV9KVzY4eEZLRm5naE1tWUNsUVdDWE0tc1lQZU16Z25INXdPTzJmelJMajdYUjRjNVBqNUpFNFF5aGpsWU9wVm9zVlR1SktUdHZKQV9qNFVlQkFiNUhYZzVBck9OMlRPVUxFZ2VRZk0?oc=5	自然離世	-
 2026-11-03	爸爸病逝半年！「台劇女神」拍戲突泛淚：我好想找他 痛悔昔賭氣太多年 | 三立新聞網	https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xdjVUdzFDMUt6LWU4UFNTLWlTVHJDTDlHVzlZWFlCOHRpNlRKS0JSWUVyN3IwNnlfY2ZtVjg1RzhCcDYyalpNNTdTSXZIWDJCckpIbE53?oc=5	自然離世	-
 2026-11-03	無人機配AI科技出殯 故人乘仙鶴「真聲」告別	https://www.exmoo.com/article/267513.html	未分類	-
 2026-11-03	汪道涵長子汪致遠逝世 享年85歲	https://money.udn.com/money/amp/story/5603/9854311	自然離世	-
@@ -356,6 +357,7 @@ var DATA_DEPARTURE = `
 2026-10-28	岑浩輝對劉延東病逝表示深切哀悼	https://news.google.com/rss/articles/CBMib0FVX3lxTE1VZ1BjOTI4VjJqbXFEaVZWbG5ZX0hNd0t5ZnR2RU96dHZoZWQ0aU9JbXg5Qi1wUHNVOEJyc3ZUZHVUMWRhSVRKLXR6eGdNVzF5UHhxUkZ5M0NVTjFMaFliaV9LbjJxcHpaZzMxVWgzcw?oc=5	自然離世	-
 2026-10-28	女兒輕生亡！美46歲真人秀女星陳屍浴室 遺體旁見「白色粉末」	https://news.google.com/rss/articles/CBMiT0FVX3lxTE90bm0tMUx5clpSQjRPSzRxTFdvSW5ZZjFOcFd4ZnMxaEtaOTRPN0VZWVRVX1hzS2Q1eDItQ3lLdC1nY3pfZWFRb2NWdC03N1E?oc=5	離世	-
 2026-10-28	報告：加拿大近年平均每年約4000宗死亡與山火煙霧相關	https://news.google.com/rss/articles/CBMi9gJBVV95cUxPVUkwV1REbXB1UmItVWFvZHVMcnROdXFmTGh2dXBCMmthTXdXa1pOMzBlUllXNWdSZWdfNS1lY2JiaHNGWjVZMlFGNU1qUlZqV2lPQ1kyRlhGYkhQMWpSc1dFdFV6OElLVDIwRk5FbWxvQjdLaGtDZ3FRSXloOG9HWjhhUUJZdkxHTXZaSEhSYUIwM2tBSkJOSmdTWUlMRmRUZ1I1ZlVSNWk3UkFfWUd2bHhOLWU0Uk9CUS1rcGlHMEw4MkNoLWgzOS01ckptdGllaEhoWTRsa3lYUmdRampkZlZWVG8wWjlOaVI2V3hPN2VJWG5qV1NzZ0ZpMDg5YnBjbDNqeVJZQnpkWWJXbnROWVlMdC1fVnA3Wk1QdUtiMFF3ejhZOVFnSzBMQWUxUmRBSXVFRVN3emlvLWZ6STF5RWt3a3RzNllnNGF6MzR6RDNVVzhJRFhZaHlyUWRianNVc1hOQV9hc1lfV1p4QlFxak51ZXEyZ9IBjAFBVV95cUxPUlhEaVUxNEVJbjkyOVFiZ0JyVktPaldSRGN5bnowd2I2Ullud05RQUV0NUFGWWQ0Uk5FZTdnc0NEUkU5MFdtXzE0ZlVEaS1lTkdYOUtLcVdlNDBTQ2FVWkxIWWp4WWZMU242N0RUQVNJeEtVYV85WkZ2bUJyZ3FwckFLR2hVay04RHk2NA?oc=5	自然離世	-
+2026-10-27	河口湖台女遭割頸命案！丈夫涉「殺人」落網收押...詭替死者買2保險	https://news.google.com/rss/articles/CBMiqgNBVV95cUxNTTBRekF4bnhLeVFwcXJoRDRkWHZsa09SMTZUSTRwa2Y4NmdqYkdTWTUtNVJVc0VrUnVaN3lqRVQxSE1BYWpsY3ZjQllaMVhXRERoVnc4Z3BxX0VxWmctWFRkUnpXc2tMZDFsNTR5eHlmeGZUdVlqSUNlb0NiQnVHUlQ0NUZUTlpuNGlObjlSQmt2OEplMng4Z0NCTnZGSGdNSG54YkdMSXpSbGZrdTYtN2hCM2pDX3FZaWJyRFRWX3pEeWpYR0V0ZzNQTkpPUGtfLXozbkRfRHZuUy1ZQVM0d1p1U25HdnF6NFZkbmF5OGEwNjhXM21UYWM5TXVreHpOWmpOVk0yX1lxNEZfdGI4bTJOVGp0TERHTkR2RnF5Wks4Rm8xZjN1RmgtTUQtQWZPWFk1bTJ0MDE0ZndlNzhTLTZxVldKUnktSnpOSUVpZTBKalNQTU9wQVRKbDdDZEdaTElwSHBucVdGWjhzMTJONlBvRWVTZXdTSHRZYzhHWlZpOXprOE5lNlozbWw1VUI1NFFGYWdVa01TQ0JJSTlwcWwwY0hLQjg1d0E?oc=5	離世	-
 2026-10-27	今年前8月交通事故死亡降2.8% 高齡者死亡卻年增3％ | 上報	https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YQUU4N050VWFtNUJMMC1qN0Q3RzlYd2txZzYxZXFGaUV6bFBnb0I1N1dZWHh4NWdTNWxMRk5leFE5V0ZuX19NREZyNkJNbFd4WVg3bGtn?oc=5	自然離世	-
 2026-10-26	福田康夫離世：中學就讀《論語》 曾致力於加強中日關係- 國際	https://news.google.com/rss/articles/CBMid0FVX3lxTE42OVk3LWpjaUV1NTc1OFBvenY0WnNDWHg5bGpmTUtaaGFyekg2aHpnbUc0TmhXZWpaaVpOTnVPUldTQXM2bEp1NEh3UzBQWmhGWEtxczRXcHpQQS1mb1BLdDJEODgzLVM2WjljYlAxVlNtelM5elNv?oc=5	自然離世	-
 2026-10-26	沈大師沈振盈離世｜羅尚沛淚崩憶最後一面 通波仔後精神有異見暈	https://news.google.com/rss/articles/CBMiyANBVV95cUxOLTJKcl9faXpiRTVqcUZlSmMtTGNLZjVId2hyMldUX2M5QUhEbGFSQUxHTlpXbUw3TmgwbTNMUlRHeHB0cFVKX2NKOGEybEwtUDNNeDdlV1FCWjZBaDVIcE5SZEI0ZUF6M0lKM3RwaXRIT1kwTUV1OGhqV1ZsdkpwUzNBYl9UMXV3MkZuQTYyUWhxWnM5UHBtb3FvZF9VTFJTYjQ1UHdEZUdic2U1Um82NmJQWlprQnBKYVBGTG9PZWJIZTJaVi16Z2tyYktHN0J3ckpfVFlWUkt1NEo2WGcxV3Zoc3Y4YXlqZnA3S3VLOWpkUmt0a19sMmtvZWhTTjJGa3drUzY1SE9ZeTlBQzJNbkxxZURjeVdVYVJGOGkwUHI5RUtTRnU2b0hBNHVfc0NjVGJnUkJlNUJaQ2dQcWhHZ0haSU1QYjVCQ2pzeXV1b3R4LXgyYnpzT3BVcnd0SC11TEpXMFliUkRlSjN6X1VSbDNNVFNKdW41dS1aYUw1Z3BXNGtOOEhVOERxR0hxMTZpNGY3V3l5ajBBM2s2eUd5dDhXYzhLSURseHRQdG1rRy1paVhZbHQ0SnRTUWRCa2sxcHFfOFlPeFc?oc=5	自然離世	-
@@ -365,7 +367,6 @@ var DATA_DEPARTURE = `
 2026-10-24	新北新莊工地意外2電梯工人墜樓亡| 社會	https://news.google.com/rss/articles/CBMiX0FVX3lxTE12bzhMeWhJRUs0TWdSRHhtcmlVc0RabjVOYXlUMGswNmhJaWdSRTRTR0hPaDBRNURHTmhZM2xUMzJ0V2VGb0pmQjdDRTdlUS1wQlJjQWpNbW5BM2FOWmhB?oc=5	離世	-
 2026-10-24	才剛甜嫁8個月！34歲實境秀女星安妮卡乳癌病逝 粉絲湧社群哀悼 | TVBS	https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fNWJEaUdWR05pdEtVaUxTeWhROUxma0hiYkFnM0tMTFBac1NKQng5S25ZSHhPb3Q2ZWxoU2gtRV92OUtvSE1MaGVuRTVqWlNPVEcxc3Zn?oc=5	自然離世	B
 2026-10-23	與村上春樹齊名 日知名作家證實離世	https://news.google.com/rss/articles/CBMiigFBVV95cUxORmc2VDlQM1J3Z1p3QWJhVERjdldMX0picVl4VkFNeEpPeTN3QXU3Wk01dUZaREp4N2RQQy0zdmRqaURwSkFZY0ZwWVVBSlJDNXBUTlBUX1luNUtGRWJtYjM3bEJ6YzlERDFuWDdtdmVpOTl6dU9qUWZhUlRwTms2Vm5leHpqZzdYbUE?oc=5	自然離世	A
-2026-10-23	河口湖命案最新！台女堅稱「參團才與死者變熟」 手腕有輕生痕跡	https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSZ29VMm14R0hQaXlQaGE3LUNnMHBrdms1ZU43d0RnMDJoeWdpVWtGR0dKdEZSTVduQTJvWFlhejFqUlFyNHl0emZVbWRBbFo4U3c?oc=5	離世	B
 2026-10-23	林韋君父延誤就醫「大腸癌擴散病逝」 醫嘆：癌症不等人	https://news.google.com/rss/articles/CBMi3wJBVV95cUxNNUJRTzlzZXlYQUhnNUFBZGV3VWNRVEJNZkVheUtiSy1YVVB1OVZNMTZtWFd5MEQ1LXI2RFNtUXZIazBaOEUweUUxWUhINnJCbWt4RUJNU1EtQ1hmOFdUVU9aQXlaa2lhcEZmOE41emRYSVNoWjdFSUJPOGZvbWNLaXFYVkZKazFxei1BT1RoTnJmNElweU0yU1FrNDdfWU9YUzVHUEpnVThlNktwclVCaUxtSzZPN3lOS3MySkpHdVVkQ3JMVWdDT2FsTTJ0c24wcFpJZFBHMVVkVG5RQ1ZWbURCN0dLdmdHZXlnalU3V3lVUlJZRDE3Rm02TmFtNms0MHo0RWRxczNJdXJXSmViT2hCVm5wdFJHdDdSMjdQTFdqdUtJWHNiSDM2U1VMTmZ5Qk9mZ1RZamxyVHZlejZXanRseldHazgzdHA2TGVNZ2dqb1BJWlFJaVNFLTlkVmM?oc=5	自然離世	B
 2026-10-23	朱振國離世｜警隊舉行最高榮譽喪禮 長沙灣分區警署道別後安葬浩園	https://news.google.com/rss/articles/CBMiwANBVV95cUxPODE4eWRmemRTcTNmX0xaeDdYckNyQWNMb1YwcG51c1lqRkJOOWQ1XzZIOTU0a2ZQTXA3dTJNVDZqS2dTS3hRWmpNZ2dSTHJraThmbkVFbXhJOWJWQ04tcXlNSTN2QTVFZmUyeTlJTWEySmo0UTN5VFh2dUtadEo0TWhlR0otT0EyckZ6V0xBVDU5TVBlLThZS3ZiUmVwdldadWFaQm1MS3JLTm9BUl9ackJoUXo2WnJlajUyaFRETmFHVHRyQktWclROQVR4WWI1QzJKbXBjSk9mZWhBT254LWs4bENld0VydEoybkwtaEdXcFFjMTVkR1pKTWpPUFlZYmJYNTNLUWdoQnMtMUVFU29jblhKdUdSME1xc2VoNkRPdTA0eUZqRTBvdjExRUdRaTF3WEFvb0swdXE2ci1hY2dGajEwLW1iNW5WNEdnSkhGcm5tM2JjUFZMV3I0MHl1UlVOcmg5UlUzNG83M08zekdIak95MzhjQWdtSTFOWDdMbFNvYm9kYkRFUDZFRkQtaUpXLTN0dTMwdTAzUjkxaWhRZ2t3WUlkQVp4T0RXdGJnZFdIcVVuVDk1RlRTOERr?oc=5	自然離世	A
 2026-10-23	徐玄振新劇開播前傳噩耗！經紀公司證實「父親離世」 認了：正準備治喪	https://news.google.com/rss/articles/CBMiSkFVX3lxTE5Tek1BbEsxazQ2dmhtNDM1c0s3dHlOdHZJWDZCVlBkNG9sYW11TjJ0RWJVdm1xOE5hSERzc0sxcG5iWkNUbkVhTHV30gFfQVVfeXFMUElGY2tKc0pSZG9ncHdxVGxZRjJuTzNIc1dETVNDRjNxUEZteWtWNXdJMjJfUGZwV1Vxc0hzWGw1OXM3S0N5V0xvZDVtLUY1N24tcmZfOUZDV1FYMkN3djg?oc=5	自然離世	A
@@ -496,25 +497,23 @@ var DATA_DEPARTURE = `
 2026-09-05	討論牆 | 板橋開業30年眼科「院長突病逝」即起停診 在地人不捨：從小看到大	https://today.line.me/tw/v3/posts/list/article/gzRRola	自然離世	B
 2026-09-04	中國公民在菲羈押期間離世我使館要求查明真相嚴肅追究- 國際	https://www.wenweipo.com/a/202609/04/AP6a9a2994e4b01d54a281c141.html	自然離世	A
 2026-09-03	美國明尼阿波利斯市中心爆槍擊 釀2死6傷兇手當場死亡	https://www.stheadline.com/realtime-world/3611112/美國明尼阿波利斯市中心爆槍擊-釀2死6傷兇手當場死亡	自然離世	A
+2026-09-03	維珍尼亞州小學槍擊案 槍手傷教職員後自殺	https://www.bastillepost.com/hongkong/article/16692035-維珍尼亞州小學疏散-警方應對緊急事故	離世	B
 2026-09-03	熱浪侵襲德國 夏季高溫死亡數破1.6萬人再創新高	https://www.worldjournal.com/wj/amp/story/121480/9733578	自然離世	A
 2026-09-03	台大急診婦等12天病逝！衛福部、台大午餐會2大共識拚年底前上路	https://news.tvbs.com.tw/health/4016670	自然離世	B
 2026-09-03	劉兆銘離世｜眾星發文悼念陳法蓉難忘「父女情」 謝君豪憶宗師向自己鞠躬 張達明曝光珍貴短訊	https://www.stheadline.com/film-drama/3611198/劉兆銘離世眾星發文悼念陳法蓉難忘父女情-謝君豪憶宗師向自己鞠躬-張達明曝光珍貴短訊	自然離世	B
 2026-09-03	劉兆銘離世｜晚年深受7種疾病困擾 去年10月最後露面 西裝筆挺笑容溫暖	https://news.tvb.com/tc/1193132-%E5%8A%89%E5%85%86%E9%8A%98%E9%9B%A2%E4%B8%96%E6%99%9A%E5%B9%B4%E6%B7%B1%E5%8F%977%E7%A8%AE%E7%96%BE%E7%97%85%E5%9B%B0%E6%93%BE%E5%8E%BB%E5%B9%B410%E6%9C%88%E6%9C%80%E5%BE%8C%E9%9C%B2%E9%9D%A2%E8%A5%BF%E8%A3%9D%E7%AD%86%E6%8C%BA%E7%AC%91%E5%AE%B9%E6%BA%AB%E6%9A%96	自然離世	B
 2026-09-03	劉兆銘離世｜1991年合作《今生無悔》成為經典 與天王黎明情同父子	https://news.tvb.com/tc/1193142-%E5%8A%89%E5%85%86%E9%8A%98%E9%9B%A2%E4%B8%961991%E5%B9%B4%E5%90%88%E4%BD%9C%E4%BB%8A%E7%94%9F%E7%84%A1%E6%82%94%E6%88%90%E7%82%BA%E7%B6%93%E5%85%B8%E8%88%87%E5%A4%A9%E7%8E%8B%E9%BB%8E%E6%98%8E%E6%83%85%E5%90%8C%E7%88%B6%E5%AD%90	自然離世	B
 2026-09-02	陳觀泰逝世｜敖嘉年盼恩師往生淨土：佢係好幽默嘅師傅	https://www.am730.com.hk/娛樂/1050861/陳觀泰逝世-敖嘉年盼恩師往生淨土-佢係好幽默嘅師傅	自然離世	B
-2026-09-02	老婦等無床病逝 台大急診日減50人 | 自由電子報	https://today.line.me/tw/v3/article/PG559E5	自然離世	B
 2026-09-02	日本「首位太空人」秋山豐寬病逝 宇宙連線「脫口而出」成經典	https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60386106/%E6%97%A5%E6%9C%AC-%E9%A6%96%E4%BD%8D%E5%A4%AA%E7%A9%BA%E4%BA%BA-%E7%A7%8B%E5%B1%B1%E8%B1%90%E5%AF%AC%E7%97%85%E9%80%9D-%E5%AE%87%E5%AE%99%E9%80%A3%E7%B7%9A-%E8%84%AB%E5%8F%A3%E8%80%8C%E5%87%BA-%E6%88%90%E7%B6%93%E5%85%B8	自然離世	B
 2026-09-01	金馬影帝陳松勇病逝5年 贈印尼看護近百萬遺產 傳1年花光再打工	https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60385618/%E9%87%91%E9%A6%AC%E5%BD%B1%E5%B8%9D%E9%99%B3%E6%9D%BE%E5%8B%87%E7%97%85%E9%80%9D5%E5%B9%B4-%E8%B4%88%E5%8D%B0%E5%B0%BC%E7%9C%8B%E8%AD%B7%E8%BF%91%E7%99%BE%E8%90%AC%E9%81%BA%E7%94%A2-%E5%82%B31%E5%B9%B4%E8%8A%B1%E5%85%89%E5%86%8D%E6%89%93%E5%B7%A5	自然離世	B
 2026-08-31	（有片）梅媽離世｜梅啟明：打算將母親與阿梅一同安葬- 港聞	https://www.dotdotnews.com/a/202608/31/AP6a950f5ae4b04b6c5d38656c.html	自然離世	B
 2026-08-31	梅媽離世︱梅艷芳信託基金母親去世後全數捐出梅啟明冇錢分欲動用基金：我係唯一一個仔	https://topick.hket.com/article/4185749/%E6%A2%85%E5%AA%BD%E9%9B%A2%E4%B8%96%EF%B8%B1%E6%A2%85%E8%89%B7%E8%8A%B3%E4%BF%A1%E8%A8%97%E5%9F%BA%E9%87%91%E6%AF%8D%E8%A6%AA%E5%8E%BB%E4%B8%96%E5%BE%8C%E5%85%A8%E6%95%B8%E6%8D%90%E5%87%BA%E3%80%80%E6%A2%85%E5%95%9F%E6%98%8E%E5%86%87%E9%8C%A2%E5%88%86%E6%AC%B2%E5%8B%95%E7%94%A8%E5%9F%BA%E9%87%91%EF%BC%9A%E6%88%91%E4%BF%82%E5%94%AF%E4%B8%80%E4%B8%80%E5%80%8B%E4%BB%94	自然離世	B
 2026-08-29	網傳肝病返台治療離世？《超偶》徐杰戰友藍德發聲澄清真正死因	https://stars.udn.com/star/amp/story/10088/9721378	自然離世	B
 2026-08-29	桃莉芭頓離世 歌曲播放量一路暴增 創全球單日新紀錄	https://www.worldjournal.com/wj/amp/story/121232/9721587	自然離世	B
-2026-08-29	健康網》法蘭克福機場員工因「瘧疾」死亡 疑瘧蚊隨客機飛入	https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1QmpidndITkJSYzB2Zzd5WGVkRWZYMHFyazBlWmNvc0M4dTlLRWJKTzBtbnI3ZzYzWjgyR3BleFZxZFFTb3dFNDFieE5IWGI4ZHJ4YXdSSUZHNTR3S0VyOGR1VmQ?oc=5	自然離世	-
 2026-08-29	主導血腥屠殺 「波士尼亞屠夫」病逝	https://www.cna.com.tw/video/news/4356163	自然離世	B
 2026-08-29	一个月三次预谋杀妻！反复埋伏、伪造意外死亡仅判死缓！舆论哗然	https://m.sohu.com/a/1068955212_581294?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334	離世	B
 2026-08-28	走過余苑綺病逝痛楚 李亞萍相隔5年首度外景落淚自責：我太自私了 | CTWANT	https://today.line.me/tw/v3/article/kER5XaL	自然離世	B
 2026-08-28	莊思敏莊思明母親逝世｜莊思明再發文悼念亡母 感謝媽咪強撐出席婚禮：無價嘅禮物	https://topick.hket.com/article/4184329/莊思敏莊思明母親逝世｜莊思明再發文悼念亡母 感謝媽咪強撐出席婚禮：無價嘅禮物	自然離世	B
-2026-08-28	挪威國王哈拉爾五世病逝 王儲哈康即時繼位 (15:37) - 20260828 - 國際	https://news.mingpao.com/ins/%E5%9C%8B%E9%9A%9B/article/20260828/s00005/1787901889947/%E6%8C%AA%E5%A8%81%E5%9C%8B%E7%8E%8B%E5%93%88%E6%8B%89%E7%88%BE%E4%BA%94%E4%B8%96%E7%97%85%E9%80%9D-%E7%8E%8B%E5%84%B2%E5%93%88%E5%BA%B7%E5%8D%B3%E6%99%82%E7%B9%BC%E4%BD%8D	自然離世	A
 2026-08-27	老人獲店主幫扶後離世 家屬一度索賠終退款道歉	https://hk.on.cc/hk/bkn/cnt/news/20260827/bkn-20260827170554280-0827_00822_001.html	自然離世	B
 2026-08-27	徐杰離世│27歲美聲小歌王7月病逝 消息8月曝光：家屬低調辦喪事	https://news.google.com/rss/articles/CBMiqwNBVV95cUxNalhReFJ2cDI0WHRET3JQcnZsb3F5RVpSQWlZNndjd19rSFNsWDMtNEhTampieS1xODhyX3dXNm1jdnlWeG5uMXFpYkY4NUxpYkRxQjJJQTdsQXdDYW81eXo5OUpFLVoxTzA4ZDZ6djV4MEhVUmpUMldKZWZtSndDN0ZmQ012OVNnRnRJR2lwTDYxUHZxZk5aVElRYWRPSml5X2ZCdkdaMWlKREZaTjF2OW83VXl2U0VIVWtRaHZZbzBEdVNQaVhRcnEybjQ5R0FWakx6TklkNHJGZ1YzeHRWS0lqRmpyQnBjUUVWSGpSRTJ6R1NFUG82TkZMQklXRUc4UENRZnFyTGp0ejBDdkZvN2M3QW5oRzg4SHdOUnZkcGpBMWZ3Vy1lOFF4RXR2bmJUWnhXMEtUWlpLOFh1RmRaZzhhaTdrX1I3WUVfdU1JXzIzNGRIa1E1TlQ4VW5nTElncFJWMmMxSmFxRlp5NHN3N0VXZlgtbXhUbElWa1hCWldsSkkyMjJnVjBsRDIzRHJ3VXZCZXA0cjd1NHB5dFRnM2dnQUd2R1RpZDJJ?oc=5	自然離世	-
 2026-08-27	埃及少男生吃3包即食麵腸劇痛不治 醫生︰腸阻塞易脫水增死亡風險	https://ufood.com.hk/restaurant/news/detail/20074651/%E5%9F%83%E5%8F%8A%E5%B0%91%E5%B9%B4%E7%94%9F%E5%90%83-%E5%8C%85%E5%8D%B3%E9%A3%9F%E9%BA%B5%E7%AA%81%E5%8A%87%E7%97%9B%E5%BE%8C%E4%B8%8D%E6%B2%BB-%E9%86%AB%E7%94%9F%E7%B1%B2-%E7%A8%AE%E4%B8%8D%E9%81%A9%E6%84%9F%E6%81%90%E5%B1%AC%E8%85%B8%E9%98%BB%E5%A1%9E	離世	-
@@ -547,6 +546,7 @@ var DATA_DEPARTURE = `
 2026-08-19	36歲美國女星猝然離世，好萊塢童星流水線又一件“犧牲品”	https://www.chinesepress.com/2026/196595.html	自然離世	B
 2026-08-18	麻州女作家涉家中警員死亡案遭通緝，曾著書讚揚警察	https://www.singtaousa.com/2026/08/18/news/usa/woman-who-wrote-book-praising-police-officers-is-wanted-after-cop-died-in-her-home/	自然離世	A
 2026-08-18	陳盈潔病逝「人生最大遺憾」曝！ 晚年留債務律師揭「1關鍵」債權人恐追不回	https://news.tvbs.com.tw/entertainment/variety/4008918	自然離世	B
+2026-08-18	​菲律賓發生校園槍擊案已致2死 槍手為學生事後自殺	https://www.orangenews.hk/international/VSc9X21/菲律賓發生校園槍擊案已致2死-槍手為學生事後自殺.shtml	離世	A
 2026-08-17	父病逝兼2份打工！逆境女大生獲海員全額獎助 扶持上船	https://www.chinatimes.com/realtimenews/20260817002047-260421	自然離世	B
 2026-08-17	余宇楷醫生離世丨「流氓俠醫」余宇楷2月離世 名醫世家4兄弟行醫濟世為懷 曾分文不收為弱勢社群做手術	https://topick.hket.com/article/4177474/%E4%BD%99%E5%AE%87%E6%A5%B7%E9%9B%A2%E4%B8%96%E4%B8%A8%E3%80%8C%E6%B5%81%E6%B0%93%E4%BF%A0%E9%86%AB%E3%80%8D%E4%BD%99%E5%AE%87%E6%A5%B72%E6%9C%88%E9%9B%A2%E4%B8%96%E3%80%80%E5%90%8D%E9%86%AB%E4%B8%96%E5%AE%B64%E5%85%84%E5%BC%9F%E8%A1%8C%E9%86%AB%E6%BF%9F%E4%B8%96%E7%82%BA%E6%87%B7%20%E3%80%80%E6%9B%BE%E5%88%86%E6%96%87%E4%B8%8D%E6%94%B6%E7%82%BA%E5%BC%B1%E5%8B%A2%E7%A4%BE%E7%BE%A4%E5%81%9A%E6%89%8B%E8%A1%93	自然離世	B
 2026-08-16	雅琴看世界-朱鎔基98歲病逝！改革派象徵走入歷史舞台 0816	https://taiwandaily.net/%E7%86%B1%E9%96%80%E5%BD%B1%E9%9F%B3/152465/	自然離世	B
@@ -602,7 +602,6 @@ var DATA_DEPARTURE = `
 2026-07-30	高雄知名婦產科醫師王威揚病逝 病患不捨喊他是「最溫柔醫師」	https://udn.com/news/story/7266/9660744?from=udn_mobile_indexrecommend	自然離世	B
 2026-07-30	3名核心人物一年內病逝，是巧合嗎...(#01J) 【台積電共諜3關鍵人「1年內全死亡」 陳又新：那些人瑟瑟發抖】 （圖／記者劉耿豪攝）	https://www.facebook.com/ETtoday/posts/3名核心人物一年內病逝是巧合嗎01j台積電共諜3關鍵人1年內全死亡-陳又新那些人瑟瑟發抖圖記者劉耿豪攝/1509258434566570/	自然離世	B
 2026-07-29	長安邨男子疑受財困所逼 梯間飛墮平台殞命	https://hk.on.cc/hk/bkn/cnt/news/20260729/bkn-20260729191007340-0729_00822_001.html	未分類	B
-2026-07-29	台中市大甲區福來診所傳出噩耗，47歲院長陳世倫醫師不幸離世，診所遵照其生前遺願宣布永久歇業。陳醫師曾任大甲李綜合醫院皮膚科主任，去年返鄉開設診所深獲在地鄉親...	https://tw.news.yahoo.com/震驚-大甲名醫猝逝-開幕週年才剛落幕-6天前仍分享影片惹鼻酸-233500765.html	自然離世	B
 2026-07-29	中國90後貨車司機服務區離世 3天後才被發現	https://www.epochtimes.com/b5/26/7/29/n14819501.htm	自然離世	B
 2026-07-28	詭異！共諜丁小琥案關鍵3人陸續病逝 爆陰謀論 | 自由電子報	https://today.line.me/tw/v3/article/2Dq6zxj	自然離世	B
 2026-07-28	美國西雅圖槍擊案3死4傷 警方懷疑多人犯案其中一名槍手死亡	https://news.tvb.com/tc/1185480-美國西雅圖槍擊案3死4傷警方懷疑多人犯案其中一名槍手死亡	自然離世	A
@@ -750,7 +749,6 @@ var DATA_DEPARTURE = `
 2026-06-02	愛荷華州家庭糾紛釀血案！男槍殺6家人飲彈自盡 2童遇害	https://www.ftnn.com.tw/news/550453	離世	A
 2026-06-02	NBA/曾領姚明豪奪22連勝 千勝名教頭阿德爾曼離世	https://tw.sports.yahoo.com/news/nba-曾領姚明豪奪22連勝-千勝名教頭阿德爾曼離世-015825054.html	自然離世	B
 2026-06-02	Azusa警車內身亡男子被定為意外中暑死亡- 南加社區- 新聞	https://www.chinesedaily.com/article/detail-691529.html	離世	-
-2026-06-01	首通過「鏡子測驗」捲人權爭議 傳奇智慧象Happy高齡55歲離世	https://pets.ettoday.net/news/3175566	自然離世	B
 2026-06-01	飛機空氣動力學家顧誦芬院士逝世 曾主持研製殲-8戰機	https://www.orangenews.hk/china/VLHOkJy/飛機空氣動力學家顧誦芬院士逝世-曾主持研製殲-8戰機.shtml	自然離世	B
 2026-06-01	等不到畢業典禮 吳中純病逝後獲授學位 梅聖旻一句話逼哭眾人	https://ent.ltn.com.tw/amp/news/breakingnews/5456936	自然離世	B
 2026-06-01	狠母神隱多年！自閉兒病逝姑姑獨扛怒討108萬照護費- 社會	https://www.chinatimes.com/realtimenews/20260601000019-260402	自然離世	A
@@ -817,7 +815,6 @@ var DATA_DEPARTURE = `
 2026-05-14	《拳霸天下》舊拍檔離世 尚格雲頓哀別「好兄弟」	https://hk.on.cc/hk/bkn/cnt/entertainment/20260514/bkn-20260514230103949-0514_00862_001.html	自然離世	B
 2026-05-13	討論牆 | 資生堂千金李宓「13歲女兒」病逝！痛剪15cm長髮淚崩：陪我度過憂鬱症	https://www.mirrordaily.news/story/60802	自然離世	B
 2026-05-13	姊姊病逝遺產3976萬元 弟弟全拿！病殘女兒只得到一支手機	https://news.nextapple.com/international/20260513/23681C762921261A4FACA2ADAC030495	自然離世	B
-2026-05-13	何超蕸病逝｜黎芷珊憶表姊妹情深 嘆走得突然 讚善良無架子 (19:24) - 20260513	https://ol.mingpao.com/ldy/showbiz/latest/20260513/1778670781860/何超蕸病逝-黎芷珊憶表姊妹情深-嘆走得突然-讚善良無架子	自然離世	B
 2026-05-12	高雄大寮低收入戶阿嬤病逝後捐款多個單位遺愛人間	https://news.ltn.com.tw/news/life/breakingnews/5433837	自然離世	B
 2026-05-12	才跟母親遊日…崔智友父病逝全家悲痛守靈 「下葬忠烈祠」生前暖舉曝	https://news.tvbs.com.tw/entertainment/3201909	自然離世	B
 2026-05-12	崔智友父親驚傳驟逝！與老公、女兒悲慟守靈 預計14日上午出殯	https://star.setn.com/news/1837219	未分類	B
@@ -952,10 +949,8 @@ var DATA_DEPARTURE = `
 2026-03-31	德州15歲高中生槍擊教師後自殺	https://www.singtaousa.com/2026/03/31/news/usa/texas-high-school-student-shoots-teacher/	離世	A
 2026-03-31	「紫衫龍王」扮演者離世 獨特面孔深入人心	https://www.ntdtv.com/b5/2026/03/31/a104081680.html	自然離世	B
 2026-03-30	顏慧欣病逝揭官場霸凌黑幕 藍營直球對決：誰負責？	https://tw.news.yahoo.com/顏慧欣病逝揭官場霸凌黑幕-藍營直球對決-誰負責-031742319.html	自然離世	B
-2026-03-30	資深女港星驚傳病逝 昔當史特龍保鑣成傳奇	https://www.worldjournal.com/wj/story/121617/9413111	自然離世	D
 2026-03-30	討論牆 | 發片前父親病逝！李吳兄弟悲曝「最大遺憾」母親以淚洗面惹鼻酸	https://today.line.me/tw/v3/posts/list/article/yzg6kgz	自然離世	B
 2026-03-30	討論牆 | 《倚天屠龍記》女星病逝！施明兒曝「生前對話」吞委屈拒改嫁	https://tw.news.yahoo.com/%E5%80%9A%E5%A4%A9%E5%B1%A0%E9%BE%8D%E8%A8%98-%E5%A5%B3%E6%98%9F%E7%97%85%E9%80%9D-%E6%96%BD%E6%98%8E%E5%85%92%E6%9B%9D-%E7%94%9F%E5%89%8D%E5%B0%8D%E8%A9%B1-%E5%90%9E%E5%A7%94%E5%B1%88%E6%8B%92%E6%94%B9%E5%AB%81-201700476.html	自然離世	B
-2026-03-30	女子因家暴離家出走13年 辦理離婚手續才知自己「2020年已死亡」	https://www.am730.com.hk/article/1022088	自然離世	A
 2026-03-30	哥離世才知有「嫂嫂」 弟24年從未見過! 獲判婚姻無效	http://www.msn.com/zh-tw/news/other/哥離世才知有-嫂嫂-弟24年從未見過-獲判婚姻無效/ar-AA1ZA0pP?cvid=69c8925e43804052b695d4779ee5519f&ocid=winp2fp&apiversion=v2&domshim=1&noservercache=1&noservertelemetry=1&batchservertelemetry=1&renderwebcomponents=1&wcseo=1	自然離世	A
 2026-03-30	台中清晨墜樓案 男子雙腿骨折不治身亡	https://www.msn.com/zh-tw/news/national/台中清晨墜樓案-男子雙腿骨折不治身亡/ar-AA1ZG7CY	離世	B
 2026-03-30	「日版邱淑貞」臥病13 年離世夫悲痛證實	https://www.msn.com/zh-tw/entertainment/news/日版邱淑貞-臥病13年離世-夫悲痛證實/ar-AA1ZlgwT?cvid=69c7d7e782614bc28dac41d56729113f&ocid=mailsignoutmd&apiversion=v2&domshim=1&noservercache=1&noservertelemetry=1&batchservertelemetry=1&renderwebcomponents=1&wcseo=1	自然離世	B
@@ -1144,6 +1139,7 @@ var DATA_DEPARTURE = `
 2026-01-17	鶼鰈情深!趙學煌癱瘓病逝 愛妻深情守護26年：我在， 你不要怕	https://www.msn.com/zh-tw/entertainment/news/鶼鰈情深-趙學煌癱瘓病逝-愛妻深情守護26年-我在-你不要怕/ar-AA1TY244?cvid=2fe704c67b9441c282966b25aec31a62&apiversion=v2&domshim=1&noservercache=1&noservertelemetry=1&batchservertelemetry=1&renderwebcomponents=1&wcseo=1	自然離世	B
 2026-01-17	柯文哲父親病逝 國民黨： 盼柯文哲節哀珍重	https://www.msn.com/zh-tw/news/national/柯文哲父親病逝-國民黨-盼柯文哲節哀珍重/ar-AA1zbpjn?apiversion=v2&noservercache=1&domshim=1&renderwebcomponents=1&wcseo=1&batchservertelemetry=1&noservertelemetry=1	自然離世	B
 2026-01-17	曹西平乾兒子「發現離世完整經過」曝光 丁寧揭他無痛苦、掙扎	http://www.msn.com/zh-tw/entertainment/news/%E6%9B%B9%E8%A5%BF%E5%B9%B3%E4%B9%BE%E5%85%92%E5%AD%90-%E7%99%BC%E7%8F%BE%E9%9B%A2%E4%B8%96%E5%AE%8C%E6%95%B4%E7%B6%93%E9%81%8E-%E6%9B%9D%E5%85%89-%E4%B8%81%E5%AF%A7%E6%8F%AD%E4%BB%96%E7%84%A1%E7%97%9B%E8%8B%A6-%E6%8E%99%E6%89%8E/ar-AA1U2gxT?cvid=2e4d880995884e8be331bced2ca1b57d&apiversion=v2&domshim=1&noservercache=1&noservertelemetry=1&batchservertelemetry=1&renderwebcomponents=1&wcseo=1	自然離世	B
+2026-01-17	剛從中國回來! 11歲女童買完包子「叫一聲」 離世家屬慟拔管今解剖	http://www.msn.com/zh-tw/news/national/剛從中國回來-11歲女童買完包子-叫一聲-離世-家屬慟拔管今解剖/ar-AA1UdLEx?cvid=431f451306e84596e8d5749c4d38989d&apiversion=v2&domshim=1&noservercache=1&noservertelemetry=1&batchservertelemetry=1&renderwebcomponents=1&wcseo=1	自然離世	A
 2026-01-16	PTU男警遴選飛虎隊身故 今榮譽喪禮出殯安葬浩園 家屬傷心拭淚	https://www.hk01.com/%E7%AA%81%E7%99%BC/60313243/ptu%E7%94%B7%E8%AD%A6%E9%81%B4%E9%81%B8%E9%A3%9B%E8%99%8E%E9%9A%8A%E8%BA%AB%E6%95%85-%E4%BB%8A%E6%A6%AE%E8%AD%BD%E5%96%AA%E7%A6%AE%E5%87%BA%E6%AE%AF%E5%AE%89%E8%91%AC%E6%B5%A9%E5%9C%92-%E5%AE%B6%E5%B1%AC%E5%82%B7%E5%BF%83%E6%8B%AD%E6%B7%9A	未分類	A
 2026-01-16	73歲中國棋聖聶衞平病逝金庸師父 曾連勝日本國手創神話	https://www.hkej.com/dailynews/cntw/article/4298540/73歲中國棋聖聶衞平病逝	自然離世	B
 2026-01-15	賀嬌龍不幸離世意外墜馬致頭部嚴重受傷- 神州 - 香港文匯網	https://www.wenweipo.com/a/202601/15/AP6968224de4b069b7ebf84fe1.html	自然離世	B
@@ -1288,7 +1284,6 @@ var DATA_DEPARTURE = `
 2025-10-14	美執法部門據報用全身拘束器押解非法移民 不排除與多宗死亡案例有關	https://news.tvb.com/tc/799513-%E7%BE%8E%E5%9F%B7%E6%B3%95%E9%83%A8%E9%96%80%E6%93%9A%E5%A0%B1%E7%94%A8%E5%85%A8%E8%BA%AB%E6%8B%98%E6%9D%9F%E5%99%A8%E6%8A%BC%E8%A7%A3%E9%9D%9E%E6%B3%95%E7%A7%BB%E6%B0%91%E4%B8%8D%E6%8E%92%E9%99%A4%E8%88%87%E5%A4%9A%E5%AE%97%E6%AD%BB%E4%BA%A1%E6%A1%88%E4%BE%8B%E6%9C%89%E9%97%9C	自然離世	B
 2025-10-14	獨／長榮空服員病逝今告別式！同事悼念文湧入曝：永遠記得妳的開朗	https://www.ftvnews.com.tw/news/detail/2025A14W0137	自然離世	B
 2025-10-14	14日,据金浦警察署透露,前一天下午6时30分左右,消防当局和112接到了30多岁A某在金浦市某私人露营地死亡的报警。	https://www.mk.co.kr/cn/society/11440599	自然離世	B
-2025-10-13	空服員抱病上班逝世 工會顧問爆：長榮2025年勞檢裁罰高達288萬	https://www.nownews.com/news/6741674	自然離世	A
 2025-10-13	空服員抱病上班住院離世 勞動部：長榮航有多次違規紀錄	https://tw.stock.yahoo.com/news/%E7%A9%BA%E6%9C%8D%E5%93%A1%E6%8A%B1%E7%97%85%E4%B8%8A%E7%8F%AD%E4%BD%8F%E9%99%A2%E9%9B%A2%E4%B8%96-%E5%8B%9E%E5%8B%95%E9%83%A8%EF%BC%9A%E9%95%B7%E6%A6%AE%E8%88%AA%E6%9C%89%E5%A4%9A%E6%AC%A1%E9%81%95%E8%A6%8F%E7%B4%80%E9%8C%84-070049738.html	自然離世	A
 2025-10-13	快訊／新北墜樓！男碎骨爆頭陳屍路中 人車封鎖線旁驚悚閃避	https://www.ettoday.net/news/20251013/3049624.htm	離世	B
 2025-10-13	好友天殘離世！凱莉不捨發聲 悲嘆「全心全意地愛妳」	http://www.msn.com/zh-tw/entertainment/news/%E5%A5%BD%E5%8F%8B%E5%A4%A9%E6%AE%98%E9%9B%A2%E4%B8%96-%E5%87%B1%E8%8E%89%E4%B8%8D%E6%8D%A8%E7%99%BC%E8%81%B2-%E6%82%B2%E5%98%86-%E5%85%A8%E5%BF%83%E5%85%A8%E6%84%8F%E5%9C%B0%E6%84%9B%E5%A6%B3/ar-AA1DbEkO?apiversion=v2&domshim=1&noservercache=1&noservertelemetry=1&batchservertelemetry=1&renderwebcomponents=1&wcseo=1	自然離世	B
@@ -1312,6 +1307,7 @@ var DATA_DEPARTURE = `
 2025-10-08	【新闻】男子修剪树木时被蚂蚁咬后【抽搐休克死亡】！同事也被咬但没事，尸检推测：可能致命性过敏	https://www.goody25.com/mind84136780	自然離世	C
 2025-10-07	高雄工廠吊掛鋼材意外掉落 1 女工當場死亡	https://www.ntdtv.com/b5/2025/10/07/a104027479.html	自然離世	A
 2025-10-07	獨家》爸爸離世重錘顏正國！獄中苦練書法 嘆：人生比寫字更難	https://tw.news.yahoo.com/%E7%8D%A8%E5%AE%B6-%E7%88%B8%E7%88%B8%E9%9B%A2%E4%B8%96%E9%87%8D%E9%8C%98%E9%A1%8F%E6%AD%A3%E5%9C%8B-%E7%8D%84%E4%B8%AD%E8%8B%A6%E7%B7%B4%E6%9B%B8%E6%B3%95-%E5%98%86-%E4%BA%BA%E7%94%9F%E6%AF%94%E5%AF%AB%E5%AD%97%E6%9B%B4%E9%9B%A3-131243925.html	自然離世	B
+2025-10-07	31歲男星離世！生日前四天腦出血 家人隱瞞死訊一個月 同事感錯愕	https://www.stheadline.com/film-drama/3506316/31歲男星離世生日前四天腦出血-家人隱瞞死訊一個月-同事感錯愕	自然離世	B
 2025-10-06	多瑙河翻船悲劇：中國非法移民越境途中遇險 一人死亡	https://www.dw.com/zh-hant/多瑙河翻船悲劇中國非法移民越境途中遇險-一人死亡/a-74253138	離世	A
 2025-10-03	六旬婦被墮下鐵枝插中頭部死亡 裝修工被控容許物體掉下提堂	https://www.orientaldaily.com.my/news/society/2025/10/03/766003	自然離世	A
 2025-10-02	巴西甲醇毒酒死亡危機蔓延 曝黑市與組織犯罪擴張		自然離世	B
@@ -1340,6 +1336,7 @@ var DATA_DEPARTURE = `
 2025-09-10	死亡機場！ 南韓15座機場9/19起總罷工 恐衝擊中秋連假航班	https://news.ltn.com.tw/news/world/breakingnews/5172919	離世	B
 2025-09-10	曾參與打造永利澳門與新濠項目 澳洲知名賭場高管Todd Nisbet離世	https://www.exmoo.com/article/251401.html	自然離世	B
 2025-09-10	印度有咳藥水劇毒含量嚴重超標致幼童死亡 世衛擬評估需否發全球警報	http://www.aastocks.com/tc/stocks/news/aafn-con/IC4589596/popular-news/INFOCAST	自然離世	A
+2025-09-09	男子在廣華醫院急症室等入院期間死亡醫護翌日才發現| 討論牆	https://today.line.me/hk/v3/reposts/article/WxqV1L	自然離世	A
 2025-09-09	普里什蒂納拘留中心懲教所發生死亡事件：屍檢以確定死因	https://www.gazetaexpress.com/zh-TW/%E6%99%AE%E9%87%8C%E4%BB%80%E8%92%82%E7%B4%8D%E6%8B%98%E7%95%99%E4%B8%AD%E5%BF%83%E6%87%B2%E6%95%99%E6%9C%8D%E5%8B%99%E9%83%A8%E9%96%80%E5%B0%87%E5%B0%8D%E4%B8%80%E5%90%8D%E6%AD%BB%E8%80%85%E9%80%B2%E8%A1%8C%E5%B1%8D%E6%AA%A2%E4%BB%A5%E7%A2%BA%E5%AE%9A%E6%AD%BB%E5%9B%A0/	自然離世	C
 2025-09-09	巴西31歲門將比賽中意外死亡：撲出點球後倒在隊友面前	https://news.mydrivers.com/1/1073/1073303.htm	離世	A
 2025-09-08	男子被ICE拘留期間意外死亡 死因不明 已有14人身死	https://www.worldjournal.com/wj/amp/story/121471/8992230	離世	C
@@ -1351,15 +1348,15 @@ var DATA_DEPARTURE = `
 2025-09-03	房東發現多日未出現！新北新莊獨居婦疑生病死亡	https://news.pchome.com.tw/society/ctinews/20250903/index-75690969215310309002.html	自然離世	B
 2025-09-03	义安省：一名男子在路边意外死亡		離世	C
 2025-09-03	Mok Cheng Loon病逝医院 家属受促尽快来认尸	https://penang.chinapress.com.my/20250903/mok-cheng-loon病逝医院-家属受促尽快来认尸/	自然離世	B
+2025-09-02	獨／才收生日祝福！丁噹痛心閨密病逝 嘆「連最後一面都沒見到」│TVBS新聞網	https://news.tvbs.com.tw/entertainment/2977660	自然離世	B
 2025-09-02	獨家／台中五口遭詐騙陳屍家中 死者體內全驗出安眠藥 追查有無「加工輕生」	https://rwnews.tw/article.php?news=22659	離世	A
-2025-09-02	威廉哈利20歲遠房表妹驚傳離世遺體旁發現槍警方認死因無可疑| 討論牆	https://www.soundofhope.org/post/901086	自然離世	C
 2025-09-01	全球首例AI謀殺案！ChatGPT成「偏執放大器」56歲IT菁英弒83歲母親後自殺	https://m.cnyes.com/news/id/6135354	離世	A
-2025-09-01	16歲加拿大男孩與AI聊天後上吊自殺！父母怒告ChatGPT	https://www.chinesepress.com/2025/09/01/16岁加拿大男孩与ai聊天后上吊自杀！父母怒告chatgpt/	離世	A
 2025-08-29	影／基隆港一早婦人疑溺水 救起已死亡身分不明死因待查	https://tw.nextapple.com/local/20250829/AB9370112808B6FF79065CEA8D101F4D	離世	C
 2025-08-28	8歲自閉症童夏令營走失遇難 家屬收驗屍報告：又冷又餓無助死亡	https://www.hk01.com/大國小事/60270926/8歲自閉症童夏令營走失遇難-家屬收驗屍報告-又冷又餓無助死亡	自然離世	A
 2025-08-27	美16歲少年上吊亡 生前向ChatGPT「傾心事」 父母告OpenAI：如自殺教練 - i-cable.com	https://www.i-cable.com/%E6%96%B0%E8%81%9E%E8%B3%87%E8%A8%8A/384135/%E7%BE%8E16%E6%AD%B2%E5%B0%91%E5%B9%B4%E4%B8%8A%E5%90%8A%E4%BA%A1-%E7%94%9F%E5%89%8D%E5%90%91chatgpt-%E5%82%BE%E5%BF%83%E4%BA%8B-%E7%88%B6%E6%AF%8D%E5%91%8Aopenai	離世	A
 2025-08-27	快訊／南橫五口墜谷2死3失聯！僅尋獲爸爸、 長女檢開出死亡證明		自然離世	A
 2025-08-27	兩拳手月初死亡 日本拳壇隨時解體	https://www.msn.com/zh-tw/entertainment/news/%E5%8F%B0%E8%AA%9E%E5%A5%B3%E6%AD%8C%E6%89%8B%E5%87%BA%E4%BA%8B%E4%BA%86-%E7%AA%81%E5%91%BC%E5%90%B8%E5%9B%B0%E9%9B%A3%E6%9A%88%E5%80%92-%E5%87%BA%E5%8B%95%E6%95%91%E8%AD%B7%E8%BB%8A-%E6%90%B6%E5%91%BD-%E9%97%9C%E9%8D%B5%E7%97%85%E5%9B%A0%E6%9B%9D/ar-AA1IenvE?apiversion=v2&noservercache=1&domshim=1&renderwebcomponents=1&wcseo=1&batchservertelemetry=1&noservertelemetry=1	自然離世	B
+2025-08-27	ChatGPT教16歲兒輕生 父母怒告OpenAI過失致死 ｜梅花新聞網 邱啟霖/綜合報導｜ 梅花新聞網	https://www.i-meihua.com/Article/Detail/33104	離世	A
 2025-08-26	白石角海濱長廊海面女子漂浮 送院死亡	https://www.stheadline.com/breaking-news/3493523/%E7%99%BD%E7%9F%B3%E8%A7%92%E6%B5%B7%E6%BF%B1%E9%95%B7%E5%BB%8A%E6%B5%B7%E9%9D%A2%E5%A5%B3%E5%AD%90%E6%BC%82%E6%B5%AE-%E9%80%81%E9%99%A2%E6%AD%BB%E4%BA%A1	自然離世	A
 2025-08-26	上周才見面！王思佳化妝師好友離世 心碎曝2人最後互動	https://ctinews.com/news/items/6BalEbEAxQ	自然離世	B
 2025-08-25	消息：習西藏行健康亮紅燈 胡兩秘書因「缺氧」離世 ｜ 習近平 ｜ 胡錦濤 ｜ 去世 ｜ 大紀元	https://www.epochtimes.com/b5/25/8/25/n14580453.htm	自然離世	D
@@ -1404,7 +1401,6 @@ var DATA_DEPARTURE = `
 2025-06-10	奧地利中學爆槍擊案「釀10死30傷」 疑行凶學生已飲彈自盡	https://news.ttv.com.tw/fifa/news/Views/11406100037600M	離世	A
 2025-06-10	台中19歲女租屋處死亡…驚見「趴臥床邊」已有屍斑 警排除外力介入	https://udn.com/news/story/7320/8981713	自然離世	A
 2025-06-09	大叔吊床上睡覺離奇死亡！無打鬥痕跡頸有勒痕 警揭超詭異死因	https://www.hk01.com/article/60245433?utm_source=01articlecopy&utm_medium=referral	自然離世	A
-2025-06-05	「民主進步黨」他取的！創黨元老73歲病逝，年初才嘆：台灣人民主快完蛋 | 林瑩真 | 全解析	https://www.storm.mg/article/11043385	自然離世	B
 2025-05-20	安迪食道癌病逝6年！遺體曾冒卍字符號 「觀落陰」 暴哭向妻道歉	https://news.tvbs.com.tw/entertainment/variety/2875864	自然離世	B
 2025-05-16	重病老婦到櫃台提款死亡 銀行否認要求親自辦理	https://hk.on.cc/hk/bkn/cnt/news/20250516/bkn-20250516120042973-0516_00822_001.html	自然離世	A
 2025-05-12	睇波小心身體 皇馬球迷血壓過高死亡	https://hk.on.cc/hk/bkn/cnt/sport/20250512/bkn-20250512220516215-0512_00882_001.html	自然離世	B
@@ -1417,7 +1413,6 @@ var DATA_DEPARTURE = `
 2025-03-20	北京足球小將郭嘉璇離世 差數小時迎19歲生日	https://www.hk01.com/article/60221508?utm_source=01articlecopy&utm_medium=referral	自然離世	B
 2025-03-19	水警小艇人員值勤時不適離世 舉行榮譽私人喪禮 警：正協助家屬	https://www.hk01.com/article/60221364?utm_source=01articlecopy&utm_medium=referral	自然離世	A
 2025-03-17	天水圍男子疑與妻爭執 跳橋墮河當場不治	https://hk.on.cc/hk/bkn/cnt/news/20250317/bkn-20250317040234392-0317_00822_001.html	離世	-
-2025-03-09	沙田6個月大女嬰半夜離奇死亡 家人懷疑被3歲哥哥壓斃 警調查後另有原因	https://www.msn.com/zh-tw/entertainment/news/%E6%B2%88%E7%8E%89%E7%90%B3-%E6%80%95%E6%AF%94%E5%B0%8F17%E6%AD%B2%E8%80%81%E5%A9%86%E6%97%A9%E9%80%9D-%E6%9B%BE%E8%A2%AB%E6%92%9E%E8%A6%8B%E9%99%BD%E5%8F%B0%E7%97%9B%E5%93%AD/ar-AA1Jy2iY?apiversion=v2&noservercache=1&domshim=1&renderwebcomponents=1&wcseo=1&batchservertelemetry=1&noservertelemetry=1	自然離世	A
 2025-03-09	26 岁男子在戛纳出差期间被发现死亡：已确认身份，已下令尸检	https://today.line.me/tw/v3/reposts/article/jGyrDK	自然離世	B
 2025-03-02	方大同病逝！陸媒曝他臨終前狀態： 將止痛藥說明書折成千紙鶴	https://www.setn.com/news/1616960	自然離世	B
 2025-03-01	方大同41歲病逝恐因「其他疾病」導致！台大醫： 氣胸死亡率極低	https://health.setn.com/news/1616787	自然離世	B
@@ -1444,6 +1439,7 @@ var DATA_DEPARTURE = `
 2024-12-11	南韓戒嚴｜前防長金龍顯獄中企圖自殺 細節曝光：用內衣褲結繩	https://www.stheadline.com/realtime-world/3409689/%E5%8D%97%E9%9F%93%E6%88%92%E5%9A%B4%E5%89%8D%E9%98%B2%E9%95%B7%E9%87%91%E9%BE%8D%E9%A1%AF%E7%8D%84%E4%B8%AD%E4%BC%81%E5%9C%96%E8%87%AA%E6%AE%BA-%E7%B4%B0%E7%AF%80%E6%9B%9D%E5%85%89%E7%94%A8%E5%85%A7%E8%A1%A3%E8%A4%B2%E7%B5%90%E7%B9%A9	離世	C
 2024-12-08	死亡直擊！女演員婚前遊泰 崖邊做瑜伽遭浪捲走亡 救人男子失蹤	https://www.hk01.com/article/1082466?utm_source=01articlecopy&utm_medium=referral	自然離世	A
 2024-11-30	請病假2天驚變赤裸腐屍！40歲大叔伏屍宿舍 恐怖死亡現場照瘋傳	https://www.hk01.com/article/1079093?utm_source=01articlecopy&utm_medium=referral	自然離世	B
+2024-11-22	中環商廈檢查扶手梯 18歲學徒墮電梯槽死亡	https://hk.on.cc/hk/bkn/cnt/news/20241122/bkn-20241122142608720-1122_00822_001.html	自然離世	A
 2024-11-19	汪建民眼角膜重生！肺腺癌病逝遺愛人間 癌症末期也可以捐器官嗎？	https://health.tvbs.com.tw/nutrition/351047	自然離世	B
 2024-11-17	台中76小時6條人命 ！ 墜樓、落水還有陳屍摩鐵、公園長椅	https://news.ltn.com.tw/news/society/breakingnews/4865983	離世	A
 2024-11-08	大圍柏傲莊三期地盤男工被吊籠夾傷送院後死亡 據悉電梯突下墮	https://news.tvb.com/tc/816570-%E5%A4%A7%E5%9C%8D%E6%9F%8F%E5%82%B2%E8%8E%8A%E4%B8%89%E6%9C%9F%E5%9C%B0%E7%9B%A4%E7%94%B7%E5%B7%A5%E8%A2%AB%E5%90%8A%E7%B1%A0%E5%A4%BE%E5%82%B7%E9%80%81%E9%99%A2%E5%BE%8C%E6%AD%BB%E4%BA%A1%E6%93%9A%E6%82%89%E9%9B%BB%E6%A2%AF%E7%AA%81%E4%B8%8B%E5%A2%AE	離世	A
@@ -1510,8 +1506,8 @@ var DATA_DEPARTURE = `
 2023-08-15	雲林民宅疑遭縱火 21歲女及5歲男童死亡	https://news.ltn.com.tw/news/society/breakingnews/4396396	自然離世	A
 2023-08-15	前十大泰國富豪Osotspa第三代Petch驚傳離世 得年63歲	https://visionthai.net/article/petch-osathanugrah-pass-away-2023/	自然離世	D
 2023-08-14	日本富山：一名 86歲老人在農場公路上死亡，死因是中暑	http://www.jpchinapress.com/static/content/SH/2023-08-14/1140736698687700992.html	自然離世	A
-2023-08-11	第三起噩耗！40歲羽毛球名將突發心臟病離世，李宗偉淚灑出殯現場	https://portal.sina.com.hk/news-china/sina/2023/08/11/465097/第三起噩耗！40歲羽毛球名將突發心臟病離世，李宗/	自然離世	B
 2023-08-10	里長病逝將辦補選 士檢舉行選前查察聯繫會議	https://autos.yahoo.com.tw/news/里長病逝將辦補選-士檢舉行選前查察聯繫會議-093845984.html?bcmt=1	自然離世	A
+2023-07-31	狂飆年代的造像者：台灣攝影家潘小俠（1954-2023）逝世	https://artouch.com/art-news/content-113304.html	自然離世	B
 2023-07-28	秘不發喪 從火箭軍副司令吳國華神秘死亡說起	https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20230727-%E7%A7%98%E4%B8%8D%E7%99%BC%E5%96%AA-%E5%BE%9E%E7%81%AB%E7%AE%AD%E8%BB%8D%E5%89%AF%E5%8F%B8%E4%BB%A4%E5%90%B3%E5%9C%8B%E8%8F%AF%E7%A5%9E%E7%A7%98%E6%AD%BB%E4%BA%A1%E8%AA%AA%E8%B5%B7	自然離世	B
 2023-07-06	CoCo 李玟離世｜永遠的華語天后：親愛的，勇敢去做真實的自己	https://womany.net/read/article/32019	自然離世	B
 2023-05-29	24歲研究生扭傷腿後離奇死亡 捐4器官 被指疑點重重	https://www.ntdtv.com/b5/2023/05/28/a103721609.html	自然離世	B
@@ -1525,7 +1521,6 @@ var DATA_DEPARTURE = `
 2023-03-18	男子露宿荔枝角花園 保安巡經揭發死亡	https://www.stheadline.com/breaking-news/3210767/%E7%94%B7%E5%AD%90%E9%9C%B2%E5%AE%BF%E8%8D%94%E6%9E%9D%E8%A7%92%E8%8A%B1%E5%9C%92-%E4%BF%9D%E5%AE%89%E5%B7%A1%E7%B6%93%E6%8F%AD%E7%99%BC%E6%AD%BB%E4%BA%A1	自然離世	A
 2023-03-10	心酸！3歲女不知母病逝 見生前婚照開心喊媽媽 1童心舉動更催淚	https://www.hk01.com/article/874972?utm_source=01articlecopy&utm_medium=referral	自然離世	B
 2023-03-10	36歲男性出現陽痿、胸悶，心衰後死亡，醫生：每個人其實都會出現	https://yes-news.com/yespick/748064/36%E6%AD%B2%E7%94%B7%E6%80%A7%E5%87%BA%E7%8F%BE%E9%99%BD%E7%97%BF%E8%83%B8%E6%82%B6%E5%BF%83%E8%A1%B0%E5%BE%8C%E6%AD%BB%E4%BA%A1%E9%86%AB%E7%94%9F-%E6%AF%8F%E5%80%8B%E4%BA%BA%E5%85%B6%E5%AF%A6%E9%83%BD%E6%9C%83%E5%87%BA%E7%8F%BE	自然離世	B
-2023-03-08	東張西望｜天秤意外22歲兒突死亡 要政府查死因成潘媽媽生存目標	https://tw.news.yahoo.com/%E9%81%95%E5%81%9C%E5%AE%B3%E6%AD%BB%E4%BA%BA-35%E6%AD%B2%E7%94%B7%E5%A4%9C%E9%A8%8E%E6%92%9E%E5%BB%82%E5%9E%8B%E8%BB%8A-%E8%BA%AB%E5%8F%97%E9%87%8D%E5%82%B7%E4%B8%8D%E6%B2%BB-%E8%BB%8A%E9%A0%AD%E5%85%A8%E6%AF%80-140542456.html	自然離世	A
 2023-03-04	幾周前中風 家人正式宣佈湯沙士摩亞離世	https://hk.on.cc/hk/bkn/cnt/entertainment/20230304/bkn-20230304132244448-0304_00862_001.html	自然離世	B
 2023-03-04	「醉」後離奇死亡！ 男牽車遭壓7小時疑失溫	https://news.tvbs.com.tw/local/2058820	自然離世	B
 2023-03-01	國家公園草創推手王鑫教授辭世 營建署哀悼	https://money.udn.com/money/story/5621/6885268?from=edn_newest_index	自然離世	A
@@ -1534,6 +1529,7 @@ var DATA_DEPARTURE = `
 2023-02-14	槍手飲彈自盡！密西根州立大學爆校園槍擊 至少3死5傷	https://www.ettoday.net/news/20230214/2439907.htm	離世	A
 2023-02-10	雲南女腹痛就醫 病因未明出院後死亡 法院判醫院承擔50%責任	https://www.hk01.com/article/865650?utm_source=01articlecopy&utm_medium=referral	自然離世	A
 2023-02-07	雙親先後在家離世 女兒任由遺體腐爛	https://hk.on.cc/hk/bkn/cnt/intnews/20230207/bkn-20230207180647380-0207_00992_001.html	自然離世	B
+2023-01-30	馬鞍山城大學生宿舍地盤 男工天秤墮下死亡	https://hk.on.cc/hk/bkn/cnt/news/20230130/bkn-20230130181225048-0130_00822_001.html	離世	A
 2023-01-29	2女投資糾紛 一女疑先殺人後再畏罪跳樓自殺	https://www.cdns.com.tw/articles/738263	離世	A
 2023-01-23	美國蒙特瑞公園市槍擊案致10人死亡 72歲亞裔疑犯自戕身亡	https://www.bbc.com/zhongwen/trad/world-64369652	離世	-
 2023-01-17	悲痛新年！鄧紫棋淚訴外公離世 「我愛你，我們在天國相聚」	https://news.tvbs.com.tw/entertainment/2020408	自然離世	B
@@ -1553,7 +1549,6 @@ var DATA_DEPARTURE = `
 2023-01-02	葵芳邨114歲女人瑞離世，住所堆滿雜物，街坊稱數年未見外出。	https://www.hk01.com/article/853028?utm_source=01articlecopy&utm_medium=referral	自然離世	B
 2023-01-02	武漢教授去世 知情人爆其染疫在沙發上過世 ｜ 古遠清 ｜ 中南財經政法大學教授 ｜ 夫婦離世 ｜ 大紀元	https://www.epochtimes.com/b5/23/1/2/n13897485.htm	離世	B
 2023-01-02	印度医学留学生中国带病实习病逝ICU。	https://www.chinapress.com.my/20230102/印度医学留学生-中国带病实习-病逝icu/	自然離世	B
-2023-01-02	前中聯辦副主任染疫亡 傳中國兩院上月多達24院士逝世 - 國際 - 自由時報電子報	https://news.ltn.com.tw/news/world/breakingnews/4172334	離世	B
 2023-01-02	中聯辦前副主任鄭坤生北京病逝	https://www.hk01.com/article/852942?utm_source=01articlecopy&utm_medium=referral	自然離世	B
 2023-01-01	浙江民主黨人陳子亮獄中死亡，家屬被噤聲。	https://www.epochtimes.com/b5/23/1/1/n13897166.htm	自然離世	D
 2023-01-01	台灣本土25270中重症134、死亡19！，40多歲女「新冠併敗血性休克」亡。	https://tw.news.yahoo.com/中重症134-死亡19-40多歲女-新冠併敗血性休克-亡-071517875.html	自然離世	A
@@ -1564,10 +1559,10 @@ var DATA_DEPARTURE = `
 2022-12-31	救人也殺人？網揭唐山打人、鐵鍊女 網暴奪年輕生命｜走吧！2022	https://www.hk01.com/%E4%B8%AD%E5%9C%8B%E8%A7%80%E5%AF%9F/852479/%E6%95%91%E4%BA%BA%E4%B9%9F%E6%AE%BA%E4%BA%BA-%E7%B6%B2%E6%8F%AD%E5%94%90%E5%B1%B1%E6%89%93%E4%BA%BA-%E9%90%B5%E9%8D%8A%E5%A5%B3-%E7%B6%B2%E6%9A%B4%E5%A5%AA%E5%B9%B4%E8%BC%95%E7%94%9F%E5%91%BD-%E8%B5%B0%E5%90%A7-2022	離世	B
 2022-12-31	台女作家華嚴病逝 祖父為清末翻譯家嚴復	https://hk.on.cc/hk/bkn/cnt/cnnews/20221231/bkn-20221231142530025-1231_00952_001.html	自然離世	B
 2022-12-31	中共馬克思主義理論學科奠基人之一許征帆死亡。	https://hk.epochtimes.com/news/2022-12-31/11782045	自然離世	B
-2022-12-31	中共前上將蕭華夫人去世 傳「老紅軍」死亡倍增 ｜ 中共體制 ｜ 染疫死亡 ｜ 新唐人電視臺	https://www.ntdtv.com/b5/2022/12/30/a103611472.html	離世	B
 2022-12-30	森巴足球與美麗球賽的奠基者：世紀球王比利逝世...1940-2022	https://global.udn.com/global_vision/story/8662/6875558	自然離世	B
 2022-12-30	名作家華嚴辭世，女兒：媽媽光耀依然灑在門庭。	https://reading.udn.com/read/story/122857/6876803?from=udn_ch1014_10859_index	自然離世	B
 2022-12-29	英國龐克教母VivienneWestwood辭世。	https://www.beautimode.com/article/content/89331/	自然離世	B
+2022-12-29	共軍罕見公佈前部長病故 工程院半月15院士亡 - 新唐人亞太電視台	https://www.ntdtv.com.tw/b5/20221229/video/353383.html?%E5%85%B1%E8%BB%8D%E7%BD%95%E8%A6%8B%E5%85%AC%E5%B8%83%E5%89%8D%E9%83%A8%E9%95%B7%E7%97%85%E6%95%85%20%E5%B7%A5%E7%A8%8B%E9%99%A2%E5%8D%8A%E6%9C%8815%E9%99%A2%E5%A3%AB%E4%BA%A1	自然離世	A
 2022-12-29	中共前陸軍後勤部部長韓誌慶死亡。	https://hk.epochtimes.com/news/2022-12-29/77164306	自然離世	B
 2022-12-29	44歲上海警察局值夜班暈倒病逝。	https://www.chinapress.com.my/20221229/44岁上海警察-值夜班晕倒病逝/	自然離世	B
 2022-12-29	2病故1辭職，高雄3里長將補選。	https://udn.com/news/story/7327/6872055?from=udn-catebreaknews_ch2	自然離世	A
@@ -1630,6 +1625,7 @@ var DATA_DEPARTURE = `
 2022-10-16	台男求復合不成輕生 陳屍露臺	https://hk.on.cc/hk/bkn/cnt/cnnews/20221016/bkn-20221016032140494-1016_00952_001.html	離世	C
 2022-10-10	(牡丹鄉代候選人高嘉祥癌症病逝 屏縣選委會：選舉不受影響)	https://www.chinatimes.com/realtimenews/20221010000988-260402?chdtv	自然離世	B
 2022-10-09	男子傳輕生簡訊兒急報案發現他已陳屍貨櫃屋- 社會	https://news.ltn.com.tw/news/society/breakingnews/4084068	離世	A
+2022-10-06	泰國突發托兒所槍擊案 至少36死 疑兇槍殺妻兒後飲彈自盡	https://www.voacantonese.com/a/killed-in-a-childcare-center-attack-in-thailand-20221006/6778479.html	離世	A
 2022-10-01	孩童發燒抽搐「送急診沒幾天死亡」醫嘆病情進展太快：我們盡力了	https://tw.news.yahoo.com/%E5%AD%A9%E7%AB%A5%E7%99%BC%E7%87%92%E6%8A%BD%E6%90%90-%E9%80%81%E6%80%A5%E8%A8%BA%E6%B2%92%E5%B9%BE%E5%A4%A9%E6%AD%BB%E4%BA%A1-%E9%86%AB%E5%98%86%E7%97%85%E6%83%85%E9%80%B2%E5%B1%95%E5%A4%AA%E5%BF%AB-%E6%88%91%E5%80%91%E7%9B%A1%E5%8A%9B%E4%BA%86-055432597.html	自然離世	A
 2022-09-26	「素蘭神功」後繼無人！「深喉嚨緊縮」拓也哥病逝，網哀悼：傳奇，我們來世再見 - COOL-STYLE 潮流生活網	https://www.cool-style.com.tw/wd2/archives/807331-%E3%80%8C%E7%B4%A0%E8%98%AD%E7%A5%9E%E5%8A%9F%E3%80%8D%E5%BE%8C%E7%B9%BC%E7%84%A1%E4%BA%BA%EF%BC%81%E3%80%8C%E6%B7%B1%E5%96%89%E5%9A%A8%E7%B7%8A%E7%B8%AE%E3%80%8D%E6%8B%93%E4%B9%9F%E5%93%A5%E7%97%85	自然離世	B
 2022-09-25	獅子山行山男墮崖 救援人員尋獲證實死亡	https://www.hk01.com/article/818766?utm_source=01articlecopy&utm_medium=referral	自然離世	A
@@ -1698,7 +1694,6 @@ var DATA_DEPARTURE = `
 2021-01-09	香港學生周梓樂死亡懸案：「反送中」示威標誌性案件以「死因存疑」裁決告一段落	https://www.bbc.com/zhongwen/trad/chinese-news-55570501	自然離世	A
 2021-01-05	被砍5萬次的男人 日本傳奇演員元旦離世	https://www.ntdtv.com/b5/2021/01/05/a103025170.html	自然離世	B
 2021-01-05	「一代奸妃」李香琴逝世 萬梓良叩別契媽	https://news.google.com/rss/articles/CBMimgFBVV95cUxPLXlQVFNSbFZNZzllQzJEOVlHNEhxdm1TNktqc3pNX3NsbUNmSkZrenhER1lXXzdyemFqS0FHY0hFNkNnMlZ1X1hCQmhBSUUyaTBmWEtBdXAwZnQzRnhRTHpONENmaGNMRkgtYXVISFYyb1d5cUFSS25ZbWdVTmE3SjhsTWE5N1JJdUowamlSYkYyRUVGMGhodDJB?oc=5	自然離世	B
-2020-12-19	2020年逝世名人 小鬼黃鴻升、KOBE、黑豹 你們在天上過得好嗎？｜開罐	https://news.google.com/rss/articles/CBMi5wJBVV95cUxNSG1UdkVPV24zVmZvaWtHQnFEdElHam5mTVB0SnczbUdYZ0tjWnh1U3FVSzNWcXZEVXpvem9mNFU4REZVVmtoSWFzV0NvdTdRa052ZDVMdUU0VjhFbDlibmhaWGdDaXdlU2plRDJPYS02T2VlUVpQMDdRSGNjU1gtTlNnUFFxNHU0XzRSWVdHWUlDS1Bpdk5rTDlJR1hmaHhHMEZ6YjF1Mk85aFZEUV9GQXdMR1VvZ2t1d2dBZEZiZldxLVl0UnE2TmhtNEJzZE5vQ2xFTDYwcjN4NUQyRERIeEZsdDlKeUhnd09XOW9odnhfWjBJUnJFdVFhUjRmZTJDMVNCUmpVRjNlYlJheWNCWW9FSENYVXRyVGI3anV4T3QtaWlsSXdaamZVZVZEaG01QUdXNS0tU3VxWElFanAxTDVCSjFFVXB6aDV4WDdfQ19NR3NZNDV0SWh3QVRoLWdYUUg0ZmktVQ?oc=5	自然離世	B
 2020-12-16	【侯利亞離世】毅然換走Spice Boys，帶領利物浦走向五冠王之路	https://www.esquirehk.com/health/gerard-houllier-died-2020	自然離世	B
 2020-12-12	豪宅保全聽到聲響 驚見男子墜樓陳屍血泊	https://news.ltn.com.tw/news/society/breakingnews/3379221	離世	A
 2020-11-26	以「上帝之手」之名：阿根廷球王馬拉度納逝世...1960-2020	https://global.udn.com/global_vision/story/8662/5044740	自然離世	B
@@ -1720,7 +1715,6 @@ var DATA_DEPARTURE = `
 2020-06-27	[現場]消防︰啟德有地盤工人遭重約十噸工字鐵擊中 當場死亡	https://news.tvb.com/en/923248-%E7%8F%BE%E5%A0%B4%E6%B6%88%E9%98%B2%E5%95%9F%E5%BE%B7%E6%9C%89%E5%9C%B0%E7%9B%A4%E5%B7%A5%E4%BA%BA%E9%81%AD%E9%87%8D%E7%B4%84%E5%8D%81%E5%99%B8%E5%B7%A5%E5%AD%97%E9%90%B5%E6%93%8A%E4%B8%AD%E7%95%B6%E5%A0%B4%E6%AD%BB%E4%BA%A1	離世	A
 2020-06-23	疑患病兼情緒困擾 中年漢跳樓身亡	https://www.stheadline.com/article/2033555/%E7%96%91%E6%82%A3%E7%97%85%E5%85%BC%E6%83%85%E7%B7%92%E5%9B%B0%E6%93%BE-%E4%B8%AD%E5%B9%B4%E6%BC%A2%E8%B7%B3%E6%A8%93%E8%BA%AB%E4%BA%A1	離世	-
 2020-06-19	Hans Mezger離世重溫傳奇工程師作品	https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTkVfNTFabk92V3Q1LXVfRjZUNk5Fd25GcEp2aEN4eHF3bjdkOW1fMWx4dFV6VmN5OV81OV96T0pKa2xsTWVNYUNrbHF2bDY3N0prb001WEhGbFJ5b2tkaUZtaW1FNVozM2p1RC1oSFpyeENzaFo5R1VvZE9UZHdtVUtZbDNGalFTVDdFNzl6cU1SUGhDUzJyV1RIZlFQOExKOFBKR2ViNG9TTUpPUFRQMng3TjRDTmhsVENKRXBpbi1ReEdzLU5ZaXZGNDdsT0FYcTNSdWkwUXMwRktVVEw3T1dn?oc=5	自然離世	B
-2020-06-14	秀茂坪男子電梯樓墮下 送院搶救不治	https://www.stheadline.com/article/2031262/%E7%A7%80%E8%8C%82%E5%9D%AA%E7%94%B7%E5%AD%90%E9%9B%BB%E6%A2%AF%E6%A8%93%E5%A2%AE%E4%B8%8B-%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91%E4%B8%8D%E6%B2%BB	自然離世	B
 2020-06-04	【長話短說】加度素37歲胞妹因病離世	https://news.google.com/rss/articles/CBMiY0FVX3lxTE56NFZQYzFSV2p0TG54eE9rVE1QMEo4MXVrUmFiNVRfeHo5NG5NU1pPRjlnV09vTUJQVW5oN1lLWExIbWdqRkhVQ2VobVllaklrZ013SmpDWmJRd3lqd1J4ZmFQbw?oc=5	自然離世	B
 2020-05-30	【雙層公寓】木村花逝世一星期低調舉殯 100摯親摔角好友出席	https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/479710/%E9%9B%99%E5%B1%A4%E5%85%AC%E5%AF%93-%E6%9C%A8%E6%9D%91%E8%8A%B1%E9%80%9D%E4%B8%96%E4%B8%80%E6%98%9F%E6%9C%9F%E4%BD%8E%E8%AA%BF%E8%88%89%E6%AE%AF-100%E6%91%AF%E8%A6%AA%E6%91%94%E8%A7%92%E5%A5%BD%E5%8F%8B%E5%87%BA%E5%B8%AD	自然離世	B
 2020-04-09	越南移工絞入織布機死亡 事故原因.責任待查	https://news.pts.org.tw/article/473896	自然離世	C
@@ -1779,7 +1773,6 @@ var DATA_DEPARTURE = `
 2019-03-20	進暗黑圈僅8個月... 19歲AV女優嗑藥昏迷11天離世	https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqNV9NS1dSUXphcmMyWW5KYWcybjU0X3NieXo4RlF3WnlZbVE2MTN2MDBEaXVReU0yYTdkSG5mT3BpVE9pNlNTaC1FTm5TbDFXcXNPN1JtVS0tOWRT0gFiQVVfeXFMTmQtV2dwSmExVG0yZVBrSEo2aVhNSXJuOUt1UFVHTm5qSnQ2QnFlMHNRRXQyLTI0Vl84Y0Q1RnFoRFdaTEo4ZkxDbWI5amF2X2MxWGVyZnVxcjY3cHRxcHp2Y1E?oc=5	自然離世	B
 2019-03-20	杜敬謙壯志未酬 溘然離世	http://paper.wenweipo.com/2019/03/20/HK1903200019.htm	自然離世	B
 2019-03-19	【杜敬謙逝世】死因待查 醫生指運動量突增可誘發隱性心臟病	https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/307922/%E6%9D%9C%E6%95%AC%E8%AC%99%E9%80%9D%E4%B8%96-%E6%AD%BB%E5%9B%A0%E5%BE%85%E6%9F%A5-%E9%86%AB%E7%94%9F%E6%8C%87%E9%81%8B%E5%8B%95%E9%87%8F%E7%AA%81%E5%A2%9E%E5%8F%AF%E8%AA%98%E7%99%BC%E9%9A%B1%E6%80%A7%E5%BF%83%E8%87%9F%E7%97%85	自然離世	C
-2019-03-14	巴西校園槍擊屠殺8死！2槍手飲彈自盡	https://finance.ftvnews.com.tw/news/detail/2019314I06M1	離世	A
 2019-03-11	王敏剛病逝 曾稱香港應盡快就基本法二十三條立法	https://news.tvb.com/tc/966263-%E7%8E%8B%E6%95%8F%E5%89%9B%E7%97%85%E9%80%9D%E6%9B%BE%E7%A8%B1%E9%A6%99%E6%B8%AF%E6%87%89%E7%9B%A1%E5%BF%AB%E5%B0%B1%E5%9F%BA%E6%9C%AC%E6%B3%95%E4%BA%8C%E5%8D%81%E4%B8%89%E6%A2%9D%E7%AB%8B%E6%B3%95	自然離世	B
 2019-03-10	腹膜炎當腸胃炎 病人離世 醫生脫專業失德罪	https://orientaldaily.on.cc/cnt/news/20190310/mobile/odn-20190310-0310_00176_044.html	自然離世	A
 2019-03-09	「靚仔警官」嘉倫病逝	https://orientaldaily.on.cc/cnt/entertainment/20190309/00282_031.html	自然離世	B
