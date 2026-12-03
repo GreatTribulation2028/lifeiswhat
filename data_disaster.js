@@ -1,4 +1,4 @@
-// 天災 | 由 htnl_build_news_js.py ＋htnl_semantic_reroute.py 生成 | 共 475 條
+// 天災 | 由 htnl_build_news_js.py ＋htnl_semantic_reroute.py 生成 | 共 469 條
 var DATA_DISASTER = `
 2026-12-01	愛女颱風天騎機車外出自摔掉落水溝身亡 父親提告國賠敗訴	https://news.ltn.com.tw/news/society/breakingnews/5658977	天災	-
 2026-12-01	太平洋沿岸週末連發地震 專家：與「大地震」逼近無關	https://news.google.com/rss/articles/CBMiYEFVX3lxTE5aQnlMeU84RUtHNFhfTGZKSUtMUzFBMGNXdWRIUDlWb1NnVk5FNUxVdTRZanRiYTJaZzgwRlZRNXFGcV9RNlZya05maXc5ZXA1R0RGeFFFNm14TWJxODNDNtIBZkFVX3lxTE9tS3ZTZzR3cmU2bG9VWjJkd2dGREtaTDBpdFdWbTZ3SmF3ell1cW9McXFtTDdnX0dZa3pTZkctZVdkN0VTSDItYWJHQmFsempoT3QyZHVJYmxMZjJPR2JNazJwQ0F5dw?oc=5	地震	-
@@ -74,7 +74,6 @@ var DATA_DISASTER = `
 2026-11-03	中國地震臺網自動測定：11月04日04時19分在新疆昌吉州呼圖壁縣附近發生4.6級左右地震，最終結果以正式速報爲準。	https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ0xKaVI5ejQzaGRteUFTOE05NHU2R3I4REVsb0hxNnlzcHdUZHVSNDhseEwwVGlTVEhvekRCSVB5QkhlbVowNGNEWHRlYS11OFh3eFVHRE9IVWpWQmpidC1CTE1ORW15R2RpSnlPMGhRX19vOXdDZFRMV2wzYkZZcm9IOExILVI2Q1VueDhsc3pndVhBV1Myc0FXQ1o5Ullfb1BUNXZyOTJ4bmo2d0J4R2FBVHhCaEFuZDhJ?oc=5	地震	-
 2026-11-02	洪水橋54 歲婦捱撞倒卧花叢不治 男司機涉危駕被捕	https://news.google.com/rss/articles/CBMi5gJBVV95cUxQLTJEMjhUUlhPS19EdVpGR2IzQlp3V0ZnY2lZT3dUaDFKUEctZ1lLdHRXZXVQLUNGekFZNzNsV2dxUnNoUXo2UFRvYnhrcFhyWW00YnotLTdKbjQxZlpoSnRLU1ZQWlc3MVhmalhSTnJVSjBpS2lNT2d1QTg1Y01XclFJWk5JNG55ZkxnZE1xaGU3ZlJvVS1TMVdjUGxTdlhXMi05LUF6VHFPcTdHaC1uaXRtcVQzamVWN1U2TklPYlFrQjJDa3lZM2JsejY2aDZtMGhoR0FnUENXSHhKZE1BZjR5QjBIUmNxT08zcncyVUROVGluWUQtM1FzQzJYSzY3VVltb0stdHRwem43T2JNOXFOX0N3aVJOMTNRNGZVN2RBdk9qZVNONkw5UF9sV29KaTF3SEcwamlPbjlKeHJ3S1lueE9pM25iUzlCaUhySFIxenl3TEk2eGJaZHdJVy1UbDJWVG9B?oc=5	天災	-
 2026-10-27	中國地震局首次發現西藏巴青7級地震地表破裂帶 垂直深達3.5米	https://news.google.com/rss/articles/CBMitANBVV95cUxOSkRJZ25KUndFRHB6eUlramNUOXJfRElvc3gxRGVIWVJHTGctN01CTXp6X3FObEc1OHM4cmFCWk1jS2FkU2hFbkdOZjdrSjlnRlNMT2x0VXpTeFZnSmF4ejQ2MFZsT0ZKX3BTZFd1LUpHV0tSU1ZqYk5OMzRTUk5DS0pIQ1FpclA0d2YtVlpQMnhBTlF6MmsxR1lqM2o3dEJrOEdic3pDTnNReWJINmgwUDdlYVBtc2FlWFBJdDJBdmdOSEowWlFtcXprQklxYnB2UnRmbWJNa1hOWEU0SVVFZG92M1FGQzVSa0NtbXdpckhoOHhQS01uRG0xS0ozX0Rqb3VEWEJIaHRVaUdYdUU1YV85N1lBcHd3Qjk4V1IxT2wzZVE5d0NXTGZRYlNHYUpZZEJodTJKMGMxZjFza3A5RlJPYl9wV09RbjYzaXh5YWQ3YmFJa09jRUJRU3dVZ2dITnI1YXV0UnU3ZVZOclZhU2JTRC1lMTVzY3pmT0ItUGhrbjU2SGFtUm1xaG9BbXF6S0trRUhVUmRISzR2ZE0yZGRzQ3BDZDk5OHZlSmthdTRRaFBm?oc=5	地震	-
-2026-10-25	小笠原群島對出海域7級地震 無海嘯威脅	https://news.google.com/rss/articles/CBMijwFBVV95cUxNaVhsMUhyRk9ncW91bkFvdU0tRkUxM0FRazFsV0NmQVJHODJQQl9qX3VFWXE0V2ljUU5aZUpkRm9tVzE2RkdLOGJhNThyTUxDcVRVN0E1T0F3dy0yRUpUd3lYNDNmVXlXWF9ZcU1sX0VkMHktSWJLWXo5bG1fSVhIVmxWWTZBMElqSU9rd1VyQQ?oc=5	地震	-
 2026-10-23	颱風薔琵襲台釀1死94傷！騎車自摔、交通事故最多 傷者暴增52人	https://news.google.com/rss/articles/CBMiV0FVX3lxTE5kdkF4N19tZG9KcGFQdGpwaUV4UXhreVlPdVQ5WTdDQ0xBSGF3eGpuZVRuSmE5eHE4YjVUWktBbDl4Y084cExnTTZwMHAxaG1sZVNqTmFMOA?oc=5	天災	A
 2026-10-23	那曲巴青地震親歷者回憶地震瞬間：響動像幾百頭氂牛同時奔跑- 兩岸	https://news.google.com/rss/articles/CBMiekFVX3lxTE9wOFo5NW1ZaHUzdUxhTGd3TTJwN0FWUXpDZjRNMVVoVVVlVEU1SDdqcUlpSXAzN0lJNEZWaWdvMjYwUDQ1aWl3bWpMZDVaOG12SnBvNV93X1NudGZvRl8zcXpBdHFBYmU1X0JMYjRLX0l5TjhodG85V1dn?oc=5	地震	B
 2026-10-23	西藏那曲發生7.0級地震國道317線部分路段封閉- 神州	https://news.google.com/rss/articles/CBMid0FVX3lxTE1yYVFyaGxmYnA2anFLR2RLemo4NmZTcUtydGQ5NTUwUXJoUGN4Vlozd2YwU2tZOHBKVWlNV1dRSkNXd1djeTBfRkNQQWduaFZuZXhfMWd1N2dzNEVWZ1lRLTRvX0M3eF9KcjZ2RGEtZEp1NkpwcE1Z?oc=5	未分類	A
@@ -171,7 +170,6 @@ var DATA_DISASTER = `
 2026-09-20	日本鹿兒島外海發生芮氏規模5.0地震 無海嘯風險	https://money.udn.com/money/story/5599/9766318	地震	A
 2026-09-18	巴基斯坦西北部發生爆炸襲擊致16人死亡	https://www.hkcd.com.hk/hkcdweb/content/2026/09/18/content_8775926.html	未分類	A
 2026-09-10	日本自衛隊運輸艦抵印尼助滅山火 為首次參與海外滅火行動	https://news.tvb.com/tc/1194480-日本自衛隊運輸艦抵印尼助滅山火為首次參與海外滅火行動	森林火警	A
-2026-09-07	印尼火山爆發影響航班 山火濃煙波及鄰國 - 20260907 - 國際	https://news.mingpao.com/pns/%E5%9C%8B%E9%9A%9B/article/20260907/s00014/1788716627192/%E5%8D%B0%E5%B0%BC%E7%81%AB%E5%B1%B1%E7%88%86%E7%99%BC%E5%BD%B1%E9%9F%BF%E8%88%AA%E7%8F%AD-%E5%B1%B1%E7%81%AB%E6%BF%83%E7%85%99%E6%B3%A2%E5%8F%8A%E9%84%B0%E5%9C%8B	大火山火	B
 2026-09-06	受熱浪等影響悉尼森林大火風險級別升至「極高」 當局頒布戶外全面禁火令	https://news.tvb.com/tc/1193686-%E5%8F%97%E7%86%B1%E6%B5%AA%E7%AD%89%E5%BD%B1%E9%9F%BF%E6%82%89%E5%B0%BC%E6%A3%AE%E6%9E%97%E5%A4%A7%E7%81%AB%E9%A2%A8%E9%9A%AA%E7%B4%9A%E5%88%A5%E5%8D%87%E8%87%B3%E6%A5%B5%E9%AB%98%E7%95%B6%E5%B1%80%E9%A0%92%E5%B8%83%E6%88%B6%E5%A4%96%E5%85%A8%E9%9D%A2%E7%A6%81%E7%81%AB%E4%BB%A4	大火山火	A
 2026-09-05	印尼喀拉喀托火山爆發 日本監測海嘯風險	https://www.881903.com/news/international/2648514	其他災害	A
 2026-09-03	颱風「沙德爾」橫穿廣東梅州多條河流洪水預警生效- 神州	https://news.google.com/rss/articles/CBMid0FVX3lxTE94VHRtcG9oMDloS0ZEZXFxMEhVV1V6cHJlcHhuU2E0ZnEtQm9KUTYxdHNMdFoweUhZX0NXeTRUWmpoc1Vlbm9wQU81bjVXemRkcjEwTUcwdWU5R3I5aFBKeXpTYTVaUU13eFFUOExIZXAybXNvTmpV?oc=5	颱風風暴	-
@@ -250,6 +248,7 @@ var DATA_DISASTER = `
 2026-08-03	熱浪助長山火 希臘居民須撤離	https://www.wenweipo.com/a/202608/03/AP6a6fa44ce4b0c1e5002349c1.html	大火山火	B
 2026-08-03	熱浪來襲乾旱持續 英農民團體警告恐陷糧食短缺	https://money.udn.com/money/amp/story/5599/9667280	熱浪乾旱	B
 2026-08-03	歐熱浪持續乾旱嚴峻兩大河水位創新低匈牙利等國核電廠停運德GDP料削0.2個百分點- 國際	https://news.google.com/rss/articles/CBMid0FVX3lxTE5razl2d2pKWDdTNnhSNjg5TW1FT2ZxUVRPVVN1TE5seGxMUFBFOE12WUhINlBpQW55cHZLVUZxY1NfelFxZXlabGVENkg5WTRGcF9KOUxBaWU0cjJpZ2ZfT3h3MlJXSHYzX0RiZG1WYXRnUGUzWnZv?oc=5	熱浪乾旱	B
+2026-08-03	樱岛火山喷发浓烟冲3000米高空火山灰飘向鹿儿岛｜即时新闻｜国际｜on.cc东网	https://hk.on.cc/hk/bkn/cnt/intnews/20260803/mobile/bkn-20260803130246992-0803_00992_001_cn.html	其他災害	A
 2026-08-03	日櫻島火山今年第17次爆發濃煙直衝3000米 火山灰襲鹿兒島｜有片	https://www.hk01.com/article/60376326	其他災害	A
 2026-08-03	敘利亞農業陷困境 酷熱乾旱設施老化加劇糧食危機	https://www.bastillepost.com/hongkong/article/16495696-敘利亞農業陷困境-酷熱乾旱設施老化加劇糧食危機	其他災害	B
 2026-08-01	熱浪乾旱襲歐洲 多瑙河現二戰德軍沉船	https://tw.news.yahoo.com/熱浪乾旱襲歐洲-多瑙河現二戰德軍沉船-065213436.html	熱浪乾旱	B
@@ -288,7 +287,6 @@ var DATA_DISASTER = `
 2026-07-21	2台人遺體仍困火山口！阿蘇直升機墜毀滿半年 關鍵作業時機曝	https://news.tvbs.com.tw/world/3263413	天災	B
 2026-07-20	熱浪+乾旱 衝擊德國經濟	https://www.worldjournal.com/wj/amp/story/121209/9640422	熱浪乾旱	B
 2026-07-20	持续干旱高温致山火“爆炸式”蔓延——欧洲多国应对山火威胁	https://www.163.com/dy/article/L29MT3OA0530MKMJ.html	大火山火	B
-2026-07-18	墨西哥南部外海7.4級地震 一度發出海嘯預警 (10:11) - 20260718 - 國際	https://news.mingpao.com/ins/國際/article/20260718/s00005/1784340832750/墨西哥南部外海7-4級地震-一度發出海嘯預警	地震	A
 2026-07-18	中國近月來天災頻仍 山崩又颱風降暴雨致水庫潰堤	https://www.cna.com.tw/video/news/4355404	颱風風暴	B
 2026-07-17	快訊／墨西哥規模7.3地震 存在海嘯風險	https://tw.news.yahoo.com/快訊-墨西哥規模7-3地震-存在海嘯風險-154110908.html	地震	A
 2026-07-17	墨西哥海域7.3級淺層大地震 美國預警系統發海嘯警報	https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60371154/%E5%A2%A8%E8%A5%BF%E5%93%A5%E6%B5%B7%E5%9F%9F7-3%E7%B4%9A%E6%B7%BA%E5%B1%A4%E5%A4%A7%E5%9C%B0%E9%9C%87-%E7%BE%8E%E5%9C%8B%E9%A0%90%E8%AD%A6%E7%B3%BB%E7%B5%B1%E7%99%BC%E6%B5%B7%E5%98%AF%E8%AD%A6%E5%A0%B1	地震	A
@@ -409,13 +407,11 @@ var DATA_DISASTER = `
 2025-08-22	「錦繡山火」延燒快 河濱縣兩死一重傷 fire	https://www.singtaousa.com/2022-09-07/%E7%88%86%E8%87%B4%E5%91%BD%E3%80%8C%E9%8C%A6%E7%B9%A1%E5%B1%B1%E7%81%AB%E3%80%8D-%E9%80%A0%E6%88%90%E6%B2%B3%E6%BF%B1%E7%B8%A3%E5%85%A9%E5%96%AA%E5%91%BD/4255721	森林火警	A
 2025-08-15	北部暴雨引發洪災 至少56死80失蹤		水災暴雨	A
 2025-08-11	愛丁堡地標亞瑟王座爆山火 死火山煙霧沖天	https://www.stheadline.com/realtime-world/3489283/%E6%84%9B%E4%B8%81%E5%A0%A1%E5%9C%B0%E6%A8%99%E4%BA%9E%E7%91%9F%E7%8E%8B%E5%BA%A7%E7%88%86%E5%B1%B1%E7%81%AB-%E6%AD%BB%E7%81%AB%E5%B1%B1%E7%85%99%E9%9C%A7%E6%B2%96%E5%A4%A9	大火山火	B
-2025-08-08	法國南部爆近80年來最嚴重山火 燒毀1.6萬公頃土地 規模超巴黎	https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60264688/%E6%B3%95%E5%9C%8B%E5%8D%97%E9%83%A8%E7%88%86%E8%BF%9180%E5%B9%B4%E4%BE%86%E6%9C%80%E5%9A%B4%E9%87%8D%E5%B1%B1%E7%81%AB-%E7%87%92%E6%AF%801-6%E8%90%AC%E5%85%AC%E9%A0%83%E5%9C%9F%E5%9C%B0-%E8%A6%8F%E6%A8%A1%E8%B6%85%E5%B7%B4%E9%BB%8E	其他火警	A
 2025-08-08	世界氣象組織：極端高溫席捲全球 助長暴雨、山火等天災	https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60264969/%E4%B8%96%E7%95%8C%E6%B0%A3%E8%B1%A1%E7%B5%84%E7%B9%94-%E6%A5%B5%E7%AB%AF%E9%AB%98%E6%BA%AB%E5%B8%AD%E6%8D%B2%E5%85%A8%E7%90%83-%E5%8A%A9%E9%95%B7%E6%9A%B4%E9%9B%A8-%E5%B1%B1%E7%81%AB%E7%AD%89%E5%A4%A9%E7%81%BD	水災暴雨	A
 2025-08-05	黑雨重臨 荃灣暴雨下多車水浸死火 荃錦往城隧全封	https://hk.on.cc/hk/bkn/cnt/news/20250805/bkn-20250805070204957-0805_00822_001.html	水災暴雨	A
 2025-07-30	俄遠東8.8級地震引發海嘯 上海台灣沿岸受影響	https://www.dotdotnews.com/a/202507/30/AP6889f50ae4b08d290530fdd3.html	地震	A
 2025-07-30	俄羅斯地震｜連震6次最大8.8級 英媒：史上有紀錄以來第6大地震	https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60261689/%E4%BF%84%E7%BE%85%E6%96%AF%E5%9C%B0%E9%9C%87-%E9%80%A3%E9%9C%876%E6%AC%A1%E6%9C%80%E5%A4%A78-8%E7%B4%9A-%E8%8B%B1%E5%AA%92-%E5%8F%B2%E4%B8%8A%E6%9C%89%E7%B4%80%E9%8C%84%E4%BB%A5%E4%BE%86%E7%AC%AC6%E5%A4%A7%E5%9C%B0%E9%9C%87	地震	A
 2025-07-09	颱風重創太陽能設備 有保天災險可獲理賠	https://tw.news.yahoo.com/%E9%A2%B1%E9%A2%A8%E9%87%8D%E5%89%B5%E5%A4%AA%E9%99%BD%E8%83%BD%E8%A8%AD%E5%82%99-%E6%9C%89%E4%BF%9D%E5%A4%A9%E7%81%BD%E9%9A%AA%E5%8F%AF%E7%8D%B2%E7%90%86%E8%B3%A0-100229282.html	颱風風暴	B
-2025-03-27	南韓大規模山火傷亡慘重，氣候變化下東北亞大幅偏乾偏暖助長災難｜Whatsnew	https://theinitium.com/20250327-whatsnew-international-korean-wild-fire-japan-climate-change/	大火山火	B
 2025-03-26	【更新】韓國最慘山火 燒毀4.8萬公頃森林、相當燒掉80%首爾	https://hakkanews.tw/2025/03/26/189178/	其他火警	A
 2025-03-14	日本地震｜縱橫遊復活節日本團按年減半 推地震全數退款保障吸客	https://www.hk01.com/article/60219898?utm_source=01articlecopy&utm_medium=referral	地震	B
 2025-01-12	洛杉磯山火背後多重原因：乾旱強風天氣加上行政管理不善	https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/1093276/%E6%B4%9B%E6%9D%89%E7%A3%AF%E5%B1%B1%E7%81%AB%E8%83%8C%E5%BE%8C%E5%A4%9A%E9%87%8D%E5%8E%9F%E5%9B%A0-%E4%B9%BE%E6%97%B1%E5%BC%B7%E9%A2%A8%E5%A4%A9%E6%B0%A3%E5%8A%A0%E4%B8%8A%E8%A1%8C%E6%94%BF%E7%AE%A1%E7%90%86%E4%B8%8D%E5%96%84	大火山火	B
@@ -439,18 +435,17 @@ var DATA_DISASTER = `
 2022-12-03	再次地震 印尼爪哇島發生5.7級地震	https://www.epochtimes.com/b5/22/12/3/n13877944.htm	地震	A
 2022-11-30	陶波5.6级地震后引发了海啸，会不会发生更强烈的地震？ quake	https://www.chineseherald.co.nz/news/new-zealand/expert-weighs-in/	地震	A
 2022-11-11	東加王國海域規模7.3地震 當局發布海嘯警報 quake	https://tw.news.yahoo.com/%E6%9D%B1%E5%8A%A0%E7%8E%8B%E5%9C%8B%E6%B5%B7%E5%9F%9F%E8%A6%8F%E6%A8%A1-73-%E5%9C%B0%E9%9C%87-%E7%95%B6%E5%B1%80%E7%99%BC%E5%B8%83%E6%B5%B7%E5%98%AF%E8%AD%A6%E5%A0%B1-121544452.html	地震	A
-2022-10-26	全球北乾旱、南暴雨 空拍看美密西西比河乾涸 澳洲洪患3周未歇至少6死 Warming	https://hk.news.yahoo.com/%E5%85%A8%E7%90%83%E5%8C%97%E4%B9%BE%E6%97%B1-%E5%8D%97%E6%9A%B4%E9%9B%A8-%E7%A9%BA%E6%8B%8D%E7%9C%8B%E7%BE%8E%E5%AF%86%E8%A5%BF%E8%A5%BF%E6%AF%94%E6%B2%B3%E4%B9%BE%E6%B6%B8-%E6%BE%B3%E6%B4%B2%E6%B4%AA%E6%82%A33%E5%91%A8%E6%9C%AA%E6%AD%87%E8%87%B3%E5%B0%916%E6%AD%BB-034426309.html	水災暴雨	B
 2022-10-11	今年規模5以上地震已55個 氣象局：台灣進入地震活躍期 quake	https://udn.com/news/story/7266/6676855	地震	A
 2022-10-10	南美洲國家遇天災 委爆土石流 哥國颶風毀百房 Warming	https://globalnewstv.com.tw/202210/194035/	颱風風暴	B
 2022-09-20	「超級火山」今年近700次地震 紐西蘭陶波胡下方火山升至1級警戒 quake	https://tw.news.yahoo.com/%E8%B6%85%E7%B4%9A%E7%81%AB%E5%B1%B1-%E4%BB%8A%E5%B9%B4%E8%BF%91700%E6%AC%A1%E5%9C%B0%E9%9C%87-%E7%B4%90%E8%A5%BF%E8%98%AD%E9%99%B6%E6%B3%A2%E8%83%A1%E4%B8%8B%E6%96%B9%E7%81%AB%E5%B1%B1%E5%8D%87%E8%87%B31%E7%B4%9A%E8%AD%A6%E6%88%92-105458262.html	其他災害	A
 2022-09-19	台灣地震：餘震向北移 未來三天或有5級以上地震	https://www.bbc.com/zhongwen/trad/chinese-news-62954661	地震	A
 2022-09-18	台東地震｜亞洲地震頻頻 未來「強震」必有一次？	https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/816174/%E5%8F%B0%E6%9D%B1%E5%9C%B0%E9%9C%87-%E5%85%A8%E7%90%83%E7%B4%8490-%E5%9C%B0%E9%9C%87%E7%99%BC%E7%94%9F%E5%9C%A8-%E9%80%99-%E4%BA%9E%E6%B4%B2%E5%BF%AB%E5%B0%87%E5%A4%A7%E5%9C%B0%E9%9C%87	地震	B
 2022-09-13	國際影像｜巴基斯坦水災至今3000萬人無家可歸 臨時帳幕裏等救援 Rainstorm Flood	https://www.hk01.com/sns/article/814058?utm_source=01articlecopy&utm_medium=referral	水災暴雨	A
-2022-09-11	巴基斯坦水災｜古特雷斯到當地視察 形容損失難以想像 Hunger	https://www.hk01.com/sns/article/813691?utm_source=01articlecopy&utm_medium=referral	水災暴雨	A
 2022-09-07	從乾旱到地震 四川一個月內遭六大天災人禍	https://www.ntdtv.com.tw/b5/20220907/video/340888.html?%E5%BE%9E%E4%B9%BE%E6%97%B1%E5%88%B0%E5%9C%B0%E9%9C%87%20%E5%9B%9B%E5%B7%9D%E4%B8%80%E5%80%8B%E6%9C%88%E5%85%A7%E9%81%AD%E5%85%AD%E5%A4%A7%E5%A4%A9%E7%81%BD%E4%BA%BA%E7%A6%8D	其他災害	B
 2022-08-21	4宗山火撲滅無人傷亡 涉電線起火落葉自燃 fire	https://hk.on.cc/hk/bkn/cnt/cnnews/20220821/bkn-20220821000031750-0821_00952_001.html	大火山火	B
 2022-08-12	法國西南部山火持續 英國部分地區料升至37度，山火已經燒了三日，波及近7000公頃的森林，過千名消防員在救火飛機的協助下灌救，大約1萬名居民疏散。 fire	https://news.rthk.hk/rthk/ch/component/k2/1662031-20220812.htm?share=twitter	大火山火	B
 2022-08-06	不怕死影片曝光！冰島火山裂縫噴發 民眾爭搶「火山第一排」觀賞 volcano	https://www.appledaily.com.tw/international/20220806/97745464422EE70F7BC6A22568	其他災害	B
+2022-07-31	北加州山火毀1.6萬公頃土地 居民火海中逃生(有片多圖) fire	https://www.am730.com.hk/%E5%9C%8B%E9%9A%9B/%E5%8C%97%E5%8A%A0%E5%B7%9E%E5%B1%B1%E7%81%AB%E6%AF%801.6%E8%90%AC%E5%85%AC%E9%A0%83%E5%9C%9F%E5%9C%B0-%E5%B1%85%E6%B0%91%E7%81%AB%E6%B5%B7%E4%B8%AD%E9%80%83%E7%94%9F-%E6%9C%89%E7%89%87%E5%A4%9A%E5%9C%96-/331329	其他火警	B
 2022-07-22	熱浪引發糧食危機？歐盟小麥產量劇減，「這些國家」更餓了	https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wOE03TWNuQjYxLTFNUE5zblhGdlo5cVpNdnFUY1lNMHNhRWNBY25WVElqNFB2SGZFSmpubE41WGdqUnZUYjBBU0tYNA?oc=5	極端天氣	B
 2022-07-20	持續高溫刷新記錄，熱浪山火肆虐西歐	https://www.bbc.com/zhongwen/trad/world-62235369	熱浪乾旱	B
 2022-07-18	熱浪襲歐洲過千人亡高溫引發多國山火頻生	https://www.hk01.com/sns/article/793559	熱浪乾旱	A
@@ -460,7 +455,6 @@ var DATA_DISASTER = `
 2022-01-15	快訊／太平洋島國火山爆發！紐西蘭急發「國家級海嘯警報」	https://www.setn.com/news/1058148	其他災害	A
 2021-09-16	【時事縱橫】四川瀘州6級地震 人禍還是天災？	https://www.epochtimes.com/b5/21/9/16/n13239895.htm	其他災害	B
 2021-08-17	極端氣候有哪些？熱浪、林火、乾旱、暴雨、霸王級寒流，成為未來的新日常？	https://news.google.com/rss/articles/CBMi2AJBVV95cUxPa2RtRXBHdmRuajRqYU45cWxnYV92dEc5MWFCbzBmZ1VBU2JzQUxWY2lwT3dYNVEzOFdHOGotTGdVVml1Ulc2TURhNklBMmZMN0dOWS1Fek5XVVRzNTZSN243dWRveVAwY29IdWVxWlYwS0xIbTZDWGxqOHFERlVlRFFPOFFoNnA5dEQ3b3lFREp3TU84V3ROSndrcE1TdTkyZTFVanhOakE2WTgxb2otNmlGYTlNNnlINzktdk8yTHN0YzYyZnNqTW9reUJxUEtMV21Mc1RWNXAzRldLNjBTVGZSd0lrVmxnamRBbTF5U0hlNkstLUpNLUd4S1R6UldtbFcydFhpeWJKVEZ4UUhoNWkyT0VfcmwycHI1R2lialJOMEx6T0otbjg0d2RDc0dlaHlibkp5R3B5cmV2akllWE1Uc3NBSlo4eWE0SmZZazdCRjNwOUV1Rw?oc=5	極端天氣	-
-2021-08-07	美國加州「迪克西山火」災場快速擴張 2021年全美最大山火	https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/660774/%E7%BE%8E%E5%9C%8B%E5%8A%A0%E5%B7%9E-%E8%BF%AA%E5%85%8B%E8%A5%BF%E5%B1%B1%E7%81%AB-%E7%81%BD%E5%A0%B4%E5%BF%AB%E9%80%9F%E6%93%B4%E5%BC%B5-2021%E5%B9%B4%E5%85%A8%E7%BE%8E%E6%9C%80%E5%A4%A7%E5%B1%B1%E7%81%AB	大火山火	B
 2021-07-21	河南水災：特大暴雨致數十人死亡 最初24小時發生了什麼	https://www.bbc.com/zhongwen/trad/chinese-news-57912990	水災暴雨	A
 2021-05-22	中國罕現一天內5省接連地震震後景象令人吃驚（視頻） | 地震 | 青海 | 雲南 | 陝西 | 四川 | 甘肅	https://www.soundofhope.org/post/507998?lang=b5	地震	A
 2020-11-13	「梵高」颱風襲菲律賓 嚴重洪災已釀39死22失蹤	https://news.ltn.com.tw/news/world/breakingnews/3350742	颱風風暴	A
