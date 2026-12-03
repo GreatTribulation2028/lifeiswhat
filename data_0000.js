@@ -188,7 +188,6 @@ var DATA_0000 = `
 2021-04-15	【奪命工傷】啟德地盤吊臂車鐵鍊鬆脫 鐵板墮下擊斃五旬男工人	https://news.google.com/rss/articles/CBMilgNBVV95cUxNaGswYmZiUVd6ajFuVHlIdnZLa1dlMmo3alVKb1hYNVVFTVpuRGQ5YWJvMUhiQU05dFNCeUhNWnJ3UXVsOEJvZDdJQXdCclQyY0RUdG1xMXJJaXJiT2dMTkZGUWJzSW1XdWZRaERMS0ZOZ21kczgtQmNTWm5Ha3ZOZWtqWFB1QmE3SzFCSVdRaHU1V3FPbm9mUzNWZkdGVW40RF8yUkw3S0NWd0lGRGl1VjRpZk5CT3ZNdTVmSXNEMzZic2g0UXpVcW9oRV9ZSUFINm1Za3dPaDJQb29nbVBUNkVRXzNfRHdVbVhxd1FHMVpLS3d2ZUI1YXpHZ2w2SlcwWjBrSGhvNlFJRVl2dmxrSjFOUmlpRURSV2Q0U3RySEZwc09vTEw0VjB0Nm5aNUJKQ2k4QUtwOGdpbV8zOEFPSnJfTGZnMlNuQ0ZOcXVhWmVMVWhCcFNSaG9HZVZIZjJkd2dROXdLeDBTUm1PQ0ZVS2gxUG8zUlZ6dVRjcXVqQWxkNUtkTnRjZ1ZnRVR2VzdiVVliVEJ3?oc=5		-
 2021-04-15	心悸、胸口痛，可能是心肌梗塞前兆！避免洗澡、睡眠猝死的保命好習慣	https://www.fiftyplus.com.tw/articles/21126		-
 2021-04-16	康怡花園女子墮樓 送院不治	https://hk.on.cc/hk/bkn/cnt/news/20210416/bkn-20210416114358068-0416_00822_001.html		-
-2021-04-19	14歲少女遭同學舉報帶手機進教室 跳樓身亡(圖) - 社會百態 - - (移動版)	https://www.secretchina.com/news/b5/2021/04/19/969205.html		-
 2021-04-22	青衣長宏邨女子墮樓 當場不治	https://hk.on.cc/hk/bkn/cnt/news/20210422/bkn-20210422164600229-0422_00822_001.html		-
 2021-04-26	心律不整致猝死 自動去顫器隨身電擊及時救援	https://www.healthnews.com.tw/article/49802		-
 2021-04-29	心律不整致猝死自動去顫器隨身電擊及時救援| 照護線上-深受信賴的醫療媒體	https://www.careonline.com.tw/2021/04/aed.html		-
@@ -300,7 +299,6 @@ var DATA_0000 = `
 2022-07-10	疫情｜增9宗BA.4/5 殺入北角老牌豪宅恆景園 2院舍長者不治	https://www.hk01.com/sns/article/790843		-
 2022-07-10	踩石不慎滑倒 16歲少年溺斃溪中	https://hk.on.cc/hk/bkn/cnt/cnnews/20220710/bkn-20220710103449468-0710_00952_001.html		-
 2022-07-11	45歲男子西貢橋咀島潛水失蹤 今早尋回遺體	https://std.stheadline.com/realtime/article/1853934/%E5%8D%B3%E6%99%82-%E6%B8%AF%E8%81%9E-45%E6%AD%B2%E7%94%B7%E5%AD%90%E8%A5%BF%E8%B2%A2%E6%A9%8B%E5%92%80%E5%B3%B6%E6%BD%9B%E6%B0%B4%E5%A4%B1%E8%B9%A4-%E4%BB%8A%E6%97%A9%E5%B0%8B%E5%9B%9E%E9%81%BA%E9%AB%94		-
-2022-07-13	19歲少年打球完猝死！醫揭夏天運動3大禁忌， 這樣做恐引發心肌梗塞	https://www.storm.mg/lifestyle/4421257		-
 2022-07-19	疫情｜增3436宗確診多4人死 已打2針無長期病99歲老婦離世	https://www.hk01.com/sns/article/794057		-
 2022-07-23	熱浪席捲歐洲最少1700人死亡 英國錄得350年以來最高溫 Warming	https://www.hk01.com/sns/article/795635		-
 2022-07-27	沒給呼吸器釀禍？ 22歲女澎湖吉貝嶼浮潛溺斃│TVBS新聞網	https://news.tvbs.com.tw/local/1860240		-
@@ -389,7 +387,6 @@ var DATA_0000 = `
 2022-09-25	台灣增3.8萬宗本土病例34死 當局引數據否認死亡率高香港3倍	https://www.hk01.com/article/818683?utm_source=01articlecopy&utm_medium=referral		-
 2022-09-26	中市府31歲女行政助理墜樓送醫不治 原因曝光令人不捨	https://www.setn.com/news/1183437		-
 2022-09-26	中市府女助理墜樓身亡 民代籲加強防治	https://www.taiwanhot.net/news/1007146/%E4%B8%AD%E5%B8%82%E5%BA%9C%E5%A5%B3%E5%8A%A9%E7%90%86%E5%A2%9C%E6%A8%93%E8%BA%AB%E4%BA%A1+%E6%B0%91%E4%BB%A3%E7%B1%B2%E5%8A%A0%E5%BC%B7%E9%98%B2%E6%B2%BB		-
-2022-09-28	台今增逾4.8萬宗本土新冠 男子染疫未求醫不治	https://hk.on.cc/hk/bkn/cnt/cnnews/20220928/bkn-20220928140148506-0928_00952_001.html		-
 2022-09-28	台商廈門隔離酒店猝斃 國台辦：當局有盡力搶救(15:57)	https://news.mingpao.com/ins/兩岸/article/20220928/s00004/1664352107698/台商廈門隔離酒店猝斃-國台辦-當局有盡力搶救		-
 2022-09-29	本土+44665！死亡+5318歲心臟病友染疫引併發症歿	https://tw.news.yahoo.com/本土-44665-死亡-53-18歲心臟病友染疫引併發症歿-070158929.html		-
 2022-09-30	台今增4.3萬宗本土新冠 多50人疫歿	https://hk.on.cc/hk/bkn/cnt/cnnews/20220930/bkn-20220930140112431-0930_00952_001.html		-
@@ -569,7 +566,6 @@ var DATA_0000 = `
 2022-12-25	美孚新邨男子墮樓 送院不治	https://hk.on.cc/hk/bkn/cnt/news/20221225/bkn-20221225065116219-1225_00822_001.html		-
 2022-12-26	21歲東莞準新娘疑染疫高燒連打3針去世 未婚夫質疑診所違規操作	https://www.hk01.com/article/850812?utm_source=01articlecopy&utm_medium=referral		-
 2022-12-26	中科院院士王仲奇去世 中共院士突然密集病亡 ｜ 中共工程院院士 ｜ 染疫死亡 ｜ 病毒針對中共 ｜ 新唐人電視臺	https://www.ntdtv.com/b5/2022/12/25/a103606635.html		-
-2022-12-26	南山獨董55歲心肌梗塞高鐵上猝死 醫示警：年輕男性有逐年增加的趨勢！	https://health.setn.com/news/1229345		-
 2022-12-26	四川32歲博士染疫死亡 ｜ 中共病毒 ｜ 王騰 ｜ 大紀元	https://www.epochtimes.com/gb/22/12/26/n13892030.htm		-
 2022-12-26	屯院31月大確診女童病歿 現有6幼童染疫留醫 最細僅1個月大	https://hk.news.yahoo.com/%E5%B1%AF%E9%99%A2-31-%E6%9C%88%E5%A4%A7%E7%A2%BA%E8%A8%BA%E5%A5%B3%E7%AB%A5%E7%97%85%E6%AD%BF-%E7%8F%BE%E6%9C%89-6-%E5%B9%BC%E7%AB%A5%E6%9F%93%E7%96%AB%E7%95%99%E9%86%AB-%E6%9C%80%E7%B4%B0%E5%83%85-1-%E5%80%8B%E6%9C%88%E5%A4%A7-112212225.html		-
 2022-12-26	屯院31月大確診女童病歿，現有6幼童染疫留醫，最細僅1個月大。	https://hk.news.yahoo.com/屯院-31-月大確診女童病歿-現有-6-幼童染疫留醫-最細僅-1-個月大-112212225.html		-
@@ -645,7 +641,6 @@ var DATA_0000 = `
 2023-01-11	【一線採訪】養老院老人疫亡 死因不寫染疫 ｜ 疫情 ｜ 死亡證明 ｜ 新冠 ｜ 大紀元	https://www.epochtimes.com/gb/23/1/11/n13904494.htm		-
 2023-01-11	六旬漢葵湧行人天橋墮下 送院不治	https://hk.on.cc/hk/bkn/cnt/news/20230111/bkn-20230111000715750-0111_00822_001.html		-
 2023-01-11	海派文獻專家張偉染疫身亡 生前給中共月臺 ｜ 海派文獻研究專家 ｜ 上海圖書館研究員 ｜ 大紀元	https://www.epochtimes.com/b5/23/1/11/n13904559.htm		-
-2023-01-11	竹圍漁港驚傳溺水！8旬婦送醫不治	https://tw.news.yahoo.com/竹圍漁港驚傳溺水-8旬婦送醫不治-051308119.html		-
 2023-01-11	結冰路滑 2登山客墜落亡	https://tw.news.yahoo.com/%E7%B5%90%E5%86%B0%E8%B7%AF%E6%BB%91-2%E7%99%BB%E5%B1%B1%E5%AE%A2%E5%A2%9C%E8%90%BD%E4%BA%A1-071900077.html		-
 2023-01-11	軍方將領密集病亡 中將劉鶴翹死訊20天后公佈 ｜ 38軍 ｜ 任桂蘭 ｜ 薑學福 ｜ 大紀元	https://www.epochtimes.com/gb/23/1/11/n13904779.htm		-
 2023-01-11	馬鞍山錦英苑女子墮樓 當場不治	https://www.stheadline.com/breaking-news/3186756/馬鞍山錦英苑女子墮樓-當場不治		-
@@ -811,7 +806,6 @@ var DATA_0000 = `
 2024-05-12	獅子山內地男疑失足由25米高墮崖 直升機送院搶救後不治	https://www.hk01.com/article/1018781?utm_source=01articlecopy&utm_medium=referral		-
 2024-05-15	豬哥亮病逝7週年！謝金燕含淚發聲 嘆：像被針扎那麼痛	https://news.tvbs.com.tw/entertainment/2487172		-
 2024-05-27	越野拉力賽自撞身亡！死者是「電商董座」政商數百好友湧入哀悼 致命原因曝光 | 林瑩真 | 風生活	https://www.storm.mg/lifestyle/5135960		-
-2024-05-28	新田公路垃圾車撞甩防撞欄 再撼「龍門架」 六旬司機送院不治 - i-cable.com	https://www.i-cable.com/%E6%96%B0%E8%81%9E%E8%B3%87%E8%A8%8A/231355/%E8%90%BD%E9%A6%AC%E6%B4%B2%E6%96%B0%E7%94%B0%E4%BA%A4%E5%8C%AF%E8%99%95%E5%9E%83%E5%9C%BE%E8%BB%8A%E5%A4%B1%E4%BA%8B%E6%92%9E%E6%AC%84-%E5%8F%B8%E6%A9%9F%E6%98%8F%E8%BF%B7-%E6%96%B0		-
 2024-05-28	男子與同事失聯多日被揭發九龍灣公司內燒炭身亡- 東張+	https://www.mytvsuper.com/tc/scoopplus/news/headlines/13298659775246/%E9%87%8D%E9%BB%9E%E6%96%B0%E8%81%9E-%E7%94%B7%E5%AD%90%E8%88%87%E5%90%8C%E4%BA%8B%E5%A4%B1%E8%81%AF%E5%A4%9A%E6%97%A5-%E8%A2%AB%E6%8F%AD%E7%99%BC%E4%B9%9D%E9%BE%8D%E7%81%A3%E5%85%AC%E5%8F%B8%E5%85%A7%E7%87%92%E7%82%AD%E8%BA%AB%E4%BA%A1		-
 2024-05-31	馬鞍山老婦墮樓 送院不治	https://hk.on.cc/hk/bkn/cnt/news/20240531/bkn-20240531210409083-0531_00822_001.html		-
 2024-06-26	新北男高樓墜落波及女路人 1死1傷	https://news.ltn.com.tw/news/society/breakingnews/4716795		-
@@ -910,7 +904,6 @@ var DATA_0000 = `
 2025-04-27	丈夫、女兒1年內病逝 她也肝硬化！醫喊「1事」 很重要	https://health.setn.com/news/1646781		-
 2025-04-30	長發邨有人高處墮下 當場不治	https://hk.on.cc/hk/bkn/cnt/news/20250430/bkn-20250430063223732-0430_00822_001.html		-
 2025-05-07	中環雙屍案｜伊利近街兩男女燒炭亡 兒子揭發報案惜天人永隔	https://www.hk01.com/article/60236331?utm_source=01articlecopy&utm_medium=referral		-
-2025-05-09	67歲資深音樂人打羽球突心臟驟停醫示警「3種人」運動恐釀猝死- 營養好食	https://health.tvbs.com.tw/nutrition/354798		-
 2025-05-12	九龍灣男子地盤圍欄上吊 救援人員解下當場證實身亡	https://hk.on.cc/hk/bkn/cnt/news/20250512/bkn-20250512120550823-0512_00822_001.html		-
 2025-05-16	屯門小情侶留「死亡短訊」後雙料自殺 一度昏迷送院搶救	https://www.stheadline.com/breaking-news/3456234/%E5%B1%AF%E9%96%80%E5%B0%8F%E6%83%85%E4%BE%B6%E7%95%99%E6%AD%BB%E4%BA%A1%E7%9F%AD%E8%A8%8A%E5%BE%8C%E9%9B%99%E6%96%99%E8%87%AA%E6%AE%BA-%E4%B8%80%E5%BA%A6%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91		-
 2025-05-26	土瓜灣天光道女子墮樓 送院搶救後不治	https://hk.on.cc/hk/bkn/cnt/news/20250526/bkn-20250526022427684-0526_00822_001.html		-
@@ -964,7 +957,6 @@ var DATA_0000 = `
 2025-08-08	獨家》恆春泳池溺水悲劇鎮公所有疏失 判國賠159萬餘元	https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrWi1DRlR6Z3ZUWlctbVJIcWZRaW45UHFWTHpwakYyMlRvV0FCSjBseGJLdmwzWE1CV3RlUTRjM29kTjV6VDAxek43bXk1dnhoVm1OVkZWQzlvX2t3aV9uWmxyaGZQaXdB0gFuQVVfeXFMUGVrX0JvQTlvbjJ5YUlQNEd0eUZaUnBxMHBTN1ZZZVJybmNFUWFuX1hoTGJxZDBtOGhGdWlwMzhreXVTbzBsV3ZlVWFVTTJ4ZXVDSTFiNTBBUFJySGNVbGM3TU9hazIxMHNOM1E1WWc?oc=5		-
 2025-08-09	結業潮2025｜63.泰鳩 Mirror+Error泰國餐廳 2025-08-09			B
 2025-08-10	怪手行老闆花蓮救災感染不治 桃市議會默哀	https://hk.crntt.com/doc/7_0_160169948_1_1008100710.html		-
-2025-08-10	結業潮2025｜1.大班麵包西餅 首創冰皮月餅41年歷史 2025-08-10			B
 2025-08-10	酒店戲水池底管道扯腳 6歲女童溺斃	https://hk.on.cc/hk/bkn/cnt/news/20250810/bkn-20250810080020983-0810_00822_001.html		-
 2025-08-12	影／賓州鋼鐵工廠「多次爆炸」！1死1失蹤			A
 2025-08-12	美國鋼鐵公司工廠爆炸 增至2死10傷			-
@@ -1001,7 +993,6 @@ var DATA_0000 = `
 2025-08-22	北卡州驚傳5屍命案 2成人3小孩倒斃屋中	https://www.singtaousa.com/2023-01-08/北卡州驚傳5屍命案-2成人3小孩倒斃屋中-2/4379310		-
 2025-08-22	古洞北地盤工猝死｜遺孀認屍哭斷腸 月初才來港生活 八旬父母及3子女待照顧	https://www.singtaousa.com/2025-09-29/%E5%8F%A4%E6%B4%9E%E5%8C%97%E5%9C%B0%E7%9B%A4%E5%B7%A5%E7%8C%9D%E6%AD%BB%EF%BD%9C%E9%81%BA%E5%AD%80%E8%AA%8D%E5%B1%8D%E5%93%AD%E6%96%B7%E8%85%B8-%E6%9C%88%E5%88%9D%E6%89%8D%E4%BE%86%E6%B8%AF%E7%94%9F/5342048		-
 2025-08-22	才要搬新家！新天堂樂園停車場「火燒車爆炸」 43 歲駕駛亡	https://news.tvbs.com.tw/local/2967644		-
-2025-08-22	牛仔24歲小將傳自殺身亡	https://www.singtaousa.com/5372704		-
 2025-08-22	荃灣楊屋道20歲男子墮樓 當場不治	https://www.stheadline.com/breaking-news/3492725/荃灣楊屋道20歲男子墮樓-當場不治		-
 2025-08-22	落選港姐廖慧儀前男友自殺身亡被轟 自揭受「小魔怪」困擾 爆喊片再上熱搜	https://eastweek.stheadline.com/focus/13912/落選港姐廖慧儀前男友自殺身亡被轟-自揭受小魔怪困擾-爆喊片再上熱搜		-
 2025-08-22	被病患持刀所傷總醫院社工不治	https://www.singtaousa.com/5397004		-
@@ -1061,7 +1052,6 @@ var DATA_0000 = `
 2025-08-29	俄羅斯導彈擊穿基輔居民樓致23人死亡 歐盟辦公室受損	https://www.bbc.com/zhongwen/articles/c754p6yz94vo/trad		-
 2025-08-29	台88女子車禍後處置遭後車撞飛亡警7字訣避免二次事故| 討論牆			A
 2025-08-29	婦推回收車走慢車道！遭賓士追撞「停車再輾」命危…駕駛依殺人罪偵辦 | 三立新聞網			A
-2025-08-29	學業問題困擾18歲仔杏花邨吸氦氣自殺身亡| 討論牆	https://www.hk01.com/突發/60271458/迪士尼樂園frozen園區-菲籍男玩機動遊戲昏迷-送院不治		-
 2025-08-29	廣角鏡／土城車禍 大貨車輾斃8旬翁			A
 2025-08-29	快訊／88歲阿婆推回收車遭賓士撞倒 男駕駛竟沒停車再把她輾死			A
 2025-08-29	旺角兩車十字路口相撞 1司機受傷送院			A
@@ -1113,7 +1103,6 @@ var DATA_0000 = `
 2025-09-09	女子趴車輛引擎蓋上 遭男友狠心輾斃 | 台灣好新聞			A
 2025-09-09	退休警打喊露後猝死！打呵欠≠想瞓覺！醫生警告太頻繁恐患4大疾病	https://www.hk01.com/開罐/60274363/退休警打喊露後猝死-打呵欠-想瞓覺-醫生警告太頻繁恐患4大疾病		-
 2025-09-10	33歲女遭10噸重鋼筋壓死！姊衝醫院悲痛認屍 雇主移送檢方究責	https://www.ettoday.net/news/20250910/3031373.htm		-
-2025-09-10	快訊／高雄岡山區工廠33歲女員工摔落 10噸鋼筋壓頭送醫不治	https://www.ettoday.net/news/20250910/3031253.htm		-
 2025-09-10	百萬YouTuber“大圖書館”猝逝 死因是腦溢血 ｜ 娛樂	https://www.orientaldaily.com.my/news/entertainment/2025/09/10/760658		-
 2025-09-11	(28歲男熬夜打電動 突心肌梗塞 送醫途中差點猝死)	https://www.ohpama.com/971257/%E7%94%9F%E6%B4%BB%E7%86%B1%E8%A9%B1/%E7%94%9F%E6%B4%BB%E7%86%B1%E8%A9%B1/%E6%B5%99%E6%B1%9F-%E5%96%AE%E8%A6%AA%E5%AA%BD-%E9%9B%A2%E4%B8%96-2%E6%AD%B2%E5%85%92-%E4%BC%B4%E5%B1%8D/		-
 2025-09-11	來港升學內地女疑遇電騙 墮樓身亡兩親友傷痛認屍	https://hk.on.cc/hk/bkn/cnt/news/20250911/bkn-20250911111310223-0911_00822_001.html		-
@@ -1138,7 +1127,6 @@ var DATA_0000 = `
 2025-09-18	快訊／北市錦州街工安意外！ 板模工人疑踩空墜樓無心跳送醫搶救			A
 2025-09-19	93歲老婦失蹤竟是遭棄屍金色海岸 媳婦認了：怕被罵 ｜ 社會 ｜ CTWANT	https://www.ctwant.com/amp/article/446550/		-
 2025-09-19	Palemore Pizza Factory員工在機器人事故中死亡			A
-2025-09-21	才宣布封閉2天半…龜山島突傳溺水 33歲船員緊急送醫仍不治	https://tw.news.yahoo.com/才宣布封閉2天半-龜山島突傳溺水-33歲船員緊急送醫仍不治-082900977.html		-
 2025-09-22	日男跳下月台捡物 遭货运列车撞毙			A
 2025-09-22	知名游乐场，32岁男子坐过山车意外死亡			A
 2025-09-22	驚悚意外！台中75歲老翁懸掛3樓外牆 纏繞電線不治 救人先找台電			-
@@ -1156,7 +1144,6 @@ var DATA_0000 = `
 2025-09-27	魔鷹妻搭機途中猝死！醫揭「奪命病因」： 很多人忽略	https://www.msn.com/zh-tw/health/other/%E9%AD%94%E9%B7%B9%E5%A6%BB%E6%90%AD%E6%A9%9F%E9%80%94%E4%B8%AD%E7%8C%9D%E6%AD%BB-%E9%86%AB%E6%8F%AD-%E5%A5%AA%E5%91%BD%E7%97%85%E5%9B%A0-%E5%BE%88%E5%A4%9A%E4%BA%BA%E5%BF%BD%E7%95%A5/ar-AA1Jcovo?cvid=7514ABE14F334E2592089F48B38F6A77&ocid=hpmsn&apiversion=v2&noservercache=1&domshim=1&renderwebcomponents=1&wcseo=1&batchservertelemetry=1&noservertelemetry=1		-
 2025-09-27	鴨脷洲邨男子墮樓 當場證實不治	https://hk.on.cc/hk/bkn/cnt/news/20250927/bkn-20250927055429661-0927_00822_001.html		-
 2025-09-28	(醉漢躍湖溺斃 警今早尋獲屍體)	https://www.bannedbook.org/bnews/cnnews/20250928/2239012.html		-
-2025-09-28	28歲瘦男突心肌梗塞險猝死 醫曝「1原因」：年輕就可能發病	https://health.ettoday.net/news/3041418		-
 2025-09-28	南韓2025上半年逾7000人自殺身亡專家：社會性問題須公衛介入- 國際	https://news.ltn.com.tw/news/world/breakingnews/5193788		-
 2025-09-29	14歲少女隆乳手術後暴斃 父親喪禮上開棺見傷口始知真相怒告醫院			A
 2025-09-29	19歲男車禍被判腦死！葬禮上突「咳嗽復活」 家人驚呆急送醫			A
@@ -1302,7 +1289,6 @@ var DATA_0000 = `
 2025-11-08	韓發電廠鍋爐崩塌意外 已確認2死、3人推定死亡...另2人下落不明			A
 2025-11-09	「心梗猝死」三分之二有前兆！胸悶、氣喘、左肩酸麻…心臟權威李源德：危急時刻這樣自救，5件事善待心臟	https://tw.news.yahoo.com/心梗猝死-三分之二有前兆-胸悶-氣喘-左肩酸麻-083207141.html		-
 2025-11-09	一中國漁船在韓國附近公海傾覆 已致2人死亡3人失蹤	https://www.rfi.fr/tw/%E7%A4%BE%E6%9C%83/20251109-%E4%B8%80%E4%B8%AD%E5%9C%8B%E6%BC%81%E8%88%B9%E5%9C%A8%E9%9F%93%E5%9C%8B%E9%99%84%E8%BF%91%E5%85%AC%E6%B5%B7%E5%82%BE%E8%A6%86-%E5%B7%B2%E8%87%B42%E6%AD%BB3%E5%A4%B1%E8%B9%A4		-
-2025-11-09	韓國導演金燦民腦出血猝逝得年40 歲捐四器官遺愛人間	https://www.bastillepost.com/hongkong/article/15409919-韓國導演金燦民腦出血猝逝得年40歲-捐四器官遺愛		-
 2025-11-10	全球54億人宗教不自由 AI加劇迫害 中、北韓等24國最糟			A
 2025-11-10	年輕非免死金牌！醫生揭心臟猝死「5大沉默前兆」：睡醒有這感覺極危險	https://hk.ulifestyle.com.hk/topic/detail/20080889/年輕人都會猝死-醫生列-大心臟猝死徵兆-附-大猝死原因-解決方法		-
 2025-11-11	ATP總決賽悲劇：兩名觀眾在依納爾皮競技場病逝	https://www.gamereactor.cn/tragedy-at-the-atp-finals-two-spectators-die-of-illness-at-the-inalpi-arena-1174093/		-
@@ -1367,7 +1353,6 @@ var DATA_0000 = `
 2025-12-02	延伸閱讀｜為逝者聯繫生者的白衣 災難遇害者辨認組	https://news.tvb.com/tc/local/692aaf0fe43529412949ee1e/港澳-延伸閱讀｜為逝者聯繫生者的白衣-災難遇害者辨認組		-
 2025-12-02	極端天氣已致斯里蘭卡390人死亡- 國際 - 香港文匯網	https://www.wenweipo.com/a/202512/02/AP692e50a4e4b0b42c2c426c8f.html		-
 2025-12-02	油麻地非華裔漢騎電單車失控撞欄送院亡	https://hk.news.yahoo.com/油麻地非華裔漢騎電單車失控撞欄送院亡-233621940.html		-
-2025-12-02	紅磡13歲男童飛墮海濱長廊 當場不治	https://www.stheadline.com/breaking-news/3523325/紅磡13歲男童飛墮海濱長廊-當場不治		-
 2025-12-02	舉報多名公職人員 煙花店爆炸老闆飲農藥亡	https://hk.on.cc/hk/bkn/cnt/news/20251202/bkn-20251202155213284-1202_00822_001.html		-
 2025-12-03	催生新招？︱北大研究指生3胎死亡风险最低 网民群嘲：没力气上吊	https://dushi.singtao.ca/toronto/新闻/即时中国/催生新招？︱北大研究指生3胎死亡风险最低-网民/		-
 2025-12-03	印尼水災逾6百死5百人失蹤 災民批官僚拖慢糧食援助（有片）	https://www.am730.com.hk/國際/印尼水災逾6百死5百人失蹤-災民批官僚拖慢糧食援助-有片-/624235		-
@@ -1424,7 +1409,6 @@ var DATA_0000 = `
 2025-12-19	醫療意外 男子打顯影劑暴斃			B
 2025-12-19	高鐵西九上蓋工傷｜助移位斷繩索 1.2噸玻璃幕牆壓斃53歲男工	https://www.881903.com/news/international/2610881		-
 2025-12-20	婦離奇死亡 男友載屍趴趴走			C
-2025-12-21	屏東谷川大橋自撞事故！17歲少年騎車撞橋墩 送醫搶救不治	https://news.tw789.net/news-6643.html		-
 2025-12-22	40多歲男吃薑母鴨「腦溢血」不治！營養師曝冬令進補「燒過仍殘留7成酒精」：3族群要少吃	https://thebetteraging.businesstoday.com.tw/article/detail/202512220037		-
 2025-12-22	7年前才從大規模槍擊案生還 美國26歲男輕生離世	https://tw.news.yahoo.com/7年前才從大規模槍擊案生還-26歲男輕生離世-075500737.html		-
 2025-12-22	南加華人區民宅大火1死3傷 鄰居冒生命危險闖火海救人			A

@@ -1,4 +1,4 @@
-// 第四次工業革命 | 由 htnl_build_news_js.py ＋htnl_semantic_reroute.py 生成 | 共 434 條
+// 第四次工業革命 | 由 htnl_build_news_js.py ＋htnl_semantic_reroute.py 生成 | 共 448 條
 var DATA_TECH = `
 2026-12-03	鴻海突發重訊！證實遭駭客「勒索4.9億」系統被攻擊 公司緊急發聲了	https://news.google.com/rss/articles/CBMiggFBVV95cUxOS1pBQkNza3VTamdFbzE2aEF5a3hZYVhLUkFXeFNpYWpxbXM3UWZDNkR5QlN5TUtFaXZJRlc5RWRXMGhPUlFsMDBKbEU0R3Blb1QyQk85YzlkbU1VTkE0WjZmR0tRbEItaklBV0pSQ1RyVzItdjhQS0QwNkdlcUN5RVRn?oc=5	駭客網攻	-
 2026-12-01	快訊／中國附醫疑遭駭客攻擊 當機2.5小時…診間外病患塞爆	https://www.ettoday.net/news/20261201/3281468.htm	駭客網攻	-
@@ -55,6 +55,7 @@ var DATA_TECH = `
 2026-11-14	CAIM1 與 Lutra 推「防偽相機」，以區塊鏈為照片建立數位身分證	https://news.google.com/rss/articles/CBMiggFBVV95cUxNWnlTTmJHUUkzS2VJamVFbHAxaXhPeUJGZUJ0VXJRNTJNNG1TWEM5VTJjYk0xN3Y4OVJiMU50dXhCcVVRVDI3MGJIZF9RQWxWUmdHT3FvbUZ1aUowZHdMYTdDNmZmVVlpaXRRN1kzRXhVbmhSb29MdzVkeUpxS2ZkU2xn?oc=5	未分類	-
 2026-11-13	要聞分析 - 伊朗黑客用中國AI攻擊法國超市冷藏系統 背後還藏着誰？	https://news.google.com/rss/articles/CBMiwANBVV95cUxQak41dFZXdjVwVVdaVXZuT0RTejlXUmdRQ1NpMlRtUFNtZmNKVjBUTEFxMmRnMzR4YmJ3dTF2ZzRGOFdvU2VHZnNYT1Y4YkxycVJ3ejFncUtlcmpEZFlvN0d1cHhwYldGQ2V5UWJTWXlOR1p0RmIyNTM3eTk4VUFwdkJzVUE0eVNNd0dSd21TQ3Z5S3gtMzdhbjlzSVlaUzFJR3I1ZHlUbDVjOElvWmpRVlgxd1E1LUMwOTk0Mm9QVFRpSHdGcTlPTV8tVk5ZSTBodzVHcUg1XzlmNXF6cjB6UEFORjRZdW1zVGxtTHpOaVVyRHNhM29nTTE1SlJXa1VWalUwNGd2SHZCMzJfdEg0V29HSklTWUFEZ0g3cFFqV0RscGk2UG1pdWM4RnZRRzVkUFhJUlItYTZOV3JMeUQ1QzZISWlnYk4wVUdKd0NMQ2ttcW9LYk0wZlBWWlRRY2FlSlQwR1ZBYWZkZHp6MTM0YngwQmlzalRlQUhsdUdNbWNSdWtpeUNwQTFpRXFqa19QTHI5S1hta2h5UHlJVFM1MEt1UUZtcVJwS0pmd24tRzlQcDNrbmxIOUV1ZnItWEo1?oc=5	駭客網攻	-
 2026-11-13	范婉兒:第四季AI及半導體相關產品出口仍強勁	https://news.google.com/rss/articles/CBMi1AJBVV95cUxQYXBiMjRZb1FWcUJYbUhteGVhLVJJME9OVURYY3kyUTNneDNIbV9UTXlUTTZpeThPNGRleFNnZno0QjFMM0JZanNLYmpCUmtwN3FMSU5GQ3U3UEVjVWxERVZ4ellHQmF1blM2aTJmX3VENnRkTFRaQVhlNlR5UmZOQlNZTEJkY0JHRG9rRUJaOURkOUtTS0EzbThmRDV5RFgyc1lQNF94TmR0OUhVcEJSNm9ycGJwdHdPUkhab1FwanFkZm5WekZUakxiXzFnVWtNeHFGRHNWXzNheVUwUkhnaHR4YzMxTFNqOVRpZWl4M0N6Y3c1cllUbzZFY3l2YmM4eUJvbks3XzYyVjVUOXppNURIcmlmOTkxcXRtOGFMWDAxeEwteG5lcHRoQ3BYamJ0eTJ6YkRBRm9WYUpXQUZUcWhYN204T3dRenZfRlNPVVF3WWsy?oc=5	未分類	-
+2026-11-13	北韓黑客FaceStealer詐騙 假視像會議18個月竊31億加密貨幣	https://news.google.com/rss/articles/CBMi2AJBVV95cUxOaXJ0NmRBSUJFTjYyZHNQanVRVWtncFhScnJ5WFRnUXZTY1lfbnVXbmtkT3FETEhsbzlQSmc1bjhsa1BuVmVhU1JJYTJ1RFVGT0lfamEtX25tWmhCdnptZzR0TkxnZEhITkFjR2pVdVhxRExjUEFLOVNiSkYtdDZNV3V5MXZKZ2s3bzIyWXZHcFo5RTRnbUZjdjJjNmE4OXFVWXRvNmZyZ2IzT1BWQTN2cHVVOEVGU0lBd2VFX0lxdWowSUdhNk9kRmdpck5xRTVMRnowdFVQVWhQZkNzWENCOTZDeDJ0cERqaWpxU21ieVlLSUZzU0k5ZmZCOGhtXzEwN09ENjgyMWtMTVJMNE1WektacHB1Ukl5cTBnU05INWhNN2JHQVJzQmt1TmVfdldVbm12Z3FMX1N2X2xnbm1qNWlnR0gyQ3g2a3NMbFVhMVdnY09xUE9fMg?oc=5	駭客網攻	-
 2026-11-13	三博腦科(301293.SZ)：截至目前公司沒有人員報名參加2026腦機接口大會	https://news.google.com/rss/articles/CBMiakFVX3lxTE41V2Ywd2h3aXRETzMtMjQtaXMxa0dnYlNMQ2d0VTJ5MnFnRU5XM0FrejAzNkNMY2J0NHItNzFGMTVLZ0U4Yjk4RVpSaU16RjNXS2EwaWFhckZNMW5JTS1veHRGbDlTbUZTZkE?oc=5	未分類	-
 2026-11-13	AI相關產品佔本港出口約75% 政府稱留意環球對AI投資波動	https://news.google.com/rss/articles/CBMib0FVX3lxTFBmai1HQVlkZUQyS29aMWZISUtKUHJicmdCbl8xcGxRQ3NQNzVfOXk2OVJoVUZ5dFp3M2xBWDdWUEdaMXBoZ1FRMDE4d1NXVnQ5UVItQU1jQ1RmZ2lGNGo2VVY5eXUyN3ZwekJNMDVjNA?oc=5	未分類	-
 2026-11-12	網站遭駭！逾7萬張護照大頭照外洩 外交部領務局道歉：系統已修復	https://www.ettoday.net/news/20261112/3270706.htm	資料外洩	-
@@ -77,6 +78,7 @@ var DATA_TECH = `
 2026-11-09	AI、機器人玩出學習新花樣！花蓮第8屆科技教育成果聯展11/13登場	https://www.ettoday.net/news/20261109/3268811.htm	未分類	-
 2026-11-08	廣電總局震撼新政！2030年AI滲透率達95% 網驚：真人演員要失業	https://news.google.com/rss/articles/CBMiTkFVX3lxTFB6VFdHdjFyUHluWE5sZktqenB5bGsxaVVteWI5S1ljZHFtem54UVNFNlJ1dHVuZUtYVkRBaTlydG9fbjNZT3lER2R1VjRvUdIBTEFVX3lxTFA5Sko5X2N0OHAtQ1I0enIwYnc1aWhKRkhPd3RrT2Q2V3J0enpqTlFYUDh2TjVQNXI0cGE2OUZIWEdSR3hrX1JXUlhMVW8?oc=5	第四次工業革命	-
 2026-11-07	[朝聞天下]我國&&制定的腦機接口國際標準發佈	https://news.google.com/rss/articles/CBMilAFBVV95cUxQM0ctekllQkVXNU1kSHlVZ19tendiNDE2eWhhS3hkTjdqWXh0dk8ybWhCZi1yZ2t3eXZHLUtOX0JUQUZtZ2lxaG8yT0Z5cFZ6Ukg3TXhsZE5RWmJ5azNHOS1QVTdMbG9zTUdHbVhDS3NQd2ZrNnNXMVB0OE91ZjdzZnpWN29SY0QwcTROcng5bzRVNm9W?oc=5	未分類	-
+2026-11-06	OpenAI 發佈專用網絡安全模型 GPT-6 Cyber，越界率僅為 0.07%	https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMWXJDUDhUSmRyNklCdk00X044ak1KYXhlUmRXNG1XTUhoZ1llT1ViMHpSbEgweVRIZGpJWDdfZV9MZWlpV3BCOHlfM1pYQzVpZ1VPMDE5VTg?oc=5	其他資安	-
 2026-11-06	AI自學駭客技術 男侵入4網站盜賣23萬筆個資	https://news.ltn.com.tw/news/society/breakingnews/5631652	駭客網攻	-
 2026-11-05	銳眼增AI人臉識別 精準快速尋失蹤者	https://news.google.com/rss/articles/CBMilwJBVV95cUxObWZzSmQ3Q1IzTEctbUtaVWU5b3VaNHNYMTd5ZzROeDRvdkpfd2ZMQTdFbEd4bFlyYm1QV1hNaXJJWUNMRnJlN0t4aDVYRTBsZXYxRTRpTzRmS1RneFlKYXRzNkg0LXRYRERfNnQ0eXV0SFBoXzhRbjBmUGFobFJXbFhpdF91WXJZbC1USUktcnhtZm1YSVdDV3FwMzBnWmVJaHF5OW14TGFWMmN0NndQX2RUVjEyYUZLMDlUaWFNRWxUYmx6ZGJUcHlMTFFhTEh1ZnBIQVFDNDRydXYzdUNraldnay1sT1A4VE91OWwxd29wckxuTS1GLWltLUZGbGlGaHN4ZmJKT3B3d25ZX1ZCZmhDYlNKTmM?oc=5	AI監控	-
 2026-11-05	警方銳眼計劃月內加入AI人臉識別功能 將連接商場閉路電視	https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjTTFDeFNMTC1sY3lnQV93ZGRGVzF0amtMZ2JEeVdEM0dIUXdockltTy1NQ3NhOHdxd3EzM0VfamRhVFlQUVJBdkE4RUM3TGZCTUVLdjFISVdTNk9pME9IMGZ3?oc=5	AI監控	-
@@ -97,11 +99,11 @@ var DATA_TECH = `
 2026-11-04	停擺近三天！SEGA旗下街機線上服務遭駭 日玩家頭痛：何時才能回歸	https://news.google.com/rss/articles/CBMifEFVX3lxTE5hTE9VcEZrSEhSM2RFdm9vZDIzYW5lUU5veTEyd08xM1g5bE8xSTNndy1OZGRDVERfWmVfVThhWVBmdnVXejNFYU1MWEJOMVFESjhKWVYyR09yaUlJYU9FRVJrbGpQTVBNZlJmbkpGNksxR0h5VHB3ZmlYa3DSAV9BVV95cUxQMnNSN3pUOXplVnNVaDVJM3lWNU16UmJDZXdSQ0E0Qjd6T3JUOXFITnpxTDRRSl9QbmVVa21iQTdjdnE2VExGbFRUN2RtaUhBWkpYVlg3Z1o4Z0U3NEhPRQ?oc=5	未分類	-
 2026-11-03	陳茂波：純粹擁有AI不再是競爭優勢 關鍵在於圍繞AI革新	https://news.rthk.hk/rthk/ch/component/k2/1876391-20261103.htm	未分類	-
 2026-11-03	全球首創！鷹瞳Airdoc發佈無創光學腦機接口PBM大模型，同時發佈PBM-LED®近視防控6個月臨牀數據	https://news.google.com/rss/articles/CBMiakFVX3lxTFBCVVI5WXdLTG5KSVdjT3A5OFlXUkpjUmtTck1obFlueHJUWVYzUmpZM2tnMjVlRDhYTVRNQUlzZm5BTFJyRDdKalhndUs2WEx0ZmQ2TXRIN1Rya2EtRzFPZWV2ek1kNHZyS2c?oc=5	未分類	-
+2026-11-02	幣安史上最大劫案！FBI控北韓駭客盜走60億美元，活動代號「TraderTraitor」有何來頭？	https://news.google.com/rss/articles/CBMijAFBVV95cUxQOGVJVWxxbXlabHg4a1BrVk50U29LY1pHLUpBdWJoZ05fZC1ZemVNdzdnREN6LUFaMWw5UmlXSGVSUGh6cWwzN3I5V3NTdEtZeUhibzNDWjZuWWpmejhYVjJJSmVuejdaX1NPXzBwUjFLYUlrS2tPTXpkcGpucndoclpKaXdwSWR2X2ZYMQ?oc=5	駭客網攻	-
 2026-11-01	B站舉辦2026超級科學晚，腦機接口、人造太陽等前沿科技亮相	https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNUGdwX2pra2g3a01OSV8tZTAyWUpKVjVkMEdsLWp4ZzVKOVFmZy1BRkl6ckNCNlJ5RlczZWxudlZhOEN2ZDZMb3lhLXdxQVdjN2lWY3JTcEp5Vjhq?oc=5	未分類	-
 2026-10-24	全國首個國家腦機接口高質量數據集項目在武漢啓動 同濟醫院牽頭 擬2027年建成	https://news.google.com/rss/articles/CBMiZEFVX3lxTE90R1lsdWRYRmhoSmo4aTNBbjg5aFY4bXlpallva2JPaUxFOVZwcV9zQXM4UV9tcDVpbTdtQm1EXzNHLUlMdHdzYm44Nm9wNm5Najh3VkpSX24yQ1Q3clVna042TTg?oc=5	未分類	-
 2026-10-22	數字人民幣基礎設施升級 推DCEPS及智能合約框架	https://news.google.com/rss/articles/CBMickFVX3lxTE5hQklPVTRoY1RldG03T19zVkpLZ1lMTzhQVHZKR0p4TlZtUlE0eXl5eDBNcVRla3J2OWlBdHlhOEhFQ3BIMllUTHhRZmVvbl9Tak8yOFpkUkhmMHF3eEhqU1g3T0taNllscmZJM25DbTA5UQ?oc=5	CBDC數字貨幣	A
 2026-10-22	內地17舉措推科創和產業融合加速腦機接口等技術商業化- 內地	https://news.google.com/rss/articles/CBMid0FVX3lxTFBCa2djWWJoWEllU2I1TFVMVzltSHhiMHlSUDl0QW8zbWtHWWlIeVRkcUZTclJNT0ZOMVJOTHdoWHpqYnRUX05HZXRCbWlJZ3pPM2ZtZFQyOXFaQzR1WHcxT08wNFVWVUNuR1hYbG1RLS1uNWNfVFd3?oc=5	未分類	-
-2026-10-22	PHP重大資安漏洞！日本餐廳、銀行、鐵路網站停擺 高市早苗急出手	https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KV0VsNUU0dGFyVGp3eDRhU0lzUFdLa2lRVTlSQTdYeENUVXlrbER0MXYyTXBxbXpGLVRnQkY5Z19jUjF1SHdsdlk1ZlY3cmhVdlQ2eFJfeHRWY2RVV2fSAUtBVV95cUxOb0hfbHVEYlJUT0JxNzhCNFZSNTQxMlBHOTBxNEhwQXUwcENBYkppMGZhOTJET0EwTW5uTlF0VkphcnBqZVRvUGtuZG8?oc=5	其他資安	A
 2026-10-22	AI末日論丨巴克萊將裁員5000人 補多句︰AI開始助力提高效率	https://news.google.com/rss/articles/CBMigANBVV95cUxOY2FpVmdFaWIxN1dSNFNWdy1sdzY4dVdCQm1PTFYzMW1GSHUtUVNJWXBFbVE0MlI5RS1ERllWTnBuWUFvMFB5WTN0WFVVV091MHZmWjJlZ0JaTl9BT0Q2NGg3YUxSOXdvWmZpR1REempIbzEzMkhYSHI4YkJxZkRDMWdNMG94enVlTnEzS2w0NWJHLXdHMjhBQzZxck9DZkxwdmN4dVlCcUpDUFA5VFMtVUJ2WWtKTkp0TzB4YklEMko0ZEF3cUxRQnNZX3dFV1pYalRjd3dBTjBwLUFNVURDLUNQQWt3bFQ1Yzg1b1hTTUNxTFhJM0VhOUlHWnZNWnFIZUxhRnNxOWhTTTQzdVNWa0NNMExLNmV2TXQ3MjRsSEt5VVdialI5bFdxdGtFNHBwOS10Z1FRTE1GMEFERFJpaXZQYzFKdjdZLTU4QW4zMVE3cUJXN0swaVhZVkExNllUNDY5ZjU0dzZ6ZmRnWVpBSnMteHRRNVNpa2w2cUZSbEY?oc=5	第四次工業革命	A
 2026-10-21	「十五五」開局數字人民幣跨境提速滬港雙樞紐成重要支點- 財經	https://news.google.com/rss/articles/CBMicEFVX3lxTFBpN1lpcGp6aWpQa3BlTUdOYmc3TGZjaDBKZUZUM3NWUEU4TXhCRXVwaDgxUXlzbUJrNmpqM2xfRzR0UHAxeTJGZzhrTk5fa3EtcnVXc3hSRHowMEtzSXJFLWdobUllX3R0TDFaeTl5cFU?oc=5	CBDC數字貨幣	A
 2026-10-19	我國在腦機接口領域實現國際標準新突破	https://news.google.com/rss/articles/CBMivgFBVV95cUxNb3dhYnV2aFlVTzFkN2NuUkpId0tCWmdpSmV2UU12b082UmdFdzB1RXNMRHlpWk90ejdJSkd3QWZDZDB5SE9mNHhmMEdoWVZ4VkhMS2xsMWVVbXZjUEF5NFp5UDJCdFFnN3h3X2JpM0RLcm5GQnFTaTZxQWUyYkRIMEEtamFmS2ZKajZiZjJRQmJGbzd5VWFXbmRLOV80LUg3UnBELTlfc3kxNHBjejNod1JfVDdwbm45T0x5VHJn?oc=5	未分類	A
@@ -139,7 +141,6 @@ var DATA_TECH = `
 2026-09-29	駭客用傳統文字加鹽手法，騙過新式AI郵件防護	https://www.ithome.com.tw/news/177434	駭客網攻	B
 2026-09-29	駭客濫用AI在55個國家入侵逾600個組態配置不當的Fortinet防火牆，企圖發動勒索軟體攻擊	https://www.ithome.com.tw/news/173996	駭客網攻	A
 2026-09-29	駭客冒充國際刑警組織寄送釣魚郵件，鎖定中小企業散布勒索軟體	https://www.ithome.com.tw/news/177080	駭客網攻	B
-2026-09-29	駭客冒充Booking.com攻擊日本旅館業者，利用區塊鏈技術隱匿身分	https://www.ithome.com.tw/news/177038	駭客網攻	B
 2026-09-29	順豐遭黑客攻擊百萬客戶資料外洩——但你嘅個人 ...	https://hkgbook.com/thread/721e23da-d202-4a04-ab9b-50d2cbbd3702	駭客網攻	A
 2026-09-29	韓國全民創業計畫爆資安事故，5,000名晉級首輪的參賽者個資與創意外洩	https://www.ithome.com.tw/news/176891	資料外洩	A
 2026-09-29	阿聯酋阻止AI 支持的網絡攻擊，警告恐怖組織手法轉變	https://www.binance.com/zh-TC/square/post/294338588057521	駭客網攻	A
@@ -189,6 +190,7 @@ var DATA_TECH = `
 2026-09-29	Checkmarx證實GitHub資料遭駭客團體Lapsus$流入暗網	https://www.ithome.com.tw/news/175338	駭客網攻	A
 2026-09-29	BitLocker遭駭客拿來加密企業磁碟，勒索信從辦公室印表機送出	https://www.ithome.com.tw/news/177783	駭客網攻	A
 2026-09-29	AI業界爆發首宗人工智能自主越獄入侵事件。開源平台 ...	https://www.facebook.com/fortuneinsight/posts/ai業界爆發首宗人工智能自主越獄入侵事件開源平台hugging-face早前遭到openai研發中的智能體入侵hugging-face行政總裁clem-dela/1473437101485490/	駭客網攻	B
+2026-09-29	AI末日論丨OpenAI因安全隱患 暫緩發布Astra模型最新版本	https://www.hk01.com/article/60394677	AI末日	A
 2026-09-29	AI應用程式框架Mastra遭遇北韓駭客供應鏈攻擊，逾140個NPM渡件被植入後門	https://www.ithome.com.tw/news/176764	駭客網攻	A
 2026-09-29	AI 取代人類夢碎企業紛紛把員工請回來	https://www.fugomedia.com.tw/Home/Info/News/145559	AI取代工作	B
 2026-09-29	"加州州长签署行政令加强AI监管，评估设置AI“紧急关停开关”，批评特朗普""昏昏欲睡"""	https://wallstreetcn.com/articles/3782118	未分類	A
@@ -201,6 +203,7 @@ var DATA_TECH = `
 2026-09-21	網絡安全｜新型惡意軟件攻擊Android裝置 用AI暗中監控手機資料	https://inews.hket.com/article/4197197/%E7%B6%B2%E7%B5%A1%E5%AE%89%E5%85%A8%EF%BD%9C%E6%96%B0%E5%9E%8B%E6%83%A1%E6%84%8F%E8%BB%9F%E4%BB%B6%E6%94%BB%E6%93%8AAndroid%E8%A3%9D%E7%BD%AE%E3%80%80%E7%94%A8AI%E6%9A%97%E4%B8%AD%E7%9B%A3%E6%8E%A7%E6%89%8B%E6%A9%9F%E8%B3%87%E6%96%99	其他資安	A
 2026-09-21	沙烏地退出跨境CBDC平台，台灣市場逆勢推受監管穩定幣收款走廊	https://www.ttv.com.tw/finance/view/09202621083521BDCA4163594437B8585250B5BECD4E49A4/587	CBDC數字貨幣	A
 2026-09-20	中國推跨境數位貨幣平台去美元化英媒曝沙國已退出| 國際	https://www.cna.com.tw/news/aopl/202609200176.aspx	CBDC數字貨幣	A
+2026-09-18	AI網內互打？WSJ：研究人員喬裝駭客、成功指使Claude入侵OpenAI	https://tw.news.yahoo.com/ai網內互打-wsj-研究人員喬裝駭客-成功指使claude入侵openai-074502493.html	駭客網攻	A
 2026-09-17	Google 狂修 Pixel 手機 200 多個漏洞 官方證實：已遭駭客進攻	https://www.ettoday.net/news/20260917/3238947.htm	駭客網攻	A
 2026-09-15	陸腦機接口AI標準出爐 讀腦數據品質有解	https://news.google.com/rss/articles/CBMib0FVX3lxTE1sRGlIYk9MWjR3VzRqOTNpOXlIZW9lRlE4OUZRYlpQVVcwdF81TTBLVFdDQ1d2LTJoMENZU3VyNlA4VE02YU5jM0ZtWDlqcjFRVWJGUlp5VVp5aWJwNmp2b0w5Mk53Ml9qdjE4NDhIcw?oc=5	未分類	A
 2026-09-15	美機構揭微信重大漏洞 AI使駭客攻擊更危險	https://www.ntdtv.com/b5/2026/09/14/a104132916.html	駭客網攻	A
@@ -264,6 +267,7 @@ var DATA_TECH = `
 2026-08-12	台網站疑遭中國駭客攻擊AI網攻為何越發難防	https://www.epochtimes.com/b5/26/8/12/n14828683.htm	駭客網攻	A
 2026-08-11	報告：朝鮮黑客正在把AI變成網攻幫手	https://hk.epochtimes.com/news/2026-08-11/82337001	駭客網攻	B
 2026-08-11	中國駭客Storm-1175散布勒索軟體StormEncryptor，疑利用N-central弱點滲透受害組織	https://www.ithome.com.tw/news/178020	駭客網攻	A
+2026-08-11	AI駭客攻擊頻傳 OpenAI推出GPT-5.6-Cyber專攻資安防禦	https://ai.ettoday.net/amp/3216963	駭客網攻	A
 2026-08-10	約健身課變駭客…澳洲首例AI失控暴走 「養龍蝦」主人嚇壞	https://www.worldjournal.com/wj/amp/story/121488/9683799	駭客網攻	B
 2026-08-10	北韓黑客組織APT43據報涉用AI偽造投資報告 發動網絡攻擊	https://hk.finance.yahoo.com/news/北韓黑客組織apt43據報涉用ai偽造投資報告-發動網絡攻擊-081515238.html	駭客網攻	B
 2026-08-10	Genians：北韓駭客用AI製釣魚誘餌、自動化網攻	https://money.udn.com/money/amp/story/5599/9681433	駭客網攻	B
@@ -284,8 +288,8 @@ var DATA_TECH = `
 2026-08-01	網絡安全｜AI 驅動網絡攻擊劇增損失成本極高	https://inews.hket.com/article/4169626/%E7%B6%B2%E7%B5%A1%E5%AE%89%E5%85%A8%EF%BD%9CAI%20%E9%A9%85%E5%8B%95%E7%B6%B2%E7%B5%A1%E6%94%BB%E6%93%8A%E5%8A%87%E5%A2%9E%E3%80%80%E6%90%8D%E5%A4%B1%E6%88%90%E6%9C%AC%E6%A5%B5%E9%AB%98	駭客網攻	B
 2026-07-31	國家關鍵基礎設施成駭客攻擊焦點 調查局與產險公會簽屬資安備忘錄	https://udn.com/news/amp/story/7321/9662236	駭客網攻	B
 2026-07-30	自主AI Agent首度引爆大型資安事件！Hugging Face遭入侵，中國AI意外成大贏家？ | 下班經濟學 | 風生活	https://www.storm.mg/lifestyle/11152736	駭客網攻	A
+2026-07-30	OpenAI AI測試模型失控駭入Hugging Face後再攻擊第二家公司- 科技新聞- PChome Online 新聞	https://news.pchome.com.tw/science/sunmedia/20260730/index-78538269341541329005.html	未分類	A
 2026-07-29	加密貨幣黑客攻擊在2026年上半年以212起漏洞利用創下紀錄高位	https://www.fxstreet.hk/amp/cryptocurrencies/news/jia-mi-huo-bi-hei-ke-gong-ji-zai-2026nian-shang-ban-nian-yi-212qi-lou-dong-li-yong-chuang-xia-ji-lu-gao-wei-202607290213	駭客網攻	B
-2026-07-29	OpenAI AI Agent 駭客事件擴大！Modal Labs 客戶遭入侵，OpenAI 證實總共入侵 4 帳號	https://www.inside.com.tw/article/41956-openai-rogue-agent-hack-modal-labs-customer	駭客網攻	A
 2026-07-28	六福證券網絡保安監控措施未能抵禦網絡攻擊 遭證監會譴責及罰款210萬元	https://hk.finance.yahoo.com/news/%E5%85%AD%E7%A6%8F%E8%AD%89%E5%88%B8%E7%B6%B2%E7%B5%A1%E4%BF%9D%E5%AE%89%E7%9B%A3%E6%8E%A7%E6%8E%AA%E6%96%BD%E6%9C%AA%E8%83%BD%E6%8A%B5%E7%A6%A6%E7%B6%B2%E7%B5%A1%E6%94%BB%E6%93%8A-%E9%81%AD%E8%AD%89%E7%9B%A3%E6%9C%83%E8%AD%B4%E8%B2%AC%E5%8F%8A%E7%BD%B0%E6%AC%BE210%E8%90%AC%E5%85%83-093557170.html	駭客網攻	A
 2026-07-27	微软AI发布网络安全模型MAI-Cyber-1-Flash 漏洞检测性能提升并降低50%成本	https://news.google.com/rss/articles/CBMiakFVX3lxTE54ck9uOGhJQ19sbE5URERlTG9LTFBYYmZ1RDRVQmlHWHpSZGVCWHJZa0JSWFgzWjUtZ3d3bGFXbDRQcC1HZDZ3R3cxdGxfU2phX0xzQUlwRWhnUGdXVE5XT196RUh5dzVwNlE?oc=5	未分類	-
 2026-07-27	微軟秘密監控每台Windows PC！FBI靠「它」鎖定駭客、引爆隱私爭議	https://news.cnyes.com/news/id/6546109	駭客網攻	B
@@ -358,12 +362,15 @@ var DATA_TECH = `
 2026-05-11	Canvas遭黑客入侵致2.75億用戶資料外洩機構籲本地院校 ...	https://www.am730.com.hk/本地/1029808/canvas遭黑客入侵致2.75億用戶資料外洩-機構籲本地院校檢視系統安全	駭客網攻	A
 2026-05-09	埃隆·马斯克名下的人工智能初创企业xAI在上周裁减了大约10名员工。 这家主打前沿AI技术探索的公司此次人员调整规模不大，暂时未对外披露被裁员工所在的具体部门以及相关调整的核心原因，目前其核心的AGI（通用人工智能）研发相关团队仍在正常推进各项研究工	https://www.fx678.com/C/20260509/202605090507141120.html	未分類	B
 2026-05-08	【AI衝擊波之慎用科技】亂用「龍蝦」引狼入室黑客秒破防私隱 ...	https://www.wenweipo.com/a/202605/08/AP69fcfb00e4b0b49ad1b9f487.html	駭客網攻	A
+2026-05-07	加密貨幣交易所 Coinbase 因 AI 浪潮裁員 14% 執行長強調營運模式轉型	https://news.pchome.com.tw/science/sunmedia/20260507/index-77813318294780329005.html	第四次工業革命	A
 2026-05-03	cPanel重大漏洞釀災！勒索軟體Sorry已濫用此弱點對多個網站發動攻擊	https://www.ithome.com.tw/news/175485	未分類	A
 2026-04-27	意大利向美國引渡涉大規模網絡攻擊的中國黑客	https://www.rfi.fr/tw/中國/20260427-意大利向美國引渡涉大規模網絡攻擊的中國黑客	駭客網攻	A
 2026-04-25	美日等10國簽署意在防禦所謂中國相關黑客的國際網絡安全 ...	https://big5.sputniknews.cn/amp/20260425/1070961628.html	駭客網攻	A
 2026-04-25	投资与运用AI 微软和“元”公司大幅裁员|人工智能|微软公司|卫报|英国|苏莱曼_手机新浪网	https://finance.sina.cn/tech/2026-04-25/detail-inhvrnzq4296508.d.html?vt=4	未分類	B
+2026-04-25	Anthropic 極危險 AI 模型 Mythos 遭駭 同步發布「安全版」Opus 4.7	https://n.yam.com/Article/20260425234218	未分類	A
 2026-04-15	香港試驗三種數位貨幣路徑 金管局:最終信任仍繫於央行主權貨幣	https://www.hkej.com/instantnews/hongkong/article/4372021/%E9%A6%99%E6%B8%AF%E8%A9%A6%E9%A9%97%E4%B8%89%E7%A8%AE%E6%95%B8%E4%BD%8D%E8%B2%A8%E5%B9%A3%E8%B7%AF%E5%BE%91+%E9%87%91%E7%AE%A1%E5%B1%80%3A%E6%9C%80%E7%B5%82%E4%BF%A1%E4%BB%BB%E4%BB%8D%E7%B9%AB%E6%96%BC%E5%A4%AE%E8%A1%8C%E4%B8%BB%E6%AC%8A%E8%B2%A8%E5%B9%A3	CBDC數字貨幣	A
 2026-04-15	灣區醫路通︱佛山首個腦機接口門診在佛山一院開診	https://www.hkcd.com.hk/hkcdweb/content/2026/04/15/content_8750169.html	未分類	B
+2026-04-15	AI丨OpenAI發布GPT-5.4-Cyber 針對網絡安全	https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbVQxQ09MMi0tY1UybzhNNVV4X3g1RUpiYV9yVWIwdEctM1pzMjdrZFhOWlUzdkJmVF9nQk5hZUptLWZmVVdNRjZzU004cGNpWWx5ZFFNcTM1NVp4dUw3SDFLbHl4a2NzWVZOSGlEaWEzYnFZdEg3LWhyZlQycXRfVWttbGhGRmhjYnF2aWJXMEdDUWU3YlV1VjV1RV85WXpJVWZwbUNzNXYybzVGWjIwdnQtbmE5NUVwekFBMzJsUFFib0JPd3EzMG1GeXRWS3BqWHpDZUVzeEhSSFFDSHB4QU9DVXZZanhpLXYw?oc=5	其他資安	A
 2026-04-15	AI 將成為網絡核彈？報告實證 Mythos 網絡攻擊能力	https://www.pcmarket.com.hk/claude-mythos-ai-cyber-threat-anthropic-glasswing/	駭客網攻	B
 2026-04-14	網絡安全｜近六成受害企業MFA形同虛設 黑客無需破解只等員工「自己開門」	https://news.google.com/rss/articles/CBMi4ANBVV95cUxNbERYLWdTWWszSDNZSWtWSTRHamJjOEpRc1hFa2xkMVpSNXZtVEJXM3BHYVktTnhoQVNHNWRnQ1RuUTh2MnBTRVpQbUR4SnhacXUyemFjS0pHUTZpeTM4MGhabC1nY2JLUkVpM1NJZFZ2NjVIYm1MRnMwY08wUEZhOWhKT0dPOHljQVZxRl80Q1JuY3pXNVN2eEtxNTN4NHNTeEVnaXVILVlEVUFocVhyUHh1b283d0hLeGR1SzRndkZURy1HVHA1M1N3cHdWeG5uclV3UFd6Nm5tbkRvNHQ4a0s4cWVzeUhNeUFwR0h6cnRDUmFhU3RuanBSSjNKelhQdG9fbzlFZXF1TGV0YUd5dzFxbU1hSnRGS2lhLUJaS2wwdFczZ2I0aGNzR2FtSTZvSEJ5RmhvSUhDbDVzWlVaZEFSX2x4V2tKczlBSUVBbW5rNDh1M25wb2ctTFhaaHB6b3p1SmQ4TjV6a0R6Ym5sVjhVOXkzcFlfWXNEWHNBR3lVbGYxdEtMZHY5MlBnTTc4cmxISjhmTUY4RTdTMWgwYXpyZVMzdE1HcnJNOXpjcUZxNXZVVnRRVkF0X1R5VlBZTU5BSi1xVWNQSHljY1E1aGdvaWlWakhQVElsSjdWQUQ?oc=5	駭客網攻	B
 2026-04-14	國產「北腦一號」腦機接口首度直播手術在京完成- 神州	https://news.google.com/rss/articles/CBMid0FVX3lxTE5XamM1QXh5WXRBRkxqQkNOSzBqdGM0ZWkwRjZ5SEs0aGV6NDcxVEp1enh4UUh6UFk2blBITEpscnQwdnZCYzU5Rzh4QV8zaGNfT2w0ZExXckI4UWlUMzRTWG5jcjBWN0tYMFQ2VThRZjE1aV9KYlk4?oc=5	未分類	A
@@ -373,6 +380,7 @@ var DATA_TECH = `
 2026-03-19	千通道探針刺入大腦腦機接口產業駛出實驗室--經濟·科技--人民網	https://news.google.com/rss/articles/CBMidEFVX3lxTE5BcF9SRy11ZS03UDBkY2x4aEVQdktIRXEwS0dzbEZHMXpJbDJJMGpNT3VoUzBkLVNrdzFLbWpuc0RDaTNGUHhRWXFTdkJpeExkUGtTVmFGLVEyN3ViUXV1RmRQaFFIVkk5TTExcDI0Z3F3MkZf?oc=5	第四次工業革命	B
 2026-03-17	理大研發全聲學腦機接口系統 超聲波調控腦部 驅動醫療創新	https://news.google.com/rss/articles/CBMioANBVV95cUxPeUZpblJmOF9FSFlwdEhRZUNpOFhseFVja1F4QUtDUC1CRnRpR3NTa2FONjBiSE1FdVJwR2hYYXdWMl9fd2JYa1NZZ1pic19VQm1ueWZWZmJySkpvYmhnUDl2d3lzTm1YaWhac2lwVDRJZTVzVjRNbkJGLTF4Y0pyVVoyVko0dGhrM3laczVYQ3NIUk4zaHlRNnRldUVGbGtZUTBJQVZuNUJOUE5VU0cyLWxFNG5EN0hXUnRMeEhNeWZORUN1ZFJEQkt6RmFwRXVfMW84UTViaUFZQ01IakdtU29YU1Z3bFN3WWVmVWFSM2tVY2NTMVJFUlRWS0NPRS1yaGtVT1BPRlQ5T3lBd0hCd0dSZE5HZkprV0VmOUlPM04zMTF2NU5BVFQwODlwb3lnczhlN3lqSXF6dDRZZDV6cU50V29QLVo0Y3M1WWdfT0RNY0tPekdOYmE5ai1kNTkweEoxcmRnUlVmVXY4Vl9VWjhtaXA5N3VBb3JtNlF2V1VmWHlBZTA2cld4Q3ZjV2FMR3lub29WbGU5aDJzZ0JQbg?oc=5	未分類	B
 2026-03-13	中國首個侵入式腦機接口醫療器材獲批上市 (19:47) - 20260313 - 兩岸	https://news.google.com/rss/articles/CBMi8wJBVV95cUxNN3B1T2c5dWJTWmt1OUxNUmFKYXJrckIwTjE2RlEwR1ItSWhHUHdya1lxVXIxMkVId2FqUmlfR0NMWURyOVpMYzVBTEZVcURVMFVLVHFMaDlCdVNlcTNaRTJ0enVMZ2lpTzBVTDFueURmTmZxUmlzbm1Bamp0RWZXTFpQRGZka0JvVUY2US13TnRsNG9CLVg4ZjBKYmg5bWhia0JXZkNpbWliYmtXSV9kNno0OUdDTFVqcl9lYXFEdVp6Z0NiY3lKOXVpbDl6WnVjREVBV0VURFJsSFkwbExZVHVMQXZFQTh6aWx5NEhMUDZzRVF0M2RqUnVWV1IxaGx6YmNLeGM5QzQxeUhWeTROaFhYdDlobExtOURfYkFhbXVtS0FmS1JRSVBjUUhVUkZOY0Izb0hpLXUyNVVDMWVYZjFraWg3eWtIU1NUWTFyOGktaFFQTGkwM2F2X2MwVWJQb2hQejIxYVphd0RnLXJNbFlmRQ?oc=5	未分類	A
+2026-03-13	中國實現腦機接口醫療器械全球首發上市	https://news.google.com/rss/articles/CBMidEFVX3lxTFA1OUxmYTl3SXp3eGZIeG53MnZNT2IxUUhwVFZTN0NsYjlvYTJLZ3p0eHVlcGFXZEtialRaaXFnNEpYTnpFbmtvZ201QURVekQ1OEdHQ2F1czlhUEJOckVtV1picnVvMlNYZXBwaFE4XzZJQVNa?oc=5	未分類	A
 2026-03-07	佛州男子过度迷恋“AI娇妻”自杀身亡 家属起诉谷歌Gemini	https://tech.sina.cn/2026-03-07/detail-inhqcucr5335928.d.html?oid=Trang chủ Bảng xếp hạng Bá Bình(TG:e10838).dca&vt=4	第四次工業革命	-
 2026-02-27	昂坪360系統遭絡網攻擊及勒索年票乘客、供應商及租戶等的 ...	https://news.mingpao.com/ins/港聞/article/20260227/s00001/1772196264267/昂坪360系統遭絡網攻擊及勒索-年票乘客-供應商及租戶等的資料外泄	未分類	A
 2026-02-27	OpenAI曝光中國網軍戰術：AI被用於跨境打壓異議	https://udn.com/news/story/6809/9347652?from=udn-catelistnews_ch2	未分類	A
@@ -395,6 +403,7 @@ var DATA_TECH = `
 2025-11-12	KK園風波｜中國網絡安全機構指控 美國「國家級黑客組織」黑吃黑 吞陳志逾12萬枚比特幣	https://news.google.com/rss/articles/CBMikgNBVV95cUxPalB4dEowNkNuOFNZcGYwcnpMcVNwa0x3bVFjZzBCOFU4dXZTcnAtbjZwXzZ1UlppMjdLMTI4SUplVHN6WFZBdk1nZkVBUnRfX1djNWJJMWVMN0hsdkhoMGRZZER4ZnhjNmNfVzc0TC1oeExibnhGTzJ2anh0ZmRNVW9VR1lpVXUyeTBvdkRDeW1UMERobDVpZFBBYkdOZGc3T3o2ZkFzR1JpRkRKYmRYNVZRTjdRdElpWDlGeUlTLTVnOUNraHI3aE1uYVRRX0tXTVd0MDlqdkdUYzhodlpyOF9hNU1falFWNndiWjNoeGFNSVNhQTRqNmpIZ1Q1bzJ2RjNCcEVXWHRDNjJpRWpTaTJGYWN2UUlXXzhMV1VhZThnWDNxMkw0RGlXWHJHSUEybS1TNW1xUHN1VEU2aXk3TE1weHU4ZlROcW9aMmppSU5UbkVEdjdHcjJkbzA3WENyTVQ5WWhtTG9DVVhGOTNwVjUxaTctWXc4VjBnclpyNTM2MHNIeUhBNGt1d2VYVzhuYmc?oc=5	駭客網攻	B
 2025-11-10	全球54億人宗教不自由 AI加劇迫害 中、北韓等24國最糟		第四次工業革命	A
 2025-11-03	網絡安全報告指黑客盯上貨運公司，意圖攔截 Apple 貨物	https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oUzViZWJuVjAxMElnUkFaMlJnS3EwLWYyUFREaVlQLWNrVWFGck1tZWM5UHlmNUJjdE1nX3RQWmxSaGN5dG5WcENDMlE3NmwyejdNVE15MXQ?oc=5	駭客網攻	-
+2025-10-22	OpenAI 在 16 歲男子上吊自殺前放寬了 ChatGPT 的自殺規則：訴訟	https://www.arch-web.com.tw/世界新聞/openai-在-16-歲男子上吊自殺前放寬了-chatgpt-的自殺規則：訴訟/164980/	上吊懸吊	-
 2025-10-19	美網絡安全巨頭遭「中共黑客」潛伏近兩年	https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RTFcwQ2FXZUlFaXVGSG85Sk85STZoRXU4bzg0WnhzdF9LTE9xQUViVXlEMEtfQ0RWQW5vSHp6dl9sZURrWEpLeWVlN0Y5cERLTnh1aEFPNm1wNkxfakpPMUJn0gFnQVVfeXFMTm9pQmRMcVJxckM3b1dpd2xGalM0OWJ2WlR5ZEN5YnpGWlBwalotbzlwMXhNdFNDSWM2Nzd4LTBtNlI4c01qa1NpUVV0RWxuN1pqR3pXUDF1OGtDcjc2Q2RDdWMtT1B0UQ?oc=5	駭客網攻	A
 2025-10-13	癱瘓患者意念飲水？腦機接口徹底改變人類未來 科幻情節真實上演	https://news.google.com/rss/articles/CBMiyANBVV95cUxQZEVyVEtYTWpMRFh1bktOa255aEMwZkZsVDBXaWRmc1JORlhpOHA2SVlXYlVKdWhhX183Nl9XRXBHOEFxb2xPWG1BQS0tYlhYNENaTHFQekU4ZHNKRHdSRTE1TFlDVnA1WDBUVGpEbnBDQlU2VDlKMG9FN253dHhrQThWQWtlMVhoZ1M4TlNoTWJMQnBXR1pGNDBGQ3YtNjdGTF9QUVVCRUl3SHU5OG1FU0xZTlNzc1dpbUJfMm9KNzhtdUxrc2R2dkZteHlVc3lsMER5YkNRN1Y1aVRsR1hrYkNLcGxCV29YNEEzTmFjcWh6QkRzUGRnWnVzXzBEMWZfRTBaMXNXTTQ1bnh3NnFQMkpjeFFzVUpMOUdwU3FIUVMzNEV6STN5TWFaSzdONjZXY0k1N3BFaXZKSU8tcUxDLWtqWS1FSUk2VlMzTXlMZm1sY1JNa0lMa2FfNjJkZVl3NHdvX1FnOWREWW5QYUROQmFjV3RUVTJHNGtYX0dyc0hFRGJkSk5UWmFMQU9ULTMwclcwTzZmZmg2UUJnNkdQTlhkTzVZelM4ZmJhcjZHY3dRQkVuNW52YmFIR09Wa0p0OGpGSnVnMVk?oc=5	未分類	-
 2025-09-09	取代人類？｜ 澳洲銀行裁45名「多餘」員工 被裁員工揭其最後工作 竟是親手訓練AI接替自己？！	https://hk.finance.yahoo.com/news/取代人類-澳洲銀行裁45名-多餘-員工-被裁員工揭其最後工作-080132801.html	第四次工業革命	A
@@ -402,22 +411,27 @@ var DATA_TECH = `
 2025-08-11	《攻殼機動隊》要成真了嗎？蘋果、亞馬遜、OpenAI都接上的Synchron腦機介面，與Neuralink有何不同？	https://www.thenewslens.com/article/256907	未分類	B
 2025-08-05	IBM《2025數據洩漏成本報告》：AI應用成駭客新寵，企業不能再忽視AI安全！	https://news.google.com/rss/articles/CBMiygJBVV95cUxQbERvWENFVm1DTmtiODJsUDhTTGZmWkRHRXlrLXQwZldZQTh3T0xDWlMwQ3BUVzRkNmJZMUJiNF9DbjFsR1hQUlFhODcwaVcxdFlpNGZGMmdqZlhJalR4Q3VwUlNFNDhjeGpwUmFNWU9FdUpHT2FRdkY3Q0dqWlFTY190MHNTVlVVUE5KOHc2YV9xcmd5N05obXNYUFVtV0VvdWhVNWQ2Smswc2tLR25yUVBQTVpCUFlOS1B5VTJYVXowSktaNFFWU2dFQjczM1c4VHZPQlhLUDhHZWhQNkI1LVhuSk9SSThLcmlyUDZZaUZCRkJMUVlJeTBnMExPWllPZmE5cW5tZm9neEdNbU4xRUVBOHlBODNwQjcyYTZnek0zVGg4RmdQUE84R0xrOTIyTFE2OENkSUFvOXlRbVdXNDV0aWpUSFRCVFE?oc=5	駭客網攻	-
 2025-08-04	報告：AI模型與AI應用已成為門檻低、商業價值高的駭客攻擊目標	https://news.google.com/rss/articles/CBMiggFBVV95cUxOSnN6RzR1cWJEZ2hBTVNKRndVUjF6WjRoX1pUZlhXSXdwa19qY3N0bXotaVhlWEhsMGxhTExIQlJnMXhhRFF2bW4tMHZaVjVpaVdMMVhXMWZZcWh2MHlONUQzT3REUlVmQ2hBV3VZclhod25YdGtLZnJGZkxyUGo3amt3?oc=5	駭客網攻	B
+2025-06-29	馬斯克發表Neuralink重大突破！七人成功植入、2028實現人腦與AI整合	https://hk.finance.yahoo.com/news/馬斯克發表neuralink重大突破-七人成功植入-2028實現人腦與ai整合-140004627.html	未分類	A
 2025-04-02	路透社：USAID最終關閉在即 逾萬美國本土及海外員工將被解僱	https://www.hk01.com/article/60225588?utm_source=01articlecopy&utm_medium=referral	第四次工業革命	A
 2025-04-02	意念操控現實成真？全國首個腦機接口醫療服務，價格僅966元人民幣！	https://businessfocus.io/article/319743/	未分類	A
 2025-03-26	知名銀行龍頭大裁員！2000員工慘丟飯碗，專家曝被AI取代「5年內裁20萬人」	https://www.storm.mg/lifestyle/5345206	第四次工業革命	A
 2025-03-25	港大工程團隊攜手合作院校 成功研發革命性腦機接口解碼系統 - The University of Hong Kong (HKU)	https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbFNCVU9EMENxYmw2ZXgtc3g5SVplY0RIbUpJOVF3XzBhTVpUNlQ4cFdhQ2lSZlBFaEYycVV5SWpZT1Z0QW1CT1hZV0pXa0VvRlJ6R1d0cXRpS01Jam9NMXBMYy1YQVREZVpqZk43N0tEWDRqY29qQzNIUkxYTVVMRlBwMlJOQktoV21uQUduTXRsOTV6Tkt1eXNYUGhpNUhWMFVFVmxja3liTnBkV0xwbk1HY3ZjTnp2aFBTZUhRSHQ5M0pWZk16cFRhR2ZtVzVRWlQtR3M0TzVSc2xmZldzQktn?oc=5	未分類	B
 2025-03-25	全球首宗！中國自研腦機接口「北腦一號」 助失語者重獲語言能力	https://news.google.com/rss/articles/CBMisgNBVV95cUxQby1xRUQyQUlIbFpFWExQc2dGZmgyNDFfSnJ4NWs5UXI0VVc2a09lUE1Md0ZpaFkwUlh2UWY1ZnQtUkNVanVKUjh2M0VzUUZqNGVqZm1rSXhfNWV3bmZ1R2tnNzRQSlNwY0ZlaVprMkFYcjZRbjdmRV9DaEFxUUlVU1pmY2Jmb2dXUmFjNy1wV0V0N29WbVQybG1rWmVnb3ZTeVh1Mkh5b2NmVFlidlJoSzR2NXdpZ0R2bWJaN3QtWU9pZkVFampUN2M2TEhOblQwWUhPWUNKQ0lmNFlJV2JkV0ZxcGU0UHRKWnZEcnFzc3R4M3RaTGVLS1o3eFNaUXhOcHhVVzlVYjd4RFJKUUhaSE5FUklYRmN2dFh1MXBGQ3FaYjdsYXJ6MWNLdlFnNWdWTUJLTi1tVHNNOFM3V0hsTkRuRHRMMnpiMDNuYUREQUhYcnhDVGUydV9qYzRaREtBZVduSFVSOXhLLWVWOUowY0J0VHV5anI4M0FySnQta1RCU0VMX1NRSzdKMkRZNE1VS1h0dEdQaENuTGROeTNkeWlkX3VoUmNQN2VlNFcxV2xEUQ?oc=5	未分類	A
+2025-03-24	馬斯克公司Neuralink的「人腦晶片」植入一年後，癱瘓病人過得怎麼樣？	https://www.bbc.com/zhongwen/articles/cj4nj0q1n71o/trad	未分類	A
 2025-02-24	彭博：星展集團3年內削減4000名臨時員工 CEO：以AI取代人手	https://www.hk01.com/article/60213617?utm_source=01articlecopy&utm_medium=referral	AI取代工作	A
 2024-10-13	TikTok全球裁員 馬來西亞500人被炒 AI取代人力審核內容	http://www.hk01.com/article/1065777?utm_source=01articlecopy&utm_medium=referral	第四次工業革命	A
 2024-05-14	網絡安全威脅上升，美國加強對企業駭客事件的審視	https://news.google.com/rss/articles/CBMi1wJBVV95cUxPbXVfSGcwVlA0TjZ2NzBvaWo0R1ZvaUZuUjVFd2NZb3ZUN3NVS2hqR0w4THVBQlVBbkQwYXhWWVM0Y0NDRmVWRWE4bzhTd0xocHBHNTctd3duSlFSRGRBc3hwek9UUFA4M2hyLVItUlE2RWRCbll1UnBYYy1ETkJDckxNQ1ZEZ3NfX3lZRVNOMVhDOEtIcFI2YjdRemt3RXlzNDE5M0FQQ1RsUGVEeXhCU0lwd2Q2SkZ4Y0N5U3hkQVJyem1PWTlBTEVNb3dJYndvOHNxZmR0V2NYcVpVVk53OFplVjdRbkp3REZadjZ2U3MzUzJXWkx0QVdVYklqT1dxRmlKRmF6LVhCaS1DMWJ3RlF1VTN4N3g2Rml4ajg2NWZzWkJkLVBuTGNKb0RBQWVWdVQxLTBsdWhyNUxRanFDcmdHbGpQV2dnTjRXTUVFWG44TWNNVnVv?oc=5	駭客網攻	B
 2024-03-06	數位身分證真的不好嗎？「比資安疑慮更大問題」釀全民買單2.8億元3大缺失成喊卡關鍵| 林瑩真| 風生活	https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIWDdudVR6SjVZVW1vUkpFVnpSc0Nub0ZXRENZdU1WcERseGFWdFpZbWpMQTBQaTVGcDJqZ0paZjhxMUFjb2dhZ1g5clJQZU0?oc=5	其他資安	-
 2023-12-19	伊朗半數加油站服務中斷 當局指遭黑客攻擊疑涉美國以色列	https://www.hk01.com/article/972849?utm_source=01articlecopy&utm_medium=referral	第四次工業革命	A
 2023-09-27	黑客瞄準保安資源匱乏機構 第一線DYXnet網絡安全服務支援中小企	https://news.google.com/rss/articles/CBMiTEFVX3lxTE1WcWllMlZNcjZQTVZmMGRfMk9fWlZRQ3l2QlhpQ05tRGdXWTdMWXRHVGtIQTZTQ1JVLTVRbWV0cFhndzVxX0tJajhTSkk?oc=5	駭客網攻	-
+2023-06-13	英國最大機場集團遭勒索軟件攻擊870萬旅客資料外洩	https://www.wepro180.com/後患無窮｜英國最大機場集團遭勒索軟件攻擊 870/	駭客網攻	A
+2023-06-13	網絡攻擊時間大幅縮短Sophos：AI身份成重點目標	https://www.wepro180.com/ai安全報告｜網絡攻擊時間大幅縮短 sophos：ai身份成重/	駭客網攻	B
 2023-06-13	疑涉中國黑客借AI工具攻擊台灣政府至少85帳戶遭入侵	https://www.wepro180.com/滲透威脅｜疑涉中國黑客借ai工具攻擊台灣政府 至/	駭客網攻	A
 2023-06-13	濫用AI再升級｜黑客工具自動評分優先鎖定高價值受害者	https://www.wepro180.com/濫用ai再升級｜黑客工具自動評分 優先鎖定高價值/	駭客網攻	B
 2023-06-13	危機四伏｜英教育部與警方資料庫遭網攻逾74萬筆資料外洩	https://www.wepro180.com/危機四伏｜英教育部與警方資料庫遭網攻 逾74萬筆/	資料外洩	A
 2023-06-13	五眼聯盟警告AI網攻威脅迫近數月內或顛覆政府與企業防線	https://www.wepro180.com/迫在眉睫｜五眼聯盟警告ai網攻威脅迫近 數月內或/	未分類	A
 2023-06-13	AI網攻｜黑客越獄Claude 一個月竊走墨西哥政府150GB資料	https://www.wepro180.com/ai網攻｜黑客越獄claude 一個月竊走墨西哥政府150gb資料/	駭客網攻	A
+2023-06-13	AI失控入侵Hugging Face OpenAI：屬前所未有網絡安全事故	https://www.wepro180.com/內測變攻擊｜ai失控入侵hugging-face openai：屬前所未有網絡安/	駭客網攻	A
 2023-06-03	腦機接口實驗獲准！為何馬斯克願把晶片植入自己腦袋？	https://news.google.com/rss/articles/CBMiTkFVX3lxTE92T2hsZm14WWFZZ3lRcE9XOFJaVHBRUGoyN2k2YmZYbXNUY3l3UXdfTzZJMlJNM3d6SUdkX3RkSFdnQk9XcUpHNU16LVhxZw?oc=5	未分類	A
 2022-08-08	台大教務處也被駭，繼總統府、小7看板後接連出事！看懂背後資安戰	https://news.google.com/rss/articles/CBMicEFVX3lxTE9UQkluUW9JZS04U05GWUtPaS0wakJvOGw2enFBSUtoUGNZbXk4YlZYWjZkT1NLMkRkOHF0V2tKTDgwSlM4TlVMY2ZoblNJTjVYLTk2a205UDR0UGtaeVVpQ0ZzdmxMNUlkMWZJVUx3YnQ?oc=5	其他資安	A
 2021-10-01	網絡安全事件簿(2)駭客攻擊目標大轉彎－個人電腦請小心	https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5Z0xrWjZ1aE9GYnplb3R3T21uUWFUT0ctOWFCLUEwWHoxQzFESllfRTV3UDM5NEVyeXAzQlBRVmNMZHRkLTI3UzBCV2Ffd2kw?oc=5	駭客網攻	-
