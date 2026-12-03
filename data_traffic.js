@@ -1,4 +1,4 @@
-// 交通 | 由 htnl_build_news_js.py ＋htnl_semantic_reroute.py 生成 | 共 1881 條
+// 交通 | 由 htnl_build_news_js.py ＋htnl_semantic_reroute.py 生成 | 共 1865 條
 var DATA_TRAFFIC = `
 2026-12-03	高雄世運主場館外「大貨車自撞」！運將毒駕衝撞軍區工程圍籬翻覆	https://www.ettoday.net/news/20261203/3282530.htm	翻覆自撞	-
 2026-12-03	離家僅幾分鐘...鹿港翁遭砂石車捲輾「身首分離」鄰里慟：早上才聊天	https://news.google.com/rss/articles/CBMiVkFVX3lxTE15eTI1OFhURzhSejNDSkpRY3Z6eGpfb2hBdGZGdzNqRVpOczVzN01IWEw3SndlQUFHQTlzUjZRdE5ieHFFanpnLVZxUEFYNk83dF91WEVn?oc=5	未分類	-
@@ -143,12 +143,10 @@ var DATA_TRAFFIC = `
 2026-11-22	尖沙咀致命車禍 網傳影片顯示司機與女乘客下車離開	https://news.google.com/rss/articles/CBMilgFBVV95cUxPcXN6Wm8wOThhRUtINUg1OS1uay1FUkpXZkhYR0Q5ZmpOTlU3NVZFeV9nYkRJTUR5T2ZnSFBCVHAwTGtEOU1oZE4tOUs0NXZuQWU2bUlUR1J3Y0hRcEZIcS1YTmJmcFFCd0xhbnpMaXEtR3RKYnJqenYtdXVkNklmazN5QUF6NWtVVGNsdUpPa3VDS3VsRlE?oc=5	一般車禍	-
 2026-11-22	尖沙咀寶勒巷交通意外 一人死亡	https://news.rthk.hk/rthk/ch/component/k2/1878780-20261122.htm	涉及傷亡	-
 2026-11-22	尖沙咀奪命車禍｜疑犯腰纏鐵鏈黑布蒙頭被押返現場搜證 案發前曾撞路牌貨車	https://news.google.com/rss/articles/CBMi6wNBVV95cUxOZXF4YW1IdW5zcHlDcnVvaVc0ajFXUUlQMkRZOUlQbjRaV3IwTnJQZWNCRF9NdEo0bVEtUUQ1MGlNZlRiN1UzYjJqQVZ2T1Q4SUlEWldIVzRrajZ1U0VyOUNxVUk4bTRSN0xsczVFUVZDaHBuTU5WdmZkWFZxN25YVm1na2VlRm4yUzVybThSMUtmR3JacHRrdXpnTm9idTQ0c0huc25OYjFUZzhSV0YyUFN5WWhlOWlPWHBYRjJ2ZDBGVUpBNFkzbTJEMHpjUTBVTWZuMXM0RldTT0trRDNPS05VWnlmVHZhZzZZaER5cHJfTDJHdV9aYTZpVTJuX0pNUmo0YWl3b2RIenVIVDEyd1l1OXpLcldHUVRENXNnbUNGem9kVkVpRXZTRGxuM1Bydk43VjJiaUd3RGM0dF9xM1lIMjZxMjBZRkw5cWRmeU1yc196eG1QN28tMEMyMV9hQVg3Um1WV0lkNlc2OFdnT3AzVXU1aHAyb2N6SWVxcVluaG9rVVV1TVJWV3IwanB2bHIyMU5fZFhhR1pNQlZ6Wjg2enlid3pfY3pFc2QtRjFTc180Z19ZQWd1YW5oVGc2UHRZR2Rkc1ZpSHB4dVB5NFRTa2FfeGlfNm9kQ0FWQ0VBcnNBQzR2OHdzQQ?oc=5	一般車禍	-
-2026-11-22	尖沙咀奪命車禍│目擊者聞「嘭」一聲巨響 見路邊單車「甩晒轆」 捱撞途人全倒地	https://news.google.com/rss/articles/CBMijwRBVV95cUxOeHgtMVhSd3FrSTBxRjVrTjVRbFZyM3pVRmlFeWJHRmM0NXNReTFMVnJuNkpKVUdsTmlFUXZWdzd1MWFxM0lWelpHTldhN2dweTdLNU5RaEdFbkw1ZDlBOWhsc0FzT3VjLXJTajZLaXVrRXhndnFDS25zS1dvbGVkQ2xkaGlaako4Y3hYTkxRcnNaOGtZUno3WDBnM1JvN29uTEVqZThkYXJzRTRvWk1uQVJLR1hHRmhid0pQaWhnbkw5c2g5dHdsc25IWWhmQW00bHlZbzdrNUpUaWJ6S1BMd3NHQXNlYVA1QTZSWmh5NFZkVnF1WDd1bU1fSHJwY252WGR4TFlGUHVxSDJ3dHdoMmViVEdjU0V5Yk1hdmtjOGc4TjR3M21JQWRmOUQ5OEhYNk1DS3FJMU96X0lVcE5qamlrM0VUS1U4d09UaHJ1S3Vma1daNHVXczBvWF9oNmdpVHNNdUVZTkVjSkh2dHEzMnB3SWpCSFpuN19rdkNheHlzMU5ZNDR5RUloWVA1b01KVDdsWmxzOWpuaks2WkpUdFhPOURWeVlsa2wzR1pyVUtTb29MdDhKYW9fcHBOUHctRmROcGFvZ2NyUTVOZk9OZmhDeHhTWEVyaHFFNVJ5cTJWM1V1eUpqQmZZNzNmOW9wNXRLZnJDcy1PSXlxYkFhMENyN2F4MVRwQ3dFMjJmc9IBigFBVV95cUxOTTZrXzB4OEplVHBER1FjSjZSRV8tbG5LVUR1cVAyalNTTklhbFloUk1ZeHhseWxobHBweDl4LXRaVVZTaEtYY1JLX2lQalllaExpclVUZHNtb2M0Rl80MUFfSE1vS3EwdjFJZml6QjN0X2tYaDMtY3poal9CSmM5ZjlmZU43X3BJTUE?oc=5	一般車禍	-
 2026-11-22	尖沙咀1死3傷車禍肇事司機攜女乘客逃走 市民拍片喝止	https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVmNXX29EYTVxbDZ6RERUXzhMU2xhYk91cjRDQjIydGtwX1hoelpibTR1UmE0RmNIVElHc3hMdHhRQXFzN2NJZVNmdGl5Wk9hUTF1d3VpR0RBN3dRTkRBdkxDaUg2RVJrU3JyRzVaRG1sOER2czJlTkZucC0zTzI0Z2FLU2pFVWVrYVdR?oc=5	一般車禍	-
 2026-11-22	寶勒巷車禍｜消息：警方柯士甸道拘涉案男子 涉危險駕駛及醉駕	https://news.google.com/rss/articles/CBMimgNBVV95cUxNMU0wQ3l0Z0lldFBwQmVrUEJtZ0RSY3pnaG1yYlZjU0pZSDBmUmY3Nmo5WHJET00yUGtSbEdtWW1YSE03Rmg3SkFYdENqd0RtcWRSejVBZkNzZ09OSzFEX0tEajNpMmIwUlIyYUhuME9fZDBQbW5TR3hHZm9JWWRmSmdtaVJHZHFYVUZGS05laDhpZkF5bEdhRkpaVXM1aEVuR1FVc3dGdFpKVVNEaWo5X25HNjJEdkNNTEt0QVJCMEl1YzZPdzhJVWhPNUZkNGJFWUxtSU95Mldab2VOMUs3VmZ3Z1hhQ3FSaEFfbU0zVzNzaEY0SUY3VUVZREFsZl8teHluQjZsaU9DdzlYWURETEUxWnAyYU5oODdaLVBLaFY0MEo0aW1pTGNjS0p3cURfeEhPc09GS2tVelIzTnhKdTJ3amhWT1I3ME9YakdUMUFlVXRmQkEybXU3Z3dqaFNXR0FWNmlpLW9SNHhEUXFQOXNNZTVwTkhsbHg0eEhSUkRBLUpRcXpyQnVFNUtzN3h0Q2pMRkdzT2NXUQ?oc=5	一般車禍	-
 2026-11-22	寶勒巷車禍｜事發前私家車曾撞附近交通標示柱 據悉死者為南亞裔人	https://news.google.com/rss/articles/CBMiowNBVV95cUxObDcwSzVVWk9oV3ptTEw4cldpaV9fVlJKTnpYSHFNM183VThaeExvLURpRE1oS3BLeWdDWkRlRVVYQWp0aktXdDdjaC1GYllzNHV1ZE1pWHpaWHJhcGhLOVFNV0REdTJTQzBKcFdUV2ZDSnM5NHV5MmhHMDJrWkp1RHhUdWdJMm12eDFvbnoyOUhlcFdtUkREU1hJdm1RUDVpUUx5VjZZTW03Nng0QWg2YTlreF9naER6cjMyaFcyZ3JqRnFRTjVIc3FWNnN6Sk8tc1hqcHpJd202NUF0RC1JelFUSmF0V3RianRNdEpoZ3BxTVh4WEU3cEVLSHRibWF6UlprblFUM0d3ZFpiY0V1ZC1RT0NrTTR0a3dTbHU4YlFabzc3QUo0dmV5clBuaG1rYUdrMWRZODZqR2UxZ1Q4RDhyYkYxUEFQd3NlQUI3S3MwTmdFTWZBZ1lmWjNNVDd6LTVZUGI5Y3VQN1FaMjNDYkVMeVhXaXZELWFHQjJtWS1nandSelA4emd5NVE0ZU9FemR3RmtwU0dUOVo2ckxHb21YOA?oc=5	一般車禍	-
 2026-11-22	寶勒巷車禍｜事前舞龍撞貨車路牌司機逃去 途人尾隨撿車匙交警方	https://news.google.com/rss/articles/CBMisANBVV95cUxOTGhoWGUyaURJX1BIUUxCNXo1WEY0eXhxaDJNbHJpZmxtWWliOFVWRGh3c29heHczQm1LQUVmV2J4OWJXeFZ5eTdMUl8wT1hmdFpITFlyWTVaU3V5TTgwbUljNTdmczBlWXplWE1HN3ZfNTZaUlRudGc3amw0akt1UmxlVFhzUHp2QnNkN3ZzNnUwTjZBMlRnMW9SNzA4MGk2Uy10bUxtMm9PUlI2M0RINVFoajg5c1FQYVhQN1BuUE1hNmFwNC13U25wN1JDZE9BQUhLdmlSclFYOGFVMnBWQUl0b0ZybHZnTG15UGx1WFVhbWRMMzFFcHRzdnRaeG82WUpTZDU3c1dLOXBkVmhYbXJNQnBmbTkzckpGZmdXRTdFbW9QS0t5djdJMTN4dHhRb0pmUWhnWWloNERLMzBleGFjak9QVWxIVVJ3OXRSVEx0aVpkNjdFMDVJMDVvczFETmFGU0NOS3ZrZEktek55N2Z4d3I1MVBDSWZTOVJoUVBsYjlOOGxRUXlPV19PNXRIT0JyQkRBOG56Y0Jqd3ZzWVJxTUlMSnlSNTNPOHd3M2o?oc=5	一般車禍	-
-2026-11-22	寶勒巷車禍．現場｜疑犯黑布蒙頭被押到案發現場調查	https://news.google.com/rss/articles/CBMizwJBVV95cUxQRHVyaVhGUXJGVXRmTzVWd2kzT21LM0tIYTdobWxWWUVDZXFiZVVTSTM2WDcwTUpOendVMG1FNnpRM1dRME0yYVVvT3VzeWFJMlpVdm85bC1JbkY4ZTgyZnhHZy1UNUV1bktDTDM2MndjVFVYLXI2VE5lT1RFSTZLaXloWlRHOVQzNjd0dEx6VDVhM3ZDRTBzS0ZWbEkxOFJMcXBUV0kwSVlVQTJ5SFgtUUNzTl9nLURhd1JDRVhMbFo2NEdGckJNaURNb0t6dG5rZEZubjRORVJaMkNXZ254Um83elpLZV92OU1zSnZmMnFMSnZ3LWJacFpKb3o4MEFVUVluZkNray1DVEwtUGU4dFRJbUY5TlQ5OFJNa0ZFUmlMcUZxN2JDZEZhdjBkMnd4aDd1ZVhBZm1oV2VXZGNReDNBYmJRTUhlQi1vZ3pxYw?oc=5	一般車禍	-
 2026-11-22	寶勒巷私家車剷行人路1死3傷 據悉司機棄車逃去後被捕	https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OdDFyYmJIU1RVOGQ2cW5qU3dBVjVsWk5yT3ZidDdFX0RsRkVPeW5wdU1ONjlQNTd6Z0h1dFpaRTZFQ3J0SGd2djNpTmM0c2NSdzcwTkZ1TE9FWGMxSnhTMmZ3?oc=5	未分類	-
 2026-11-22	女子駕車行駛國道三號疑操作不當 撞外側車輛後再撞內側護欄造成一傷	https://news.ltn.com.tw/news/society/breakingnews/5649310	未分類	-
 2026-11-22	國道重大車禍2／吃宵夜竟天人永隔 丈夫痛失妻子喊「幫我見她一面」	https://news.google.com/rss/articles/CBMiWEFVX3lxTE04Vk5iamZ0VzF1bjBuVm55dnljOVNOb29yVk4zZ0NSRFZsNkI5M21TV2dNZEtjYUdtMHRPQ0N0UkpyQ3NxbFJBWDFBM2lpWHc1M3RKU0FRckjSAV5BVV95cUxQcDJpZmJlYWVfZHRjVk1oZ01vT21hakp4dHlQZ3BpT0tEdzJHOHpaaFpzUjZwOGRJZ0JwSGZoTGlqbHlrc0I0Z0laWWNCMmNMVC1rbGE5S0JmVTZTcmhB?oc=5	一般車禍	-
@@ -264,7 +262,6 @@ var DATA_TRAFFIC = `
 2026-11-16	服藥過量才剛出院！百萬YTR「好棒Bump」遇車禍驚險場面曝光 | 網紅	https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rUy13MlRMVFZBMTk3cFZxY3RNNmNHYXhoamZISlVfejZOZUUzV200QV9TTG1ZODZpSWd6enZfdjRiRTRzanJjeWFYQ1p1d0ZidTZWVHBOM2pKRU0?oc=5	一般車禍	-
 2026-11-16	有片／19歲雲科大學生騎車遭撞飛慘死！ 轎車失控衝進水餃店	https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hMkhMNzdKUDhxZmMzNVNnTHJhbUNkV2V0anpZUGRkUDVEcHgwLXhDNjBtS1RBOUtabFNFOURQY1ZRZTJBRF9KMDhjWHZReDg?oc=5	未分類	-
 2026-11-16	日長青樂隊SPITZ鼓手捲車禍 明年巡唱存變數	https://news.google.com/rss/articles/CBMilwFBVV95cUxQYjVSelFGVDBQWHc0bUpxMFdPSGFEUE5Na0FIdnV4UmdWU0RIakRHRF9PRlk3QUoyeVZNSXdLNkoySVRfZmVwcWZoQ2k1bU84SHMxUlhvaTc4SkVvLXFJWExnLW56ZksxMTBCUE5lNVdQSVN4Um1DWTNnYnppVi1fQjA0ZmxoUmkwamRqUWoxbGx5bXZCVjZr?oc=5	一般車禍	-
-2026-11-16	新／雲林死亡車禍！轎車撞死19歲雲科大學生 再撞破水餃店	https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rR1Y1ZDdyMVdnM25OVGk3TmhyVy1adDgtaDZNSXJNUXZDemhtMkJsX0ctSERnMjF3ekdaWFNyM1FRem11NFRIUl9UV3F4bWcxZktUc2t3?oc=5	涉及傷亡	-
 2026-11-16	新竹警處理車禍忘帶走逾10萬酒測器 路人撿回家遭罰1.5萬	https://news.google.com/rss/articles/CBMiUEFVX3lxTE9JUlpfYlVyWTJXSGROR2l0dUpJQzhBQjRyazdTenZmVVpxRy1NbUQyelNfX3lsVEpuQnZ3S0t4clBKWVh1QkZWWko0WldHZTF10gFWQVVfeXFMT1dfRjVnVzNuaGZoSUZpZ3NsQ0gtcmpINWJXODROeFVVWl81dW1mTE9KNWE4YlpnMUNRRDEyX1drck0tdDN0WU1wNjRVUWo4OUdSSFM1QWc?oc=5	一般車禍	-
 2026-11-16	台中女駕駛失控「追尾」撞爛3車 她體內驗出2毒品	https://news.google.com/rss/articles/CBMiT0FVX3lxTE9oaWVpWlZjV1VodVdPcXpGcUVRazEyRG1hSmNmYmIteHJKZURESnZEWUJqemlzZU16Um5hLTVxZGFQN2tyZVloRDJ4U2ZCV00?oc=5	未分類	-
 2026-11-16	台64快速道路車禍1人OHCA！ 4車相撞事故現場東向全線封閉	https://news.google.com/rss/articles/CBMiS0FVX3lxTE9jWGJqSjRyc2lDV2M0NGs5TU42cGhoMjdEdmVLMW5ZYm1pZjNybjh2SlNfTWtjX1FLVlhwM3pRNk9jSnY2U05ZZ29mcw?oc=5	一般車禍	-
@@ -414,7 +411,6 @@ var DATA_TRAFFIC = `
 2026-11-09	韓國車禍輕傷患者8週新規上路滿月，每日約570件申請追加治療審查	https://news.google.com/rss/articles/CBMiekFVX3lxTE8zV1kwejNFeTJwSndnNXFJdUI2Y2wwWTdNbGE5S0RZbWdVMV9BSnVrV3NDc1Jval9aQ0lYMTFobEp6U0w1djhvVTdhOXdRSFgtaGdFTWpURzNYMHh6eHhuQUdxZTFmX2xTR2R5ZTRSeU02VWlXdjI2SmFB?oc=5	一般車禍	-
 2026-11-09	討論牆 | 新店北宜路車禍！小客車右偏移碰撞機車 32歲騎士噴飛、內出血傷重不治	https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ramg1SmVnRXhKUTRnMXdvUE12Z09aV25FTFh2TjRtZGZnaUJmS3NqamtlRU1qUEF1R0R0WE1tRnFreWpibnRBcGZvYXd5VXJYQjV6bWEwZGVhZkhIWEpsTGdQSTY?oc=5	涉及傷亡	-
 2026-11-09	荃灣私家車剷行人路翻側 掃毀巴士站再撞巴士釀兩傷	https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQWw1NFJDbVhCb0RpVUJOdTlueUtSRXlMclRSMDNGdDdxamFRYUlfR1VwaHhlUWRHTEMzQ3MzMEMtTHZMcXF4UGI0RWN0ZzdrbzJ3bEc1Ulp1dmJSNzNMQWF6d2cyNHhVc2NEOFI4VFhXSjBsZWxWcHk3NVJCWGw1S0tpMjRyOEpicjdv?oc=5	未分類	-
-2026-11-09	花蓮路口車禍！轎車猛撞機車引擎蓋凹毀 22歲休假軍人噴飛骨折	https://www.ettoday.net/news/20261109/3269007.htm	一般車禍	-
 2026-11-09	碰！國3彰化和美路段傳4車連環撞 3人傷	https://news.ltn.com.tw/news/society/breakingnews/5634406	連環相撞	-
 2026-11-09	白宮附近突發撞車 男子與特勤局激烈扭打	https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zVlBEYzlaOGwxcXhNR3FNcnJGblY4cW9rdUNDYlJrWGlqV0pJTGJTTDhibVlfM1piaTN3ZHZnaVd0MTBKR3VDaXJpbFo4cFNFUGFCRTgzNXpRTEFPcjRjZtIBZkFVX3lxTE5JQzQxODl0LVJteWlNT3F3aXRfSmV0bFNiWHFKSVI3TlV0dHdtT3lBbERhRE9mT1QtbUlOU0IwSW1EMTRRRGp6X043dW90X2EtUFRyY2YyWWE3SFJoUkVWLWRJWmdDdw?oc=5	一般車禍	-
 2026-11-09	白宮外公園車禍驚魂 警方逮兩嫌犯	https://news.google.com/rss/articles/CBMipwFBVV95cUxPbWhCbkZldzk2YmZkTk1pOWtlcDNaYy1adHVqT2p3YmxLTWtKRjlnNjQ1bHVwUjRLVmxCOWhsa2N6X3BpRWgyTHhIV2F2RFJSLWVndzl2QlhFSjA3VDNBMkxnVDZPWGFDQ3hkOHlNanJCbG85OG1hX21pMUZmdTJGSm95bGw1eTBTdjJuZkF0MGpxYXNEZGdwdXI4cG1jTERCUU03NV9XYw?oc=5	一般車禍	-
@@ -422,6 +418,7 @@ var DATA_TRAFFIC = `
 2026-11-09	桃園男駕小貨車突偏移 撞毀停放路旁23輛機車 元智大學前一片狼藉	https://news.ltn.com.tw/news/society/breakingnews/5635063	未分類	-
 2026-11-09	找錢起衝突！印度巴士女售票員遭乘客推落車 輾過雙腿捱10天終不治	https://news.google.com/rss/articles/CBMiswNBVV95cUxPb1IxaE5RNlRYYk5zSEo3czcyZWMydTkyTnNlNnNCbkNGN05JVHdVd3NLYUNIemhNd2FocUp2MGl0TzNkMW1rWmpDZXVVcnRpaFktMUU2MHNwcldsMklHWTdqdURpUnVjVDJiNG5EMUpqSWdBN3U0Yi1TOVZYVW05aUdXcXZJNnBxZkZxaFFpSWhIaFJYMm9LYk9hb2p1R0t4WkdrYzJkeVUtUkFaRVgyYVpTQUF4OTBWeG1samE3VXJiZWU2SE5KR2paYUtWQnNXQ0lvcEIxZjdSeEdQSjM1eFV3bnVMMDIyWXdIQlJMT2wyaUgtY0VfU28yd1JlV3RXdnV4UVFqcThWTEV0UnVMSk11TGdXVVVqU3Q1TnREd1FORVRvVVhTTl9sY3I0ak40TmUwaFU4bGtEQnI2S2x2aFpuLVc0dW5zZ3VoMEhvXzI4Xy1jVE1EV1pZeEhDelVkbzVaTExlVFJtVlVMNy05Ul9yOXAxY2ZnemEwbTZ1ZnpyeDhVM1NNak1LZXN3NHMzdEJkWGlhcHdtcGoxbDJScDZFcjBYUG9XdEszeFd5dnc3Mms?oc=5	涉及傷亡	-
 2026-11-09	基隆祥豐街車禍照服員路旁整理輪椅遭撞不治| 社會	https://news.google.com/rss/articles/CBMiX0FVX3lxTE51bklIbU03NV9oY1BQSzMyblA4RmJfbkJTbjRqSzNFMnBZS08xOTk1Y3VnZW03WkFNcnZTdzVUbGdZd012Nmhra2NaQ1kxaGRwcEdIQW5BRFJBSzFaODhv?oc=5	涉及傷亡	-
+2026-11-09	城巴英皇道撞倒途人 男子送院不治 (09:46) - 20261109 - 港聞	https://news.google.com/rss/articles/CBMixAJBVV95cUxQRzh1UnJWMkk2MVJvWFBXLV95VHdrSWtTenlmUWd0ak9IcDJRTWU4SFVrX0w1VkY1YVlDb3lIeGxLaDJsQmR4Tk53NnBtWWdKeXB0a3V1RG1JX2JORVF3MkdkM1lBNjJsRldKYWdCWk9LU2h4VHg0WkVydVlwMVFuTXp6S2FEM2FENE4zam9OZlNvWU5qOGZLbzNwMEZrMGdlWVhPY29jdXY1cmE0RzM2QTROS0E3MEZ2X2RUX3A5NndFY2FYS2Rod3VYc0pDdEIzckVrVlFxLVRWaXJpOFlOYTZtN0RGUEtBSXczbFJSelNFTldHdTFnbEljcnZpYk1saGV6aGs0SG9MSVNYSDdsbjhFMU9CSEkxdVlvT29DR0FYYkJWSmlROVl5cWlvNzFNSU1ORS1LeUxIMEFlbzNEVEVCVjU?oc=5	涉及傷亡	-
 2026-11-09	埃及火車追撞至少7死112傷 數節車廂嚴重出軌	https://www.ettoday.net/news/20261109/3268665.htm	連環相撞	-
 2026-11-09	埃及列車相撞至少7死逾百傷 據報初步原因指向信號系統問題	https://news.rthk.hk/rthk/ch/component/k2/1877095-20261109.htm	一般車禍	-
 2026-11-09	國道3號和美路段重大車禍！4車相撞3人送醫 車流回堵4公里	https://news.google.com/rss/articles/CBMiTkFVX3lxTE5GVUZYRUtBcEJmUFlXb3RPdTBqSWloOXJodUtCWXhlbmZqck1pbFRCSDZGUE10MmpHWGZYa2NDQVcwemVELUt5T3I4aktudw?oc=5	一般車禍	-
@@ -482,6 +479,7 @@ var DATA_TRAFFIC = `
 2026-11-06	法國東部驚傳重大巴士車禍！至少2名孩童喪命16人傷	https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QX2J3VmtZMEdpejEwWl8tcUo3TzhYb0J4QkFxS1ZWbV9ZWGczaEhZUUQwUWlDWHpiaGs5V0dUTnp6N3QxNDFOeVJYSERDckZpZENfa3VGSHQzT21BNGZBbw?oc=5	一般車禍	-
 2026-11-06	桃園男女涉毒拒檢逃逸 逆向闖紅燈撞車遭逮	https://news.ltn.com.tw/news/society/breakingnews/5631402	一般車禍	-
 2026-11-06	東奧銀牌車禍隱瞞9個月！遭重懲無緣下屆奧運 王冠閎震驚發聲	https://news.google.com/rss/articles/CBMiSEFVX3lxTE1XeUFIcWY0TUJSNXRka3k4Y25vYUZuN1pyQ3BYNEVTb1hnckRjNW9MQTVBZGtydVYzU21HZlF0Xy1WUTdDNjNSM9IBTEFVX3lxTFBRNl90aHV3dWlZb21QMk9udFlid3Z1VkptLU1qSlR0ekVjVFhDZ2VyTTVFa29aWlN6OGdKdk54bmJqRUFGdlZqSzYxY1g?oc=5	一般車禍	-
+2026-11-06	屏東酒駕撞死女大生案 累犯詹維凱改裁羈押	https://news.ltn.com.tw/news/society/breakingnews/5631775	未分類	-
 2026-11-06	奪命瞬間曝！台南女駕駛「逆上台84」開2km 對撞聯結車當場慘死	https://www.ettoday.net/news/20261106/3267592.htm	未分類	-
 2026-11-06	國道「鬼切」連環車禍 聯結車煞不住追撞3人送醫	https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtYzdhUUlIU01yUnhYV0Z1LXRrX1dNZzN5Q0FEY0hjRWNQZWIzRGhpOHMya1htY3Y3OTVyY3JNSGZWQU9UbTZtQ2xMRGQ2aXc1X2FSNFJ2VWUtbTR4UWfSAUtBVV95cUxPdDVjQk1aR0tSMFkzbDBRN3FrLWxJeWxZdGRjUm96MGtQWmpyRTZxUXpGTkV3VTkyMlNhQ2lqNEJHT2cyMVpIdlF5N0U?oc=5	一般車禍	-
 2026-11-06	國道3號驚險車禍！變換車道碰撞聯結車…大貨車失控翻覆「掛在護欄上」	https://news.google.com/rss/articles/CBMiSEFVX3lxTFA0cGNSZE1yZks1QWZuUFBzREpGbmxfanZ0ZDFPMl9KQXFSUlpWdFZBTFZ1ejg4Z0JjbkhrQVBteW5UejlqZWc0R9IBTEFVX3lxTE5lOU9fQTlfbVBvVlRGWWQtVWlhbDJvSi1OVEdRanhZdnBGVTlfQUZ2X2pzLXVrMnoyUTR2c2RXWVJQZXRUbEplU2ZmLTI?oc=5	翻覆自撞	-
@@ -489,12 +487,12 @@ var DATA_TRAFFIC = `
 2026-11-06	國3基金匝道口4車連撞 砂石車撞倒號誌桿「車身折半」	https://news.ltn.com.tw/news/society/breakingnews/5631761	未分類	-
 2026-11-06	台84逆向1公里撞聯結車、轎車女駕駛慘死 驚悚畫面曝	https://news.ltn.com.tw/news/society/breakingnews/5631783	未分類	-
 2026-11-06	台84線重大車禍！自小客撞聯結車「擠成鐵球」 駕駛受困慘死	https://news.google.com/rss/articles/CBMiXkFVX3lxTE1MakZWWmJURi1ZZnB0dTJoQWU2aVlaRjdXRnJYSXlVa3NJSXFaRkJ6dHZmQ0ZvLWM5M3BpZE1PQTJpcVNTR19zSWxnMktaV2p1R09oN01ySHFvTm9PN0HSAUtBVV95cUxOYk1obGgwVUZLWmQwVlE4Um5pTkw5S0hmU2hWdThJY0xjVlBfaEI1RWpSa1hZV0pTazhVRkl5cWx0cXFEcjJRb2VLSE0?oc=5	一般車禍	-
+2026-11-06	台84線恐怖死亡車禍！轎車扭成一團成廢鐵 女駕駛慘死	https://news.google.com/rss/articles/CBMiVkFVX3lxTE94cXMtak9pOXVlWDNJbFlDTWREbmM1akhaY3NpRXFKRmJYREpfZ2taQUxwcVZBbWtVdllSdHJFa1BKeDdSRk45YWQ2YU9iV1lwOVJod2JB?oc=5	涉及傷亡	-
 2026-11-06	台64線丟包替代役害他遭4車輾斃 惡司機判刑13年	https://news.ltn.com.tw/news/society/breakingnews/5631845	未分類	-
 2026-11-06	台11丙死亡車禍！單車男穿越路口遭撞 噴飛20公尺爆頭亡	https://news.google.com/rss/articles/CBMi4wJBVV95cUxQSmZfVjRMLTZpNEkyVEpXWUxMMkUzWnhPR0I4a0h2QXFRT20wN0dFMVBTNWNNNHlXMWdydVhmSUZ4MGRQWExPM0hTUF9IcFZneGJKdnpBUEthb0VSaldkSnBidnExakd2NUlHSE1KN3Zmd2l1SXhkRk9nOHlIV0d3b3NSZ2tockYycnJLZDZXRWJUVnpwRkZvNjdPdnRpcV9sdUFvcVJZTEI0VlQ2LURaTkY5eTVya3daUFVLVjR0UDRPdU90Ujg3NDFhV0ZtZ2xIYTVDM0VPMm5nRHRZcndfMEg0QWh4SXNoNWhiVHh1ZmN2U2tpMzlWM2hDX2p1NTVoVG5Ubm1aQjVFWHlvOEhKaVBEOHZsUzVwVnAtN211NU5xZ2ctazBtVnktRTItTTZ5TnVfOVdlcEZSNGY1NE0zVXdJWThOQzh1NjVOSHhuM2UtMFQtY0k1c2cyay00Uy1iMTRj?oc=5	涉及傷亡	-
 2026-11-06	南韓網紅趙鎮宇環遊世界 驚傳玻利維亞車禍亡！	https://news.google.com/rss/articles/CBMiggFBVV95cUxQNjJrbkF5aXpCVzdsUkQwM1BMY3lrYnRhMF9oRElENWtVbS1YcDNSTzhmd1Y5UVAxcm9FTHNfRXRNemMtMEtDYXVjOFZfQkxoMllWNkV5WkdRTVBGaExZbjJraDJ5REhpc3RQMkY3U25JbWhFbkpTSE1wRUtQUV9GdzdB?oc=5	一般車禍	-
 2026-11-06	北市東區街頭驚魂 機車騎士2度追撞腳踏車	https://news.ltn.com.tw/news/society/breakingnews/5631411	連環相撞	-
 2026-11-05	騎士車禍出院2天後倒床身亡！2駕駛獲緩刑	https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3Y0x0ZHBJWVhZdnA4c1pZWEpudUdhai1NSVY4NUR3WDAzVXRDX2NkTzcxcWljcXBidnJ4cXBtQnFhN25yaDQxMWNQUjlRNzZJeFV1SXVhZ1NSaHct0gFiQVVfeXFMT2ZSbEdHMUhIVHBCQnNTSThvV3lhemxWdUoycXRwNzRQeVpYbzY5bDF2WGVsTFlqSElmZkJEM3hWOE5sd1dlRXVZMGRGRkJWUFJtYUowVnRSdEUtZjVnMlRBWkE?oc=5	涉及傷亡	-
-2026-11-05	馬路的事 - 交通意外︰北大嶼山公路出九龍(19:08清理)	https://news.google.com/rss/articles/CBMiVkFVX3lxTE41SFFWTTZ6WTh4WWZobEFfdTg1THVBbl9XNWdLRWFFZDc2bzMxcTF0RVlrcEpYc29TSHo4U0dtZU0taVl4Z3lpaDdFc0ZUZWhmeVl3ZDB3?oc=5	車禍	-
 2026-11-05	醫學奇蹟！八點檔男星出車禍慘死 母崩潰「神力猛捶」竟救回	https://news.google.com/rss/articles/CBMi-AJBVV95cUxQSEs0YVMtbGdBcFBOa3pnYnNoNVFiTW8tV3V3QmtIV2s2U25FM0I1eW1NWTYyTDBEallERjBlcVhoclN0a1F0UmIydVYyU1lWbUZtV2hTcVJTN2JzbnYxSG1kRUwzQkF2VE80YXdDWHFIWW0zNGpYV29sWE5PMXEzY3J4UnY4ZWloVy1tWFZackNoSExJd3NPekdlVzIwOFBteEYwcmZFZ3RjeHJJOEwwQUI0Qk9zVWlSYzY5U1I0Ukd5ODRiZURKRDFoRVYta1pyRl9jeENnMXgyY1ZkNGEwMUtHUTZvaVJjOU9iN1dwVjZsTkdHbkFsWXNTRGgza0pZT1pVdVYyUGZEUkFwRTB1aEkwQ1BJWWhaWkxQS04tWHJibjZ1ZkxMbWcwSUVSSmFaUVlBWG1SNl9aR2pjbWlUZW0xSUlyNGVFeUFlTWxpaVNIdWFKM0pFVWlMN0tsdkJFaXctYXZjVnFPTUVNWjNGWkVhUjFPWk1P?oc=5	一般車禍	-
 2026-11-05	酒駕拒測還衝撞「辯打錯檔」警拔槍逮人 無照男恐收42萬罰單	https://www.ettoday.net/news/20261105/3266871.htm	未分類	-
 2026-11-05	載女兒上學把騎士撞命危…母女受驚也送醫	https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3RUx6a3hkOENoU2oyY2VrQkF2MVlIaDNDcnRCSUlQTEthUmZENHhZN2tNcUFfWUlkbXUzdUdxQmpNRVAyaUI4NjhNc3hLamJxb2lja2dId0RIeG92NXc?oc=5	涉及傷亡	-
@@ -521,8 +519,6 @@ var DATA_TRAFFIC = `
 2026-11-05	24歲男子酒駕撞路樹翻車 酒測值0.85mg/L達爛醉程度	https://news.ltn.com.tw/news/society/breakingnews/5630403	未分類	-
 2026-11-04	魚兒成為統一獅啦啦隊練習生！曾在徵選前車禍遺憾落選！【野生抓正妹】	https://news.google.com/rss/articles/CBMiTEFVX3lxTE56VGkyVTRwZFB1OVA2dHo4VnhPYVBCdDB1UGRnaDJJZ2dMNDUyUC10bHlDV1JpVlN6aWtuUkdtZUxrQXBoUFZyZXpxdXk?oc=5	一般車禍	-
 2026-11-04	馬路的事 - 交通意外：青山公路屏山段去屯門(08:21最新)	https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xVTA5RThFNjlrNHdIbEdWb1BKVXI0Ri1hNnEwaGs4Y19uelI2NmNUVDJ3TlZDOGhZM2ZTY1F4dy0wT0lUaC1iTmZ0Z1ZMaTVkVVFNbGxB?oc=5	車禍	-
-2026-11-04	馬路的事 - 交通意外︰中九龍繞道去油麻地(18:44最新)	https://news.google.com/rss/articles/CBMiVkFVX3lxTE56bU1YTkwxMFpMVFFZS0pjNGtNc216TDVfTzV6ZVdvOE5rVk1PazE2dW1naWQ1Tng5VUx3cmlLcV9TNTNhcVlRZ2w0Qkxod0k3R01tY013?oc=5	車禍	-
-2026-11-04	馬路的事 - 交通意外︰3號幹線去葵涌(17:34最新)	https://news.google.com/rss/articles/CBMiVkFVX3lxTE8ybVZWd1FxNHNKV2RTTUFRc3NEeTdHY0xvSklyMFFoNzVzc1J0WUo5Wm9hTG9GTXR2Q3FaLXhMLXZ3eXp1QV9USHY4ZDlHbGMya2Q2QlBR?oc=5	車禍	-
 2026-11-04	靜宜大學校園車禍！68歲婦「打錯檔」轎車衝落邊坡 男大生坐台階差點被撞飛	https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mMjhoTG9uV0pxWVFPQ2UxRlpwQzlIbW5aQUtNaS14eWQwTWY2V25XRkNFLTZ2SFlIWWxjOGFVSm92RG9DaUdZdzgyWDR5alhXeGc?oc=5	一般車禍	-
 2026-11-04	過去十年，該處曾發生三宗交通事故 #銅鑼灣 #Sogo #防撞柱 #am730	https://news.google.com/rss/articles/CBMi9AJBVV95cUxOQ0pyS2hwbC1Va1R4dnVfSWluUm5vQjVaUTN6SVRjeVZ6NF9nQ2RIQnhyNFVWeHRrN2VabzU1amkwNDJRU0xlMlRteUEyOXppbGNMSnJfbEFpTTNwOGV1bjMzRzMxRWhPaDRFTURUNVVfX0RqcmlOdFphVDllb21fRUV3YXdJM254cFVtaFhpYzhKbUdqRW92dkVaRjRBYTRiaE42WnZDQWZtbEk5SGZTYVBaSkFHbk9tem5xNTk3TG1FR1dvMExrMVBvc1dxZDUtcEVGYzlQem1rNzJGR0ZqdjdEX3Y5SHBnaEt4M0hrcUxPQ3RlQWpveG0ybGEtdXowYmpkNHVvbGNtQm83X0NoYkc2X3BhSWRFSDRNODRiNlNLQ2g5aEZ4bUxHa1prdk10OGVjYlk2NVhvNFFiQ25TTlZ6SGxNeVFLME5jNzZ0ejI5UV9pZnJhQ084dFcyRHNkbHR2WlB5UkJ0OXJwV0JLVGEzWmw?oc=5	一般車禍	-
 2026-11-04	西班牙高鐵 69 死車禍後一周 運輸部長宣佈問責下台 首相桑切斯：盼重建公眾信心	https://news.google.com/rss/articles/CBMiwAJBVV95cUxNVEJyckh0cXlwUGlja1hZa2VkcTNFaXBVRk81SlZtaTBVNFJlcFpCc1VDRXEzNTEwN1lXajRUYmd5eDlGdkxxYUVmeWRWMENSRG9tb0FZTHl1blFVODVWaElNbnNYVS15N1pLZlVVZm1GVjlVdkhTcnFoSnppWUJ0QUtBLUJnOThRQ243Q3gxTTZlOTZIWkxKWXdlRnlDRzdCYzR2Skp3THRZelF5alQ4cUppdGZTVGJXOXhNRUJpVHplTU9hQUtGQkZtTkY1WC1MVWc2ZWxPZ1RpcHVRdTNxcjYteUIxWnNvaEEzQUZOQXBHRGhOTkhNZFZ3aWhKUTdFaF9rcElxMEtrMG1JYWQyZGJGNzNzM1BaZ2RkMU5JeURhRlJRYk1pSFBjRWpjTFNGOTVUZk56YzZCdUJUbVB5dQ?oc=5	一般車禍	-
@@ -533,7 +529,6 @@ var DATA_TRAFFIC = `
 2026-11-04	新／國1北向五車連環追撞 回堵逾五公里	https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KT29OV245ZkQyS3hJOEdYQ3VWQzFxQVdhYjFiaEFpcmFCSWxYT3VtR1VyYVZzc2cxdlM4Zko5VUtISXVsMHlxUGRWZDNaQWxXRWVDdVk1RWQ2UzNpbUHSAWJBVV95cUxQVzRKWXMwUzlDWEM5RDM4akVUckhjN1praUxRc2VDV2QwdF9maXd0QlRDcGNNWmpfM1hYZ3BPU1NBV1hPSmdsem9zdE1jZ0pBRHVoV1BSS3dTVlNWdThCREZPUQ?oc=5	連環相撞	-
 2026-11-04	想倒車竟暴衝！台中6旬駕駛誤踩油門 母子收攤被撞「到處是便當」	https://news.ltn.com.tw/news/society/breakingnews/5629301	未分類	-
 2026-11-04	恐怖車禍害慘一家四口！《有用的人》肇事者竟是金鐘影帝	https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4d3dBOHlvY2tMZHltY3R0RjdlRkV1MXFPQmlMRTAtNkN0emJsSGNRVlFiVlNBOHVCMTRDZzZmbU4yemJlQTQydzBwYw?oc=5	一般車禍	-
-2026-11-04	屏東酒駕累犯撞死女大生10萬交保 檢不服提出抗告	https://news.ltn.com.tw/news/society/breakingnews/5629371	未分類	-
 2026-11-04	和阿公同一天過世！屏東女大生返鄉奔喪遭酒駕累犯撞死	https://news.ltn.com.tw/news/society/breakingnews/5629200	未分類	-
 2026-11-04	向上路車禍頻傳 爭取號誌燈提升安全	https://news.google.com/rss/articles/CBMiUEFVX3lxTE85Yl8wZkg1My1LbkhnbnlRQl9nR01WVHJ1M2lmUldrMmVoaVlQbmNQODBnZFRHeWtMdERnSzB2MUR4Wk83alRYaVdCQ3hBWWNx?oc=5	一般車禍	-
 2026-11-04	台中王田交流道下驚險車禍！貨車右轉…撞斷號誌桿 後方機車族驚呆了	https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zTDJlSUg2SV9qcGRkc0N1UEpkcEJzREpFdzFCYWRuSnhrSS0yTTJuRU85ZVhYMEpGMWU1UHNrSThPNjlUaEN5d21ROWlXOXJC0gFWQVVfeXFMTTFVdm9BNGJDT3RMZVFSd0czbWRaZGJLSW9MblUwNU1BcmRjV3ZfbUZabjFQLThlRTlWNFVTQnh5MU02YUZNMlB3d29CdTNzNTFiWVhTU0E?oc=5	一般車禍	-
@@ -571,7 +566,6 @@ var DATA_TRAFFIC = `
 2026-11-01	台南西港1死1傷車禍！轎車「完全沒減速」硬撞分隔島 車內2人沒做這件事	https://news.google.com/rss/articles/CBMiUkFVX3lxTE04MU5wblJURTFQTC0wNjk4NzMwWGJoZ2J5bF9uaGVzb2hIWDBUU1NYNFB4QjUxYWd1NVVtSjBkU19hTUV6dm5tYTNWTG1oYUlRR0E?oc=5	一般車禍	-
 2026-10-31	電單車起火釀悲劇 布朗士3兄弟身亡	https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU0Npb01DejYzQUtON1ZKYzg4SUFFTGZyUTdsT0lJbS1JYUEzc1pvekR6RGphTFJ5eF93enNmZXl1Qnp4ak5yYk5aWlk5aHFfekpkX0xUX0ZZOGQ3cWdlR3lpNWdQYWhfMFBpSmpXdndWTjJfekpqZF9lWjlmaGhXX3U2WFBsYTBzdS1z?oc=5	涉及傷亡	-
 2026-10-31	阿明豬心老闆娘車禍驟逝無限期停業！網驚是展榮展瑞親家母 才完婚3年 | 三立新聞網	https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ya010UnFFZFNMaVZsM291WWZPYTNFeWN5Mk9yQmgtQzVXc1h1NGpndDJrcWlsSlVDUVg1MjlIOHFNT09CNnp3R09wc1pZNHdhTE5xOHZn?oc=5	一般車禍	-
-2026-10-31	財經網紅蔡澤俊車禍斷魂！得年24歲 23歲才砸760萬買藍寶堅尼爆紅| 社會焦點	https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKLU9DOEU2UmVldkJlVTV1VGtxaUsza0p2dXl0UWlheEN0dzhwY19abDVCSTNpRVY5RjgySExrbzZpbDJCclk3bERPOHJNV0NLcGo2TWZ2ZU5Dd2Nj?oc=5	一般車禍	-
 2026-10-31	機車騎士闖國道 汐五高架棄車跳橋身亡	https://news.ltn.com.tw/news/society/breakingnews/5624687	涉及傷亡	-
 2026-10-31	家扶認養人 妻車禍獲受助孩子伸援手	https://news.google.com/rss/articles/CBMilAJBVV95cUxNOE5SR3NSd0k1T3g0aW1EeFYwd3NnSnMydWVmeUdubF8tS1ZuU2RtODNPQlhTNGlCeVZHWElqZTNob0ZtMDlPNDJFVjI5ODZReGlVSDBBdjY5WER6cmloZUdzaUoycFNvQlhvTW5kTzUtTkZHbTEyWkhuYXFkRW84UFpOVm8tOGQ2MTNXejZVenA0R3dIaDRpR2VnM0VqcjgwMkQwOXhfbWlfWFR2NV9zaldrUTNNY2JvYlpYU3AtUkx5ZkNqMEVKQ3pKa0RsSnV5V2FSdzdmRUpzT3NnMThGdG50QzhkcFJsN2QwenUyZUpKRzdDeEotOExqVF83aW1wd2ttRTVKdHdpWEQxR2dVdjVYQVc?oc=5	一般車禍	-
 2026-10-31	埃及開羅附近一條高速公路發生嚴重車禍 最少10死24傷	https://news.google.com/rss/articles/CBMib0FVX3lxTE83WDcxbkNmdjJONGJ6X290dWt0djlwYmhLMmVRYUtaLVhSVmtVRmNad2ZTY2VhdEpfRUdIZUFlTmF5Q3dHWFNseDE2eFk3dXFuNkhFbTFUV2E4Ui0xbWpnVVQ4X1VoRHpLcTBNVUZXTQ?oc=5	一般車禍	-
@@ -580,6 +574,7 @@ var DATA_TRAFFIC = `
 2026-10-31	台南美食名店「阿明豬心冬粉」老闆娘車禍過世 宣布無限期歇業	https://news.google.com/rss/articles/CBMijwNBVV95cUxOUEpKcUpMWlpqd0hMQVBYazVZSmlGSlhLUXV2SnEzbElFMkk3TVlDalByVDlwQlVGY3VyZ2RQLXBjLWsyTDJKR0h5Q0xsN0o4R1hVLVpoZFp3Zjl1Q0NXNXVGU0ZIeHhkRG9lSWxfc21rM1VuTTlMMC1Ca3NudFZjdGVSOW5RM0MxWWRLRFRDb2hTRWtyb0p3UVBMN2VYcmVValVHbE1HVmpNWFVMUlk0WTF3N0hDWmxNUHdKblY4bi1tTTU5MndlTko5MzVidEZFRk5oQ2l3RG1EbEJuUDFNMm5kLXRfdUljRER4U2MxMHotNnFpcS0xa25kOTZjS1BtMGdzSEoyOEd0V3RxR0pNb3F2TTg2MzdMOVJEcGF1UnFfT2pwc09ZZlhReUg4M0JXYzZqVi1yLUIzbEtSZFJ2cElHQUhXSmZFZzZ5b1BDZGlUeHNQb3JqR0Y4RnZSTXUtdXpwXzgwT0ZRbmMwSzdPbzJxTkxVdHFIZEJ0VHFyaHBxREZkSF82aERjVFFPcUU?oc=5	一般車禍	-
 2026-10-31	兒車禍亡5天！父拿印章、存摺轉走600萬前媳婦替2子怒告- 社會	https://news.google.com/rss/articles/CBMibkFVX3lxTE92UElHYkJPdndza1NkNlk1MHVuc0l4aG41UFJZa0xzUUxjMXdfbWxmS3NBX01jVmlTZlVTTTlhSHBhcXNBNG9FOXh2SnF4NGVPR2JFZnhLQlBoRFpuYW9MWm9jUkM2VkVDTFBpYzR3?oc=5	一般車禍	-
 2026-10-31	【23歲買藍寶堅尼爆紅 網紅蔡澤俊驚傳車禍...重傷死亡】 天啊... （#起啵）	https://news.google.com/rss/articles/CBMimgNBVV95cUxQNGtuOERIa1RFblVmTThJU0VGOUVFSWNBRlVGV3FiT1hoSzBxMXV5ZUNOWXZCWmhKQ2pONXMxS2dlQ09hazBnVW9tQm5OVnBOM2toOGgxb252ZFFmYzBsVWNfbVVSS3lHZGRoR0xHckdYY3VEQndXZ1JMcVlUaHhGTFpoTXppV3BvcmhfOE9PclBiWTJac2hwVTdqejB3czduRTM3MHdzSzd1a081NzVhSmtzUGFBNWFSVWU0eHJrcUc1dGpGRkdfUno4dExrRGJiWUc3Vm1ZZ2ZkMUdobUVjd21YNDk0SUVvS0VnZzRsRUc0MVM3ZnJVNDdUWkgtRk93QnFwaVJGbEVIUmp4Sk80X3EtSnNWZ1JSVWZSb21wdGV4eDhTbGpNVFpnaGpUQThhNzVDLXE1dWM0UEJhTFphODVEYnBWeE1CdExYeUNRSXhXVWFpcUxPZlFsdUwyVHRvaFpXU2F3Vjg5Q2lMSVJWM3dHeWpNeXVjZjR4QVdLSGpONnJwQzFLZ2R0dnI5d09sdFJkajlsUGRvUQ?oc=5	涉及傷亡	-
+2026-10-31	24歲網紅蔡澤俊車禍喪命！去年才砸760萬買藍寶堅尼 整車被撞爛	https://news.google.com/rss/articles/CBMiTEFVX3lxTE9tQXNHUThRZm43Y0gta3B4WncyYjBWYWpwNk53UGNJNnBQN0hUNGpUcGVIc2J4R0NtZmxtWVZCRmlVUFZod0ZxZnlaZWzSAVJBVV95cUxNOFZzd21VX0RLVko5Q09YT3dFdFFLMGt2YkMwbkhkS3lkc0NKakpMQWlYRVNOYmtQWUZlVjRmVTNRYkJfcWZsc29fSkw4SzZSMzRn?oc=5	一般車禍	-
 2026-10-30	遺作連奪3座男配角！金柱赫45歲車禍驟世滿9年 老闆墓前留他「生前最愛」：還是好想你	https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DbkhOYUtONmxuODEzbDY1UnVmTzFRdFVDVlJPZXl4dmpkSHV3QnVoejVsU2pNcnhMUDN3aDRFemlVS1A2VElJbWl5Vm5lRzJ1dXc?oc=5	一般車禍	-
 2026-10-30	賓臣墟施工道路黃昏車禍 行人過路遭垃圾卡車撞斃	https://news.google.com/rss/articles/CBMiggFBVV95cUxOMFJfc2FxU0M3Q0FPdzJVUTg3TlVMUm0ySVVEckFTdlpoeGlKUklrWEU2bHRPcl85aFNQWjNVd01ZTHREOHo0b0gzUlU0b1VudldreEdoeGpPby16cmFseVJJaXV5b1dTNW5UQ1VtMjhJZ1o3cHFVVFJrTEFCOENlTTF3?oc=5	一般車禍	-
 2026-10-30	貨車暴衝奪命！桃園中山路死亡車禍待轉女騎士遭撞不治- 社會	https://news.google.com/rss/articles/CBMibkFVX3lxTE1HOFlEQnBvOGcxeWZZU01PeGVmbjdPWjZlVHc4OEdEZmxTZjRFWGV3S0gxTVMyaHBvbWw2RS1oYWwySGowcnYzcmpuaTlRUlhqRV84WVdTdDJjLTdFeTc2WVNSNGxSdzU5R0xMdm13?oc=5	涉及傷亡	-
@@ -590,6 +585,7 @@ var DATA_TRAFFIC = `
 2026-10-30	執勤10多年！義交夫妻返家遇死亡車禍 妻重傷搶救	https://news.google.com/rss/articles/CBMiyAJBVV95cUxQLXdFR3pKQ1B4MDdldWcxaU9iSXNOWDQ0d0VWLXZUZ2NoalZ0Yjh4Z29GMm1oMkhpRFRZWVJ2LVBzcnZpbW0xRTQ1X2R6ZVdtUGt3NS10MmhrZzRMaHFrZDByRXlFTnNjTHZEZnZkY3p0WDRVLWpfUGZsUV8yS3FYSUt6Q194SEQyWWJudkcyTHhfekNUWXVBUGRRVTNQbG5iRnFTSUlkUE9BZm54RFZwcld2U0MzVFhwYW9FdDlQeFRJUGI3anhncm8wUGhROGRHbThZN3d6RXlldnBxT1RGOTZRUXBlX3dLTFlxelFBNFBZNnhzZmtBOUp6TlkwQldzUjY4cmJzMWFESHllMl9aSzN1STlFb3VLLW9OQ0hjMlV1ZDFyUFp0Ym9HbFI3RFd3eHJKVXRWY0hkNlo0VFlTckFNdHZYTHpa?oc=5	涉及傷亡	-
 2026-10-30	嘉義縣太保市四連霸里長車禍身亡 原訂11月28日里長選舉恐延期	https://news.google.com/rss/articles/CBMiUEFVX3lxTE44eEwtQzJ6NGQzOTkxQWF1OWFyQ3FUTkxtNG9ncnRmRk1LYWhQSFpNczRGODBTR3ZQVGJIdEs3THlYTDQ4RlJPSllLT0FmbHhF0gFWQVVfeXFMT3JNN2g4R0tzOUV0aVRRUHp0cW5oMjM5alM4cllwVERYYk5ZWG9ZRzlzYjNMUVVsRHRMU1dLWWFFMGlrSGxpWGV0eDFDcFVCU3RZZW5fRkE?oc=5	涉及傷亡	-
 2026-10-30	一款1,000美元的設備可實現脫手駕駛，但致命車禍招致審視	https://news.google.com/rss/articles/CBMi6gJBVV95cUxPWmRKMjBPVHJkOV9GYXNUb0xOZGNOTXVCd2g4VnVUeWpKTm5UUXZzeEl4X21id084Qy1HOUNtREhoNXVncUxXUEJTQU5meDM1MmlocUN3R0t1TDdzc2pXc1RCRGpUVTlyeEM1SXh1SDFxek1PbzduNEhVcEN5N2JyRF9SaU1aSzAzV2pKVWlseGNRMU9yV2ZleXgwTy1nQzVCeHFEMThMWUZlbmc2WS1jZ0g2ZUVtZ0pWeHF1MzUwRk9UVzJsNEcxOG81d0wwNFRMRjhWNjFUU24wVnJFeFJUWHpxNnJPV053d3hPY0pXWHJjRUJTMUpmUkFSRnp4QTVSWkVmOTgxbjZNOEk4WE1BdEkxUUg2TTM2WlI0VHNvaVVlMl9YNDhFeXNKWWtMWUpRdTROMDk0N1BHbDZZRmxUUkk5dWpiY0k5RW9LM2h2TmliSjd4MUF1WlAxZGdqNll2dmE2V3kyR0duZw?oc=5	一般車禍	-
+2026-10-29	馬路的事 - 交通意外︰吐露港公路去上水(11:23清理)	https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5NWxwMHk4a1hXaFJsTHZGS196WDBkVF9RbUpFLVl1YU0zZkxFckxVZy11MzNUQlRQTFdQNUd2SGp5WkxESXRqaWVwWU5HX3VzRDloYlNB?oc=5	車禍	-
 2026-10-29	西班牙高鐵追撞悲劇釀68死：控制中心疑「錯誤放行」，導致後車高速撞擊前車 | 李靖棠 | 新聞	https://news.google.com/rss/articles/CBMiTkFVX3lxTE1EakRSVWwyR3lCcXdtZVFiNjRUdWNhanJCNEVrN1BfeENoYmJyQWJzcVhCWmc2TDA1bnpieEZSU1pPXzI3UWgxcmF6V1FEdw?oc=5	連環相撞	-
 2026-10-29	西班牙高鐵列車追撞奪命 至少68人喪命	https://news.google.com/rss/articles/CBMiU0FVX3lxTFBrY3AzbjZjTE5kQU9XUUdfR1hTY0FyUVRCUUZRRGZGTXRmUUg1V0x6T3pFVVA4S0pMNWJLSnBEWk1fTzRfaU1QUmFrOEtqd1VNU1Zr?oc=5	連環相撞	-
 2026-10-29	西班牙馬德里高鐵追撞釀至少68死：號誌故障為何允許闖紅燈？同路線一年內第2起重大事故	https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pVS1heGtQc1IzUkFiemV1UjY0VXRvdFRfQjVlc0xtNWNRbUM3YnVkMkRZeVVHSjdEWGZzdXZCbmMwd0xqem43OG1qWWJqb0tMTmJ4ag?oc=5	連環相撞	-
@@ -619,8 +615,6 @@ var DATA_TRAFFIC = `
 2026-10-25	亂開車門釀連環車禍 婦人頭部重創2個月亡！男賠360萬換緩刑	https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5ZW1GZV9ISnB2eUtFVjJjOGlMT3RnM3NGb1pFWXdwWDhScVlwT0NwcWlzbklkaWkzZFZ5eUI5YXZtZWVVanhxMUpESDJSX2NaUThjOUhWY2tGanFXMWfSAUtBVV95cUxOZ0VmRWt3THNMYl85TkZoWDJISHNmU0lyVTRqRVQ0S3dhWjJjRklHOXpucmJqZ3F0dlVFQm5vS0o4cEE4RDNEWUhHeTQ?oc=5	一般車禍	-
 2026-10-23	馬路的事 - 交通意外：紅隧過香港(16:05最新)	https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0Q0Q3Wk13dXVUT01UVTNDdExjeFgxcVd1UE9pbmVxdWtyb3R3di14YkJuYVF4cWN5dkw2U1hNNnQ1dWwxQ0pyRjB6OGVWQWlkX0lGZFBR?oc=5	車禍	B
 2026-10-23	馬路的事 - 交通意外：將軍澳隧道出觀塘(16:20最新)	https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zQzFkQ1M1SlpaN3RzQVZ1Y2o3MHFpRFhGRU41aHg1S1l0bzJNSHhzMVJjNkFBbjMyaTFmcHFaYlZ4WlYtNVVKMkMtN1lvODFpaVFXZTdB?oc=5	車禍	B
-2026-10-23	馬路的事 - 交通意外︰柯士甸道去紅磡(14:15清理)	https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UVTVkbGJxNzlFYThIQVQyd0YtMWp3cGc2aXVwV1JFRUtOR3BJbFFXWTc0RGpWWlp6NjEzZUlsd1FpRGVlUDFlR1I4WDFsdVdZbUdiSDV3?oc=5	車禍	B
-2026-10-23	馬路的事 - 交通意外︰太子道西去大角咀(12:23清理)	https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GdUNxZ3NfdW9VdE9qN0hPTHJ0amZLOUhUMFFlRFFTM1dtQlNnM0Mxb1VfQUlrTVh3OTRvUUtxUkp1SmNwRE1EeE5zaHplZDMwdnRRS2ZR?oc=5	車禍	B
 2026-10-23	巴基斯坦西南部發生嚴重車禍 造成13死21傷	https://news.google.com/rss/articles/CBMigAFBVV95cUxPZEZROWw1anNSQUktTnBQcUw4d3ZFUUVnbkJzdkZoS1NCb0FyUVZmM2psNnF2Z1lxdjlOVzd2UmFwUHJJTU9MN3g3bVpwd282OWRPUGRCR2tGMlJ6NkxtVk5fVktscnRvcDVSWG5COFRaWWhEZHI0QUlCa3BTM1dSMNIBX0FVX3lxTE9ENUNGRmhUd05Vd0szVDVLMVIycFJDMzZzZGVFUmhjZUpNR2owenMzR2ctcmVIeEJjeS1zOGtiMS1sWGwtbkZtZkJ1dlJYSExMSmoyM0Fya3A4LTNxTWZ3?oc=5	一般車禍	A
 2026-10-23	大林鎮男駕車撞死機車女騎士毒品快篩陽性...嘉檢聲押獲准| 聯合新聞網	https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRLWxDb2lVWTFYNFdDUHEzM2VCeFBGSGtfZERGM1lUSGczbDIydmpWQWVoeHdJUm1OZWVpWlZtR1lxZGFZRGtRei11c19ic1Vaa3NQSHJn?oc=5	未分類	A
 2026-10-23	兩美官員在墨西哥車禍遇難 為何引發政治風波	https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFcjJqb3N1ZkxOR1MxbURKbjZVTzR3NVdMTmFKdHV4Qmh1ZEtBRE16YVBHY3hOWnBLRFF4Q2MwN1NFNmx1VUdiTWhrUm8zV2dyUkdJSTk4N1VDVGUwZ0Y0?oc=5	一般車禍	B
@@ -808,7 +802,6 @@ var DATA_TRAFFIC = `
 2026-09-29	斷肢噴路中！男出院4天回診...慘被砂石車輾斃 妻哀痛認屍 （圖／記者吳奕靖翻攝）	https://www.facebook.com/ETtoday/posts/斷肢噴路中男出院4天回診慘被砂石車輾斃-妻哀痛認屍圖記者吳奕靖翻攝/1387152690110479/	未分類	A
 2026-09-29	新田公路今早（9月28日）發生驚險交通意外，一輛新界的士疑收掣不及，從後撞向前方收慢的私家車。的士碰撞後整架車翻滾，橫越兩條行車線才在路肩停下，驚險一刻被鄰線車輛的車Cam完整拍下，事故造成兩名司機受傷。 事發於早上7時32分，涉事新界的士沿新田公	https://www.instagram.com/reel/Dd0r6LpTvwu/	涉及傷亡	A
 2026-09-29	撞死晨掃清潔員 騎士「昏躺機車上」撞柱	https://news.tvbs.com.tw/videos/bvb_nWt6CA8	未分類	A
-2026-09-29	快訊／新莊重新堤外道重大車禍！ 3汽車、2機車碰撞釀7傷 | EBC 東森新聞	https://today.line.me/tw/v3/article/ZapJ31L	一般車禍	A
 2026-09-29	快訊／新北重大車禍 多人送醫！	https://news.ebc.net.tw/news/society/573488	涉及傷亡	A
 2026-09-29	快訊／台78線大貨車爆胎廢棄物散滿路！後方轎車又追撞警車釀2傷	https://www.ettoday.net/news/20260929/3245768.htm	連環相撞	A
 2026-09-29	女警遭輾斃…男友心碎發聲了！悲曝肇事女騎士：連一句道歉都沒有	https://www.facebook.com/ETtoday/posts/女警遭輾斃男友心碎發聲了悲曝肇事女騎士連一句道歉都沒有/1418913636934384/	未分類	A
@@ -845,8 +838,8 @@ var DATA_TRAFFIC = `
 2026-09-19	台司機「未停讓行人」 新加坡遊客遭輾斃	https://www.worldjournal.com/wj/amp/story/121222/9764836	未分類	A
 2026-09-18	車Cam直擊︱油塘男童衝馬路驚險擦撞受傷 目擊司機：差啲撞死佢	https://www.am730.com.hk/本地/1053992/車cam直擊-油塘男童衝馬路驚險擦撞受傷-目擊司機-差啲撞死佢	涉及傷亡	A
 2026-09-18	新加坡阿嬤遭國光客運輾斃！司機涉過失致死「5萬元交保」 檢方相驗完畢遺體發還	https://tw.news.yahoo.com/新加坡阿嬤遭國光客運輾斃-司機涉過失致死-5萬元交保-檢方相驗完畢遺體發還-075600840.html	未分類	A
-2026-09-17	衝黃燈撞斃19歲尼泊爾少女 Tesla司機判囚22月停牌5年	https://www.am730.com.hk/本地/1053641/衝黃燈撞斃19歲尼泊爾少女-tesla司機判囚22月停牌5年	未分類	A
 2026-09-17	私家車衝黃燈撞斃尼裔少女 司機囚22月停牌5年 官指死者「衝紅燈」司機仍應顧行人安全	https://www.stheadline.com/society/3616352/私家車衝黃燈撞斃尼裔少女-司機囚22月停牌5年-官指死者衝紅燈司機仍應顧行人安全	未分類	A
+2026-09-17	私家車司機涉「衝黃燈」撞斃19歲少女 官接納一時鹵莽 判囚22個月及停牌5年 (14:23) - 20260917 - 港聞	https://news.mingpao.com/ins/港聞/article/20260917/s00001/1789624160326/私家車司機涉「衝黃燈」撞斃19歲少女-官接納一時鹵莽-判囚22個月及停牌5年	未分類	A
 2026-09-17	元朗警車與電單車相撞外賣散落地面男騎手腳傷送院- 港聞	https://www.dotdotnews.com/s/202609/17/AP6aabae3ee4b02724bdb4c5c2.html	一般車禍	A
 2026-09-16	騎車上班遇死劫 女兒當場目擊76歲母遭曳引車輾斃崩潰哭	https://udn.com/news/amp/story/7320/9757572	未分類	A
 2026-09-16	荃灣大涌道兩車相撞 司機乘客共3人受傷送院	https://www.hk01.com/突發/60390487/荃灣大涌道兩車相撞-司機乘客共3人受傷送院	涉及傷亡	A
@@ -941,11 +934,8 @@ var DATA_TRAFFIC = `
 2026-08-08	天水圍私家車「自炒」撞欄 司機昏迷被困 消防到場救人 天水圍發生嚴重車禍。今日（8日）凌晨1時許，一輛私家車沿天葵路往嘉湖山莊方行行駛，途經天葵路和天華路交界燈位時「自炒」，撞向安全島鐵欄，車.	https://www.hk01.com/%E7%AA%81%E7%99%BC/60378009/%E5%A4%A9%E6%B0%B4%E5%9C%8D%E7%A7%81%E5%AE%B6%E8%BB%8A-%E8%87%AA%E7%82%92-%E6%92%9E%E6%AC%84-%E5%8F%B8%E6%A9%9F%E6%98%8F%E8%BF%B7%E8%A2%AB%E5%9B%B0-%E6%B6%88%E9%98%B2%E5%88%B0%E5%A0%B4%E6%95%91%E4%BA%BA	意外事故	A
 2026-08-07	涉撞斃女童電車司機棄上訴即時入獄 職工會：「成功爭取」保留其工作 出獄後將調任技工 (21:38) - 20260807 - 港聞	https://news.mingpao.com/ins/港聞/article/20260807/s00001/1786110246193/涉撞斃女童電車司機棄上訴即時入獄-職工會-「成功爭取」保留其工作-出獄後將調任技工	未分類	A
 2026-08-07	12秒斷魂片曝！屏東水果批發商員工…逆向自撞「卡擠扁車頭」亡	https://www.setn.com/ampnews/1885396	翻覆自撞	A
-2026-08-06	電車撞斃女童 司機無錢棄上訴	https://www.hkej.com/dailynews/politics/article/4476498/%E9%9B%BB%E8%BB%8A%E6%92%9E%E6%96%83%E5%A5%B3%E7%AB%A5-%E5%8F%B8%E6%A9%9F%E7%84%A1%E9%8C%A2%E6%A3%84%E4%B8%8A%E8%A8%B4	未分類	A
 2026-08-06	奪命車禍丨西環外公抱3歲孫女過馬路遭電車撞斃 司機放棄上訴稱無錢無學歷即時入獄	https://topick.hket.com/article/4172208/奪命車禍丨西環外公抱3歲孫女過馬路遭電車撞斃 司機放棄上訴稱無錢無學歷即時入獄?mtc=10012	一般車禍	A
-2026-08-05	電車撞斃女童案司機缺財力撤上訴 入獄服刑4周	https://hk.epochtimes.com/news/2026-08-05/27013401	未分類	A
-2026-08-05	西環車禍撞斃3歲女童判囚 肇事司機不獲法援棄上訴即時服刑	https://hk.on.cc/hk/bkn/cnt/news/20260805/bkn-20260805160031499-0805_00822_001.html	一般車禍	A
-2026-08-05	外公抱孫女過馬路 3歲女捱撞亡 曾獲最佳車長獎被告電車司機聞裁決落淚	https://www.sundaykiss.com/熱話/李要東-電車司機-電車-3歲孫女-外公-衝紅燈-西環-2310616/	未分類	A
+2026-08-05	西環3歲女童衝紅燈遭撞斃電車司機判囚4周棄上訴即時服刑- 港聞	https://www.dotdotnews.com/a/202608/05/AP6a72c18ce4b04b6c5d35c349.html	未分類	A
 2026-08-04	高材生遭丟包輾斃案家屬拒修復式司法 台64這時間點「全線封路」法官重回現場勘驗	https://tw.news.yahoo.com/高材生遭丟包輾斃案家屬拒修復式司法-台64這時間點-全線封路-法官重回現場勘驗-063400785.html	未分類	A
 2026-08-03	屯門公路發生交通意外 一部客貨車翻側 2人輕傷	https://hkcd.com/content_app/2026-08/03/content_8767889.html	車禍	A
 2026-08-02	北橫騎單車意外！七旬翁摔落宜蘭70米深谷 尋獲已成遺體	https://tw.news.yahoo.com/北橫騎單車意外-七旬翁摔落宜蘭70米深谷-尋獲已成遺體-090340367.html	未分類	A
@@ -1016,7 +1006,7 @@ var DATA_TRAFFIC = `
 2026-07-02	9歲愛子在眼前被輾死！無照男「靠1招」減刑 父心碎吐：每進兒房都淚崩	https://tw.news.yahoo.com/9歲愛子在眼前被輾死-無照男-靠1招-減刑-父心碎吐-051200093.html	未分類	A
 2026-07-01	邊講電話邊開車...闖馬拉松賽道輾斃9歲童 無照男判2年10月	https://www.ettoday.net/news/20260701/3193291.htm	未分類	A
 2026-07-01	涉醉駕及撞車後不顧而去被捕 議員黃錦輝認涉交通事故致歉 會全面配合調查	https://news.google.com/rss/articles/CBMinwRBVV95cUxPVHZ1OUNJeEthUjdHNUNrSTlGZzBPSG5sN29FMzlTU2g5Nng1MHVURVJNRUxjRFk0bzFiN2pQWHNHTV83amlRcFZqQ0pWN0tQVlBxWlJfLW96SWIyX21MZVFLUzlUVjViT0p2b3FYU1hrejBLZ2pac1U2bjB1VHE0a2lJVXVDU1JIWDFlNU1sdDUzZ3hzUTZVYjNsdDQwY3gzdmJVdElWZHpBQ3EyYVNoWjRxVmxKdURDTHhvejJHS0J0QmdFaUsyNDNpZkxNdDU5RjZBck54TTRiUmdGY3hzeEI4d19VcHZBaE5YY1ktQWZOY21rRmtPU1FCajhDR1c3ZXRWQ0w4c1pEekNBTHZBNW8zdmRpZE5EbVA1dlJlYldPTFhRMklGMGQ1ZE9nU1NBSWFIZlA3MVNvV1RIN2F1SDkweV9NVXEyTi1mOVAwYTJYMzVDNGZmVmpWZW9FY29QMUNtSXRyZjEzLWQ2VEV5andxb05tbnZuUGk4cU9rNjAwUEkzRWxUb1k3T0xhemQxUlhhQVQxa2F5X1c1cDJIdzFoN2hCV091YzFqZWpyREJ6WE9nNF9sUkZhbjVsd1lIWm5xUHk5OUE2cV81RGFBd29SQWsyX0VqY0V3bVJuTVd0ZmxfX3owbGpuV3dHWmN5UWx3c1dnSkdNLXNVRWdrVlk3UndQVk0yX3hzclN6dFdpcFlIY3pZelZBOV9qSzg?oc=5	一般車禍	-
-2026-06-30	九龍城法院小巴車禍｜休班食環署衞生督察慘遭撞斃 親友哀痛認屍	https://www.hk01.com/突發/60365109/九龍城法院小巴車禍-休班食環署衞生督察慘遭撞斃-親友哀痛認屍	一般車禍	A
+2026-06-30	食環署衛生督察遭小巴撞斃親友哀傷認屍(13:53) - 20260630 - 港聞- 即時新聞	https://news.mingpao.com/ins/港聞/article/20260630/s00001/1782797357981/食環署衛生督察遭小巴撞斃-親友哀傷認屍	未分類	A
 2026-06-29	前妻替愛子輔選拉票遭公車輾斃 周勝考哽咽不捨「差一步就被撞上了」	https://www.msn.com/zh-tw/news/other/前妻替愛子輔選拉票遭公車輾斃-周勝考哽咽不捨-差一步就被撞上了/ar-AA26pNxB	未分類	A
 2026-06-28	九龍城法院外小巴剷上行人路 男途人重傷不治 車Cam片段曝光	https://www.singtaousa.com/2026/06/28/news/china/kowloon-city-fatal-minibus-dashcam-footage/	涉及傷亡	A
 2026-06-28	九龍城有小巴剷上行人路致20人受傷 1名途人經搶救不治	https://www.hkcd.com.hk/hkcdweb/content/2026/06/28/content_8762139.html	涉及傷亡	A
@@ -1034,19 +1024,15 @@ var DATA_TRAFFIC = `
 2026-06-20	土瓜灣男途人捱貨車撞 腳掌被輾骨折嚴重受傷	https://www.am730.com.hk/本地/1037111/土瓜灣男途人捱貨車撞-腳掌被輾骨折嚴重受傷	涉及傷亡	A
 2026-06-20	國道3號台南新化深夜驚傳翻覆事故兩小貨車墜邊坡1人送醫– 地方	https://news.google.com/rss/articles/CBMiTkFVX3lxTE05bmlkUjRJTnZ3eHg0M1dRdlJRdTM0SDdMemcwcW5MWkI2bXFGSXFUbjZfQUt0TmRFQmlrSFI3OUI2OTV0QS1ONHZOTmxzdw?oc=5	翻覆自撞	A
 2026-06-20	兩列火車於倫敦以北相撞 1死數十傷	https://www.hkej.com/instantnews/current/article/4435982/兩列火車於倫敦以北相撞+1死數十傷	一般車禍	A
-2026-06-20	倫敦以北兩列火車相撞 釀1死89傷 (09:24) - 20260620 - 國際	https://news.mingpao.com/ins/國際/article/20260620/s00005/1781916158321/倫敦以北兩列火車相撞-釀1死89傷	一般車禍	A
 2026-06-20	仰德大道貨車逆向撞死文大生！現場驚悚畫面曝光 校方哀慟：他沒有違規	https://www.ftnn.com.tw/news/554741	未分類	A
 2026-06-19	濱松站驚魂！民眾闖鐵軌遭新幹線撞斃 東海道新幹線停擺	https://www.ftnn.com.tw/news/554638	未分類	A
 2026-06-19	日本東海道新幹線列車撞死闖路軌人士 服務受阻3小時	https://www.881903.com/news/international/2636702	未分類	A
 2026-06-19	日本新幹線車禍｜「希望號」高速撞死闖軌漢 東京至新大阪一度全線癱瘓	https://std.stheadline.com/realtime-world/3584898/日本新幹線車禍希望號高速撞死闖軌漢-東京至新大阪一度全線癱瘓	一般車禍	A
 2026-06-19	【恐怖車禍！駕駛摔出擋風玻璃 被自車輾斃】 好可怕 ...（#豬頭皮）	https://www.facebook.com/ETtoday/posts/恐怖車禍駕駛摔出擋風玻璃-被自車輾斃好可怕-豬頭皮/1468379275321153/	一般車禍	A
-2026-06-18	青沙公路車禍｜兩死者家屬 由消防處人員陪同認屍 神情哀傷	https://www.hk01.com/突發/60361509/青沙公路車禍-兩死者家屬-由消防處人員陪同認屍-神情哀傷	一般車禍	A
 2026-06-18	青沙公路消防偕新婚妻車禍拋飛亡 親友辦認屍手續帶走二人遺物	https://hk.on.cc/hk/bkn/cnt/news/20260618/bkn-20260618111700351-0618_00822_001.html	一般車禍	A
 2026-06-18	與小三鬧翻！她攔車遭撞斃 人夫過失致死罪成 重審1原因免坐監	https://www.hk01.com/熱爆話題/60353193/與小三鬧翻-她攔車遭撞斃-人夫過失致死罪成-重審願賠錢判緩刑	未分類	A
 2026-06-18	男子酒駕接女友下班體力不支「滾下車」！ 跪趴路中央差點被撞「毒品快篩陽性」	https://www.ftnn.com.tw/news/554346	未分類	B
 2026-06-17	青沙公路車禍｜男死者志願做消防 上周救人受傷仍偕妻曼谷度蜜月	https://www.hk01.com/突發/60361233/青沙公路車禍-男死者志願做消防-上周救人受傷仍偕妻曼谷度蜜月	涉及傷亡	A
-2026-06-17	青沙公路車禍｜女死者為社工 友網上嘆：社會損失兩個這麼好的人	https://www.hk01.com/突發/60361420/青沙公路車禍-女死者為社工-友網上嘆-社會損失兩個這麼好的人	一般車禍	A
-2026-06-17	青沙公路車禍｜夫婦無扣安全帶 運輸署：扣安全帶死傷風險減半	https://www.hk01.com/突發/60361207/青沙公路車禍-夫婦無扣安全帶-運輸署-扣安全帶死傷風險減半	一般車禍	B
 2026-06-17	青沙公路客貨車撞的士 造成2死2傷	https://www.orangenews.hk/hongkong/VMkjBNe/青沙公路客貨車撞的士-造成2死2傷.shtml	未分類	A
 2026-06-17	青沙公路奪命車禍兩死 男死者為休班消防員 偕妻補度蜜月回港出事 上周曾救觀塘墮海翁 (13:17) - 20260617 - 港聞	https://news.mingpao.com/ins/港聞/article/20260617/s00001/1781672898470/青沙公路奪命車禍兩死-男死者為休班消防員-偕妻補度蜜月回港出事-上周曾救觀塘墮海翁	一般車禍	A
 2026-06-17	青沙公路兩死車禍｜據悉死者為消防員及妻子 的士所屬車隊慰問死者家屬	https://news.tvb.com/sc/1177301-青沙公路兩死車禍據悉死者為消防員及妻子的士所屬車隊慰問死者家屬	一般車禍	A
@@ -1151,6 +1137,7 @@ var DATA_TRAFFIC = `
 2026-04-20	福建私家車高速逆行 撞斃2人司機被拘	https://std.stheadline.com/daily-china/3563760/福建私家車高速逆行-撞斃2人司機被拘	未分類	A
 2026-04-20	滿洲里赴俄巴士側翻 2中國客亡	https://paper.hket.com/article/4116084/滿洲里赴俄巴士側翻 2中國客亡	未分類	A
 2026-04-18	老嫗開車「衝進85度C」 男子吃早餐慘被撞死	https://www.ntdtv.com/gb/2026/04/18/a104087895.html/amp	未分類	A
+2026-04-18	中港貨車司機撞斃單車翁 認4罪囚18月 - 20260418 - 港聞	https://news.mingpao.com/pns/港聞/article/20260418/s00002/1776448134660/中港貨車司機撞斃單車翁-認4罪囚18月	未分類	A
 2026-04-17	成難解之謎! 23 歲男倒臥馬路遭輾斃事發前仍可正常過馬路	https://www.msn.com/zh-tw/news/national/成難解之謎-23歲男倒臥馬路遭輾斃-事發前仍可正常過馬路/ar-AA20DdYg	未分類	C
 2026-04-16	22歲男大生撞車亡! 父母痛失獨子心碎認屍… 成大將致畢業證書	https://www.msn.com/zh-tw/news/other/22歲男大生撞車亡-父母痛失獨子心碎認屍-成大將致畢業證書/ar-AA20Wjrj	一般車禍	A
 2026-04-14	影/台61線貨櫃曳引車翻覆！車頭扭轉駕駛自行脫困無人傷	https://ctinews.com/news/items/m0x7kB6Jxv	翻覆自撞	A
@@ -1171,11 +1158,11 @@ var DATA_TRAFFIC = `
 2026-04-02	車禍後聯繫川普？伍茲被逮脫口「剛和總統講電話」密錄器畫面曝光	https://www.worldjournal.com/wj/amp/story/121172/9420503	一般車禍	B
 2026-04-02	外送員疑「比中指」遭輾斃！警消揪2細節：是在最後呼救	https://news.tvbs.com.tw/local/3168339?from=pulldownmenu_content_社會_外送員疑「比中指」遭輾斃！警消揪2細節：是在最後呼救	未分類	A
 2026-04-01	青馬大橋兩死車禍｜的士司機及乘客喪生 親友哀傷認屍	https://www.hk01.com/突發/60336206/青馬大橋兩死車禍-的士司機及乘客喪生-親友哀傷認屍	一般車禍	A
-2026-04-01	車長於車廠遭倒車巴士撞斃 九巴被裁定「沒有確保僱員安全」脫罪 裁判官指已採取合理可行措施	https://n.kinliu.hk/court/車長於車廠遭倒車巴士撞斃 九巴被裁定「沒有確/	未分類	A
 2026-04-01	影／國道彰化段驚險聯結車車禍影音曝光司機眼前一黑抓不住方向盤| 時事	https://video.udn.com/news/1320935	一般車禍	A
 2026-04-01	彰化伸港2姊妹車禍撞斃案 駕駛老翁二審獲判緩刑5年	https://tw.news.yahoo.com/彰化伸港2姊妹車禍撞斃案-駕駛老翁二審獲判緩刑5年-104000377.html	一般車禍	A
 2026-04-01	尖沙咀外賣員駕電單車撞倒交通督導員 雙雙倒地清醒送院	https://std.stheadline.com/breaking-news/3558523/尖沙咀外賣員駕電單車撞倒交通督導員-雙雙倒地清醒送院	未分類	A
 2026-04-01	外賣員行駛中詭異舉手突倒地 慘遭田螺車無情輾斃 當場斷開兩截	https://www.hk01.com/人氣話題/60336449/外賣員行駛中詭異舉手突倒地-慘遭田螺車無情輾斃-當場斷開兩截	未分類	A
+2026-04-01	九巴車長車廠內遭撞斃 官指九巴已採取合理可行措施 裁定「沒有確保僱員安全」罪脫	https://std.stheadline.com/society/3558521/九巴車長車廠內遭撞斃-官指九巴已採取合理可行措施-裁定沒有確保僱員安全罪脫	未分類	A
 2026-04-01	九巴車長疑遭巴士撞斃 九巴獲判無罪 官：已採取合理安全措施 (18:54) - 20260401 - 港聞	https://news.mingpao.com/ins/港聞/article/20260401/s00001/1775040580111/九巴車長疑遭巴士撞斃-九巴獲判無罪-官-已採取合理安全措施	未分類	A
 2026-03-31	青馬大橋2死車禍｜的士捱巴士撞司機乘客雙亡 親屬傷心認屍	https://www.singtao.ca/7462574/2026-03-31/news-青馬大橋2死車禍｜的士捱巴士撞司機乘客雙亡+親屬傷心認屍/	一般車禍	A
 2026-03-31	青嶼幹線昨晚兩死一傷龍運巴士撞的士車禍 巴士車長被捕	https://news.tvb.com/sc/local/69caae486aac60499116c5e6/港澳-青嶼幹線昨晚兩死一傷龍運巴士撞的士車禍-巴士車長被捕	一般車禍	A
@@ -1201,6 +1188,7 @@ var DATA_TRAFFIC = `
 2026-03-16	3華人涉詐 1嫌逃跑被撞亡	https://www.worldjournal.com/wj/amp/story/121360/9382450	未分類	B
 2026-03-15	成都青年無牌駕駛釀車禍 1死6傷	https://hk.on.cc/hk/bkn/cnt/news/20260315/bkn-20260315081200487-0315_00822_001.html	一般車禍	A
 2026-03-14	才說要出門見朋友! 越南女大生遭砂石車輾斃家長將來台處理後事	https://www.msn.com/zh-tw/news/other/才說要出門見朋友-越南女大生遭砂石車輾斃-家長將來台處理後事/ar-AA1XeVoI?apiversion=v2&domshim=1&noservercache=1&noservertelemetry=1&batchservertelemetry=1&renderwebcomponents=1&wcseo=1	未分類	A
+2026-03-13	跑馬地交通警電單車撞5歲男童兩人均受傷送院(11:08) - 20260313 - 港聞- 即時新聞	https://news.mingpao.com/ins/港聞/article/20260313/s00001/1773370564047/跑馬地交通警電單車撞5歲男童-兩人均受傷送院	涉及傷亡	A
 2026-03-12	遺愛人間｜韓16歲少女車禍腦死 捐贈器官救6人 父親淚別：下輩子再做我女兒	https://topick.hket.com/article/4097485/	一般車禍	A
 2026-03-11	澳洲蒙加國王公路兩車相撞 造成三死三傷	https://news.tvb.com/tc/world/69b10cac2dd2502b588c8dad/國際-澳洲蒙加國王公路兩車相撞-造成三死三傷	一般車禍	A
 2026-03-11	好老師遭學生惡作劇撞斃 家屬呼籲撤控：不想毀掉學生一生 |	https://www.ohpama.com/1011634/生活熱話/好老師遭學生惡作劇撞斃-家屬呼籲撤控：不想毀掉/	未分類	A
@@ -1226,7 +1214,6 @@ var DATA_TRAFFIC = `
 2026-03-06	新車買半年被追撞 徐千京心驚：早被預言	https://www.epochtimes.com/b5/26/3/6/n14712554.htm	連環相撞	B
 2026-03-06	八點檔女星徐千京國道遭追撞！神準算命師預言「流年有車關」 需靠這招化解	https://n.yam.com/Article/20260306852828	連環相撞	B
 2026-03-05	貪圖方便？ 疑買飲料違停機車道 婦人遭聯結車輾過爆頭亡	https://www.eracom.com.tw/EraNews/Home/Society/2026-03-05/2278955.html	未分類	A
-2026-03-05	嘉義女騎士閃違停車 捲聯結車底「輾出臟器」斃命 死者身分曝光	https://news.ebc.net.tw/news/society/540555	未分類	A
 2026-03-05	嘉義女騎士閃違停賓士「受困窄縫」遭聯結車輾斃 家屬痛心提告2駕駛、1人涉肇逃 | 社會 | CTWANT	https://www.ctwant.com/amp/article/472080/	未分類	A
 2026-03-04	（有片）天雨路滑！筲箕灣3車串燒城巴車頭劏開2司機受傷送院- 港聞	https://www.dotdotnews.com/a/202603/04/AP69a785b7e4b0c32d4f6a93eb.html	涉及傷亡	A
 2026-03-04	荃錦公路私家車越線撞小巴後翻側 司機被困	https://hk.on.cc/hk/bkn/cnt/news/20260304/bkn-20260304090436661-0304_00822_001.html	未分類	A
@@ -1404,8 +1391,7 @@ var DATA_TRAFFIC = `
 2025-12-02	悉尼市中心車禍慘劇：垃圾車撞死電動車騎手	https://www.epochtimes.com/b5/25/12/2/n14646981.htm	一般車禍	A
 2025-12-02	垃圾車司機遭自駕車輛撞斃 勞工廳介入調查	https://www.singtao.ca/7348864/2025-12-02/news-垃圾車司機遭自駕車輛撞斃 勞工廳介入調查/	未分類	A
 2025-11-28	特斯拉失控撞擊爆炸 車門打不開一死一傷	https://www.worldjournal.com/wj/story/121471/9170490	翻覆自撞	A
-2025-11-27	九巴车长车厂取车被撞毙 九巴否认未确保雇员安全 案件开审		未分類	A
-2025-11-26	九巴車長車廠取車被撞斃 九巴否認未確保僱員安全 案件開審	https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60297956/%E4%B9%9D%E5%B7%B4%E8%BB%8A%E9%95%B7%E8%BB%8A%E5%BB%A0%E5%8F%96%E8%BB%8A%E8%A2%AB%E6%92%9E%E6%96%83-%E4%B9%9D%E5%B7%B4%E5%90%A6%E8%AA%8D%E6%9C%AA%E7%A2%BA%E4%BF%9D%E5%83%B1%E5%93%A1%E5%AE%89%E5%85%A8-%E6%A1%88%E4%BB%B6%E9%96%8B%E5%AF%A9	未分類	A
+2025-11-27	九巴车长车厂内遭撞毙劳工处票控九巴没有确保雇员安全排车员称车厂巴士停泊后相距不足两呎		未分類	A
 2025-11-26	九巴車長車廠內遭撞斃 勞工處票控九巴沒有確保僱員安全 排車員稱車廠巴士停泊後相距不足兩呎	https://www.stheadline.com/society/3521534/%E4%B9%9D%E5%B7%B4%E8%BB%8A%E9%95%B7%E8%BB%8A%E5%BB%A0%E5%85%A7%E9%81%AD%E6%92%9E%E6%96%83-%E5%8B%9E%E5%B7%A5%E8%99%95%E7%A5%A8%E6%8E%A7%E4%B9%9D%E5%B7%B4%E6%B2%92%E6%9C%89%E7%A2%BA%E4%BF%9D%E5%83%B1%E5%93%A1%E5%AE%89%E5%85%A8-%E6%8E%92%E8%BB%8A%E5%93%A1%E7%A8%B1%E8%BB%8A%E5%BB%A0%E5%B7%B4%E5%A3%AB%E5%81%9C%E6%B3%8A%E5%BE%8C%E7%9B%B8%E8%B7%9D%E4%B8%8D%E8%B6%B3%E5%85%A9%E5%91%8E	未分類	A
 2025-11-24	韓國濟州重大車禍！廂型車衝撞渡輪候船室3心臟驟停、10人傷| 國際	https://newtalk.tw/news/view/2025-11-24/1006280	一般車禍	A
 2025-11-23	英國露宿者躲垃圾箱避寒 遭扔進垃圾車輾斃 鄰居被慘叫聲驚醒	https://www1.am730.com.hk/%E5%9C%8B%E9%9A%9B/621429/%E8%8B%B1%E5%9C%8B%E9%9C%B2%E5%AE%BF%E8%80%85%E8%BA%B2%E5%9E%83%E5%9C%BE%E7%AE%B1%E9%81%BF%E5%AF%92-%E9%81%AD%E6%89%94%E9%80%B2%E5%9E%83%E5%9C%BE%E8%BB%8A%E8%BC%BE%E6%96%83-%E9%84%B0%E5%B1%85%E8%A2%AB%E6%85%98%E5%8F%AB%E8%81%B2%E9%A9%9A%E9%86%92	未分類	A
@@ -1493,7 +1479,6 @@ var DATA_TRAFFIC = `
 2025-09-04	油麻地女生捱巴士撞 受傷送院救治	https://hk.on.cc/hk/bkn/cnt/news/20250904/bkn-20250904160046022-0904_00822_001.html	涉及傷亡	A
 2025-09-03	水泥預拌車轉彎疑視線死角 輾斃75歲單車婦人	https://www.fclnews.com/130522/	未分類	A
 2025-09-03	打鼓嶺坪輋電單車私家車相撞 騎士遭車輪壓身一小時獲救出送院		一般車禍	A
-2025-09-03	坪輋交通意外電單車司機被困私家車車底清醒送院(00:06) - 20250903 - 港聞- 即時新聞	https://news.mingpao.com/ins/港聞/article/20250901/s00001/1756698364382/山景邨母子疑燒炭亡	車禍	A
 2025-09-03	內輪差巨輪奪命 仁武水泥車右轉輾斃腳踏車女騎士		未分類	A
 2025-09-03	五股19歲男騎士車禍亡！住家停水到同學家洗澡遇難 父哀痛不捨	https://video.ltn.com.tw/article/poOcEA3iBro/PLI7xntdRxhw0VRxm8nImOBCW2OZN7Ktws	一般車禍	A
 2025-09-02	台中2死車禍！ 男女酒駕雙載猛撞燈桿噴飛送醫雙亡		涉及傷亡	A
@@ -1532,6 +1517,7 @@ var DATA_TRAFFIC = `
 2025-08-23	美國紐約州觀光巴士翻覆釀5死！ 車上含陸客、菲客	https://today.line.me/tw/v3/article/2DjkqMP	翻覆自撞	A
 2025-08-23	深水埗南山邨老婦被校巴撞斃		未分類	A
 2025-08-23	新電動車「召喚功能」疑失靈！突倒車輾斃駕駛 畫面曝光		未分類	A
+2025-08-23	中和20 歲騎士凌晨自撞分隔島重度昏迷送醫搶救		翻覆自撞	A
 2025-08-23	90歲女子遭倒車校巴撞死 72歲女司機涉危駕致他人死亡被扣查		涉及傷亡	A
 2025-08-22	龍翔道3車相撞 往觀塘方向交通一度受阻		一般車禍	A
 2025-08-22	維修員撞斃69歲單車婦不顧而去 官指騎單車者應受保護 囚18月	https://www.hk01.com/社會新聞/60269261/維修員撞斃69歲單車婦不顧而去-官指騎單車者應受保護-囚18月	未分類	A
@@ -1648,7 +1634,6 @@ var DATA_TRAFFIC = `
 2023-09-17	九巴屯門公路與吊臂車相撞43人傷 警方正調查起因及司機精神狀況等	https://news.tvb.com/tc/840884-%E4%B9%9D%E5%B7%B4%E5%B1%AF%E9%96%80%E5%85%AC%E8%B7%AF%E8%88%87%E5%90%8A%E8%87%82%E8%BB%8A%E7%9B%B8%E6%92%9E43%E4%BA%BA%E5%82%B7%E8%AD%A6%E6%96%B9%E6%AD%A3%E8%AA%BF%E6%9F%A5%E8%B5%B7%E5%9B%A0%E5%8F%8A%E5%8F%B8%E6%A9%9F%E7%B2%BE%E7%A5%9E%E7%8B%80%E6%B3%81%E7%AD%89	一般車禍	A
 2023-09-15	港鐵大學站20歲男子疑步履不穩 跌出月臺邊緣遭列車撞斃	https://www.hk01.com/article/941238?utm_source=01articlecopy&utm_medium=referral	未分類	A
 2023-09-07	資深音樂人鄭華娟胞妹遭違規車撞死 中巴駕駛判1年10月	https://news.tvbs.com.tw/local/2234419	未分類	A
-2023-09-07	九巴車長疑車廠內遭倒後巴士撞斃 45歲司機涉危險駕駛被捕	https://news.tvb.com/tc/841543-%E4%B9%9D%E5%B7%B4%E8%BB%8A%E9%95%B7%E7%96%91%E8%BB%8A%E5%BB%A0%E5%85%A7%E9%81%AD%E5%80%92%E5%BE%8C%E5%B7%B4%E5%A3%AB%E6%92%9E%E6%96%8345%E6%AD%B2%E5%8F%B8%E6%A9%9F%E6%B6%89%E5%8D%B1%E9%9A%AA%E9%A7%95%E9%A7%9B%E8%A2%AB%E6%8D%95	未分類	A
 2023-09-07	九巴車廠49歲車長上天台取車 遭倒駛巴士撞斃 同事涉案帶署調查	https://www.hk01.com/%E7%AA%81%E7%99%BC/938373/%E4%B9%9D%E5%B7%B4%E8%BB%8A%E5%BB%A049%E6%AD%B2%E8%BB%8A%E9%95%B7%E4%B8%8A%E5%A4%A9%E5%8F%B0%E5%8F%96%E8%BB%8A-%E9%81%AD%E5%80%92%E9%A7%9B%E5%B7%B4%E5%A3%AB%E6%92%9E%E6%96%83-%E5%90%8C%E4%BA%8B%E6%B6%89%E6%A1%88%E5%B8%B6%E7%BD%B2%E8%AA%BF%E6%9F%A5	未分類	A
 2023-09-06	九巴九龍灣車廠車長疑被巴士撞斃 另一名40多歲車長涉案被捕	https://news.tvb.com/tc/841585-%E4%B9%9D%E5%B7%B4%E4%B9%9D%E9%BE%8D%E7%81%A3%E8%BB%8A%E5%BB%A0%E8%BB%8A%E9%95%B7%E7%96%91%E8%A2%AB%E5%B7%B4%E5%A3%AB%E6%92%9E%E6%96%83%E5%8F%A6%E4%B8%80%E5%90%8D40%E5%A4%9A%E6%AD%B2%E8%BB%8A%E9%95%B7%E6%B6%89%E6%A1%88%E8%A2%AB%E6%8D%95	未分類	A
 2023-08-31	東涌翔東路校巴與雙層巴士相撞 最少34人受傷 當中3人傷勢嚴重	https://www.hk01.com/%E7%AA%81%E7%99%BC/935709/%E6%9D%B1%E6%B6%8C%E7%BF%94%E6%9D%B1%E8%B7%AF%E6%A0%A1%E5%B7%B4%E8%88%87%E9%9B%99%E5%B1%A4%E5%B7%B4%E5%A3%AB%E7%9B%B8%E6%92%9E-%E6%9C%80%E5%B0%9134%E4%BA%BA%E5%8F%97%E5%82%B7-%E7%95%B6%E4%B8%AD3%E4%BA%BA%E5%82%B7%E5%8B%A2%E5%9A%B4%E9%87%8D	涉及傷亡	A
@@ -1786,7 +1771,7 @@ var DATA_TRAFFIC = `
 2020-07-11	撞死人？台中救護車、汽車相撞病患到院前死亡- 社會	https://news.ltn.com.tw/news/society/breakingnews/3225095	涉及傷亡	A
 2020-07-09	奪命車禍｜香港仔老婦雙腳輾斷亡 泥頭車將軍澳尋回 男司機被捕	https://www.hk01.com/%E7%AA%81%E7%99%BC/495711/%E5%A5%AA%E5%91%BD%E8%BB%8A%E7%A6%8D-%E9%A6%99%E6%B8%AF%E4%BB%94%E8%80%81%E5%A9%A6%E9%9B%99%E8%85%B3%E8%BC%BE%E6%96%B7%E4%BA%A1-%E6%B3%A5%E9%A0%AD%E8%BB%8A%E5%B0%87%E8%BB%8D%E6%BE%B3%E5%B0%8B%E5%9B%9E-%E7%94%B7%E5%8F%B8%E6%A9%9F%E8%A2%AB%E6%8D%95	一般車禍	A
 2020-07-08	香港仔有女子疑被泥頭車撞斃 涉事車輛不顧而去	https://news.tvb.com/tc/922190-%E9%A6%99%E6%B8%AF%E4%BB%94%E6%9C%89%E5%A5%B3%E5%AD%90%E7%96%91%E8%A2%AB%E6%B3%A5%E9%A0%AD%E8%BB%8A%E6%92%9E%E6%96%83%E6%B6%89%E4%BA%8B%E8%BB%8A%E8%BC%9B%E4%B8%8D%E9%A1%A7%E8%80%8C%E5%8E%BB	未分類	A
-2020-07-08	九巴翻車19死司機囚14年	https://orientaldaily.on.cc/cnt/news/20200708/mobile/odn-20200708-0708_00176_050.html	未分類	A
+2020-07-08	九巴19死車禍案司機囚14年終身釘牌- 香港	https://www.tkww.hk/a/202007/08/AP5f0527f7e4b08d787e99e46c.html	一般車禍	A
 2020-07-07	致19死九巴車禍案司機認誤殺等38罪 判囚14年	https://www.hkcd.com/content/2020-07/07/content_1201028.html	一般車禍	A
 2020-07-06	粉嶺車禍死因｜ 警涉設人肉路障釀五車相撞 兩死者被裁死於意外	https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/494327/%E7%B2%89%E5%B6%BA%E8%BB%8A%E7%A6%8D%E6%AD%BB%E5%9B%A0-%E8%AD%A6%E6%B6%89%E8%A8%AD%E4%BA%BA%E8%82%89%E8%B7%AF%E9%9A%9C%E9%87%80%E4%BA%94%E8%BB%8A%E7%9B%B8%E6%92%9E-%E5%85%A9%E6%AD%BB%E8%80%85%E8%A2%AB%E8%A3%81%E6%AD%BB%E6%96%BC%E6%84%8F%E5%A4%96	一般車禍	A
 2020-05-26	台中2輛重機與砂石車相撞 好同學1死1命危	https://news.ltn.com.tw/news/society/breakingnews/3177261	一般車禍	A

@@ -1,4 +1,4 @@
-// 糧食 | 由 htnl_build_news_js.py ＋htnl_semantic_reroute.py 生成 | 共 146 條
+// 糧食 | 由 htnl_build_news_js.py ＋htnl_semantic_reroute.py 生成 | 共 145 條
 var DATA_FOOD = `
 2026-11-29	聯合國機構警告厄爾尼諾加劇非洲及中美洲糧食危機	https://news.google.com/rss/articles/CBMi7gJBVV95cUxPRzR0QUwwYm5SZ01sU0ZDTzF6T3pRMUwtemNaTkdLNlpZVjNLaUlmUVVMN01XbnlLOGZFeEJTdTFQWVBkMUNMOF96X1hzcTZUWlRPUGpaa05ZbWtQay1kclgtT0g5WlMyRTRhUFZ2SUMyWXY2WTB1bGthM2FFT1MzXzhlY1JieS0wSFNtUVMybDJScWFMbGR0VmZwZHI5TjVDbktBQlJwUkVqMG9QQ2V4aWhDM3FLeVJHZUVUZUtBZTJ2d1k5Mk1KYnRVbk0wRXhZX1lsam92QkJCa1NfYUgxTXhsempTZm5mOHc2TGFGOEFCSDlEaHFMU1o1ZFRjRGNBdGI0eFd1dXRYTWY1dkpIbF9CalNucjNtcklKdUFqM01VYWczZXlDU01URkg2R2hDZUhkdUxxUzNoVFNob0hXZWx5d3c2TkRQcEcxUXVkQ3BCYjlvazRqR2VzS1VQdU1oSHhPQWl0ZGNvNWFhVEE?oc=5	糧荒短缺	-
 2026-11-27	聯合國示警全球16處飢餓熱區 非洲多國面臨嚴重飢荒威脅	https://news.google.com/rss/articles/CBMiYEFVX3lxTE01VEhkbTRpVzNkRWpDLVNONUoyVFBRYkpDdWFxMFdQZUlWdF9xaWZIWFB2cDFiMWNCc0dqNmZNZ2dSU0NqbkRmY05lOWVQXzZXbjlVY3ByM1l2akxCd1NhSg?oc=5	歉收饑荒	-
@@ -19,7 +19,6 @@ var DATA_FOOD = `
 2026-10-22	糧食危機進行式 全球暖化正影響你我餐桌! | TVBS	https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oNUpSMGpyeEo5LU1pek1PNVp2Yk5hM1lyTU50Sk1yTmZQb0U3X2tzQWtsY2lxUC1QY1BVSTZxN0JPZ0NJWnRHdWxGbThvSUJLbExJUkd3?oc=5	糧荒短缺	-
 2026-10-20	阿富汗糧食危機惡化 聯合國估4月前逾1900萬人面臨急性缺糧	https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnMTdxQnlXT0ZHdHRhZF9Gcmc2eUoxUzF3N0ZkZnFmNFYzTkw1ZFEwdlhMZGJIRTBVcjdHTm5aWFlZaFhjcnE4ay1COVNkNnJmNmxzc1FpdmNyLTQ0ZE83dA?oc=5	糧食	A
 2026-10-17	菲律賓世界糧食日面臨飢餓挑戰 慶祝背後是糧食危機 - 商傳媒	https://news.google.com/rss/articles/CBMirgJBVV95cUxPSUl3SE5JYkxsZWd1Z1ZVVlpMdGVXQTU3V3VKLWFpQUN4bG85d19IQTk4ZTQxYlJZZTIwZE0tZHVISTF6bWFvMm81akdHNlNyWHhTM2pUXzZRSk1kLVJ4azRNbk42Rk50QVBZNHNxRjhWRUktam1tb0lKMFFxSEpUMzh4M0RnQ0x2bmxoVFFsVjJGd1JhTzF0TzJ5S2lRdFlHRWRlU2JmWC04ZldHOFJzTGh1dVpSSGQ5bVBkNUpRMnBMMHB0T2VUWF9Xa0YwdlVJWElYU3lDX05OYUtoWXdwYVE2UU1Vd2R3UWNmSDFlc1k5bUtiR2R4WUMtMVREZ1dPby1tR0RVLTdiYnVEeC1wS2ZsYzFQWWVXek44UjhQYjZJZHB4SEEtUEJ1VlhkZw?oc=5	其他糧食	B
-2026-10-15	荷姆茲海峽化肥運輸受阻 聯合國警告亞洲非洲恐爆糧食危機	https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sWndJZmhnS1ozelFOUE53SFd3LTI4aTJVWUVic2VnUXRCWXdEWi1sOTBuN2RabVV1N1lucXVkOENFSlhiWDhpVm5GMWJvaGJYQlpGUWpUdEkxdmJjWXhwQnB2eFdEQdIBa0FVX3lxTE9GdGNfN09nUDk2QndySXMxVVc3V2dxNmdzM01kck1ZSTB1ckRWdko3QTdYR2RTVm9Jc0lnUEdTNF92SzBwNm1MZTI2Qy1Wa2hmRmJvanNIU3Q4M0o2S0FaR0Q0OURuNFNJcllr?oc=5	糧荒短缺	A
 2026-10-15	亞、非糧食危機 山雨欲來 數周內若無法重啟荷莫茲化肥運輸 恐衝擊農產品生產 | 國際焦點 | 國際	https://news.google.com/rss/articles/CBMigAFBVV95cUxNOVVsdHdsUDJEVlM3Mkd5bzFaMWxOTXFyd0hNd1gybFZ4NUJDcDR4cDdkRVJSQ1p1NVhjSFJnbmJxRUplUUJFWjE1UnlzRWcyNzY3MzNHUV9XZ08yY0pKUVN4X19hZlZqc2VwX2g3QWxEdlRjU29MbWFTM08xRU9rYQ?oc=5	糧荒短缺	A
 2026-09-29	霍爾木茲航道受阻 國際糧價升至3年高	https://invest.hket.com/article/4126631/霍爾木茲航道受阻 國際糧價升至3年高	價格暴漲通脹	A
 2026-09-29	荷姆茲海峽封鎖重創全球供應鏈， 化肥價格飆漲逾七成恐引發糧食危機	https://www.msn.com/zh-tw/money/topstories/荷姆茲海峽封鎖重創全球供應鏈-化肥價格飆漲逾七成恐引發糧食危機/ar-AA21rvEQ	糧荒短缺	A
@@ -122,11 +121,11 @@ var DATA_FOOD = `
 2022-09-26	突尼西亞人示威 抗議貧窮物價高糧食短缺 Hunger	https://tw.news.yahoo.com/%E7%AA%81%E5%B0%BC%E8%A5%BF%E4%BA%9E%E4%BA%BA%E7%A4%BA%E5%A8%81-%E6%8A%97%E8%AD%B0%E8%B2%A7%E7%AA%AE%E7%89%A9%E5%83%B9%E9%AB%98%E7%B3%A7%E9%A3%9F%E7%9F%AD%E7%BC%BA-002837835.html	糧荒短缺	A
 2022-09-19	氣候變遷釀饑荒 五千萬人陷極飢餓 Hunger	https://tw.news.yahoo.com/%E6%B0%A3%E5%80%99%E8%AE%8A%E9%81%B7%E9%87%80%E9%A5%91%E8%8D%92-%E4%BA%94%E5%8D%83%E8%90%AC%E4%BA%BA%E9%99%B7%E6%A5%B5%E9%A3%A2%E9%A4%93-091036545.html	歉收饑荒	A
 2022-09-16	比爾蓋茲協助研發新型玉米，盼能緩解糧食危機	https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Td1lvNkxwUnp4ZERnelFnd0ZBZHJZVHpNVkM5TlB2VnphQWdOZE9RSUU5d2lsQ0hWdDdJTGdSeDVQV1BnRkxqcWNxSVg?oc=5	糧荒短缺	-
-2022-09-12	印度稻米出口禁令 恐加劇全球糧食市場波動 Hunger	https://www.epochtimes.com/b5/22/9/12/n13823176.htm	出口禁令	A
 2022-09-10	印限大米出口 勢推高糧價 Hunger	https://www.bastillepost.com/hongkong/article/11300678-%e5%8d%b0%e9%99%90%e5%a4%a7%e7%b1%b3%e5%87%ba%e5%8f%a3-%e5%8b%a2%e6%8e%a8%e9%ab%98%e7%b3%a7%e5%83%b9	價格暴漲通脹	A
 2022-09-08	旱災惡化全球糧價急升 聯國警告索馬里面臨饑荒 Hunger	https://hd.stheadline.com/news/daily/wo/998623/%E6%97%A5%E5%A0%B1-%E5%9C%8B%E9%9A%9B-%E6%97%B1%E7%81%BD%E6%83%A1%E5%8C%96%E5%85%A8%E7%90%83%E7%B3%A7%E5%83%B9%E6%80%A5%E5%8D%87-%E8%81%AF%E5%9C%8B%E8%AD%A6%E5%91%8A%E7%B4%A2%E9%A6%AC%E9%87%8C%E9%9D%A2%E8%87%A8%E9%A5%91%E8%8D%92	歉收饑荒	A
 2022-09-07	北韓再現糧食危機	https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KTmh3LUMtTTkxemRpN0FQMWJ6eWpFSlJoSmQxeEJQVGszc0Vwc1dSWGpRV3BaQ2ZiUnQ3SDlxUHBPenNXTmJPVkdEMk1pUHp6cWVZQkJmaDZVSVJlNDg5cQ?oc=5	糧荒短缺	-
 2022-08-31	金正恩糧食自主夢碎…「低調向國際求米吃」 外媒曝：北韓人民快餓死！ Hunger	https://www.ctwant.com/article/204475	其他糧食	B
+2022-08-22	中國年度糧食75%收成告急 缺水加劇農業危機 Hunger	https://www.ntdtv.com/b5/2022/08/22/a103508302.html	其他糧食	B
 2022-08-18	歐洲遇500年大旱，「垂直農場」能解糧食危機嗎？	https://news.google.com/rss/articles/CBMiTEFVX3lxTE9kNjU3ZTBMeWVZdWJ3dDUyX1Nfcmd5X2VOLTJVdV9LSS1xUFRtRW9zV1NFZDF6VUpNXzEyV3B3TURmUmM5UmQ5X3NOdlY?oc=5	糧荒短缺	B
 2022-07-25	北韓又見糧食危機！被爆接連餓死人	https://autos.yahoo.com.tw/news/北韓又見糧食危機-被爆接連餓死人-070411976.html	糧荒短缺	B
 2022-05-26	糧食危機：肥料價格飆漲下泰國米農艱難度日	https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpUFhxWHhSTGR2Ym5fZ0hTUjlLckxIcTN1WV9MS05jZ0p2cDZQXzE3MG5xNnF2QlI1VjFlODlCbWRaSmVGa0NNOWJ6b05WX09mbUFfdkZZTlc5VmJLVEUycdIBZkFVX3lxTFB1aFRZSmZRUFkwazVvY0NGMUM4VlFxSTRBYWp1WnVER2ZWUUFhWVp1emgzbnpNQzkyVFM3ZEo1STdsVnZ2c1kxWGUtaU9aZnhHakZ0MmhHUnJ2MndFZFdESGRJdm9WZw?oc=5	糧荒短缺	B

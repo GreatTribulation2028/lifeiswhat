@@ -575,7 +575,6 @@ var DATA_0000 = `
 2022-12-27	中共原冶金工業部副部長黎明病亡 ｜ 中國寶武 ｜ 寶鋼集團 ｜ 攀鋼集團 ｜ 大紀元	https://www.epochtimes.com/b5/22/12/27/n13893031.htm		-
 2022-12-27	中共國家京劇院黨委書記呂瑞明病亡(圖) - 官吏 - - (移動版)	https://m.secretchina.com/news/b5/2022/12/27/1025105.html		-
 2022-12-27	患糖尿病多次求診 男囚送醫途中死亡	https://www.chinapress.com.my/20221227/患糖尿病多次求诊-男囚送医途中死亡/		-
-2022-12-27	患糖尿病多次求診 男囚送醫途中死亡 ｜ 中國報 China Press	https://www.chinapress.com.my/20221227/%E6%82%A3%E7%B3%96%E5%B0%BF%E7%97%85%E5%A4%9A%E6%AC%A1%E6%B1%82%E8%AF%8A-%E7%94%B7%E5%9B%9A%E9%80%81%E5%8C%BB%E9%80%94%E4%B8%AD%E6%AD%BB%E4%BA%A1/		-
 2022-12-28	6省市8名前官員病亡(圖) - 官吏 -	https://www.secretchina.com/news/b5/2022/12/28/1025163.html		-
 2022-12-28	俄國批侵烏戰爭議員墮樓亡，3日內第3宗「離奇」喪命事件。	https://hd.stheadline.com/news/realtime/wo/2395268/%E5%8D%B3%E6%99%82-%E5%9C%8B%E9%9A%9B-%E4%BF%84%E5%9C%8B%E6%89%B9%E4%BE%B5%E7%83%8F%E6%88%B0%E7%88%AD%E8%AD%B0%E5%93%A1%E5%A2%AE%E6%A8%93%E4%BA%A1-3%E6%97%A5%E5%85%A7%E7%AC%AC3%E5%AE%97-%E9%9B%A2%E5%A5%87-%E5%96%AA%E5%91%BD%E4%BA%8B%E4%BB%B6		-
 2022-12-28	國內12/28新增27942人染疫 25例病歿	https://tyenews.com/2022/12/328718/		-
@@ -952,7 +951,6 @@ var DATA_0000 = `
 2025-08-04	七年大災難 2025-08-04			B
 2025-08-05	暴雨成災 逾300人死亡	https://hk.on.cc/hk/bkn/cnt/intnews/20250805/bkn-20250805052453980-0805_00992_001.html		-
 2025-08-05	洛杉磯音樂節派對爆槍擊 2死6傷	https://hk.on.cc/hk/bkn/cnt/intnews/20250805/bkn-20250805150228747-0805_00992_001.html		-
-2025-08-05	結業潮2025｜31.朗豪坊馬莎M&S 屹立十年曾為亞洲最大食品專門店 2025-08-05			B
 2025-08-06	尖沙咀男子發死亡短訊後蹈海 獲救送院治理	https://hk.on.cc/hk/bkn/cnt/news/20250806/bkn-20250806003136150-0806_00822_001.html		-
 2025-08-08	獨家》恆春泳池溺水悲劇鎮公所有疏失 判國賠159萬餘元	https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrWi1DRlR6Z3ZUWlctbVJIcWZRaW45UHFWTHpwakYyMlRvV0FCSjBseGJLdmwzWE1CV3RlUTRjM29kTjV6VDAxek43bXk1dnhoVm1OVkZWQzlvX2t3aV9uWmxyaGZQaXdB0gFuQVVfeXFMUGVrX0JvQTlvbjJ5YUlQNEd0eUZaUnBxMHBTN1ZZZVJybmNFUWFuX1hoTGJxZDBtOGhGdWlwMzhreXVTbzBsV3ZlVWFVTTJ4ZXVDSTFiNTBBUFJySGNVbGM3TU9hazIxMHNOM1E1WWc?oc=5		-
 2025-08-09	結業潮2025｜63.泰鳩 Mirror+Error泰國餐廳 2025-08-09			B
@@ -971,7 +969,6 @@ var DATA_0000 = `
 2025-08-15	內地續發暴雨黃色預警 雲南泥石流2死2失蹤			-
 2025-08-15	北部暴雨引發洪災 至少56死80失蹤			A
 2025-08-15	珍惜生命｜外籍男划獨木舟失蹤 浮屍西貢碼頭海面	https://www.stheadline.com/breaking-news/3490529/珍惜生命外籍男划獨木舟失蹤-浮屍西貢碼頭海面		-
-2025-08-15	離家失蹤八旬翁墮海亡(09:41) - 20250815 - 港聞- 即時新聞	https://news.mingpao.com/ins/港聞/article/20250815/s00001/1755221385673/離家失蹤八旬翁墮海亡		-
 2025-08-15	高雄殺人分屍案首開庭 疑兇否認殺人			A
 2025-08-17	大埔德雅苑女子墮樓 送院不治	https://hk.on.cc/hk/bkn/cnt/news/20250817/bkn-20250817002237978-0817_00822_001.html		-
 2025-08-17	婦人北宜墜谷獲救後住處失火身亡夫是宜蘭員山醫院院長- 社會	https://news.ltn.com.tw/news/society/breakingnews/5146947		-
@@ -1136,7 +1133,6 @@ var DATA_0000 = `
 2025-09-23	知名科技CEO登山遇難墜落914公尺慘死			-
 2025-09-23	美国男子偷车时袭警失手，意外击中女友后脑致其死亡			A
 2025-09-25	南韓2024年自殺死亡人數創近13年新高	https://cb.yna.co.kr/gate/big5/cn.yna.co.kr/view/ACK20250925001900881		-
-2025-09-25	稽查員墜河溺斃 梁俊傑遺體送返高淵 ｜ 中國報 China Press	https://www.chinapress.com.my/20250925/249086/		-
 2025-09-25	誰該為實習生猝死負責	https://moment.rednet.cn/content/646943/69/15310317.html		-
 2025-09-26	7岁童疑遭叔叔殴打重伤 嫌犯逃逸后海边上吊身亡	https://www.enanyang.my/news/20250926/Nation/1009975		-
 2025-09-27	老父不想死！兒推墜落溪谷「壓頭入溪」溺死他 逆子判11年	https://www.msn.com/zh-tw/news/other/%E8%80%81%E7%88%B6%E4%B8%8D%E6%83%B3%E6%AD%BB-%E5%85%92%E6%8E%A8%E5%A2%9C%E8%90%BD%E6%BA%AA%E8%B0%B7-%E5%A3%93%E9%A0%AD%E5%85%A5%E6%BA%AA-%E6%BA%BA%E6%AD%BB%E4%BB%96-%E9%80%86%E5%AD%90%E5%88%A411%E5%B9%B4/ar-AA1NfKtp		-

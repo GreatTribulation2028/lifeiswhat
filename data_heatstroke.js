@@ -4,10 +4,10 @@ var DATA_HEATSTROKE = `
 2026-10-20	勞工局：證實因工中暑視為工傷 酷熱天氣停工標準因應工種難單一劃一	https://news.google.com/rss/articles/CBMi6wJBVV95cUxQR0MwZmxtUlBkYVFBZ1BkNFVDNzZUM19FOHZWRGM4NFBvbmFmSWdWNDJ2M0N5RGYzY0ZFQ0RqOWpJMUk3UXp5eS16a0ZyWU9VVzZkZk5VZlV0THQ5akZmckZuZnpfamQ1X09hTHVHeFc3UjFzMmswN0RGVUpIUWNwZzFWTXg0dld3M3ZMMDlkOGoxdTl5eWE3VVBYZmZxX0ZlTjBydkdiamxKVFpKT1oxQzc4Wm1zdHBxSHFlQV83UHNkSWN0VFgtTmg0bzB2a0xKWXBOZTJsMmxaODRWbEVCY19hRHJmV213QWgxOC0tV3Vza2ZOVnA5Rk1sU2ozb0xyc1U2S1hObnh2emxFYVFtOTZ3UkFha1k0RDk2dnVZVDMxTENVdFhmLWp5UWxYWTZjMUdiTnNoeHhRSFR2YTJKS1I2emNWQmcxSEJBazIxNnNOcTk5RGR1X29waTBMekxzOXRneXpEZzRRU1k?oc=5	熱衰竭	B
 2026-09-28	快訊／39歲勇消醒了！滅工地火警疑熱衰竭…高燒41度插管救命	https://www.ettoday.net/news/20260928/3245119.htm	熱衰竭	
 2026-09-28	北市樂業街都更案大火 勇消熱衰竭插管搶救已清醒	https://ctinews.com/news/items/gzaeP8MvWm	熱衰竭	A
+2026-09-28	北市大安區都更工地火警！消防員熱衰竭送醫已清醒 | EBC 東森新聞	https://today.line.me/tw/v3/article/Nv5lOnp	熱衰竭	
 2026-09-27	快訊／台北樂業街火警出事…消防人員「熱衰竭」送醫 送ICU插管中	https://new-reporter.com/news/279748/	熱衰竭	A
 2026-09-27	大火剛壓制！消防員殘火處理突熱衰竭急救 體溫41度插管	https://ctinews.com/news/items/yDa2GbmbxK	熱衰竭	A
 2026-09-27	北市樂業街工地火警鏖戰19小時 1消防員疑熱衰竭晚間送進ICU	https://udn.com/news/story/7320/9780486	熱衰竭	A
-2026-09-27	公辦都更工地火警、1消防員疑熱衰竭送醫 蔣萬安晚間探視	https://udn.com/news/story/7323/9780642	熱衰竭	
 2026-09-27	【台北建案大火消防員累癱！3人不適「1人疑熱衰竭」 議員難過不捨】	https://www.ettoday.net/news/20260927/3244965.htm	熱衰竭	A
 2026-05-13	新北三重公寓頂加火警 消防員「熱衰竭」緊急送醫 | 太報	https://today.line.me/tw/v3/article/VxXPlGl	熱衰竭	A
 2025-12-24	去年暫錄29宗中暑工傷 工作指引被指虛設 勞福局：提高僱傭認知	https://www.ftnn.com.tw/news/510026	熱衰竭	
