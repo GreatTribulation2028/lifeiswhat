@@ -1,5 +1,7 @@
-// 藥物副作用 | 由 htnl_build_news_js.py ＋htnl_semantic_reroute.py 生成 | 共 45 條
+// 藥物副作用 | 由 htnl_build_news_js.py ＋htnl_semantic_reroute.py 生成 | 共 47 條
 var DATA_SIDEFX = `
+2026-12-03	拆解IVF潛在副作用 認識卵巢過度刺激綜合症	https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1amZ1M1VSc2FsQkdhRHFpNVAwVy15X2Y2UzU0dmZIZTRLb2JBbkdJb1ZJYVN1NktjczhPb1oyUGo5N3dSRklYd0JER2NVMlFW?oc=5	生殖其他	-
+2026-12-02	連吃一個月藍莓竟變窮！6萬人笑翻：這副作用沒寫	https://news.google.com/rss/articles/CBMiU0FVX3lxTE91SXBPMjFIUWhLeW1UMHVoT29XRE9zcmRwY3U3MlBvczJzeFRwYUoxRWxTbFJPZ0djblJaOV9KdG1acjVIeDRTY0gwVWlvZzJmRkpr?oc=5	生殖其他	-
 2026-12-01	沈伯洋落選「洋流仍舊外溢中」！支持者喊「沒空罷免蔣萬安」10大副作用一次看	https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkdWFXc2h3MmtaOExWU0NvZGQ3TnJPbnRTcVBJdnVIZzhpM0QyeDZpdGZsY2lOUkRUZ1BZYjA1azE1LUVNVlhwSkJhbGFQam9XRFVFbFI1d1ZjYTM1aGkydA?oc=5	生殖其他	-
 2026-11-30	瘦瘦針驚傳意外副作用！使用者嗅覺竟變敏銳 掀香水收藏熱	https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDRGh5d3Q4ZWppbDlzNDY5Qi1qd3htWGRlUUZLODNsZTBaZ2Fxclh4LTNfb1FTWjRFdmlMY3hucTlrdjMzTHR5V3JzbFJnUjN1?oc=5	生殖其他	-
 2026-11-26	日本國防預算暴增副作用？ 加速自衛官被民間企業挖角| 亞太局勢	https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzbF9uS1Bzcy1meV9PMmRvU21vc0tVQWgxbnlHVjFJTDk2NUd5YXowY0gzWkhEeDFEVFdscGVPNmItVnBIcmw1OU9KNWRuUjBzdGh3Yk91bw?oc=5	生殖其他	-
