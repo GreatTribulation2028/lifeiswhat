@@ -1,5 +1,6 @@
-// 藥物副作用 | 由 htnl_engine_v2.py 生成 | 共 44 條
+// 藥物副作用 | 由 htnl_engine_v2.py 生成 | 共 45 條
 var DATA_SIDEFX = `
+2026-12-07	45歲男前臂紅腫熱痛竟是血栓 醫：手腕別貿然拔罐	https://news.google.com/rss/articles/CBMiUEFVX3lxTE94bzlTNjVsc3pFMm1NM2xvMVAyS2JQd1p4OUVCN3pNbzZvbzFybk9LOFRneUVvRkJVTnpjMGhhdmx6WkVXSUtJTnZkNmljNlh50gFPQVVfeXFMTnRhU3hDVXZibFNGOTZYS3k0VWFLaW9Mem4tOTVzaGRzVGtpVlNrd0gyLXdRbUU4d3dvaVZ5bXpCT3VKVHdoRVZORGpjTkpuVQ?oc=5	sidefx	B
 2026-12-02	連吃一個月藍莓竟變窮！6萬人笑翻：這副作用沒寫	https://news.google.com/rss/articles/CBMiU0FVX3lxTE91SXBPMjFIUWhLeW1UMHVoT29XRE9zcmRwY3U3MlBvczJzeFRwYUoxRWxTbFJPZ0djblJaOV9KdG1acjVIeDRTY0gwVWlvZzJmRkpr?oc=5	sidefx	A
 2026-11-30	瘦瘦針驚傳意外副作用！使用者嗅覺竟變敏銳 掀香水收藏熱	https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDRGh5d3Q4ZWppbDlzNDY5Qi1qd3htWGRlUUZLODNsZTBaZ2Fxclh4LTNfb1FTWjRFdmlMY3hucTlrdjMzTHR5V3JzbFJnUjN1?oc=5	sidefx	B
 2026-11-21	法爾克：梅斯亞拿用藥有副作用，停藥則存癲癇復發風險	https://news.google.com/rss/articles/CBMiW0FVX3lxTE95V1Bzc29NTjgySjJTa1pZTU9ZcTlzdXBSSmN1NWlNLXpNeW44X0d2dzBvRDV6S0cxNGJiYjhwanhrTjluTUhZc0RFR3N3VEE4cDVoNUMwdTYyU2c?oc=5	sidefx	B

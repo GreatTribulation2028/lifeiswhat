@@ -1,7 +1,10 @@
-// 政治 | 由 htnl_engine_v2.py 生成 | 共 199 條
+// 政治 | 由 htnl_engine_v2.py 生成 | 共 202 條
 var DATA_POLITICS = `
+2026-12-04	尹錫悅無人機案二審減至23年法院仍批危及韓國安全| 國際	https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pVlljQkRGWEh6YUpIY2k2RHNVM3VNZVZTX3NwLWF4Z2NXdzR0cDAzRld6MmVaQUtRM0NWdmtjMW5HdmpaRFZwT0o2QzJ2NlhyZVZpRHd2b3g4clE5dTVr?oc=5	politics	A
+2026-12-04	尹錫悅派無人機飛往北韓案 南韓法院將刑期減至23年	https://news.google.com/rss/articles/CBMiZkFVX3lxTE9YaEdTTFlyX09zZ3llcDJhSVNHcGNoMEtLcFRkNW14bHFUdHdVMFY1TTRoeWdRMHUtSERocGJwQ3Nua2ZjLS05T1hOQ05CRHk3Rm1ITEtVNXlLUmJIWXNzUHpHUUNoUdIBa0FVX3lxTE1qel9neEE3YmxaQWxtd2VuV0RRSHl4bml5Y2RoX2JscmxZbnZ1dWw1MllYU3dQOFhWR2ZIRmQzYkxFWFRRLUJHSTZTdHZha2hIMEJKU19hMFgyMDRIc2hhelRfNUFXLVE4SjBF?oc=5	politics	A
 2026-12-04	南韓無人機涉挑釁北韓案 前總統Yoon二審獲改判23年 | 民視新聞網	https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRcEdiNjFOVk04WTRuRnMzcGhlbGxHMDRXa29yZV9sY1BHZjlGbzhOaUZnRXZFdlRGcEV3bGFuWjdIUGZ6UmtzZTcwYWlDd1BEb3VTSmR3?oc=5	politics	A
 2026-12-04	南韓戒嚴風波兩週年 尹錫悅涉內亂罪仍審理中	https://news.google.com/rss/articles/CBMiT0FVX3lxTE9UeUdyZkx6SWllWUVLT0g4bm03eEpYQVZUVXJPWWRIblBwaVBFM2ZCZ1gzR3RhcU1aYjF6ZTZ5UnF2QThNR2tDVlpjdWRHdTQ?oc=5	politics	A
+2026-12-04	“誘朝進攻”未遂 韓前總統尹錫悅涉無人機案二審獲刑23年	https://news.google.com/rss/articles/CBMib0FVX3lxTFBEc0pBYklYVE5FaEZyMTdfM0Z0VWM3RDJKYjQ3dFVrS2w1TEVBZzV4a0JaWVlvenFpMHFnblVacGZab1lqMlhTYld0al85Z2lWakVLeHNyeTh1dmFyeVk0b01BSS1DNUszU0NyRTN4NA?oc=5	politics	A
 2026-12-02	黎多地爆發抗議反對將涉真主黨案移交司法委員會- 國際	https://news.google.com/rss/articles/CBMid0FVX3lxTFBDU2hFUHd4Mmo3UGtqamF3Tk4tUXpNMXVISjRrMVpUd2NkOHdXNzROSDZpT2hhQ0VpNkdVNUJqaHFrTmdtYlJubXpZQnlOTFhvRF9Od085eXdqdFh2MnFueVJ3Rl8xVTBFWFYxRmpiLUg2bDFXSWNF?oc=5	politics	B
 2026-11-30	家人返鄉投票 伴屍兩三天 才驚覺弟已亡	https://news.ltn.com.tw/news/society/paper/1780420	politics	B
 2026-11-29	古巴嬰兒死亡率五年翻倍，真是美國制裁惹的禍？世衛秘書長籲解除制裁，也坦言有「內部問題」 | 中央社 | 新聞	https://news.google.com/rss/articles/CBMiTkFVX3lxTE94QlhMRmV2SEQ3MFhXd25GT1J3eUYzRDN6OG5UV2RlQ1huMEZXZDN6NG4wVUtUU0FxbjMxelZ3ZnAzN0N1YW4zeUtNRmlsQQ?oc=5	politics	A
