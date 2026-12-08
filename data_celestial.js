@@ -1,7 +1,8 @@
-// 天象 | 由 htnl_engine_v2.py 生成 | 共 183 條
+// 天象 | 由 htnl_engine_v2.py 生成 | 共 184 條
 var DATA_CELESTIAL = `
 2026-12-07	科學家重建火星撞擊坑內冰川，末端出現落差 200 公尺陡崖	https://news.google.com/rss/articles/CBMia0FVX3lxTE5LUzV1MG9aTkd4eVlNaDNUeUhjcm1FYVktSml0S2tGTHAyMEdueHlsOWJQaTZWMzF5ZmxiQmJDMFprVFcybWhMMUgxeWxWRk9QUy1Pd3lIT1ZLazFfYzktUy1KTkx0Z2lvejZN?oc=5	celestial	A
 2026-12-07	火星隕石首驗出石榴石 研究團隊仍待判定碎片在哪裡形成	https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvSnB6TTkyQktmUUNXWGlLVU4ydWZjMno1X1VBMmcySDZLX0djWnU1d1N2SmVHZVhCcTV5cnZrcmtLNzFQTFpoMi1iNVVldGdkT0s5TE00bHVfSXkzcFE?oc=5	celestial	A
+2026-12-07	NASA將公布羅曼太空望遠鏡首批影像 揭探索宇宙全新視野	https://news.ltn.com.tw/news/world/breakingnews/5665705	celestial	A
 2026-12-06	火星隕石首度發現石榴石，比罌粟籽還小的碎片藏著紅色星球的地質謎團- 股市爆料同學會	https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fTVIxREM1WDV6VDBiVnNsSXNLb3p2M05RMTBJaEROQ2NlcFVVTXNnbTJGY25rNkZXV2hPVUpfUk80WXFONkJGakZMdlVJUHEtandKZHc3UkM?oc=5	celestial	B
 2026-12-06	火星隕石首度發現石榴石，比罌粟籽還小的碎片藏著紅色星球的地質謎團	https://news.google.com/rss/articles/CBMilgFBVV95cUxOTDBOTFdRQmF4MmctbjRURDNaU3hyUVVBMjFIVHNxdEE2dVZVWDRkd3UyWU1kSW1MYnllaG5JS2puU05hUEczWW41LXdaYUFaVklyS1RaZTBZOXhRR01RNTNFMjVMQjRNSnJyb3dJaGE4UWt6ejRYMnNEMmJVVlJvZjFoTnV3MzZidHhBZzUyUFJPTi1mOXc?oc=5	celestial	A
 2026-12-06	天問二號首對小行星採樣成功	https://news.mingpao.com/ins/%e5%85%a9%e5%b2%b8/article/20261206/s00004/1796520893856/%e5%a4%a9%e5%95%8f%e4%ba%8c%e8%99%9f%e9%a6%96%e5%b0%8d%e5%b0%8f%e8%a1%8c%e6%98%9f%e6%8e%a1%e6%a8%a3%e6%88%90%e5%8a%9f	celestial	A

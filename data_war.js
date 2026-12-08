@@ -1,5 +1,7 @@
-// 戰爭 | 由 htnl_engine_v2.py 生成 | 共 1283 條
+// 戰爭 | 由 htnl_engine_v2.py 生成 | 共 1287 條
 var DATA_WAR = `
+2026-12-08	英國援烏導彈下月交付 澤連斯基稱加強對俄施壓是推動和平途徑	https://news.rthk.hk/rthk/ch/component/k2/1880666-20261208.htm	war	A
+2026-12-07	黎巴嫩真主黨支持者連日抗議 封鎖貝魯特機場聯外道路	https://www.cna.com.tw/news/aopl/202612070276.aspx	war	A
 2026-12-07	美軍證實一架F-16在荷姆茲海峽遭友機誤擊墜毀 五角大廈改稱「目標錯誤」	https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZeUpZNHVDS0dkc2gxUEFJTklLSGlXXzg1b01fcUgtM0cxS2xzdjdZdmFJT3VTcC1Vd05VaFRRQ0dkenNGakxSenNnajRkMjBITWhjbE5RazFSM1E?oc=5	war	A
 2026-12-07	美軍證實F-16飛行員被另一美軍飛機錯誤瞄準而要緊急彈射	https://news.rthk.hk/rthk/ch/component/k2/1880527-20261207.htm	war	A
 2026-12-07	美軍65年來首度行刑 槍決胡德堡槍手	https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PUmhNMThMUXFlTTJhUWxnUk5UNjBjMTRYUHR4OThzVnR5djlIakhJZ0o3Q2NQT0dQUlZibVBVajd3dWNmMEJ4UW1SbjZFTUNSXzQw?oc=5	war	A
@@ -7,6 +9,7 @@ var DATA_WAR = `
 2026-12-07	烏軍稱已制定俄羅斯境內縱深打擊目標清單	https://news.rthk.hk/rthk/ch/component/k2/1880555-20261207.htm	war	B
 2026-12-07	烏克蘭總司令：遏止俄軍頓巴斯攻勢 兵力耗損下降25%	https://www.cna.com.tw/news/aopl/202612070020.aspx	war	A
 2026-12-07	沙特首都地標摩天大廈費薩利亞塔被無人機襲擊	https://news.rthk.hk/rthk/ch/component/k2/1880519-20261207.htm	war	A
+2026-12-07	德外長籲中國施壓普丁結束俄烏戰爭 稱歐洲準備好捍衛對中貿易	https://www.cna.com.tw/news/aopl/202612070300.aspx	war	A
 2026-12-07	哈瑪斯領袖又陣亡！接任僅半年命喪以軍空襲另3名高階指揮官也身亡| 國際	https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BWlljeGxSRkZoVWY4WVBFTWxDVlVYcGxsUkRNd1hmbWJyZGh5NVBfd1hOWnRxaHRGeG1Ed29sS2k4YXRISFNuS1hjeDM0U2p0b3JKOVBySHBaX3M?oc=5	war	A
 2026-12-07	哈瑪斯領袖又陣亡！接任僅半年命喪以軍空襲 另3名高階指揮官也身亡 | Newtalk	https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xZXpmS2pwcEF0aDFzanpTS29xWGxfRTR2YWgydnRTNmxNdzZ3WDE2RmVLZXNWVEhCUk9yR3hCMmpGbkk2TGpVM3Y3SlAzRkM5cjE4VUdn?oc=5	war	A
 2026-12-07	利雅德地標摩天大樓遭無人機襲擊 初步未傳人員受傷	https://news.ltn.com.tw/news/world/breakingnews/5665017	war	A
@@ -60,6 +63,7 @@ var DATA_WAR = `
 2026-12-05	討論牆 | 川普暫緩空襲伊朗 聯合國大使：給予外交談判空間	https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDZ01SR2cwUk02S1ZuWVpVOHh0M3VwSzM3Z0s0NkJSeUJpMmlaMWhjV1FRd1R4aEdjR3ppRWFsTmFseVdMV091ZkFoRW5zbUpGQmZsbE1yQ293ZnZVQzRmMHg1d2M?oc=5	war	A
 2026-12-05	討論牆 | 俄軍加強空襲烏克蘭城鎮 外長盼北約盡速交付防空攔截器	https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrWExYcVJuMmxmSEVvbDBmOFBNNXpXTU1TSjV1TlUzWW80bEFxN1VXSHdFTmNIMkdHTE92RGZUNzFYcUo0N2VCRFpUT2x1c1J4NU9tb0g5ZGFyWktMWFNpem9IVE8?oc=5	war	A
 2026-12-05	英情報首長：俄烏戰爭爆發近五年來俄軍陣亡人數超60萬	https://news.google.com/rss/articles/CBMihwJBVV95cUxQT2lQWC1xcTZGRHNleWdCYzJLZFVYeDF4ZVZUaTdNdENCclZmZThkZW9tWjVfUVpvdkNFeHN6aVNtdlBDR1hJVEJ1OHpPc29icHlRYWVIUjVESUpSRmJkQUM2eFJ2SWVMLTE3U08wZDFzYzUwZ2VxRGNMaEY2bVMzSjRkZzk1TDJzT09EMVQ3MEZldGJzTUo4SFptdkRfSDE3UjVpblVKVEVfaHZkS1otdUlpWlBDdmI0Wm10UWFEOEM0cmNPOHFwRkJiQ2pHa3RPbUFlZmd3aG5uLTNjT3owcU53bkthanQzbFRYSlYtVTBmRlBPT2VFeC12VDI5REtLcUtpWDNndw?oc=5	war	A
+2026-12-05	胡德堡13死槍擊案經過17年美軍準備槍決凶手| 國際	https://news.google.com/rss/articles/CBMiX0FVX3lxTFByWTRIMWFmVjBGTGo0cnUzNVg5bGVZZlQ1ODFVak9Sb2FadVpvNkNhUElIWGlYQ1pFQUxqYlU1M25iWEs0c3NDczdOZjJmalNnd082SWdfeUhZVFZrOGx3?oc=5	war	A
 2026-12-05	胡德堡13死槍擊案經過17年 美軍準備槍決凶手	https://news.google.com/rss/articles/CBMigAFBVV95cUxOLWNXeGkxX0g2YWhDUkp6TTN0Yng3dTltVXpJMHhpVWl6eGxlOUZDbklSbFJreWVVSW9faHdZSkhXR2ljWlUzOEZNUDNyWGlzYnBZNEVZNDhWelFyd1k0bmpRV2cxelZ3em9RaW5QakdpWl9qRUxOb0JwbTdBMC0tddIBX0FVX3lxTE1Nc2ZxUE1CM3YwOXlOaS0xalIzNE5RYjlHbzdnMEZEQnhBenp6NmdJX1ZpMEgxeXdfS09uemo5OTJwZWs2TGd3VFNLVW16MmM4TDIyMDNOSDk1dkNXWHgw?oc=5	war	A
 2026-12-05	胡德堡13死槍擊案兇手遭行刑隊槍決 美軍65年來首度執行死刑 | 國際	https://news.google.com/rss/articles/CBMiX0FVX3lxTE45ZU8wVVhGWlBNRF83bGg1MktZaXdyd0dqdXl5ZTNRS2t1WVJYaVJYMllSSXpMNUE3eXNjeVFlNTB4MGh0ZHEtT3BzQVZxb05scjJrVkFpMVdJTHU2OURB?oc=5	war	A
 2026-12-05	胡塞武裝稱若沙特空襲薩那 將打擊沙特阿美利雅得總部	https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RSTlBVlp5VWExMnBTN3VLX2M5ZDZDc2g0aFd6OFBHLXFDR2xsSXRWa3MweTl3Q0JQWGpjc3NCdk9lMFk3WDhfWnBpaDVjOEkwWThTRERaSEl3MzdMVlc4d0xvc0o?oc=5	war	B
