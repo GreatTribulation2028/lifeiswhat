@@ -1,5 +1,7 @@
-// 昏迷 | 由 htnl_engine_v2.py 生成 | 共 1361 條
+// 昏迷 | 由 htnl_engine_v2.py 生成 | 共 1363 條
 var DATA_COMA = `
+2026-12-08	日本86歲高齡駕駛撞進藥局！無辜8旬翁困在車底昏迷送醫	https://news.ltn.com.tw/news/world/breakingnews/5666153	昏迷送院	A
+2026-12-08	救護隊目被指三度訛稱昏迷 否認誤導警務人員 稱有片段顯示當時遇襲	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261208/s00001/1796699575866/%e6%95%91%e8%ad%b7%e9%9a%8a%e7%9b%ae%e8%a2%ab%e6%8c%87%e4%b8%89%e5%ba%a6%e8%a8%9b%e7%a8%b1%e6%98%8f%e8%bf%b7-%e5%90%a6%e8%aa%8d%e8%aa%a4%e5%b0%8e%e8%ad%a6%e5%8b%99%e4%ba%ba%e5%93%a1-%e7%a8%b1%e6%9c%89%e7%89%87%e6%ae%b5%e9%a1%af%e7%a4%ba%e7%95%b6%e6%99%82%e9%81%87%e8%a5%b2	昏迷送院	A
 2026-12-07	觀塘有信街院舍2歲男童昏迷 送院搶救	https://news.google.com/rss/articles/CBMioAJBVV95cUxPRGYybW8xM2VpOENnanBrZFZVWllZb0pyMHhreUhDaXJzNTRwUUk4TVE1emhEYi1tWFlCMUFCUzZyc3lPQzZqbGhnV3RUcldFSHFUZ2FTMmFFX2RRNXc3X3huaWtJWjhkS0ZxSEs1NzRHcVY1eVNlektzUEUwNUdwdllvVVpJOXhOVzRCQjcwNFA5eW9IeVRsanE1cTRsWFJDN3BuRlo3clM0TlVianJRd2M0NHdkQ2F6MGtFNmF3UzZIQ3NGd0I4QjVHYjNOdEZTSUdZRlBGcTNhdkFUT1RrV2xWTC13RDAxU2hJN1N2bUtsU3BhUVBzTUs2TW4wcnJKMTVpdzR4eUNmQUtVbmdaLW5LbzNVYlB5ZFJxcmZjeWs?oc=5	急症昏迷	A
 2026-12-07	裝修失足？板橋大仁街70歲翁1樓墜B1 頭部重創命危送醫	https://news.ltn.com.tw/news/society/breakingnews/5665766	急症昏迷	A
 2026-12-07	荃錦公路男子樓梯墮下頭重創 昏迷送院	https://news.google.com/rss/articles/CBMiqwJBVV95cUxNa0dpMXZwek1VaXl2MzhXdXZRaHFvZ3NoSlAtTEt6dXFmbGR4REtWcU1YUWlJUmVWZ2FjdmVwbDhHNGJ1RlFZUjFJYXFzM1BkWGx4MUlob2MyVGtyMWtiWURSaUV3bkRmcVQtYXByUUVPWldYaThYbU5sdTNIVjMzNGxkNHVtdGFMZ2pLYk95MkxfVm03by16a3JiT3dzRFU4MmVZb0FaV3RNSVJDN1hOZnFQRGlzSjRWRmJoejl4NURkZ29uZmpnT2JTdGxGWXlYVGNQdWh5d1RRLXpOV2RmRUNaNF9xVXVoR3BOOFNNNTU3NVRLZXUwa1kySXQ5ZlVreGNQcnJMUXpSX3pyekU2TXJTN2I4TWhJblE0WEhSUGM4a01fWXpaXzZRcw?oc=5	昏迷送院	B

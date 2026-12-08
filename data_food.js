@@ -1,5 +1,6 @@
-// 糧食 | 由 htnl_engine_v2.py 生成 | 共 203 條
+// 糧食 | 由 htnl_engine_v2.py 生成 | 共 204 條
 var DATA_FOOD = `
+2026-12-08	中國籍廚師遭圍毆致死！川普痛批嫌犯「禽獸」：應付出更慘重代價	https://news.ltn.com.tw/news/world/breakingnews/5666233	food	A
 2026-12-05	聯合國糧農組織呼籲籌集29.9億美元 助8000 萬人應對厄爾尼諾糧食危機	https://news.google.com/rss/articles/CBMi7gJBVV95cUxPSUtzdjlkWU1YUHJpSFJfR3NqZVNXa25UWGpDMXhxRjZFSXF3WVZFWkcyUnBwd1dndmFFQngzd1d1bkdwUUU2aHVJTFFMT0FZdDFQT24yZWxtMzJBU3V5MUdWUWZNZGVZR3BfX2lVenZLc3l2VHdMb2NQV0UtXzNSbS1LTmNIc2N0bG12U2JPT3dQUWxHN3k2SlRac0hZTTVMdWI5X0VpR1JLcEVPdC1WdUVjQklIQVJnczFqV0JPZVc5MC1NN05oV3hxb2xaR2ktNkNLY19lUmZ6Q1RWWkwyclpNSWE0cHI2cDJITWFLYXJxenVSQ1JfcWNXelhBUTJkYXRMOXF6a1Z6U1RvX1pNd1o2czhIV2ppbkd0S3dkRUZkTUlKZE4zTkZ6QUVWZ3U2amJoWFpfcjEtcTJ4Y2k2clhPdkMyQzRncGFmT1gyb29feEJBckhkMElsUVYyNnc1dWFMSDhBUGJ5OXdEMVE?oc=5	food	A
 2026-12-04	馮德萊恩：將繼續支持烏克蘭糧食出口替代路線財經新聞Financial News	https://news.google.com/rss/articles/CBMihAFBVV95cUxNdVJ1d0ZZckRsRkt6bnZoLXRkSmtYaTdGel92enYwWW9XRXdDamlfSWotZ2pGcHpJSDN6TmZrV0NjREE2aGpnMXpfc25XRWlBYWlLcjRUSi1BUXhYRk1YcGpuempNLVlpYzNFMTZqdGt1XzN4T0s5X09LWmR2eDlKTk1YMGg?oc=5	food	B
 2026-12-03	蘇丹內戰衝擊民生物價飆漲 基本糧食難負擔恐爆飢荒	https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KUEx4cWtTU3FIS19FekhJUVhRM2RLOE93enpwWXF4MWNZRUNTNXdZQ21XXzZyVHMtRi1SRlBkdklITC1LUkNYOVpEbzVKeDFtMEZtUGpfRGxickROaU83ZQ?oc=5	food	B

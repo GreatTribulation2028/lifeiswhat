@@ -1,9 +1,20 @@
-// 交通 | 由 htnl_engine_v2.py 生成 | 共 3312 條
+// 交通 | 由 htnl_engine_v2.py 生成 | 共 3323 條
 var DATA_TRAFFIC = `
+2026-12-08	龍翔道一死一傷車禍 28歲的士司機被控兩罪保釋候訊	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261208/s00001/1796700237729/%e9%be%8d%e7%bf%94%e9%81%93%e4%b8%80%e6%ad%bb%e4%b8%80%e5%82%b7%e8%bb%8a%e7%a6%8d-28%e6%ad%b2%e7%9a%84%e5%a3%ab%e5%8f%b8%e6%a9%9f%e8%a2%ab%e6%8e%a7%e5%85%a9%e7%bd%aa%e4%bf%9d%e9%87%8b%e5%80%99%e8%a8%8a	traffic	A
 2026-12-08	采子雙劈翻車「八三夭邀當嘉賓被罵翻」！ 3偷吃藝人遭抵制難翻身	https://star.ettoday.net/news/3285045	traffic	A
+2026-12-08	貨車沙拉油滲漏釀7騎士摔傷 北斗鎮公所灑木屑吸油	https://www.cna.com.tw/news/asoc/202612080191.aspx	traffic	A
+2026-12-08	自由說新聞》中共戰狼瞎扯「沒仇日」史詩級翻車！日本網友集體怒灌「證據連發」嗆爆	https://news.ltn.com.tw/news/world/breakingnews/5666230	traffic	B
+2026-12-08	秀茂坪道起重機失事墜逾20米山坡 司機一度被困	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261208/s00001/1796698844584/%e7%a7%80%e8%8c%82%e5%9d%aa%e9%81%93%e8%b5%b7%e9%87%8d%e6%a9%9f%e5%a4%b1%e4%ba%8b%e5%a2%9c%e9%80%be20%e7%b1%b3%e5%b1%b1%e5%9d%a1-%e5%8f%b8%e6%a9%9f%e4%b8%80%e5%ba%a6%e8%a2%ab%e5%9b%b0	traffic	A
+2026-12-08	港深西部公路旅遊巴與貨櫃車相撞 至少4人受傷	https://news.rthk.hk/rthk/ch/component/k2/1880720-20261208.htm	traffic	A
+2026-12-08	港深西部公路旅遊巴撞貨櫃車釀5傷 七旬男乘客一度昏迷	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261208/s00001/1796707514291/%e6%b8%af%e6%b7%b1%e8%a5%bf%e9%83%a8%e5%85%ac%e8%b7%af%e6%97%85%e9%81%8a%e5%b7%b4%e6%92%9e%e8%b2%a8%e6%ab%83%e8%bb%8a%e9%87%805%e5%82%b7-%e4%b8%83%e6%97%ac%e7%94%b7%e4%b9%98%e5%ae%a2%e4%b8%80%e5%ba%a6%e6%98%8f%e8%bf%b7	traffic	A
 2026-12-08	日本JR馬喰町站又出事！中生推人奪命8天 20歲女午夜遭列車撞死	https://news.ltn.com.tw/news/world/breakingnews/5666093	traffic	A
+2026-12-08	將軍澳隧道公路有九巴與貨車相撞 10人受傷	https://news.rthk.hk/rthk/ch/component/k2/1880736-20261208.htm	traffic	A
 2026-12-08	將軍澳道有起重裝置墮斜坡 駕駛員受傷送院	https://news.rthk.hk/rthk/ch/component/k2/1880675-20261208.htm	traffic	A
 2026-12-08	國3後龍段轎車追撞施工緩撞車 釀4車事故、車流回堵2公里	https://news.ltn.com.tw/news/society/breakingnews/5666116	traffic	A
+2026-12-08	又是開ACC闖禍！國3苗栗後龍段4車連環撞...緩撞車無辜挨撞	https://www.ettoday.net/news/20261208/3285307.htm	traffic	A
+2026-12-08	內湖少年偷開阿公車上路釀3死2傷 與傷者和解二審改判4年4月	https://www.ettoday.net/news/20261208/3285279.htm	traffic	A
+2026-12-08	九巴將軍澳隧道出口撞輕型貨車後失控剷上石壆 至少10人受傷	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261208/s00001/1796715325329/%e4%b9%9d%e5%b7%b4%e5%b0%87%e8%bb%8d%e6%be%b3%e9%9a%a7%e9%81%93%e5%87%ba%e5%8f%a3%e6%92%9e%e8%bc%95%e5%9e%8b%e8%b2%a8%e8%bb%8a%e5%be%8c%e5%a4%b1%e6%8e%a7%e5%89%b7%e4%b8%8a%e7%9f%b3%e5%a3%86-%e8%87%b3%e5%b0%9110%e4%ba%ba%e5%8f%97%e5%82%b7	traffic	A
+2026-12-08	15歲少年無照駕車釀3死2傷 二審改判4年4月	https://www.cna.com.tw/news/asoc/202612080104.aspx	traffic	A
 2026-12-07	黃大仙兩部巴士相撞 初步逾30人受傷 九巴：兩名車長已被停職	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261207/s00001/1796622426176/%e9%bb%83%e5%a4%a7%e4%bb%99%e5%85%a9%e9%83%a8%e5%b7%b4%e5%a3%ab%e7%9b%b8%e6%92%9e-%e5%88%9d%e6%ad%a5%e9%80%be30%e4%ba%ba%e5%8f%97%e5%82%b7-%e4%b9%9d%e5%b7%b4-%e5%85%a9%e5%90%8d%e8%bb%8a%e9%95%b7%e5%b7%b2%e8%a2%ab%e5%81%9c%e8%81%b7	traffic	A
 2026-12-07	黃大仙兩部巴士相撞 初步逾20人受傷	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261207/s00001/1796622426176/%e9%bb%83%e5%a4%a7%e4%bb%99%e5%85%a9%e9%83%a8%e5%b7%b4%e5%a3%ab%e7%9b%b8%e6%92%9e-%e5%88%9d%e6%ad%a5%e9%80%be20%e4%ba%ba%e5%8f%97%e5%82%b7	traffic	A
 2026-12-07	駕機飛越古巴空投傳單 飛行員在佛州墜機失蹤	https://news.google.com/rss/articles/CBMiWEFVX3lxTE90amdXd1J0eVFWMVRxN1Vzc2JNQ3Y4RlRnMWxoT2pMaDRBei1Fa3lqV01sWWZiMWNKZTc3NGROYkp2WVJQa2NiVzVXMlU1UU9GWWRZckZuTGU?oc=5	traffic	A

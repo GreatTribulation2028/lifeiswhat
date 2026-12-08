@@ -1,5 +1,6 @@
-// 戰爭 | 由 htnl_engine_v2.py 生成 | 共 1287 條
+// 戰爭 | 由 htnl_engine_v2.py 生成 | 共 1288 條
 var DATA_WAR = `
+2026-12-08	菲律賓政府軍與疑似共產黨叛軍交火 4死1傷	https://www.cna.com.tw/news/aopl/202612080189.aspx	war	A
 2026-12-08	英國援烏導彈下月交付 澤連斯基稱加強對俄施壓是推動和平途徑	https://news.rthk.hk/rthk/ch/component/k2/1880666-20261208.htm	war	A
 2026-12-07	黎巴嫩真主黨支持者連日抗議 封鎖貝魯特機場聯外道路	https://www.cna.com.tw/news/aopl/202612070276.aspx	war	A
 2026-12-07	美軍證實一架F-16在荷姆茲海峽遭友機誤擊墜毀 五角大廈改稱「目標錯誤」	https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZeUpZNHVDS0dkc2gxUEFJTklLSGlXXzg1b01fcUgtM0cxS2xzdjdZdmFJT3VTcC1Vd05VaFRRQ0dkenNGakxSenNnajRkMjBITWhjbE5RazFSM1E?oc=5	war	A

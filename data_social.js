@@ -1,8 +1,15 @@
-// 治安 | 由 htnl_engine_v2.py 生成 | 共 4012 條
+// 治安 | 由 htnl_engine_v2.py 生成 | 共 4019 條
 var DATA_SOCIAL = `
+2026-12-08	警北角截查可疑私家車 司機涉販毒被捕	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261208/s00001/1796701864333/%e8%ad%a6%e5%8c%97%e8%a7%92%e6%88%aa%e6%9f%a5%e5%8f%af%e7%96%91%e7%a7%81%e5%ae%b6%e8%bb%8a-%e5%8f%b8%e6%a9%9f%e6%b6%89%e8%b2%a9%e6%af%92%e8%a2%ab%e6%8d%95	social	A
+2026-12-08	美移民局人員德州開槍致1傷 檢察官展開獨立調查	https://news.ltn.com.tw/news/world/breakingnews/5666179	social	A
+2026-12-08	紐約華裔廚師遇襲身亡 民眾上街：「我們都是梁傑財」	https://www.bbc.com/zhongwen/articles/cqp8648kg4p2o/trad?at_medium=RSS&at_campaign=rss	social	A
 2026-12-08	紐約華裔廚師梁傑財被毆亡 兩少年被控謀殺	https://news.mingpao.com/ins/%e5%9c%8b%e9%9a%9b/article/20261208/s00005/1796692879653/%e7%b4%90%e7%b4%84%e8%8f%af%e8%a3%94%e5%bb%9a%e5%b8%ab%e6%a2%81%e5%82%91%e8%b2%a1%e8%a2%ab%e6%af%86%e4%ba%a1-%e5%85%a9%e5%b0%91%e5%b9%b4%e8%a2%ab%e6%8e%a7%e8%ac%80%e6%ae%ba	social	A
+2026-12-08	紐約中國移民廚師梁傑財遇害案，目前已知的案情	https://www.bbc.com/zhongwen/articles/cmwy8xzq5vwdo/trad?at_medium=RSS&at_campaign=rss	social	A
 2026-12-08	紐約中國移民廚師命案開庭！3青少年涉案「最小僅12歲」	https://news.google.com/rss/articles/CBMivwJBVV95cUxObDM0WTE1c0JQMFU1eVRFR25RVU9aQWk0YW1jalpjOFNoVEJ4SW5WcVdWNGpPQ1JWLVRNYThwOFNRMEVzeG5obFVqUGNMazlTVVBtU3h1RnZYYVdmdzJXYzVvM0FZd3hyOGtQMm1SeV8yVFJOeTE3WE1RazFuWjF2UHJSVnU0RTIzNE9obEhFRWxpUUZKMk41STZNSHFzRnhIemhCaGZqVWItd0NoZ2tZVnhiM1VLMmlOXzRwN2tkQTdhVTItb2dsa05neEViTmQ0bG5NV0E1TGlIaUlnMUVMbjZUMWVaR0g0WVhfaGw3OWh6N3RBWjVSYVpRWkFOdld6Y1B4TURwV3d5TkM3QlRTdWtHYVU3bm9Hc09Fc29FUVdpbU0wYUlEODlXUFFxeWhfU3BReENSM0lOYUVqM1ZR?oc=5	social	A
 2026-12-08	紐約中國移民廚師下班命喪月台 3涉案少年受審	https://news.ltn.com.tw/news/world/breakingnews/5666013	social	A
+2026-12-08	福建隧道火燒車26死！生還女工病床上淚悼姐妹 影片吸2萬讚突消失	https://news.ltn.com.tw/news/world/breakingnews/5666615	social	A
+2026-12-08	特朗普稱必須嚴懲紐約地鐵中國公民遇害案兇手	https://news.rthk.hk/rthk/ch/component/k2/1880742-20261208.htm	social	A
+2026-12-08	休假參加「私訓」送命！日本自衛隊員疑遭持鞭、竹刀集體凌虐	https://news.ltn.com.tw/news/world/breakingnews/5666335	social	A
 2026-12-08	中國移民廚師命案紐約開庭 涉案青少年面臨謀殺與過失殺人等罪	https://www.cna.com.tw/news/aopl/202612080011.aspx	social	A
 2026-12-08	中國移民廚師命案 紐約市長稱川普准發家屬簽證	https://news.ltn.com.tw/news/world/breakingnews/5665979	social	A
 2026-12-08	中國公民在美遇襲身亡案 其中兩名疑犯被控謀殺罪	https://news.rthk.hk/rthk/ch/component/k2/1880682-20261208.htm	social	A

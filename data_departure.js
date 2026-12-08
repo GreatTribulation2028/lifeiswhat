@@ -1,5 +1,6 @@
-// 離世 | 由 htnl_engine_v2.py 生成 | 共 2089 條
+// 離世 | 由 htnl_engine_v2.py 生成 | 共 2090 條
 var DATA_DEPARTURE = `
+2026-12-08	疑被負債壓垮 南韓濟州島夫婦和9歲兒陳屍屋內	https://news.ltn.com.tw/news/world/breakingnews/5666634	自然離世	A
 2026-12-07	百萬正妹網紅「小水怪」驚傳病逝！粉絲錯愕：太突然了- 股市爆料同學會	https://news.google.com/rss/articles/CBMiWEFVX3lxTE50NWFYZG5ZWXNrZW4xYTNPOERQMVVWV1ViT1F6dVE5YjVpNnA1Smh5ZzU5YjJfdFBaMXFORnNyUjNRTU9DUUkzenhTQUNzTl9feE5qSnMyYXM?oc=5	病逝離世	B
 2026-12-07	消息：前民主黨秘書長張賢登逝世 曾是第二梯隊、查｢真兄弟事件｣	https://news.google.com/rss/articles/CBMimgNBVV95cUxPeU5Hb0o5SlJBZ21HTHZHQXEwVXJqZUV6dVhJTGE0Q2NmdkhNV3NKNWVOaFdhWDE0S0dCQllkZW52R2tsc2lfZy0tSlJMLVF0RVBHWHlZdnNxSGhlczZweXRsM25xWmRPazNoWmJYbUM4Z2xoNjBLMkZaZFJvMEdDOWhfMXE4UERwcC1XMFJfMVV0TklNZ0duemNzNHlwc3c2bDRWbGZvZVBMWjB1M2VzZFpvMm83c0tDTDVMSDNHOTFna3loWEhlR05UazNFRGExT0ZxTHdab2laSENDT3NSQ2FFTnJDZ0RyZ0JsWlNwZDlxX3pQUFR0QjRycXJpUUhNODlXT0stWlhKQ1UzekdaR3hpNy16U05Cb09vdUdjVW9hQzNmcHVkcVd4ZmVObkJPVmhESU9pZU42U2cxRjhwZHAydmJNamlOV01LR2YtRUY0cy1oZnc0VFJuWERPTVBVdnJLY1R2aHpqOVhnQWo3N3VzS29wWDlwaUc1N3ZMM1M0dHVLQzZNNjE4MEt1R05lY2VRRUg5eWxvdw?oc=5	自然離世	B
 2026-12-07	民主黨前秘書長張賢登癌病復發 今早離世	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261207/s00001/1796624109531/%e6%b0%91%e4%b8%bb%e9%bb%a8%e5%89%8d%e7%a7%98%e6%9b%b8%e9%95%b7%e5%bc%b5%e8%b3%a2%e7%99%bb%e7%99%8c%e7%97%85%e5%be%a9%e7%99%bc-%e4%bb%8a%e6%97%a9%e9%9b%a2%e4%b8%96	病逝離世	B

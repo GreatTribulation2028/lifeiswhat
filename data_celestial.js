@@ -1,5 +1,6 @@
-// 天象 | 由 htnl_engine_v2.py 生成 | 共 184 條
+// 天象 | 由 htnl_engine_v2.py 生成 | 共 185 條
 var DATA_CELESTIAL = `
+2026-12-08	這照片有3億顆恆星！NASA新太空望遠鏡首批震撼影像曝 科學家看哭	https://news.ltn.com.tw/news/world/breakingnews/5666178	celestial	A
 2026-12-07	科學家重建火星撞擊坑內冰川，末端出現落差 200 公尺陡崖	https://news.google.com/rss/articles/CBMia0FVX3lxTE5LUzV1MG9aTkd4eVlNaDNUeUhjcm1FYVktSml0S2tGTHAyMEdueHlsOWJQaTZWMzF5ZmxiQmJDMFprVFcybWhMMUgxeWxWRk9QUy1Pd3lIT1ZLazFfYzktUy1KTkx0Z2lvejZN?oc=5	celestial	A
 2026-12-07	火星隕石首驗出石榴石 研究團隊仍待判定碎片在哪裡形成	https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvSnB6TTkyQktmUUNXWGlLVU4ydWZjMno1X1VBMmcySDZLX0djWnU1d1N2SmVHZVhCcTV5cnZrcmtLNzFQTFpoMi1iNVVldGdkT0s5TE00bHVfSXkzcFE?oc=5	celestial	A
 2026-12-07	NASA將公布羅曼太空望遠鏡首批影像 揭探索宇宙全新視野	https://news.ltn.com.tw/news/world/breakingnews/5665705	celestial	A

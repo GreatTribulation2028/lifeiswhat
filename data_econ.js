@@ -1,5 +1,6 @@
-// 經濟 | 由 htnl_engine_v2.py 生成 | 共 1569 條
+// 經濟 | 由 htnl_engine_v2.py 生成 | 共 1570 條
 var DATA_ECON = `
+2026-12-08	政府批准九巴、城巴、嶼巴加價7.3%至9% 否決龍運加價申請	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261208/s00001/1796714481831/%e6%94%bf%e5%ba%9c%e6%89%b9%e5%87%86%e4%b9%9d%e5%b7%b4-%e5%9f%8e%e5%b7%b4-%e5%b6%bc%e5%b7%b4%e5%8a%a0%e5%83%b97-3-%e8%87%b39-%e5%90%a6%e6%b1%ba%e9%be%8d%e9%81%8b%e5%8a%a0%e5%83%b9%e7%94%b3%e8%ab%8b	econ	A
 2026-12-07	業務員飯局「劇透」投標細節 意外抖出台大醫院洩密案	https://news.ltn.com.tw/news/society/breakingnews/5665412	econ	A
 2026-12-07	日本最大婦科診所破產！預繳療程費恐討嘸 管理人：極難退款	https://news.google.com/rss/articles/CBMiT0FVX3lxTE42THd1TnJhQWxPc2RkRnRYS0x6alhGTDAySGp3ZjBhdS1XNHhoZmFzVVhwS1NLZDVYclVWdHg3emZOQk5TNWthS1AtVWYwdUU?oc=5	econ	B
 2026-12-06	結業｜中環先施百貨結業 拉閘前熟客掃平貨：外國進口貨質素較好	https://news.google.com/rss/articles/CBMivgNBVV95cUxQaExjZnZJZjRhYjBVUVNhVTZ1SVU2TVhqeVBqcmowS24xQkpXVm9RakV6ekFNdjNGWXVoVXRVaUhzbDFNVDlCQ0NuNlg2MVM5Mld0MERNaGR3RzVtWkg5a2FMTlhtdm9PTDFQX1RxaDFmZFRvNEVHRHZpZlNhUk5nUVhtcmtLa09GNUtrMEljQWJJYXlWQ2tJU1dGeTJKNHFvN3FRSUlSMmJTSHh0YlJBYzFvamYyRV9TLVNPNG03OHlaTUZLa212bTRYNzFkYjNEVGc1Z1VRODRhOTNIeFd1VTBJc01NQWtWdHlsSGtvZEFfLTFmcnAtQ1VqUDNwTjBUUWhCYmdieGMtX2VHZGhWdUVhOXRjSWhLMFhLQjRHSDJFcVdPaVE5OUszT0s5R2N0R3hsbjFFUm1LcU1vcDEtbUJzeTAzVjBDeWl0bkktdXBVQ29zd2QtY0EtV2E2dmc3Ulh2cWpwcHgxd3RNaENPYjFRLTRYV0R1LUdWVUlEOGYtNGpVbG5xNXV6emtodmZzTTdYM3VTT0ptalZBYnkwQlNHRW1WSWgxcjljVjVDZTRwd25QS2hLMVlodkxiZw?oc=5	econ	B

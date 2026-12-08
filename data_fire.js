@@ -1,6 +1,10 @@
-// 火警 | 由 htnl_engine_v2.py 生成 | 共 2910 條
+// 火警 | 由 htnl_engine_v2.py 生成 | 共 2914 條
 var DATA_FIRE = `
+2026-12-08	驚險！小貨車載工程器材 疑晃動摩擦起火燒起來	https://news.ltn.com.tw/news/society/breakingnews/5666185	fire	A
+2026-12-08	標線工程車停紅燈突起火 2人跳車逃生無人傷	https://www.cna.com.tw/news/asoc/202612080045.aspx	fire	A
+2026-12-08	新北永和氣爆消防員開顱清除血塊 加護病房觀察中	https://www.cna.com.tw/news/asoc/202612080190.aspx	fire	A
 2026-12-08	快訊／和美塑膠工廠凌晨大火 600平方公尺全面燃燒	https://www.ettoday.net/news/20261208/3285022.htm	fire	A
+2026-12-08	彰化塑膠廠惡火！多輛車、百萬貨款、黃金燒成焦黑 業者心碎	https://www.ettoday.net/news/20261208/3285293.htm	fire	A
 2026-12-08	彰化和美塑膠工廠火警！「400坪廠房」陷火海付之一炬…大火狂燒畫面曝	https://news.google.com/rss/articles/CBMilANBVV95cUxQcGpqbkx6bHhDVTdyVU5mRU1pdEJQM1h1NThiVzYwbmJUTFROanhwSVZDblVpNHducC1xT1plajF1NVdVOGo0ZmhQZ2hYUFVvRUlwRDFkRDJESVAtUjV2U1YwcTB6Y0F0c2xsNjNEZm9QU1BYSDRtaWxCNGY2UzdaTTZFQjVjMm9RQnRfVF9NQUdfVnFIU05iYlF6RllyUVFBMUNYTkg1SWVBVXpUdmlhd25zdkcwSUROSklDaHZDWXNQVXktQ05FWlQzdjNRMWVfX3AweE1IM01nUE1tSG5BQW9vUGFaUWE3NV81NXItTWV2SmVyZVU0Y2xoMlV2X0g4bl9RYkl5dW8ya28wYVFSR2wwbm1fV3hKaThrYi1FNFdkemI0YUQ2TENhVTQ5Zmp2cERzdk5tbmJyd0R3NmwxbTNHUHplQ3Nad1A2ZGcyX1YzbVRwcS15NXl4OEtIUlhwWEJTVzZrNUpTVTVKVmF6YURNeFNBazJvN1hrWmtSbFl1ODhnT2VpejFveHhPaGFpOEIyQw?oc=5	fire	A
 2026-12-08	彰化和美塑膠工廠大火 600平方公尺鐵皮廠房陷入火海	https://news.ltn.com.tw/news/society/breakingnews/5666023	fire	A
 2026-12-08	彰化和美凌晨發生工廠火警火勢猛烈灌救無人傷亡| 社會	https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mM1poc3NLZDllcE9kRmoxc3VhcjRGcVpWZ05GYlg0S1NsZ2dza0pfeXZUREtfUV9hbHR6SkN2WkN3YmFaRDRrRTFtRDhaRmxzUHRsMzdleDNhZWtzV2w4?oc=5	fire	A
