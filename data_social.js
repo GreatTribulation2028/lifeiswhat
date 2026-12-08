@@ -1,9 +1,11 @@
-// 治安 | 由 htnl_engine_v2.py 生成 | 共 4010 條
+// 治安 | 由 htnl_engine_v2.py 生成 | 共 4012 條
 var DATA_SOCIAL = `
+2026-12-08	紐約華裔廚師梁傑財被毆亡 兩少年被控謀殺	https://news.mingpao.com/ins/%e5%9c%8b%e9%9a%9b/article/20261208/s00005/1796692879653/%e7%b4%90%e7%b4%84%e8%8f%af%e8%a3%94%e5%bb%9a%e5%b8%ab%e6%a2%81%e5%82%91%e8%b2%a1%e8%a2%ab%e6%af%86%e4%ba%a1-%e5%85%a9%e5%b0%91%e5%b9%b4%e8%a2%ab%e6%8e%a7%e8%ac%80%e6%ae%ba	social	A
 2026-12-08	紐約中國移民廚師命案開庭！3青少年涉案「最小僅12歲」	https://news.google.com/rss/articles/CBMivwJBVV95cUxObDM0WTE1c0JQMFU1eVRFR25RVU9aQWk0YW1jalpjOFNoVEJ4SW5WcVdWNGpPQ1JWLVRNYThwOFNRMEVzeG5obFVqUGNMazlTVVBtU3h1RnZYYVdmdzJXYzVvM0FZd3hyOGtQMm1SeV8yVFJOeTE3WE1RazFuWjF2UHJSVnU0RTIzNE9obEhFRWxpUUZKMk41STZNSHFzRnhIemhCaGZqVWItd0NoZ2tZVnhiM1VLMmlOXzRwN2tkQTdhVTItb2dsa05neEViTmQ0bG5NV0E1TGlIaUlnMUVMbjZUMWVaR0g0WVhfaGw3OWh6N3RBWjVSYVpRWkFOdld6Y1B4TURwV3d5TkM3QlRTdWtHYVU3bm9Hc09Fc29FUVdpbU0wYUlEODlXUFFxeWhfU3BReENSM0lOYUVqM1ZR?oc=5	social	A
 2026-12-08	紐約中國移民廚師下班命喪月台 3涉案少年受審	https://news.ltn.com.tw/news/world/breakingnews/5666013	social	A
 2026-12-08	中國移民廚師命案紐約開庭 涉案青少年面臨謀殺與過失殺人等罪	https://www.cna.com.tw/news/aopl/202612080011.aspx	social	A
 2026-12-08	中國移民廚師命案 紐約市長稱川普准發家屬簽證	https://news.ltn.com.tw/news/world/breakingnews/5665979	social	A
+2026-12-08	中國公民在美遇襲身亡案 其中兩名疑犯被控謀殺罪	https://news.rthk.hk/rthk/ch/component/k2/1880682-20261208.htm	social	A
 2026-12-08	中國「跨國鎮壓」升級 美日英加13國譴責	https://news.ltn.com.tw/news/world/paper/1781407	social	A
 2026-12-08	Netflix 影集《頭條背後：瓊貝妮拉姆齊謀殺案》12 月 10 日上架，瑪莉莎·麥卡錫、克里夫·歐文演拉姆齊夫婦	https://news.google.com/rss/articles/CBMickFVX3lxTE9qZHF3a1Q1ZWJ0UDJoNmVZaHYxX3R6UGZMYXczUjE0dk5PMUF5S1hjUnJhMkl2Y3V6ZUpTTDA1WTNCNFRjcm1qRlZ1QnNIbXVtWElTSVFyZVFNclVIeklFaGhyNmFiMjg3Z0U0VjVidzFidw?oc=5	social	A
 2026-12-07	警方北角截查可疑私家車 司機涉販毒被捕	https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Hem1JNEJTN05pVjdQcWhoZmZBemxsYUViTHBPOWUzdkJNU2ROMk9YTjFkUTVmZmhfOXV5VDJnQmRrVHVLYkNLeVZuOEVmRU9QVUtGTUhMcGJ2dmI2dWotUVV3?oc=5	social	A

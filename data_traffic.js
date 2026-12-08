@@ -1,7 +1,9 @@
-// 交通 | 由 htnl_engine_v2.py 生成 | 共 3310 條
+// 交通 | 由 htnl_engine_v2.py 生成 | 共 3312 條
 var DATA_TRAFFIC = `
 2026-12-08	采子雙劈翻車「八三夭邀當嘉賓被罵翻」！ 3偷吃藝人遭抵制難翻身	https://star.ettoday.net/news/3285045	traffic	A
+2026-12-08	日本JR馬喰町站又出事！中生推人奪命8天 20歲女午夜遭列車撞死	https://news.ltn.com.tw/news/world/breakingnews/5666093	traffic	A
 2026-12-08	將軍澳道有起重裝置墮斜坡 駕駛員受傷送院	https://news.rthk.hk/rthk/ch/component/k2/1880675-20261208.htm	traffic	A
+2026-12-08	國3後龍段轎車追撞施工緩撞車 釀4車事故、車流回堵2公里	https://news.ltn.com.tw/news/society/breakingnews/5666116	traffic	A
 2026-12-07	黃大仙兩部巴士相撞 初步逾30人受傷 九巴：兩名車長已被停職	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261207/s00001/1796622426176/%e9%bb%83%e5%a4%a7%e4%bb%99%e5%85%a9%e9%83%a8%e5%b7%b4%e5%a3%ab%e7%9b%b8%e6%92%9e-%e5%88%9d%e6%ad%a5%e9%80%be30%e4%ba%ba%e5%8f%97%e5%82%b7-%e4%b9%9d%e5%b7%b4-%e5%85%a9%e5%90%8d%e8%bb%8a%e9%95%b7%e5%b7%b2%e8%a2%ab%e5%81%9c%e8%81%b7	traffic	A
 2026-12-07	黃大仙兩部巴士相撞 初步逾20人受傷	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261207/s00001/1796622426176/%e9%bb%83%e5%a4%a7%e4%bb%99%e5%85%a9%e9%83%a8%e5%b7%b4%e5%a3%ab%e7%9b%b8%e6%92%9e-%e5%88%9d%e6%ad%a5%e9%80%be20%e4%ba%ba%e5%8f%97%e5%82%b7	traffic	A
 2026-12-07	駕機飛越古巴空投傳單 飛行員在佛州墜機失蹤	https://news.google.com/rss/articles/CBMiWEFVX3lxTE90amdXd1J0eVFWMVRxN1Vzc2JNQ3Y4RlRnMWxoT2pMaDRBei1Fa3lqV01sWWZiMWNKZTc3NGROYkp2WVJQa2NiVzVXMlU1UU9GWWRZckZuTGU?oc=5	traffic	A

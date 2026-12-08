@@ -1,5 +1,6 @@
-// AI安全 | 由 htnl_engine_v2.py 生成 | 共 394 條
+// AI安全 | 由 htnl_engine_v2.py 生成 | 共 395 條
 var DATA_TECH = `
+2026-12-08	美國務院付款系統遭駭 已修補漏洞並採替代措施	https://www.cna.com.tw/news/aopl/202612080015.aspx	tech	A
 2026-12-07	黑客攻擊｜南韓LG能源遭網絡攻擊 全線生產設施停產	https://news.google.com/rss/articles/CBMiggFBVV95cUxPdDQyd2k1M1RyYWJSUEZFZTBHMU1jR3A0VmZxMWZxLTRQSnVISllqMXpObXYtV1JFRHd1b1UzUWxscExWQS1tTkZmT29kWkFpSUk3Tk5PQlNGX3dtT01rQlJVRUFnMGk3aUpWZ0ZsNjJBenFJN0ZZMUwxcmlGeGNCUUxn?oc=5	tech	A
 2026-12-07	駭客攻擊忙善後 日軟體商WHI取消首次公開募股	https://www.cna.com.tw/news/aopl/202612070123.aspx	tech	A
 2026-12-07	韓國家AI資料中心遭駭 輝達GPU驅動程式漏洞疑成破口	https://ec.ltn.com.tw/article/breakingnews/5665812	tech	A
