@@ -1,7 +1,8 @@
-// 火警 | 由 htnl_engine_v2.py 生成 | 共 2914 條
+// 火警 | 由 htnl_engine_v2.py 生成 | 共 2917 條
 var DATA_FIRE = `
 2026-12-08	驚險！小貨車載工程器材 疑晃動摩擦起火燒起來	https://news.ltn.com.tw/news/society/breakingnews/5666185	fire	A
 2026-12-08	標線工程車停紅燈突起火 2人跳車逃生無人傷	https://www.cna.com.tw/news/asoc/202612080045.aspx	fire	A
+2026-12-08	板橋男酒醉涉潑汽油企圖縱火 新北地院裁定收押	https://www.cna.com.tw/news/asoc/202612080336.aspx	fire	A
 2026-12-08	新北永和氣爆消防員開顱清除血塊 加護病房觀察中	https://www.cna.com.tw/news/asoc/202612080190.aspx	fire	A
 2026-12-08	快訊／和美塑膠工廠凌晨大火 600平方公尺全面燃燒	https://www.ettoday.net/news/20261208/3285022.htm	fire	A
 2026-12-08	彰化塑膠廠惡火！多輛車、百萬貨款、黃金燒成焦黑 業者心碎	https://www.ettoday.net/news/20261208/3285293.htm	fire	A
@@ -10,6 +11,8 @@ var DATA_FIRE = `
 2026-12-08	彰化和美凌晨發生工廠火警火勢猛烈灌救無人傷亡| 社會	https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mM1poc3NLZDllcE9kRmoxc3VhcjRGcVpWZ05GYlg0S1NsZ2dza0pfeXZUREtfUV9hbHR6SkN2WkN3YmFaRDRrRTFtRDhaRmxzUHRsMzdleDNhZWtzV2w4?oc=5	fire	A
 2026-12-08	彰化和美凌晨發生工廠火警 火勢猛烈灌救無人傷亡	https://www.cna.com.tw/news/asoc/202612080017.aspx	fire	A
 2026-12-08	將軍澳垃圾箱起火 警列縱火案跟進- 有線寬頻i-CABLE - i-CABLE	https://news.google.com/rss/articles/CBMirAJBVV95cUxPS0pKOFdQdVY0ZmhObFRXUXB0cExoSm5lWGtXUnY4ZDl5MnB6d2JDX0xRVVVrRGpkekxiemRNNnZTLUkwV1RvbTUxMmZJUUU4S2ZabGtlOHBqTUg0X090TUdaX3M3Xzd3SnFBZHBhY3ZMX2N2QWU0ZXRabEhaZVdtU3Rmc1JEWE9kYWk0VWVHbVVzVGRSdUtaY2wzUlNYcGp4dGwyeG51eC12ZkZYYkZSbnpYTGE3blB1SFc4OHpDSHNsbkxTOTdZR09JY0g5U1JOYV8zNS10UGlXT2RkbzBwLVowNFpkQnRoYjRUWWZNZ0pxdGN1aG5STHF1SHVyVzAwRlNrZ2xLY0YxWmxnZzVuR3JHczZteGw4STFMamZNcXFTSnJsM2gzYTBfMnk?oc=5	fire	A
+2026-12-08	九龍塘有獨立屋滅火筒爆炸 53歲男工臉部受傷	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261208/s00001/1796724699121/%e4%b9%9d%e9%be%8d%e5%a1%98%e6%9c%89%e7%8d%a8%e7%ab%8b%e5%b1%8b%e6%bb%85%e7%81%ab%e7%ad%92%e7%88%86%e7%82%b8-53%e6%ad%b2%e7%94%b7%e5%b7%a5%e8%87%89%e9%83%a8%e5%8f%97%e5%82%b7	fire	A
+2026-12-08	「觀光客必去」沖繩國際通驚傳大火！延燒近2小時未滅緊急管制	https://news.ltn.com.tw/news/world/breakingnews/5666846	fire	A
 2026-12-07	黑煙數里外都看得見！高雄木材廠突竄火舌 環保局急示警4區	https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ1JyNXNZZEpvbkdRdGlnVEdXQ2I1Y0c3T1NTM0x4YnpmeVV5bmVvOFAyTzhRWG5YY3hTbnpPTkFKMy0yVDRDNUgyX3hybmJIck51RnZCNGtMZTNpQS10bnBpdUU4dmxHWWhkRFAtem5sQWxVbHJLeWJyUzh1MFBtcXo1cFdKTzdCVFE?oc=5	fire	A
 2026-12-07	高雄彌陀漁港火災！工廠陷火海濃黑煙直竄 環保局：影響4區空品	https://news.google.com/rss/articles/CBMiTEFVX3lxTE1mQVhjcHdsVnJ4RFRONjVtTmIxX3IzOXVmYWs0ZjJORGFpRFhZaXdVNEhjZFo5em5YSWduRk5STnRHWUpnVHZVTXNEMnrSAVJBVV95cUxQSS13RW5GdWNseW9icEFaQVhWbldEQTJOTURMcElzTTVGZThkYjFOTGIteE13c0lwRmVHOVRYc0ZoSFVocnNZNWZFVTFyT1FxWmNR?oc=5	fire	A
 2026-12-07	高雄彌陀木材廠大火濃煙衝天 34車77消防員+機器人近2小時撲滅	https://news.ltn.com.tw/news/society/breakingnews/5665837	fire	A

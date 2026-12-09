@@ -1,5 +1,6 @@
-// 政治 | 由 htnl_engine_v2.py 生成 | 共 203 條
+// 政治 | 由 htnl_engine_v2.py 生成 | 共 204 條
 var DATA_POLITICS = `
+2026-12-08	亞塞拜然反對派領袖被控政變 遭法院重判17年徒刑	https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KdldYUnlPSFh5QTF5M0tuUG13ci1CTENwdDAtSWU3d0RObXlQblRsX1B0cjZwNi03WGJhVVhYMnZ0TjVKVFR6bng3cWhwTG9ncG0wZDBzM1JrOFU2LXlNTA?oc=5	politics	A
 2026-12-07	鄉郊一般選舉提名結束 接獲1597份提名表格	https://news.rthk.hk/rthk/ch/component/k2/1880645-20261207.htm	politics	A
 2026-12-04	尹錫悅無人機案二審減至23年法院仍批危及韓國安全| 國際	https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pVlljQkRGWEh6YUpIY2k2RHNVM3VNZVZTX3NwLWF4Z2NXdzR0cDAzRld6MmVaQUtRM0NWdmtjMW5HdmpaRFZwT0o2QzJ2NlhyZVZpRHd2b3g4clE5dTVr?oc=5	politics	A
 2026-12-04	尹錫悅派無人機飛往北韓案 南韓法院將刑期減至23年	https://news.google.com/rss/articles/CBMiZkFVX3lxTE9YaEdTTFlyX09zZ3llcDJhSVNHcGNoMEtLcFRkNW14bHFUdHdVMFY1TTRoeWdRMHUtSERocGJwQ3Nua2ZjLS05T1hOQ05CRHk3Rm1ITEtVNXlLUmJIWXNzUHpHUUNoUdIBa0FVX3lxTE1qel9neEE3YmxaQWxtd2VuV0RRSHl4bml5Y2RoX2JscmxZbnZ1dWw1MllYU3dQOFhWR2ZIRmQzYkxFWFRRLUJHSTZTdHZha2hIMEJKU19hMFgyMDRIc2hhelRfNUFXLVE4SjBF?oc=5	politics	A

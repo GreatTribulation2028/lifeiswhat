@@ -1,5 +1,6 @@
-// 意外 | 由 htnl_engine_v2.py 生成 | 共 1072 條
+// 意外 | 由 htnl_engine_v2.py 生成 | 共 1073 條
 var DATA_INDUSTRY = `
+2026-12-08	52歲男工於貨櫃碼頭南路地盤昏迷 送院不治	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261208/s00001/1796721696875/52%e6%ad%b2%e7%94%b7%e5%b7%a5%e6%96%bc%e8%b2%a8%e6%ab%83%e7%a2%bc%e9%a0%ad%e5%8d%97%e8%b7%af%e5%9c%b0%e7%9b%a4%e6%98%8f%e8%bf%b7-%e9%80%81%e9%99%a2%e4%b8%8d%e6%b2%bb	industry	A
 2026-12-08	383公斤管線墜落！台積電嘉義廠工安意外奪命和解 包商判緩刑	https://news.ltn.com.tw/news/society/breakingnews/5666271	industry	A
 2026-12-07	觀塘起重機吊運時墮坡 一名工人受傷	https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2TVdBb3RLOHd0R04tN29DVXVQZlJROTlNMVBPSk1ZdWExNXczS3dhN3NoUEp0czhzMHNkWGJxalhlUzUtZzdEYWZ1YnpEMVFEQkhNMFVKa28wcnVfcWpRckNR?oc=5	industry	A
 2026-12-07	荃錦公路男工疑攀梯期間高處墮下 頭傷昏迷送院搶救	https://news.google.com/rss/articles/CBMi8wJBVV95cUxNVUVMT2c3ZUFJSWtaVU0xOHFHemV4bWFhc2xKR1ZpUEQwcDhKOFRqV2dIODZ0NHQ0VDlLaXU2bVZyeUxvSG1DUmwtcFhEdjVLbVVESzFGRFVrcjB1SlVUWExjYWFwbVpEX1dac3A0N0pDbFVXVVYyS0ZyazZ3d3IxUUk1RkROencwZTJlM1RRQVJrT2VWTmtWNGVUQVdrX0FlRXpfX3RpOEsyd3B0Nl9qWmRDakpWdHYxOVlfemN1emJncndLT2tpY2JUcHVaT2lEWU9FZjR1bTFVcFZKUTNCdGs3ektSVkZoaWhmZEc2Q2tVWDduUDFKOWJmWlZQc1JLZkVNTXVTcFU1QkJ3d1YzdFFxTnZZSGNsZlFzUVNPbE56UEpXQ21hZnZjdUlmSVRXSFVpX3lBemprX3Z1ZXRVTFBnR2JtRjRDdlJxN1N5cExYY2E1MVVZOEY3U2Z2a1YxZmZOT0xGaHdxRjZRZmpGOVZqYw?oc=5	industry	B

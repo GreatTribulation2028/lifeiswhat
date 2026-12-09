@@ -1,23 +1,37 @@
-// 交通 | 由 htnl_engine_v2.py 生成 | 共 3323 條
+// 交通 | 由 htnl_engine_v2.py 生成 | 共 3338 條
 var DATA_TRAFFIC = `
+2026-12-09	高雄新興區凌晨車禍 闖紅燈釀3車碰撞2人送醫	https://news.ltn.com.tw/news/society/breakingnews/5667163	traffic	A
+2026-12-09	租賃車疑未注意回堵撞賓士大G 中山高三重段暗夜連環車禍	https://news.ltn.com.tw/news/society/breakingnews/5667238	traffic	A
+2026-12-09	砂石車強行右轉輾斃女騎士 法官斥：惡劣，判司機3年徒刑	https://news.ltn.com.tw/news/society/breakingnews/5667201	traffic	A
+2026-12-09	50噸曳引車待命施工突倒車 淡水大學情侶3秒遇死劫	https://news.ltn.com.tw/news/society/breakingnews/5667217	traffic	A
 2026-12-08	龍翔道一死一傷車禍 28歲的士司機被控兩罪保釋候訊	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261208/s00001/1796700237729/%e9%be%8d%e7%bf%94%e9%81%93%e4%b8%80%e6%ad%bb%e4%b8%80%e5%82%b7%e8%bb%8a%e7%a6%8d-28%e6%ad%b2%e7%9a%84%e5%a3%ab%e5%8f%b8%e6%a9%9f%e8%a2%ab%e6%8e%a7%e5%85%a9%e7%bd%aa%e4%bf%9d%e9%87%8b%e5%80%99%e8%a8%8a	traffic	A
+2026-12-08	高雄小港曳引車左轉翻覆 畫面曝光	https://news.ltn.com.tw/news/society/breakingnews/5666861	traffic	A
 2026-12-08	采子雙劈翻車「八三夭邀當嘉賓被罵翻」！ 3偷吃藝人遭抵制難翻身	https://star.ettoday.net/news/3285045	traffic	A
 2026-12-08	貨車沙拉油滲漏釀7騎士摔傷 北斗鎮公所灑木屑吸油	https://www.cna.com.tw/news/asoc/202612080191.aspx	traffic	A
 2026-12-08	自由說新聞》中共戰狼瞎扯「沒仇日」史詩級翻車！日本網友集體怒灌「證據連發」嗆爆	https://news.ltn.com.tw/news/world/breakingnews/5666230	traffic	B
 2026-12-08	秀茂坪道起重機失事墜逾20米山坡 司機一度被困	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261208/s00001/1796698844584/%e7%a7%80%e8%8c%82%e5%9d%aa%e9%81%93%e8%b5%b7%e9%87%8d%e6%a9%9f%e5%a4%b1%e4%ba%8b%e5%a2%9c%e9%80%be20%e7%b1%b3%e5%b1%b1%e5%9d%a1-%e5%8f%b8%e6%a9%9f%e4%b8%80%e5%ba%a6%e8%a2%ab%e5%9b%b0	traffic	A
+2026-12-08	疑天雨路滑 騎士自摔遭砂石車撞上命危	https://news.ltn.com.tw/news/society/breakingnews/5667006	traffic	A
 2026-12-08	港深西部公路旅遊巴與貨櫃車相撞 至少4人受傷	https://news.rthk.hk/rthk/ch/component/k2/1880720-20261208.htm	traffic	A
 2026-12-08	港深西部公路旅遊巴撞貨櫃車釀5傷 七旬男乘客一度昏迷	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261208/s00001/1796707514291/%e6%b8%af%e6%b7%b1%e8%a5%bf%e9%83%a8%e5%85%ac%e8%b7%af%e6%97%85%e9%81%8a%e5%b7%b4%e6%92%9e%e8%b2%a8%e6%ab%83%e8%bb%8a%e9%87%805%e5%82%b7-%e4%b8%83%e6%97%ac%e7%94%b7%e4%b9%98%e5%ae%a2%e4%b8%80%e5%ba%a6%e6%98%8f%e8%bf%b7	traffic	A
+2026-12-08	淡水重大車禍！載壓路機曳引車與機車碰撞 騎士、乘客雙亡	https://news.ltn.com.tw/news/society/breakingnews/5667072	traffic	A
+2026-12-08	泰山員警處理號誌異常發生車禍 4車4人挫傷	https://news.ltn.com.tw/news/society/breakingnews/5666845	traffic	A
 2026-12-08	日本JR馬喰町站又出事！中生推人奪命8天 20歲女午夜遭列車撞死	https://news.ltn.com.tw/news/world/breakingnews/5666093	traffic	A
 2026-12-08	將軍澳隧道公路有九巴與貨車相撞 10人受傷	https://news.rthk.hk/rthk/ch/component/k2/1880736-20261208.htm	traffic	A
 2026-12-08	將軍澳道有起重裝置墮斜坡 駕駛員受傷送院	https://news.rthk.hk/rthk/ch/component/k2/1880675-20261208.htm	traffic	A
+2026-12-08	將軍澳交通意外｜雙層巴士將軍澳隧道公路撞輕型貨車後剷上石壆 10人受傷清醒送院	https://news.google.com/rss/articles/CBMijgRBVV95cUxPLUxPVHlxMUNFS0FZblVDWXRBR2p6X1FuSzJxNklPbm1kclVndHJBdmxFUjc0NzB4N0twaGxGUmRORVJoWjBGbnNXeXJodXdvMVlxOG9MM19SX1ZkTkR4Q25zMXVVR2U1VWdxenBqZGhrdnhtSzhSODVHakFoQjVrS3RyQU1CdU1ucU5Nallvb2pvakpPeTlHN0tIVUdFc2N5OUFZZGRTamZxZUpPWTJMaEhzdXl1OG1fQlozTElMWGFfdlZwSEJKOUM5VzRUX2ZWeTEzZUxobllHa0lXTnEtcnZFdi1VYUxLRGtYdENIeEV5dTdrVldjSng5Z3hQakpSRVRYV3NnNUYzaXZldllOaVJsOWpReTJuNDEtdXhSUXJhRDVjeE91VHg5R3ZodmRkQXhSZ2JDb05TMlpFN3lwZVhZYTlZblVKOXhERHBxQW1ZbDJNUVhMclRCSjRvX1R2S0JGcXAxNDZuYWxsaWMtbnJhd1NxQnpGQVNwbk0zQmJoM3FxMW1DNlU5UTB6ZDVTUGkwZmdwUkJZWm5pcHJvNUlCTzEzZXJ4Y0R0ZkMyZXpkNEZwTUhxNlRhQ2dDeTIwSk1NcWtUU1JLam1fajFobm1EZ3lEOGZlM0NzMElsTXduc1BuSVVOSUVRMDJGSXI1aXY1VEZfaGdMZ0czYXE5MlhVQlYwUjZTT1BCdjBn?oc=5	traffic	A
+2026-12-08	國中老師遭酒駕撞死 女兒心碎：永遠失去爸爸	https://news.ltn.com.tw/news/society/breakingnews/5666783	traffic	A
 2026-12-08	國3後龍段轎車追撞施工緩撞車 釀4車事故、車流回堵2公里	https://news.ltn.com.tw/news/society/breakingnews/5666116	traffic	A
 2026-12-08	又是開ACC闖禍！國3苗栗後龍段4車連環撞...緩撞車無辜挨撞	https://www.ettoday.net/news/20261208/3285307.htm	traffic	A
 2026-12-08	內湖少年偷開阿公車上路釀3死2傷 與傷者和解二審改判4年4月	https://www.ettoday.net/news/20261208/3285279.htm	traffic	A
 2026-12-08	九巴將軍澳隧道出口撞輕型貨車後失控剷上石壆 至少10人受傷	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261208/s00001/1796715325329/%e4%b9%9d%e5%b7%b4%e5%b0%87%e8%bb%8d%e6%be%b3%e9%9a%a7%e9%81%93%e5%87%ba%e5%8f%a3%e6%92%9e%e8%bc%95%e5%9e%8b%e8%b2%a8%e8%bb%8a%e5%be%8c%e5%a4%b1%e6%8e%a7%e5%89%b7%e4%b8%8a%e7%9f%b3%e5%a3%86-%e8%87%b3%e5%b0%9110%e4%ba%ba%e5%8f%97%e5%82%b7	traffic	A
+2026-12-08	三重男臨停遭撞追車記車號 事後報案反吃罰單警曝1關鍵	https://news.ltn.com.tw/news/society/breakingnews/5667036	traffic	A
+2026-12-08	一輛九巴在將軍澳隧道公路與客貨車相撞 9名乘客及車長受輕傷	https://news.rthk.hk/rthk/ch/component/k2/1880780-20261208.htm	traffic	A
 2026-12-08	15歲少年無照駕車釀3死2傷 二審改判4年4月	https://www.cna.com.tw/news/asoc/202612080104.aspx	traffic	A
 2026-12-07	黃大仙兩部巴士相撞 初步逾30人受傷 九巴：兩名車長已被停職	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261207/s00001/1796622426176/%e9%bb%83%e5%a4%a7%e4%bb%99%e5%85%a9%e9%83%a8%e5%b7%b4%e5%a3%ab%e7%9b%b8%e6%92%9e-%e5%88%9d%e6%ad%a5%e9%80%be30%e4%ba%ba%e5%8f%97%e5%82%b7-%e4%b9%9d%e5%b7%b4-%e5%85%a9%e5%90%8d%e8%bb%8a%e9%95%b7%e5%b7%b2%e8%a2%ab%e5%81%9c%e8%81%b7	traffic	A
 2026-12-07	黃大仙兩部巴士相撞 初步逾20人受傷	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261207/s00001/1796622426176/%e9%bb%83%e5%a4%a7%e4%bb%99%e5%85%a9%e9%83%a8%e5%b7%b4%e5%a3%ab%e7%9b%b8%e6%92%9e-%e5%88%9d%e6%ad%a5%e9%80%be20%e4%ba%ba%e5%8f%97%e5%82%b7	traffic	A
 2026-12-07	駕機飛越古巴空投傳單 飛行員在佛州墜機失蹤	https://news.google.com/rss/articles/CBMiWEFVX3lxTE90amdXd1J0eVFWMVRxN1Vzc2JNQ3Y4RlRnMWxoT2pMaDRBei1Fa3lqV01sWWZiMWNKZTc3NGROYkp2WVJQa2NiVzVXMlU1UU9GWWRZckZuTGU?oc=5	traffic	A
+2026-12-07	車禍斷5根肋骨！新竹男返家休養7天…廁所暴斃 母求償417萬結局反轉	https://news.google.com/rss/articles/CBMiSEFVX3lxTFBweUpEN2Myd0F3YlZEX3JTS0o1VFJfcUhlZUo5aUZCQjJwMXVyRVRqMFpIanp3dFRJSURXZW5WbU5GRDBhQl9uVtIBTEFVX3lxTE5rZXd6elZEUHVweGhLRmJJVEt4MDJEaEw4UFpPLUVLeFNzMENfMWdIdXAzS3hDSEhyaU1JRUdJTldEQ0pkTldEd1NYNTY?oc=5	traffic	A
+2026-12-07	討論牆 | 駕機飛越古巴空投傳單 飛行員在佛州墜機失蹤	https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DZjFCVWQ1Zm4tcUhUVlpmeWVrNTJFdXlvQlJ2ejhNVU8zcGN3NDZudXg1SmtCbzNZVHJZTjQwcnlyM2JJRWxsWmREU0F5X0xUZHdfWm53TUV5b1RJOHBvdkJpYVU?oc=5	traffic	B
 2026-12-07	萬華車禍爆衝突！機車騎士堅持要告 被查出酒測超標送辦	https://news.ltn.com.tw/news/society/breakingnews/5665898	traffic	A
 2026-12-07	荷包重傷！台南車展重機追撞絕版GTR 後續處理警方回應了	https://news.ltn.com.tw/news/society/breakingnews/5665527	traffic	A
 2026-12-07	私家車西貢公路逆線險撞對頭車 警方：58歲司機將被票控	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261207/s00001/1796656177993/%e7%a7%81%e5%ae%b6%e8%bb%8a%e8%a5%bf%e8%b2%a2%e5%85%ac%e8%b7%af%e9%80%86%e7%b7%9a%e9%9a%aa%e6%92%9e%e5%b0%8d%e9%a0%ad%e8%bb%8a-%e8%ad%a6%e6%96%b9-58%e6%ad%b2%e5%8f%b8%e6%a9%9f%e5%b0%87%e8%a2%ab%e7%a5%a8%e6%8e%a7	traffic	A
@@ -41,6 +55,7 @@ var DATA_TRAFFIC = `
 2026-12-07	兩九巴新蒲崗相撞 運輸署要求營辦商提交詳細報告	https://news.rthk.hk/rthk/ch/component/k2/1880626-20261207.htm	traffic	A
 2026-12-07	中共人士涉以假車禍傷害黃逸豪 主嫌稱未交代斷手腳、否認重傷犯意	https://www.cna.com.tw/news/asoc/202612070106.aspx	traffic	B
 2026-12-07	上環文咸東街16歲飛墮簷篷 母親揭發報警 清醒送院	https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYU5oRDVUek9PdTh3SWFlYThZLW9OM254UzV5MXhmTnZna2t0VGJHa2lhNmFJZERFWlZ6eHNzZDRzZnFCdi0wYWh6cEgtMFZhd0k4VWFOT2JaUTVhTTMxZnNhbGR5NzFzMHE5RDk1YjY1WndpYm1FcHlTZWFQVmlTMnlQT2VURVVmVUdRaHBnWnBZYnc0MXgya2VycXhiV2d3alhINEYwVG1MeEE2UUZ2OGl4VFJPcDBTMG5rQ290T2RHUnNYRWRicUp2OFhubEZkdEctckxkOEJsWHljWFhaR1hn0gGMAUFVX3lxTFBRbHRyYlNwcTlSWWtKUS1OeEhhazl0S2tBaTh3NUEyNTIwenZDRVZEcmViYmxleDJKbHlBdUdYUDhkTFN0UUtCdEl2MUZiY19PREk2U29EeUxoWExuaTZsN2dFUkl3VC1ZVWxJNXJkLVIwZkM1WDFTSU13cGZkMmd4bHZ1UlZxZ3QtNmZi?oc=5	traffic	A
+2026-12-07	上周飞越古巴空投传单 加拿大飞机师佛州坠机失踪 - 国际 - 即时国际	https://news.google.com/rss/articles/CBMihAFBVV95cUxPQThESW9GdEdCU1c1cVFXWnAxbGNiMmduOXhpNDR2NDZ4OHVEbGFyWVZlVTVoSHJUaTJnSUJxSFdYb3Nic2ZrZE1FQnJIZjVQR2cyWEM4MU5xM3VVS0dnN193NEpKTkRGM05lWkw3aXpVaVJWQmJmb0w0ZWxnV1pqd21KT2Q?oc=5	traffic	A
 2026-12-07	七旬司機駛入油糖欣榮街涉高速轉彎 撞斃過路婦 否認危駕受審	https://news.google.com/rss/articles/CBMivANBVV95cUxQYi1vcEhjNVBpU1FBbGhubUxrck5Pemx2YVFuTTg4WnVIOHVpR2x0YlFEdDczc3o1MzRRWHVKcVZydE9uV3NXOEhydFI1MUV4OXBzeTJRM0V0ZnRpQXpvZm5vQl9xcUhCN3JYUl9lTjdOZlJYVmZoM2lEUUR5NnFCQ2lDOENnZUdwNG84LWRGQmMzQVFCYzhGWk9DTDJ1T3BsRVI0MURBZ0UzR0M3QWZwM1Vmb2ZGeExTMUw0NF94VGV3SGZoNFFtWF9WNDRGYWJhby10N0RJVGJkUFR0VnNsUVhaYmkzenZfdUc3NkNLUkowcjFQYTNCSHU4MS1fbXE4elVMOWhlaHJ0RGdGZmlxNWFTQTFZSHFPc3lnN2s0czZZUXpBalBSY0QzbDQwVlJFTUpiQ3VQamR6V0xwX2J1SXV6T01VR3U0OXpjZkNZSENxMlg3Y3cwSzJEX3hvbHhIU3ZwMjBmbUxza0JCc3huaHh2bkdEcXd0X3Q1Y191OGNyUDFpYWdOenJDNmF1SUI5ak9pNUotWG51Nk4xbTByaWQxdE50bDhmc2xpcUM4LXl5LVEzSUp3WkhJOU4?oc=5	traffic	A
 2026-12-07	七旬司機駛入油塘欣榮街涉高速轉彎 撞斃過路婦 否認危駕受審	https://news.google.com/rss/articles/CBMivANBVV95cUxONGNOWmpaYXlheDhXX19ZMVA2ajloVHdzblJBanNKcVhMcURLMGprVFlCNnVucWozS0FxcWtpRVozblJ6bzQ0d1VaQ1JDMzVfYl9lQnloQ3RCbE1iR3oweXVYRGFURE1Bal9UV29HVnN0OGRkNGctVEtwaFEwWjdFbWQ3RGo1T0ZkclUwRGp1YWFUWnNrTFRmcy1yRTk5c0VralU4UXpLangtRWxWX0VqQl9nMDVkUWFnQV9BelVUbWVid3Vrb0wxNDVCMjlTVmRUWE41RjdtTGFSNzNVelc5T0pESHpraWpqbUNXWXJiczBxdHMtc3FWTFB4QVV5bUV1UlRQTEdpX0pyZDN4MUtVNlFobV9rZE1KOUFNWGtBYmZIMmoyaFNTbThqeUhJV29vXzZBeEVrSU5NYklvTXJxd05RTV9QTmZ5TXM4T0ZjVFR1RWFhd25yV0JlaXJQbmJjUjR3LTNfOWgwZF9ORU9EQ3VUOUdsZFlHbXd0U1o2RFp3OGRLNnJiN0xMUGdPcG1CQXZqVTNTRHpHbXlTSHNBWlgtUTZQRkVmTlVESGRMSDBMeUZNNXk5T1hpZzI?oc=5	traffic	A
 2026-12-07	32歲休班警涉搶走的士失控撞牆 停職候查	https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wRGdZSHNzUW1mYWVRbjE3YjNKVzdHNEFMQjZEUnc2OWNPV0hCYUhrVG5Yc1pKSWlTeG1sVVF0QkQwNEVIUGdvRFJQbTg4bnpNaGR2cUd4MkR0eXJZd1R4Z3ZR?oc=5	traffic	A
