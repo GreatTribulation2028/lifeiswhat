@@ -1,5 +1,6 @@
-// 天象 | 由 htnl_engine_v2.py 生成 | 共 189 條
+// 天象 | 由 htnl_engine_v2.py 生成 | 共 190 條
 var DATA_CELESTIAL = `
+2026-12-09	超級月亮來了！12月天象連發 雙子座流星雨、木星合月接力上演	https://news.google.com/rss/articles/CBMibkFVX3lxTFBQS3BlclI5aWZwdUlFcGZreW1BMUx0UENnZGl1S0ZCUFFuVXBKNXZCUWNWMnZtaTVMYXZDVllLV1RWRGlGMUI2cEEtMzBVYUtnQlgtVm5lMm43UEZFa2wtVGdNa0ZkSDM0elBxd0J3?oc=5	celestial	A
 2026-12-09	美國 NASA 新太空望遠鏡首批圖像曝光	https://www.bbc.com/zhongwen/articles/cwp80p18g210o/trad?at_medium=RSS&at_campaign=rss	celestial	A
 2026-12-09	結晶隕石令 Kong 陷入失控：《Godzilla x Kong: Supernova》前導預告釋出	https://news.google.com/rss/articles/CBMirAFBVV95cUxORGZDX1p4d1l4RWgyZ0tEZndoQ0NNUkdZVHVRQm1CNmgzU2ozQkxnNnRUNmRBNThMZXFDNXZKcnc3SUVGRVpBR2hRTlJRTDNfZWpfUk9QeTQ5Sl8zTklBMDAxRzRyWWVWTnd2Sjdmck9TMXRoMXdKYTdPYU9nd1MxSTl6SUozRXBJZ3dwcElLSS1Hd3ZhVGVJOVBQN3czSDVKUE5xaGJMajNxWjRY?oc=5	celestial	B
 2026-12-08	這照片有3億顆恆星！NASA新太空望遠鏡首批震撼影像曝 科學家看哭	https://news.ltn.com.tw/news/world/breakingnews/5666178	celestial	A
