@@ -1,6 +1,8 @@
-// 天災 | 由 htnl_engine_v2.py 生成 | 共 1349 條
+// 天災 | 由 htnl_engine_v2.py 生成 | 共 1351 條
 var DATA_DISASTER = `
 2026-12-10	巴拉圭遭遇強風暴襲擊 至少11人死亡	https://news.rthk.hk/rthk/ch/component/k2/1880951-20261210.htm	disaster	A
+2026-12-10	巴拉圭遭強烈風暴重創釀12死 近30萬人斷電摸黑度日 | 民視新聞網	https://news.google.com/rss/articles/CBMiVkFVX3lxTE04S0N3R3NSaGdSeXpTSUhqUnplcDJhcDZoM21vdXRqZWQyWlNLX1BkLTEyYnJvR1BEOHRIdFhPZ2hvWkhuUmNsOW9HQW1tOGtmX25mRl9R?oc=5	disaster	A
+2026-12-09	討論牆 | 亞馬遜地區嚴重乾旱 逾60市鎮進入緊急.警戒狀態	https://news.google.com/rss/articles/CBMiZEFVX3lxTE02WTdxdGVpUEg1TkVoV0FhQW9qQmsxNVNHeFJnVTI5b2luQU5vU24wZ05QMjdqZDZJNkowem9uTG5RVnZUUHBWak03TEtNZk1taXF0TENBZ0hhRWNYYnNQNjdzZFk?oc=5	disaster	A
 2026-12-09	敏熙報氣象／亞馬遜地區嚴重乾旱 逾60市鎮進入緊急.警戒狀態	https://news.google.com/rss/articles/CBMiYEFVX3lxTFByc0s1Rk5JNU9ZUllOOVJJcXdYYzlLMTVfTTRXMFAyWVJNZFNlYVpNc09HWm9mTlBzbUhLTU1MQ2RQZU1URVdEX21VbFloZVBtejMwYUNLQ1I4bGlqZWIwbA?oc=5	disaster	A
 2026-12-09	悉尼西南區爆發山火 居民被告知就地避難	https://news.google.com/rss/articles/CBMiYEFVX3lxTE16d0w0bG9jeVVKUHZWZjhvNlJvQnVGY2kxWFlIOXZoXzBwUksycU91V2hLSU1STUx2NlF0Zk5KZk9RWG9YWjZlMEFuaXF1X2J0ZnVmRVdWS25DSlZsQ1dtYtIBZkFVX3lxTE5TX3JiTUtWa2o3SnVESFJPaVV3a2pvUnpRaC1iS0tQMlRHX1BldWRlS1hFcldNeGNUNU55MTRPb3lMUWdKcDJWc3BhdDJtd2J5SE5oRzRmSGxTLUQwYWtlUHhiSy1fZw?oc=5	disaster	B
 2026-12-09	土瓜灣水管爆裂致水浸波及多間商戶 當局派工程車吸走積水	https://news.rthk.hk/rthk/ch/component/k2/1880934-20261209.htm	disaster	A

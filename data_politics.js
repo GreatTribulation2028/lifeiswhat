@@ -1,5 +1,7 @@
-// 政治 | 由 htnl_engine_v2.py 生成 | 共 206 條
+// 政治 | 由 htnl_engine_v2.py 生成 | 共 208 條
 var DATA_POLITICS = `
+2026-12-11	日本記者遭俄拘捕！矢板明夫提「3質疑」：獨裁政權一貫做法	https://news.ltn.com.tw/news/world/breakingnews/5669584	politics	A
+2026-12-10	南韓國會彈劾最高法院院長 創憲政史首例 | 太報	https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TNDRhQUttdGU4U042WER3U3JvTndQTjB4M2NuQjBrVnlSR3Q3SlpuM3FONEhiTWVvakUzWW0xTWxVNDVMeUFuSGl6TVBzVE91SkV3dVF3?oc=5	politics	A
 2026-12-09	尹錫悅戒嚴司法爭端延燒 南韓執政黨提案彈劾最高法院院長	https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhTzhuOUdrM3NXR3FFVXJuTFJ4eUNUbUVTSFBhU3lGMFhxX18xVGJKNFZkS0EyeGM4N0pQR0ZId3I5M0EzcElfaWJGYlBVUzI4N2NZYnp0NlI?oc=5	politics	A
 2026-12-09	南韓執政黨提案彈劾大法院長 遭批政治報復侵害司法 | 民視新聞網	https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WN0lRWHpYV2kyZVFRaF84UHROZzNOWG1MWGFLMjJPaW42dHNqR29VNS1CcTk1NzFyZ08wZDM1ZFpmVE9CNldVWEluR3h4S2JwNTZuVnFn?oc=5	politics	A
 2026-12-08	亞塞拜然反對派領袖被控政變 遭法院重判17年徒刑	https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KdldYUnlPSFh5QTF5M0tuUG13ci1CTENwdDAtSWU3d0RObXlQblRsX1B0cjZwNi03WGJhVVhYMnZ0TjVKVFR6bng3cWhwTG9ncG0wZDBzM1JrOFU2LXlNTA?oc=5	politics	A

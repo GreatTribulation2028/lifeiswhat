@@ -1,5 +1,7 @@
-// 糧食 | 由 htnl_engine_v2.py 生成 | 共 207 條
+// 糧食 | 由 htnl_engine_v2.py 生成 | 共 209 條
 var DATA_FOOD = `
+2026-12-10	聯合國：緬甸罌粟種植面積創20年新高	https://news.ltn.com.tw/news/world/breakingnews/5669416	food	A
+2026-12-10	伊朗天然氣短缺全國放假一天 政府機關停班、學校改線上教學	https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zNVBIQmFadVIzOEdVTEg0cGFKR1ZsLVItSXk2ZFMyeWRteV83NWlycXg3WVVUb2VFeUtwRVdabWxvNDUzUy1Ka2hSeU9BYUxVX3c?oc=5	food	A
 2026-12-09	威院病人被餵正常餐後哽喉亡 委員會指醫護未適時核對膳食紀錄	https://news.google.com/rss/articles/CBMilwNBVV95cUxOb2VZSlpTRHRHOExscUI2LTY1TzN1ajltaFQ4MFlNektyRUdraDBPT181TVBCdnRfc1Z0LTRzNG5pck1jZi13b1ZEVnBCaEdXVHh5WGlwRXhCRmY4bkszNldjeGUtVHRKb0Ftei1aTU8yZ0RkeEVQTjFtRzh2OFFmRTRTYjFJQUJnOHNJamhmWkNDcHhvbkV5S0FDNGkwRWNXcGhzd3Z6ZkxDOVROWFl2SjFNdEVyTTRfZ3JieDlCYldkeUVlTTlvNGlqb2wwMXY1M3IyUEJNQTd6Rl9XQUYxQ1R0WFlURHhmcGEtamt6SzlDMEotSk1pS1ZOU2dBeW1jZWwzLWJZazZFb0NmS2tGaThBclFUZ2lWMU8waEotOTVseGtNdVdzTS1RYVZ2Y2tnNG5QZjJCNVh1aWhid1gwMk1QdVBrWk1MV21HUGZHRVlMV2E1STJOak1IdGRwVGNKLWRwVXJZT214YWI2MGFRUXdjdDB2NmZsZFNZeEgwZktLYzZFQ2U4NDlROGdvMHFuYWFVZUoycw?oc=5	food	A
 2026-12-09	威院吞嚥障礙病人誤餵正常餐鯁死 報告指醫護人員無核對膳食紀錄	https://news.google.com/rss/articles/CBMiYkFVX3lxTE5URmV5c1VfWVhkZS12eXFleUQ3TWYwZ3p5RFAtdk5rdjlNRm84UGg3eU1ONWJDbC1waFIzcWJYNlNZVm0zT2NGaTVHdmFOVlVoTjRBRmtCMm9OVVZsQ0FOOVBR?oc=5	food	A
 2026-12-09	中國廚師紐約地鐵站遇襲喪命 全美各地12日集會聲援亞裔	https://www.cna.com.tw/news/aopl/202612090012.aspx	food	B
