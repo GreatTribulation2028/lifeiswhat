@@ -1,4 +1,4 @@
-// 天災 | 由 htnl_engine_v2.py 生成 | 共 1351 條
+// 天災 | 由 htnl_engine_v2.py 生成 | 共 1348 條
 var DATA_DISASTER = `
 2026-12-10	巴拉圭遭遇強風暴襲擊 至少11人死亡	https://news.rthk.hk/rthk/ch/component/k2/1880951-20261210.htm	disaster	A
 2026-12-10	巴拉圭遭強烈風暴重創釀12死 近30萬人斷電摸黑度日 | 民視新聞網	https://news.google.com/rss/articles/CBMiVkFVX3lxTE04S0N3R3NSaGdSeXpTSUhqUnplcDJhcDZoM21vdXRqZWQyWlNLX1BkLTEyYnJvR1BEOHRIdFhPZ2hvWkhuUmNsOW9HQW1tOGtmX25mRl9R?oc=5	disaster	A
@@ -687,7 +687,6 @@ var DATA_DISASTER = `
 2026-07-29	熊本地震︱Aeon Mall爆炸崩塌疑燃氣外泄引發 永旺首發聲明：4員工下落不明	https://www.stheadline.com/realtime-world/3598677/熊本地震Aeon-Mall爆炸崩塌疑燃氣外泄引發-永旺首發聲明4員工下落不明	disaster	B
 2026-07-29	法國憂山火重燃緊急疏散逾4000人 當地周三或迎新一輪熱浪	https://www.hk01.com/即時國際/60374909/法國憂山火重燃緊急疏散逾4000人-當地周三或迎新一輪熱浪	disaster	B
 2026-07-29	法國和西班牙山火持續蔓延 歐盟： 速度已超出現有應急處置能力	https://www.bastillepost.com/hongkong/article/16459140-法國和西班牙山火持續蔓延-歐盟：速度已超出現有	disaster	B
-2026-07-29	世紀熱浪︱法國山火焚毀240棟房屋引爭議 災民斥當局只救豪宅區犧牲小鎮	https://www.stheadline.com/realtime-world/3598699/世紀熱浪法國山火焚毀240棟房屋引爭議-災民斥當局只救豪宅區犧牲小鎮	disaster	A
 2026-07-29	2026葡萄酒好年份？山火乾旱夾擊響警號 波爾多酒莊被迫提早收成｜外媒焦點·法國	https://news.tvb.com/tc/1185812-2026葡萄酒好年份山火乾旱夾擊響警號波爾多酒莊被迫提早收成外媒焦點法國	disaster	B
 2026-07-28	青海連續發生兩次5級以上地震 中國地震局啓動四級應急響應	https://news.rthk.hk/rthk/ch/component/k2/1864036-20260728.htm	disaster	A
 2026-07-28	熊本地震 卓榮泰指示外交部掌握災情、特搜隊待命	https://www.setn.com/ampnews/1879997	disaster	A
@@ -844,7 +843,6 @@ var DATA_DISASTER = `
 2026-07-03	法國六月熱浪導致多少人死亡？法國即將公布最新評估	https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20260702-%E6%B3%95%E5%9C%8B%E5%85%AD%E6%9C%88%E7%86%B1%E6%B5%AA%E5%B0%8E%E8%87%B4%E5%A4%9A%E5%B0%91%E4%BA%BA%E6%AD%BB%E4%BA%A1-%E6%B3%95%E5%9C%8B%E5%8D%B3%E5%B0%87%E5%85%AC%E5%B8%83%E6%9C%80%E6%96%B0%E8%A9%95%E4%BC%B0	disaster	A
 2026-07-03	法國上月下旬死亡人數增加 政府被批評應對熱浪不力	https://news.rthk.hk/rthk/ch/component/k2/1860947-20260703.htm	disaster	A
 2026-07-03	地震丨日本宮古島西北近海發生6.4級地震	https://www.hkej.com/instantnews/current/article/4448363/地震丨日本宮古島西北近海發生6.4級地震	disaster	A
-2026-07-03	世紀熱浪︱法國南部山火近3000人撤離 美國體感逼46℃多班鐵路取消	https://www.stheadline.com/realtime-world/3589673/世紀熱浪法國南部山火近3000人撤離-美國體感逼46多班鐵路取消	disaster	A
 2026-07-02	美国中东部遭热浪侵袭，西部山火加剧	https://www.sohu.com/a/1044450621_163278	disaster	B
 2026-07-02	熱浪襲美 紐約等地發高溫預警	https://www.tdm.com.mo/zh-hant/news-detail/1216415?lang=zh-&isvideo=false&shortvideo=0	disaster	B
 2026-07-02	歐洲熱浪｜西班牙上月逾千人死 73%人口曾受高溫健康威脅	https://www.stheadline.com/realtime-world/3589158/歐洲熱浪西班牙上月逾千人死-73人口曾受高溫健康威脅	disaster	A
@@ -1081,7 +1079,6 @@ var DATA_DISASTER = `
 2025-10-12	菲律賓..地震和疾病在學生中傳播導致學業暫停	https://www.arch-web.com.tw/综合新闻/菲律賓-地震和疾病在學生中傳播導致學業暫停/134435/	disaster	B
 2025-10-08	組圖：颱風「麥德姆」襲越南 已致8死5失蹤	https://www.epochtimes.com/b5/25/10/8/n14611926.htm	disaster	A
 2025-10-05	暴雨持續 廣東海事轄區131個渡口停渡 全省提前轉移10萬多人	https://www.stheadline.com/breaking-news/3505764/%E9%9D%92%E6%B2%99%E5%85%AC%E8%B7%AF%E7%A7%81%E5%AE%B6%E8%BB%8A%E6%92%BC%E6%8B%96%E8%BB%8A-%E5%85%A8%E8%BB%8A%E7%88%9B%E5%A6%82%E5%BB%A2%E9%90%B5-%E4%B8%80%E5%AE%B63%E5%8F%A3%E5%8F%97%E5%82%B7%E9%80%81%E9%99%A2	disaster	B
-2025-10-05	影／颱風外圍環流琉球籍膠筏返港途中男落海救起送醫不治| 時事	https://video.udn.com/news/1313321	disaster	A
 2025-09-29	花蓮馬太鞍溪堰塞湖溢流災情 死亡增為18人	https://www.ntdtv.com.tw/b5/20250929/video/405124.html?%E8%8A%B1%E8%93%AE%E9%A6%AC%E5%A4%AA%E9%9E%8D%E6%BA%AA%E5%A0%B0%E5%A1%9E%E6%B9%96%E6%BA%A2%E6%B5%81%E7%81%BD%E6%83%85%20%E6%AD%BB%E4%BA%A1%E5%A2%9E%E7%82%BA18%E4%BA%BA	disaster	A
 2025-09-26	颱風夜硬闖出門害睪丸遇難！珠海男子颱風夜騎車外出摔傷 送醫手術保住一命 | 國際 | CTWANT	https://news.pchome.com.tw/china/m00361/20250926/index-75881722840167316022.html	disaster	A
 2025-09-24	颱風樺加沙侵襲中港台 花蓮堰塞湖溢流致15人死亡	https://www.bbc.com/zhongwen/articles/cn4ldglne9jo/trad	disaster	A
@@ -1136,7 +1133,6 @@ var DATA_DISASTER = `
 2025-01-08	洛杉磯高級社區山火失控 當地宣布緊急狀態 逾3萬人須撤離	https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/1091835/%E6%B4%9B%E6%9D%89%E7%A3%AF%E9%AB%98%E7%B4%9A%E7%A4%BE%E5%8D%80%E5%B1%B1%E7%81%AB%E5%A4%B1%E6%8E%A7-%E7%95%B6%E5%9C%B0%E5%AE%A3%E5%B8%83%E7%B7%8A%E6%80%A5%E7%8B%80%E6%85%8B-%E9%80%BE3%E8%90%AC%E4%BA%BA%E9%A0%88%E6%92%A4%E9%9B%A2	disaster	A
 2024-12-31	2024行山意外回顧｜獅子山頂連續3年死人 屯門大峽谷兩致命事故	https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/1088106/2024%E8%A1%8C%E5%B1%B1%E6%84%8F%E5%A4%96%E5%9B%9E%E9%A1%A7-%E7%8D%85%E5%AD%90%E5%B1%B1%E9%A0%82%E9%80%A3%E7%BA%8C3%E5%B9%B4%E6%AD%BB%E4%BA%BA-%E5%B1%AF%E9%96%80%E5%A4%A7%E5%B3%BD%E8%B0%B7%E5%85%A9%E8%87%B4%E5%91%BD%E4%BA%8B%E6%95%85	disaster	A
 2024-12-11	美國加州南部山火逼近洛杉磯豪宅區 荷里活影星淪災民逃離家園	https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/1084140/%E7%BE%8E%E5%9C%8B%E5%8A%A0%E5%B7%9E%E5%8D%97%E9%83%A8%E5%B1%B1%E7%81%AB%E9%80%BC%E8%BF%91%E6%B4%9B%E6%9D%89%E7%A3%AF%E8%B1%AA%E5%AE%85%E5%8D%80-%E8%8D%B7%E9%87%8C%E6%B4%BB%E5%BD%B1%E6%98%9F%E6%B7%AA%E7%81%BD%E6%B0%91%E9%80%83%E9%9B%A2%E5%AE%B6%E5%9C%92	disaster	B
-2024-11-14	桃芝颱風｜青衣男子墮海 送院不治	https://www.stheadline.com/breaking-news/3401281/%E6%A1%83%E8%8A%9D%E9%A2%B1%E9%A2%A8%E9%9D%92%E8%A1%A3%E7%94%B7%E5%AD%90%E5%A2%AE%E6%B5%B7-%E9%80%81%E9%99%A2%E4%B8%8D%E6%B2%BB	disaster	B
 2024-11-03	西班牙水災增至214死 義工轟政府預警太遲：本是場可避免的悲劇	https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/1072496/%E8%A5%BF%E7%8F%AD%E7%89%99%E6%B0%B4%E7%81%BD%E5%A2%9E%E8%87%B3214%E6%AD%BB-%E7%BE%A9%E5%B7%A5%E8%BD%9F%E6%94%BF%E5%BA%9C%E9%A0%90%E8%AD%A6%E5%A4%AA%E9%81%B2-%E6%9C%AC%E6%98%AF%E5%A0%B4%E5%8F%AF%E9%81%BF%E5%85%8D%E7%9A%84%E6%82%B2%E5%8A%87	disaster	A
 2024-11-03	西班牙水災增至211死 首相桑切斯增派1萬名軍警救災	https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/1072373/%E8%A5%BF%E7%8F%AD%E7%89%99%E6%B0%B4%E7%81%BD%E5%A2%9E%E8%87%B3211%E6%AD%BB-%E9%A6%96%E7%9B%B8%E6%A1%91%E5%88%87%E6%96%AF%E5%A2%9E%E6%B4%BE1%E8%90%AC%E5%90%8D%E8%BB%8D%E8%AD%A6%E6%95%91%E7%81%BD	disaster	A
 2024-10-28	澳廣視新聞｜美國華盛頓州東部發生山火1人死亡｜	https://www.tdm.com.mo/zh-hant/news-detail/870460?lang=zh&isvideo=false&category=all	disaster	A
@@ -1272,6 +1268,7 @@ var DATA_DISASTER = `
 2022-08-15	西班牙北部山火蔓延 1500人被迫撤離 fire	https://www.voacantonese.com/a/6702029.html	disaster	A
 2022-08-15	暴雨引發洪災摧毀多地房屋 52人喪生 Rainstorm Flood	https://hk.on.cc/hk/bkn/cnt/intnews/20220815/bkn-20220815010551494-0815_00992_001.html	disaster	A
 2022-08-14	雨災釀14死6失蹤 逾7000處設施損毀 Rainstorm Flood	https://hk.on.cc/hk/bkn/cnt/intnews/20220814/bkn-20220814180053136-0814_00992_001.html	disaster	A
+2022-08-14	全球甲烷排放大增：北极出现“万年尸体”，大规模病毒可能在苏醒 Warming	https://www.sohu.com/a/576730910_120517692	disaster	A
 2022-08-13	內地頻現反常水情 長江汛期乾旱影響900萬畝耕地 新疆爆發洪水 No Water	https://www.hk01.com/sns/article/803562	disaster	B
 2022-08-12	法國西南部山火持續 英國部分地區料升至37度，山火已經燒了三日，波及近7000公頃的森林，過千名消防員在救火飛機的協助下灌救，大約1萬名居民疏散。 fire	https://news.rthk.hk/rthk/ch/component/k2/1662031-20220812.htm?share=twitter	disaster	B
 2022-08-11	暴雨增至11死8失蹤 近千人受災 Rainstorm Flood	https://hk.on.cc/hk/bkn/cnt/intnews/20220811/bkn-20220811091452287-0811_00992_001.html	disaster	A

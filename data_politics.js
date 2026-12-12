@@ -1,6 +1,8 @@
-// 政治 | 由 htnl_engine_v2.py 生成 | 共 208 條
+// 政治 | 由 htnl_engine_v2.py 生成 | 共 209 條
 var DATA_POLITICS = `
+2026-12-12	歐盟對俄羅斯實施新一輪制裁	https://news.rthk.hk/rthk/ch/component/k2/1881226-20261212.htm	politics	A
 2026-12-11	日本記者遭俄拘捕！矢板明夫提「3質疑」：獨裁政權一貫做法	https://news.ltn.com.tw/news/world/breakingnews/5669584	politics	A
+2026-12-11	川普獲頒FBI榮譽特別探員頭銜 英媒大酸：34項重罪非阻礙	https://news.ltn.com.tw/news/world/breakingnews/5670017	politics	A
 2026-12-10	南韓國會彈劾最高法院院長 創憲政史首例 | 太報	https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TNDRhQUttdGU4U042WER3U3JvTndQTjB4M2NuQjBrVnlSR3Q3SlpuM3FONEhiTWVvakUzWW0xTWxVNDVMeUFuSGl6TVBzVE91SkV3dVF3?oc=5	politics	A
 2026-12-09	尹錫悅戒嚴司法爭端延燒 南韓執政黨提案彈劾最高法院院長	https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhTzhuOUdrM3NXR3FFVXJuTFJ4eUNUbUVTSFBhU3lGMFhxX18xVGJKNFZkS0EyeGM4N0pQR0ZId3I5M0EzcElfaWJGYlBVUzI4N2NZYnp0NlI?oc=5	politics	A
 2026-12-09	南韓執政黨提案彈劾大法院長 遭批政治報復侵害司法 | 民視新聞網	https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WN0lRWHpYV2kyZVFRaF84UHROZzNOWG1MWGFLMjJPaW42dHNqR29VNS1CcTk1NzFyZ08wZDM1ZFpmVE9CNldVWEluR3h4S2JwNTZuVnFn?oc=5	politics	A
@@ -13,7 +15,6 @@ var DATA_POLITICS = `
 2026-12-04	“誘朝進攻”未遂 韓前總統尹錫悅涉無人機案二審獲刑23年	https://news.google.com/rss/articles/CBMib0FVX3lxTFBEc0pBYklYVE5FaEZyMTdfM0Z0VWM3RDJKYjQ3dFVrS2w1TEVBZzV4a0JaWVlvenFpMHFnblVacGZab1lqMlhTYld0al85Z2lWakVLeHNyeTh1dmFyeVk0b01BSS1DNUszU0NyRTN4NA?oc=5	politics	A
 2026-12-02	黎多地爆發抗議反對將涉真主黨案移交司法委員會- 國際	https://news.google.com/rss/articles/CBMid0FVX3lxTFBDU2hFUHd4Mmo3UGtqamF3Tk4tUXpNMXVISjRrMVpUd2NkOHdXNzROSDZpT2hhQ0VpNkdVNUJqaHFrTmdtYlJubXpZQnlOTFhvRF9Od085eXdqdFh2MnFueVJ3Rl8xVTBFWFYxRmpiLUg2bDFXSWNF?oc=5	politics	B
 2026-11-30	家人返鄉投票 伴屍兩三天 才驚覺弟已亡	https://news.ltn.com.tw/news/society/paper/1780420	politics	B
-2026-11-29	古巴嬰兒死亡率五年翻倍，真是美國制裁惹的禍？世衛秘書長籲解除制裁，也坦言有「內部問題」 | 中央社 | 新聞	https://news.google.com/rss/articles/CBMiTkFVX3lxTE94QlhMRmV2SEQ3MFhXd25GT1J3eUYzRDN6OG5UV2RlQ1huMEZXZDN6NG4wVUtUU0FxbjMxelZ3ZnAzN0N1YW4zeUtNRmlsQQ?oc=5	politics	A
 2026-11-26	韓國前總統尹錫悅涉嫌作偽證終審無罪	https://news.rthk.hk/rthk/ch/component/k2/1879354-20261126.htm	politics	A
 2026-11-26	美國公佈新關稅方案 對日本稅率最高15%	https://news.google.com/rss/articles/CBMiWEFVX3lxTE55V1lJWGtmZU04ZkxzSmNaWGxXWnFEVFItSGFaaC1FREpXTmlmMzNVRUlqSTZDN3I2el9sakp4WU11NHZzckZHSHBXejhET2E2ZzlfZzJhcFU?oc=5	politics	A
 2026-11-26	美啟動「產能過剩」301關稅：南韓暫守15%、中國20% 1月聽證定生死	https://news.google.com/rss/articles/CBMioAJBVV95cUxNVjVGRnVfUXhCaWFhaHFhU3lkMERROU92OVBiRVY3cTU3T3dHcWRzTG5sWXJRTUxuQ0wySDdSbWtNbjhSRE5NSHlndEZid0Fvd0pKMlIyRmx0RHVpeTMyMV9DSXRZeUNhSnJGeDJyQ2JiU0JUTEJONmhPVmI1amZrd3Z0U2VrM3RuOHZZaUFkekdHZnkxOVBCZVFPRnFzUE14cHFMWjIxbnhDZWs0NUpFMGw3YkJVR2EzRjRWM0N2WHZYWnVRQ0FPWS1IdVhYU2h1elpSVXZnX1Z2Z01WcGJzRFNicHp2T3EwMlJnUk5qajVWUVRucXdXTmJ5MHVyVk9EOWdvamp3LUszYVE0Tk9nd0szcTBwN0tiR2FtaHpBcnU?oc=5	politics	A

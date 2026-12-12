@@ -1,11 +1,11 @@
-// 遇溺 | 由 htnl_engine_v2.py 生成 | 共 900 條
+// 遇溺 | 由 htnl_engine_v2.py 生成 | 共 918 條
 var DATA_TRAGEDY = `
+2026-12-11	淡水河驚見男浮屍警、消確認為台北橋落水男- 臺北市	https://news.google.com/rss/articles/CBMibEFVX3lxTE5fWHJ6a0hwelRTejloaDh1ckN1S1E5TjRHYi1lSzhhaUdVaGp1ZDQzUFNpYWc2V3VTT2cyd19IV1BMbUxXV2ZTRDd5QnhQNEpyUGpMczFpeTd1VHROTzZDMWNtd1JNTDdrd3kwNg?oc=5	tragedy	A
+2026-12-11	淡水河驚見男浮屍警、消確認為台北橋落水男- 社會	https://news.google.com/rss/articles/CBMiaEFVX3lxTE1melo1QUt6THVUMXJZbzhLUk1Ud3ZhTjg5bGJRcHJTcVFuT0RsOGYxeWQzWThjb1ZuejlpZkZSQ0VhcVJRYmVaTXdMZ3V6YXF1d29wanhSN2xaMXZUbTNpTm90djE0MXVD?oc=5	tragedy	A
 2026-12-10	荃錦公路七旬翁應邀視察爬梯 3米高失足墮下重創 留醫逾兩日亡	https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ySjVIVEh4WWFKb2g2MFpaSUlMMDVOWDN2aURFQS03ekFnOGg3QVM2d1BlZmhLU0JUOTZaNXREZHY0cmh2VGp3dDFHZGVodw?oc=5	tragedy	A
 2026-12-09	雲南33歲男子下河救人溺亡！遺4歲及1歲幼童 妻痛別：永遠的英雄	https://news.google.com/rss/articles/CBMiTkFVX3lxTE0zYzZ6YWxjOUZKVFhnVGNmb3NFVlFhbFpzS1VEY2pVSGRaZTVZa2hOUmxoTG5VcnBVSnJyY0tsbnRway1ja1dUdVBVZ09rUQ?oc=5	tragedy	A
 2026-12-09	摩士公園泳池五旬婦遇溺昏迷送院 (09:51) - 20261209 - 港聞	https://news.google.com/rss/articles/CBMiwwJBVV95cUxOdUZZRXVKTjYwWlRkbnkzTlJ0eHZIRVFLZ1VxTWJwMklNaWFDcnhDUzJ6amhYWS1iRkRyZjh4bnVmU01iVVZqakMyOVJRWmxhbS0xQm9OZG91NFViaDBtR3A1MVZCeTVFZWRvY0JySFRnV0lLOVQ1dXlhMmhoREl3b2t3ZS1XZ2wwLWd6RlkxRkh5MDQ4RjV5RVBNMnIzSXk0N0NkSEtMRUlYeklyaTZOVW4wMXQxUlpqMFp5WHhTZHhYSkpWTGxwV2M5RVc1bzFkaThlb3BSUnAtNHJqc19YWTVYV0hqeWQ4QUxMQzVNZGNCUDQ5cVQ0WXQ0TWRDWFhweWRVbDBabVF0bUZiQmZVQlhXOHc4M3V1ZVN1YmNmck5acWpfZVhsd0owNkQ3NmlpWGRfTkFnUUlzb29kNGhtN2lpVQ?oc=5	tragedy	A
-2026-12-09	摩士公園泳池五旬婦遇溺昏迷送院	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261209/s00001/1796776997668/%e6%91%a9%e5%a3%ab%e5%85%ac%e5%9c%92%e6%b3%b3%e6%b1%a0%e4%ba%94%e6%97%ac%e5%a9%a6%e9%81%87%e6%ba%ba%e6%98%8f%e8%bf%b7%e9%80%81%e9%99%a2	tragedy	A
 2026-12-09	33歲爸爸下河救人溺斃！遺4歲及1歲幼童 妻痛別：永遠是孩子英雄	https://news.google.com/rss/articles/CBMiqwNBVV95cUxOZUpYTDFWRHRfcmNSaUVOYzAxZVBTMVI0Y2pLRFhyRVBmaklCOEJyVGtrWTMxdGJFNVdFTmtyODFBMFVUbzBZcldUYnhiZlVFUmlVaFQ5TzBoOTdPMjlfdDBiTDJRd0dZeTdsOVl3Y3hJSHFoS3JNQVgtblJUdlVGRFRyYWtmOEpxa2xoWDVIaUVMQW52YzM0cjd6dUhaNUxGVDE4NEpXRXJmbi1pbEU3VjJpUmRiNmRtM0VpdE5mX1VVME12amd6T1F1VThtNVo0V25qZzg3WHRzYTdaQlp3eXRldzVGMDlBdmRMOGR0WFlSbmxiX3A2VGVNU2NiRUhXUGdYaVJERFJLMERXamNpdnRxaTNTTWs2ZWs2Ml94akg3STdEdHp4S1RkSUx2bEhTOERkVjhiQ1I1dEJLNnJDSGp1a1ZLY2UyaDU5a2JMLUQyUEdVUUVJQzZWRGtMMi03OVRjSVc1NHRjZjI5Q2dXZW9oSFlpcmt1aVRnMm82WHoya3UydWFnQUFGVllfb1MxZ0VpREVSYWt4LVdYMUxBMlZpR21yQk5mbnFv?oc=5	tragedy	A
-2026-12-08	黃大仙摩士公園游泳池 女泳客遇溺昏迷送院	https://news.google.com/rss/articles/CBMiwwJBVV95cUxPNXJnblBtb0h2aWc1bGN6cC14TG5qeWs4QnpOWTNGT3BPcnk1dUxSUThtc0NjLVRrWXg0VW9ILUk1emZZSFVUMF83Um5PcDFhdkRvb0J2QWE5d05Ddy1jYlByRmxqSXVqMEJVTEd1LVkxdGRSYVVCbWpReUtnRzNIbkVUQ0VBWUxPc1B1MWJzRnJWTmJGV0FwaHd4OUF6RHVEMVVMWkpZUUdxY1hqQXlYUEstalFDdXJuaTJfNGxTWHh1Y1NwTWEweE9mTXV0d0FCQUJNeVUtS21zVUtUX3JCSzljMGlUZlhxOHZDRmlzR3g2UmtVY2J5THFneU44UkhEclBEYXVMb0JodVZrQnFUXy1haGhuRl83VHdXd21ZeVNMNnh3MFUwSFZ0UG5KQVp3aGlrM2Q4LUFnUV83cXhVMldsdw?oc=5	tragedy	A
 2026-12-08	黃大仙摩士公園游泳池 中年女泳客遇溺昏迷送院	https://news.google.com/rss/articles/CBMi2wJBVV95cUxNelNWVFdHVUttQzhncHRINkpRcF8yV0I5VUJnbkt1SHlacWNjaVdKcG9TVDZKSnpYX04tTE9Sc1hQTU9VcjRnYmRoNlNfc04yZlhKeUlwc2VhZnJnaTFCRHFVWFljS1pkTGlkVkVPQ3ExcTItR2hST0NsSTlMNkI1SFRZRUxiWTBISzRTYjZObmVkelNyN3pZbHZ3Um9ONHk0NFR4MHZEcm9YYzN4RC02emYtZUJ0eVRHVkEtQlNaRUN0WVNYeXY3OGhPYzNZT2g2c0JUSGFmeHgtLW12STd6clo5VTY2MmtRRWg2Z2JObUh6UmlFYWQwdHBhM0RWYWpBNHN0anRzNFB5R09MaEhsOFpuZm1ZUFJWQ2RWdko1UElGWDlVTDVFOW9CVlBoMVhLMnZnX2NYd0F2dDdfaUVMdndHWE9rcUVmcHJNZnFmM1BHakpvM1dJX2lJNA?oc=5	tragedy	A
 2026-12-08	高雄棧貳庫驚見浮屍！36歲女子落水亡 姊崩潰認屍 | EBC 東森新聞	https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GZVh6YlhyRFRjdG1Jbm1ON1JzcWVDV3V6MGhzYnpQNEFXTlJpVmJRcWlvTkRTQkJxWmNuSVg1VVc4TzlYdVkyMUVodDc1bm5qcHgtbFdR?oc=5	tragedy	A
 2026-12-08	討論牆 | 控照顧疏失！ 18歲重症女送托養中心滿身傷 盥洗時竟「溺斃」	https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpazYxSXVad3Y2cG9lLXJJNlVJY1RtMVhWYmpoTHpHNlQ1dVBxY0pTVG95WlFnOGw5enRLblMyTjAzdEo4M3VIUTlwamdDVjNKWkplZmVUZ1VqenVsRkktbUFlYjQ?oc=5	tragedy	A
@@ -23,7 +23,6 @@ var DATA_TRAGEDY = `
 2026-12-06	討論牆 | 74歲翁泡澡到一半「頭被壓進水裡」溺斃 38歲無業兒自首吐沉重原因	https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKakZpY3RHbjBNTXExckJjTV9kbWpWZzZZT3d3bWZNd2phRkZwVV9QaWJNR1FTUVZaSWpmWHdLRVQyaFp0Q2w0NjJISHAtU0pacm8tRFozUzUxRDZ3RVBGdDVFNTk?oc=5	tragedy	A
 2026-12-06	西環女子墮海 獲救送院治理	https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOExNQ25Ldm5MV3ZRLWE4SUxmMllUM01wOUZyQ1Fvbi0teWFJZUtNUFktRjcxaEFjZGMzeXZzd1FyQjlIeW9EUklISTAxdHJlWmhkOVkyM1RGV29ibTlfcWVQaG4xbWM3VlZ6OUVXYngtRENqTUJjVWpINWtDdlZwTGdJYXoxQU1vVDVF?oc=5	tragedy	B
 2026-12-06	與兒子到基隆外木山沙灘游泳 父親被大浪捲進深海溺斃	https://news.google.com/rss/articles/CBMiSEFVX3lxTE91ejFJOExET04xUmVHbTg3X3NtRmQyRlBuOGdGS3plQTBVbUVjdTR0OUJwdG5QQjU1UXktUmhVTjViODJ4aHZnY9IBTEFVX3lxTE9fS1lLSXZFVGY2eGlEbG5ESm44SVNkWHBYTjZueDFzUHhoTi1vV0tBYW5vZ2luMHRHcTVCaUt5RU96X1ZKTVhKaFkwU0Q?oc=5	tragedy	A
-2026-12-06	日本耶誕點燈活動釀悲劇！熱氣球突升空 工作人員墜落身亡	https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Wa3Uta01Weld5R1cwZjd3Q2x6OVI5N01iVkZNSjktZWtjVEdxSm5yMzc0LUt1bFprcTVLT2VMRVFWa3daSTNwNXAzdUdZNjA?oc=5	tragedy	A
 2026-12-06	日本38歲無業男「把74歲老父按進浴缸溺斃」！ 憂長照拖垮生計	https://news.google.com/rss/articles/CBMiXkFVX3lxTE5selhJVWgwVDZaa25LNnhFYnA3RXplN2lBU3hUNnMzSWdYNFNMX1huNV9kNXNzRFVSU21VdjVqODdDUy1lVmk3OTc3RktXQ0pXUGVrWnJ4STFOQVBuY1HSAUtBVV95cUxONXhPTUJqRVpyTFZKd1hJZHRXMnBJX1VTa0JsSzhVVWMxSUJla0F5Nk1YSi11RWc3WGMxTmVIb1NuaXAxckpQUlNBZ2c?oc=5	tragedy	A
 2026-12-06	新／高雄棧貳庫女溺斃！胞姊認屍崩潰	https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jV3RUSXhmVmQ0anFLamNobXhoWTgzcW1BaVpfdGZzOURwWWVmVHdrWVdsMTdZdDRfMHFzaHRDSXhpdmRaYVBldnA1Z0RWaHRWSll3bUpCWVFCUXhP?oc=5	tragedy	A
 2026-12-06	快訊／花蓮工寮驚見浮屍！水電工疑失足「摔蓄水池」溺斃…	https://news.google.com/rss/articles/CBMiR0FVX3lxTE03dkdUTWh5Ui04Z0xKdFBXNFV5UzRtRWNvb2V5OTZlaGRhdkYwUC1vdWJFallybWctaEVBMlN3SFFFUU83STR30gFLQVVfeXFMT1Y5OURfVEZ4bjVGYnhVMzJtSDRpNXI3Zi1vNC1yaExfWDMxa1BnZGdYMkl3bTZ0OEh4YlVSRFlqaFppNS1Tc2FacUdB?oc=5	tragedy	A
@@ -34,13 +33,15 @@ var DATA_TRAGEDY = `
 2026-12-05	碩士生與友遊獅王瀑布 疑體力不濟溺斃深潭	https://news.google.com/rss/articles/CBMifEFVX3lxTFB4Mm9FMTFERGZyNGFqUzVsZGdBUHVTMll1Y0F1SGpFTjI0ZEJNMXVsUExuX2dpbUpobjVzT0JUUHFDTWtIaGg3WkUtMWRoUEJDZ0lZQmpwRllpb2ZjN0tTcFNmc19lVldsT1kwcU1QZlEzendUcV9YMENZYWE?oc=5	tragedy	B
 2026-12-05	保母疏忽害6月大女嬰吞異物窒息 搶救1年仍不治	https://news.ltn.com.tw/news/society/breakingnews/5663639	tragedy	A
 2026-12-04	雪梨一家四口相繼離世，事件震撼當地社區。約百名居民、親友及託兒中心職員聚集悼念，透過獻花、點燃蠟燭及放飛白色氣球，懷念這個華裔家庭。 #倫常慘劇	https://news.google.com/rss/articles/CBMi5gZBVV95cUxNTFhBejNwQmtmVmhsNG12d0k4YlNYa0NiUEItc0x2R1E5TU9mdHBhQ1M1bFF5UjA1T3E5R012YjZkNm9TajI4Y2tlaXYyamJheTdJUXo1dGktdVdJbFpHS3BpaUJxbFdPM3ZFZ042NUh6NDRMbUpvQUtndVo3YWd0dFluTk1QLUNSSFNTbVRJYmpUWUJzMUZTTDJZa2FBQnpLUGZlU0haVVZQVlVSSUxYb3h1Nk1yaHhzYkZaQXRocUxvbnQ2Q1NVX1ZaUEozMXU0Vm0yMWxxOGJPOTVib0p3emc3dzA1Z01JQkh2dG1sdG1ScE5ubWpDdmxYMmx4dzZOY1BWUk1ETnFhcnlia0gxZ3NUQkhXLWp1RllvTjVaWEFZOXB3YndKWTQ5bktMUUxwdUpUX0RzRGJiZkRHTHlvX2xVWmRWbzBMWHpJTXdNd28xV2JOQVNIMWRiVm1CUmhaekZEMHFQdG04YzhzTHhZMk40OVNRcVZMYUNPR2NOVDFUbjl0djZ5RHdCTkRHcGJSUDdhWEVUcWRqdlBXM3pGRnY3Qm5yV3UwbnpLdWtRZWRFelJMWGl1NFJNNUF6akc1VktnSHRIZGdleWtlNUVSelpoVmJxbmtpaWhNS0V4d19NYzNRZ285MVNyYUY1Ukh3YktQQlhuN1JEd0QwalNMWTFFbG1tUGpuUlN2YUhXSnlKVFI5VnNIVWo1Vnc1UnJsRnBQTHBwQ1IyNDBna2k0cWtHX1JScDZkLUpoeC1Ja3JsMVFyeDdQVUJ0eXB0b2dpdUdrbXBtN3AyeFJtaGxHNXBnNGZ2Tk1MUEc3M3B2eG45S3dIVk5Ccmp6YzV3Nk1qenVlZU5GZ3dCWW9qQjhkYVpVUWF3WUZYYlcybC1nUDhPMDJaN0g4TkVSYkpkS1FGWDJucElFQ1Y3UDJ5cWtlNlY3SklrdTJZZFhvT2ZCeklYZHJfa2lKbmlmSlFibm9sSDI5UFgxQ0dzbnBUUWtDNkl4WDI4MDFteUJUbjVtb1NBUzJqM09yc3lHTjlnWWEwS2VuUk1GR3NuVDNtLS1jV1VOYXRicDFQenZHSDBnbWJscWVkM3NiN25tTnhqMGhRZ29MWEM5VXc5enFMUnp2QnloRjRFMmRESDNldTFCcVRCT0NxWGc?oc=5	tragedy	B
+2026-12-04	澳洲華裔一家四口24小時內全亡！父海邊收蟹籠墮海、妻與8歲女4歲兒相繼離世	https://news.google.com/rss/articles/CBMigwFBVV95cUxNcEtWdG5ad19xOFVXRTkwMDFPclJISHdHemVrMW5YaHJ2ZU02b19ZcGJtSF9SdmNqWnBDYmswNzhRcFFHNVp3QlRMR2FOZVU3SDV0Qm1GUVdYektUcU9HQy11aUdZMXNZSzFNSklKb21VUEI2ZHRGWmdCd3VHem8xTTh4QQ?oc=5	tragedy	B
 2026-12-04	加薩暴雨一個月內二度成災！ 逾4900個家庭撤離 5歲男童溺斃	https://news.google.com/rss/articles/CBMid0FVX3lxTFBoUWx1VExJMmlUcml1Q040S0J1M2Zsa011dFlEVHhlMUg0MkVZVkE4S19SMDFFNGlVcHNRZDRWbUcxdUpZdDNORTBzV3EtXzFMQk9HQWtCTVMwLWtmbXRWWk13YUJINmlMYWxrdWdhRzc4YWhCZmxr?oc=5	tragedy	A
 2026-12-04	九龍公園游泳池六旬婦疑遇溺昏迷 救生員救起施心外壓後送院	https://news.google.com/rss/articles/CBMipwNBVV95cUxPeHVnVTZzMVEySVN6ZHA2TzBYell2T1FaTnoySkhqNWRQOFRmX0tqQXliOWJ5WDlybHJRWnhoVFBOcWllclFDQmwtT1NISWdmZE9hRW9EX3hrV2ZCQXU3dFVwTUJhVnd1NldZVEVWVzFUSXFqekJRTVA5SGZVbmkwa1dfMzhsa0xyUHZjMGpmbThMYmlFeE56VG9GOGRydU5UMUtSYnFpZDI4YlVteFRWaGI0Z0Z4TjhiMFlicUlic0hGVUNGM0dmRGpiLTFNWnhrSUhuRHFHbUlOc0phUE1YQkxWdnNjcVFvVWV3cmZpQWRHdlhWU0dzeW9OZDFIUUJnNXZ6OHpNMm9Na0J2X1BkbFhFejY4ZEpJbEZvRW5aMk9EY096OGlNbENsN1pRdnBKT01CSUs5U0NsWkxILVZBRG1LbERjWHhBSS1ZSzNaZkU4a25sNFdibWVxT2FuLTE1bkVYS3JvUENTZVhfQTl2QXFmdnBPNjUyRUxuWDEtQWhHbXpFbUZRQnVReDYtZDZfS1VCaUlkQ3VOSUF2b1pnQjBBSWdnemM?oc=5	tragedy	A
+2026-12-04	九龍公園游泳池六旬婦疑遇溺 救生員心外壓後昏迷送院搶救	https://news.google.com/rss/articles/CBMilwNBVV95cUxQdEMxWXFGb0V2X3Q4N3BuU01SZk5RSHM0UGdNS0U4UWVKTV9YZ1pnTTlVX0tTN0NRYlV1U2JaVXlwNUdSSkJJY09rdUE3Y3RTR0RfQ0tZQXZCQ0hVTGozOEVRZTQ0MmwyV3Jvb2R5d1VEeFU3eS1rLXpVTFVHb00zUmFPYTNSMVp0RHZLNUZiUm1MTVBqaDl3a2gwcFRzMXhUQnlCYVhUQlVCSzFacVNMYVBWS0xqLS1KZDRYdHh1d3lYLXppcGNibXc3UlB4Z25oVkdKR1N0NmVkQ01LSkduUUVhQkgxNGhaRnFLYVV3ZWM0QXktZ3hEUVdUMF8yMklwSGtVY1BxQXJGbldoWlN0Q2hQTnJmMXcyYWM4dnJGZUVzNXJZNDZKT0hFaTVmaTBnRGZOQ0FoWlgxMHJCRnkydmszcWJnb1prcU5vMzRXbGRTTzg1OW5hdHBCSUVrQVdVN1daQlRuREpqakxKNndJWlZkWkIwLWhQNWtNb24zdHNZX1FTLTFRR0prWUR0c05kQTBUaW9Iaw?oc=5	tragedy	A
+2026-12-04	九龍公園游泳池八旬婦疑遇溺 救生員心外壓後送院搶救	https://news.google.com/rss/articles/CBMi_wJBVV95cUxQQ2J1QlZIRW9hYTFMVzlUV1M5SzVXcVZkSFhLeGtmaDNId29zbFBfNlJKLTN6ZjJFYmFEUXFqZ0NybjE5MlRia0lBejVXUFRjTy1zWmwxY3pzdVd5SEFSWDk0UG5fUEhwT1hFVzIyc1RzQ3psUW40cmpOeFItV21YRUxGVVlzREdrX2lYOGZsa0RyU0NvcEFkMzBWd01PX20zSUJ4bnJxbkpOVnNqYmo2Y05nZnRua1FLRy1lUVFJNmZZZUE2cWhQcmZIOENBRkd5Rm54ZFhnTnRXVDB2N0tILVhWS1FTazA0WTlBNVdJbFpVcmV3Q0RGQll5YVhXcUpXeWphdGNYeVVMakp4ZzJQSlJ0eTliUldNU1lmRmhtejhjM3g5ZXlZeW1KTlpzYUN5anZyU0hKWkRQY2VFQXQxd3VSRkxFWWZDc0lfN3VQLVJ2b1hhWUg2dUwwS0Yzc0lrczhnMHE2dm5iR3JRNFpHdzN0bUFsaFdzc3lIcjFDTQ?oc=5	tragedy	A
 2026-12-04	九龍公園游泳池八旬婦疑遇溺 救生員心外壓後昏迷送院搶救	https://news.google.com/rss/articles/CBMilwNBVV95cUxPWEc4b1ZuNFhNN0czYjZPd0JFcXNNNUMwX05GM2FNekh2ZXpXdnU1c2NLbnBJWm8yd1BBMWZ5WnFiam5kc1VuOXdvVEE1TmM3Skd6TS1zMnN1UExsVUdGMGRXSVh6clNlV0ZDTlR0WTE1UUtBRFhuMTNfTThtZFBwRXJvanBRdkZ3enI0Mkt5bTN5VlJtVFpNbmpLQmluVWZzZ0FBQW5zQko1T21jaW4zT2NyYWV1QW5wOFBpQzdZcHVOUEZIUDludTVzZ3RpbzFPdUFTbmcyOGNqMzE4enN4LXkza3pNTEVhZVdFSENvTW9XWk54TU80WmJablJ4Ql9kT0YwdlZBblBHNExKdjlXbXRUb2hwbTdGdnZXVmN4WWRDamlmeE5UMlFzekNQbXJpYWI3Ni1JbUZ1ZVpmeTg0MWdYSFZkRWY5UFl2RThvbkRkb1ZjdndQSUJzU2NmODZLWVdVUWlBSTFiUmJQMVMtZXd5UGFsTFBXTWFYY29wZ1czNHg4LUZhTWR0cUVsdFVQdV9oZnRRcw?oc=5	tragedy	A
 2026-12-03	點聞1分鐘｜悉尼一家四口接連離世 丈夫溺斃翌日妻子兒女亦身亡	https://news.google.com/rss/articles/CBMiekFVX3lxTFBoMjFhSFlib3dMMndVendPSXhtVnlWVWVESjhaa3NrRHVCWXhiZ3AwQzlfN1FWZXFpREFYOURrLU84TDVKZXI1eUo0ZHlUNDZvbTE2eXFqamF5T1lJMERWbWQtQnpRZTlrWVRZY3FOV2l5RWVrV0ZMX0NB?oc=5	tragedy	A
 2026-12-03	遇溺｜坪洲六旬漢疑海泳遇溺 消防救起當場證實不治 6步簡易拯溺	https://news.google.com/rss/articles/CBMiuwNBVV95cUxPeERiWWZkR213aFpBUnFPWFB4S3h2SUZXR2w5TWNkNEVxUkZzQnBtUnlXM2Y4SUgxamNIRWk3bTYyaWNBRktaT3J5ZzJDWW9zWXdYZHhUVHJEUU9wUEgyTERkTXBZblpfeTlhMHV3QU5JZDVQNDB6TFFTMFRGMWhsbXNwaVBqMEFYVUJza3p5eGhpX1JrdG1oeF9UT0NxMzZVR3hmNFdYZl9RRklIUkNfQWNvM2RTVlVzR3pTNjlvazlJNUllakZuNmN1S243a3hzN0kyU1JNOExzU2tncHpieWduR0tINURrUmZFcVgtVFhOMUZfR2RHbzJDYjV4Q3dNaWpxRTFtSDAwcl92aEFnalZWMV9HbThhaXcxYm02XzhlbUt2cUswSXN3eXlFd2VtSHVORzFmS2RkS0h0RnNnXzc5THp6eUtKTVdYd0xPcWo3RzdPMnpJWl9EWnFMTnQ1ZmV4NDhrUkExM1ZFY2ZOcGNLcG5RZ1B2OVI0dE12Ykl1VmtkdU5uRGV1bE83NFJ4QkE2eTd1dkV4THNLbTdOZlk3UGxWc1AwejdpNkxTcm5PbHMxbWo5RG9pWQ?oc=5	tragedy	A
 2026-12-03	台中人倫悲劇｜疑不堪長期照顧壓力 兒輕生病母活活餓死	https://news.google.com/rss/articles/CBMi8wJBVV95cUxOUUJybXRzaXhWMnVDVmhEaXdDR3hMa3VPcHFQc3pHUUI3Q1RiUnhWUUFldkVqQ3BpZG1RR3pzbFF0ODY2U1QxVkRRNWtxdjJqQWFERkVBendMY0tuMWxEbUE3WWlXYkdMcTNRLURIekxPX3l5X0tKSnpmSVZCbFltbjZWUktzSmFabTM4V3ZkS0NYQUsxci1mOGpIbk5nRUN6RGpYNW9EeEFleUJ0NVY5bldnZ2lhbG82Mk1qWjBpOW1DcElGQmYtcjNUSVNpSERqXzBOTkxHRDR2SDNzYjFOLXZEUWpjTHg5cjQ1N0ZmWHJjRDVROXVWaXd5dnZibzZ1UkJyQTgxRzFJU0NWUUJWajIxdzBvRmRWVjhGRXVhVGpwOTEwUlFFdlg1ZGY3Yy13SFhpOC1JcGtHcnZjeERtLVFDUTh3NDk2ekFlSGdZX1lxUF9KVGk2dmh5WlViRjRKN09uQzdGazdVM21pMDM3WV9sUQ?oc=5	tragedy	B
-2026-12-03	40多歲消防員兩度腦出血、昏迷數月！歷經174天治療復健 他從輪椅站起說謝謝	https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JSW1XTWxDRGJhc0llOW5iWWp5WVJpYVpxVlJqLTJpXzJpODZ3aktqNk9kb1JmRkg0blBwQ1BEdzFfdWtnQVlEbVB4RkFPRFRpNFlv?oc=5	tragedy	A
 2026-12-02	華裔男夜晚捕蟹意外溺斃 不足24小時全家離世 妻疑「極度絕望」殺子女投海 - i-CABLE	https://news.google.com/rss/articles/CBMi7AJBVV95cUxORmJNVzVudWJCdFEtRFJ1YXlJMF9wbGdqcTJtSlNkNDBKQ1BLd1VSdGs1Q244WUR6QThVVDdYWEZMOXQ4bnAyQlBXc2pNdFJOQnVUVHk3RjJQS2Q2UVdyeTFCZXA5b0ZHQzlraFJSUFFkTFV3Z1JQQzF4SjRKLWtsdFVNSXNhQm44SW5tazJPQ1ZLSXBTdTJwaHpXQmllVWlOdmJPQjBjVmRLRmZCZEhmaWtNelJfUlQxZDhFVXlSSTItZzJpN1VrT3dENFZqYldoZnRZc01EXzdGcm0zVldnNFBtT0kyTEJZbDVGNDVodWlXQ0UyMHNkVWFhQmdhUF9FbEM3M1gtZ2d6ek1HUEw0N2MwOW9GX2t6dUt3UDNLMkNZY0hNYWNPVkQ5aS1Zbkc5WGF2b1Jwb0x3aTRLQjBXVGlvMlFmRWhiRXRicDVVeFlBamhOcjd2QzBESGNjQnFacjRsMXRBOFZzTWJI?oc=5	tragedy	A
 2026-12-02	坪洲男子海中游泳遇溺 救起惜告不治	https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQS1ncUJrUzlvX3ktY0YzaUxJdDVaQ2NsLUV4ZkNBTjl0b21xY3hNYWJJQ2d2TzVVWmc4azhLN1AxRnZCTGRTalJ1YjV2NlgxZkhGLW0xLUNWRXV3U212bVhrd3kxT0cwejRuZUhuTlhJeXg4VVVwWjdBNlI1TFJVMmNuZFdjSktPVll3?oc=5	tragedy	A
 2026-12-02	坪洲一名67歲男子游泳期間遇溺 獲救後證實死亡	https://news.google.com/rss/articles/CBMimAFBVV95cUxPekFoUFRRYi1YMkZQc1hqRm5rLWcwemVWb3M3X3ZJSFJDZHEwMFhxdWZfSkY2SVc3Z0xqNUw2YUptZ3ZFN0Y0bkVLWXhyOUdFS0xUaXBvMVZIdlhwdC1oU05wMnJBWkJUOXRLWnpaYVhobWltQUdwNm1LeG1ka2dqbVBBYlRQT3cxeVgwNVY5TjROVzYwa1gyMw?oc=5	tragedy	A
@@ -52,16 +53,13 @@ var DATA_TRAGEDY = `
 2026-11-14	觀塘泳池六旬婦遇溺昏迷送院搶救- 香港	https://news.google.com/rss/articles/CBMid0FVX3lxTE4yOFN6UTB1cld1SmMzOG5XS3Y3SjJFa0xISGloNUcxSmVhRUNCTmVfdzUyUEMtOTR3cWlrSE9uZjhVcFQ1aXdQelhCR004R1VfRU9HSnFjSk1NU1RiTU12YW05bGM5SldFcjhBSmF1Y2syWFYxc1Nz?oc=5	tragedy	A
 2026-11-14	觀塘泳池六旬婦疑遇溺昏迷 送聯合醫院搶救	https://news.google.com/rss/articles/CBMiywJBVV95cUxPUHkzVVFPY3luSEFsQTJJTkFYTnpDZlBwdF9TWjZzQkhTN2lMTVFzcUNwdWQ4NmpUZ2ptRlhGS0hCYkJuSWRDNGNiaGdmWVZRbURSdlZOX20tY01tN2pDcWpXTTRuSi04djQxbktod2w1TjRlZ1lvSV91RjRucV9udXlWSFhIUmotSDU3dzQyZEZNUTBPOTZ2bUdFaGV5cjJYR1doN3F6bUZmUjljYk9WQnVFbnJZUHNYVTdrcGFFSjlXN0c5ajBYQnA0OHRjUjFldUJkUUl6dUVnRFhaSFFBTVFPLWQ3cEZUdXk4YndxdXJjTVpyZTJabXNsQ1J5ZV8zUjB0Nm9FM0haVTRzN0RfVkUzTWZMeHBDNWU5dWd6aUdDNFV0ZTdjT2J5N0xpZXkzUDVoU2VTV09PQmxYU1VOS2hqeGFMVEZRc0g0?oc=5	tragedy	A
 2026-11-14	泳池遇溺 68歲婦送院	https://news.google.com/rss/articles/CBMiiAJBVV95cUxPMXRySk53c2t1eXhnOXpJZkk0VlVjUUNjSUVoUWVmaERjeG9zLWZkZzJMenNWbG1IbDBZWUZBSVlaaFRrSEZjS29EUzNWNnVBSW1IMUhXTnZuM1VrSUZGMnRTM2xVOFl0ZWc2UDV2bEVOSjluTDd2VkxHZnZrYWhEVTE2UFgzM2xDdk9abG1aS3BrVzRQSWFGM1lZZ0hXSG5UM1FWMGNySEF0b0hGU1ZFNE1oME0zVUdUckZiRmFaWFRrektjYUVFakpTQnpXakFtaXJDWC1raGZzQThEbUUtQXkxU3JhS1FOSTFtUjdZT3hYTFpvbmJyWlYycFNFUlZBb213aVJpYkQ?oc=5	tragedy	A
-2026-11-14	6旬女子暈倒觀塘泳池旁 昏迷送院搶救	https://news.google.com/rss/articles/CBMioAJBVV95cUxPOWFucy01VzdVdF9IZEItTl9hOGZEVDl5Ym5UeDlIUVJ3ZmJ0ZS14LXE2NHcyQjZSQWpMbmN0aTU0dUJDZFRyX016cHF2R2hRa3h6VkZzQ3MwOU1jaVZwbEpvd3ltdlFVZXBpZWlJVTY2enhZTm5fSzFsUVgyVk1hTDhRZ0preTM4aldyNTNWVjNlUTRFaFJVbmhTWmpaYXNCOHMxSHkwTGhKRE9BVlR0RFozYWdmanNlMWFsLTgyNGNvVXJOWVpCeW5yLW9MQW4wN09qMkRvSjFrcFJzZnRZVW9QdVdya0VTMHpNUnVaUWNoWG9DYkFHV3RsSl9pNFY5WWdYbFUtVE5Cbk11VGdYdU5OSjRBSW5lb1NyemY5dFc?oc=5	tragedy	A
 2026-11-09	塞內加爾移民船翻覆增至39死 創近年最慘重海難悲劇	https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pdkQySFFWb0VEU2Z2UERITGRNSW00YkFYMkJjcVg0RkpsT2NGY2MtMHZtMzBXS2lqNkV2VFV5aXBTeUlpQWpURW50QkdRSVhscFJaQ3lhQ1ZwRklzM0tvWg?oc=5	tragedy	A
 2026-11-08	龍洞跳水平台附近採集貝類 老翁疑遭大浪打落海中失蹤…海陸空同步搜救	https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3bklxQmttcHdLSjU5aTl6eGMySFFnTThPQzVFYWpka2ZBY1AzZk80Z2VWeEdPR2xrRkV5eFM1Q3BqclQ1UmJOLUFOVTVsRUxp0gFWQVVfeXFMT21xYm5KR1lpU3FycmZnMHc1SUZHRDhMbDBuc3ZUVU5aRlZSR3lYZjZyeUNSQlRUWlprVEZjbHNJUG5yU3VqajdSR1doNVRQLWQ1LTlRX2c?oc=5	tragedy	A
 2026-11-08	塞內加爾外海移民船翻覆悲劇 罹難人數攀升至34死	https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xZWVoZWs2NVkyVXE0NDVsOWZfN0ozS0hPX3FRNjRUUXNOX0FxZEs1THlNbFVPN3dDR2psMUdhZUs5QllWZlV4U3VtTkRHWTlEMGJaSlZwX1Boa2ZjRG5mMw?oc=5	tragedy	A
 2026-11-08	內蒙古兩歲男童遭開水燙傷不治 義務看管夫婦被索償116萬	https://news.google.com/rss/articles/CBMilgFBVV95cUxObkxiMnROWExwb3JTTm9mU1B0ZktsdElMcEE0bjcwSWl6RE9RLUYxY1Y0Z3JWM3ZvOFRwN2ZWc01xY1ZNMUR3RTJPTGhFSG5TcDNxSWhKR1FKYWVzdWMzOWRxcGhwMG5FVTlXaTdxYU9sQngyMUFuOWMzZzM0b0tIUW1QTm5DT3g0U2dQSUZvMEVjZDlBYVE?oc=5	tragedy	A
 2026-11-06	獨留女嬰在家昏迷 印傭涉虐兒就逮	https://news.google.com/rss/articles/CBMi2AJBVV95cUxOcFJVWXpHdUlMc1lFN0tZOEY5cTdkVmRQNHNxZGsxemZ0TE5QVFUtMG5yYWJkTFl3R3phTnRZbEIyN2Y4UG1jeFBMTnAyZDFKMGVTVDZNV1dvbmE1NENCcE1FXzVLRXVsM3cxTkoyM0ZQOUtNUW1KSFdZRHhkdm5IcXVtNkFiZzgtQXNMdS1SdUt3Q01hNDJIUFFWbjR6QWFEV1VRalBDVVE4aXZmbmluSFo2R0MxeV9PLUJqOE5jUFJmUy1KZF9CYkdXQmg2bFZ3ZjZPRFFNaHZpY1RlTDRrZTlhT0tUMU9MU211YXN6N3FmcGxNZkFLMUJfTlhFakVoSDBZMDNONkJCcXhCM3B1ZjZLelhvNDRYQkNrQ2dIRklSNzF0UFFJa3NVVE9mRTZ3WFFUbnJYa08ycnZpQVoxMW1qSlpkX2N2NGNFbmYwT0UtWVotcm1UaQ?oc=5	tragedy	A
-2026-11-05	元朗五個月大女嬰昏迷送院 警拘外傭涉虐兒 - i-CABLE	https://news.google.com/rss/articles/CBMi9AJBVV95cUxQWG1sandhY2ZObHd4cW1odFZ1X0pvUlhVSDZtSnVOZHJRVG40ai1ISkZocE0tOEFxYWgxZVZrRzNPc2t3bjcySjc4cWhkeUh4R2dnRHFMZ2tDeF90cm0xS1JBRUpsUG4wcG93VmJhSnRQTFVZYXlyd0NxQkZINEwweE1mei1MQXR0ejZnQ3VkRVFBQV9vQ1U4cXIycndTbHIzcUt1Tl9DdDg0OWU3SFpxMEptdVV4RG5tR0tKOHJYM0t5Zm5hVHFpbFNIMEhEcDBMbVpBbG8xSjJFaE83TjhxR3pTLTBTb0pROE52OWNkZlpaNnRZd015WThHdGVqbEZuSXh4U2w3UnBkQzBPcXp6LS03RG1JdXlXenpTb0p1bEROY1dGUHhyNVp5ZHBKcFZ2T0hocnNwbURxZXRCVmo0NjMwNjU3aWxaTzQ2bVNSeFRfM0FwcUotaDdYUnNHVkFXb3BrcHc4VmNLRjFNbjBFYVc1Q0s?oc=5	tragedy	A
 2026-11-04	遇溺遭醫生宣告死亡 美男童被送殮房冷藏5 小時仍有呼吸生還腦部卻永久受損	https://news.google.com/rss/articles/CBMi8AJBVV95cUxQVmZnMlhTWWVCRV9GWG5qc3BWWllBWUg0d3Q1ck5oM0MxUmcwOXViTnpLTE5FZXRMN1VzcDBrR2hlRE9lUWZZekl2WmhKSXFDUFdHVUJfcjFDV1pyM0xjVkpIZklmaDZ0dUZJalBHRi14ZUtIamQzLTVZamdOemxleE1uNjY4U19HX0VtTXB0UUhvdldDYWJxWWhGMzI1MDd6elhvV2tLY0owTEQ0UDFSTFh3dU5IclZaZ2JzUHlSUkdJSXQxZFc1RFZoUzFzM2NYYmVQa1pFdkJaaVVFM05VNXJ3SktpZlJKclRPOWtuck1pZ2N1UHFnMFEyMkNPQ01HTmFxLUJDamNsbU92VjR5NVVScThnVV83aE9wYU5QM2ppMzBfVXR3ZGVlX2hsclFhSDAyM1FfSkFISWtyYjg5Xy1SaUNqWVByVXZMWWtyNktjV0hQNFNHWkdHeXRRWDVzanZ0aEdTUnBLdjMzWWFndA?oc=5	tragedy	A
 2026-11-03	美男童遇溺被误判不治 放殓房5小时致永久脑损伤 家属怒告医生	https://global.hk01.com/%E7%83%AD%E7%88%86%E8%AF%9D%E9%A2%98/60403945/%E7%BE%8E%E7%94%B7%E7%AB%A5%E9%81%87%E6%BA%BA%E8%A2%AB%E8%AF%AF%E5%88%A4%E4%B8%8D%E6%B2%BB-%E6%94%BE%E6%AE%93%E6%88%BF5%E5%B0%8F%E6%97%B6%E8%87%B4%E6%B0%B8%E4%B9%85%E8%84%91%E6%8D%9F%E4%BC%A4-%E5%AE%B6%E5%B1%9E%E6%80%92%E5%91%8A%E5%8C%BB%E7%94%9F	tragedy	A
-2026-11-03	清水灣游早泳 6旬婦遇溺亡	https://orientaldaily.on.cc/content/%E8%A6%81%E8%81%9E%E6%B8%AF%E8%81%9E/odn-20261103-1103_00176_263/%E6%B8%85%E6%B0%B4%E7%81%A3%E6%B8%B8%E6%97%A9%E6%B3%B3--6%E6%97%AC%E5%A9%A6%E9%81%87%E6%BA%BA%E4%BA%A1	tragedy	A
 2026-11-03	清水灣泳灘女子游早水遇溺昏迷送院不治- 港聞	https://www.dotdotnews.com/s/202611/02/AP6ae7f1c0e4b02fd1c5f63abe.html	tragedy	A
 2026-11-03	新油麻地避风塘对开海面惊现男性浮尸 身份待查	https://global.hk01.com/%E7%AA%81%E5%8F%91/60406415/%E6%96%B0%E6%B2%B9%E9%BA%BB%E5%9C%B0%E9%81%BF%E9%A3%8E%E5%A1%98%E5%AF%B9%E5%BC%80%E6%B5%B7%E9%9D%A2%E6%83%8A%E7%8E%B0%E7%94%B7%E6%80%A7%E6%B5%AE%E5%B0%B8-%E8%BA%AB%E4%BB%BD%E5%BE%85%E6%9F%A5	tragedy	A
 2026-11-02	西貢清水灣二灘婦人遇溺泳客即場心外壓搶救惜送院不治- 香港	https://news.google.com/rss/articles/CBMid0FVX3lxTE1vT0diOVpZLWZUaUE0N3VsaVNXbWhPcmVfTFpVQnlnX1hsZXYwbENwaWZDMGVRVjVGNW5RS1lweTVIQXFsVEZVUVUxV2V4QTNaWDhlUURsU1V5WElpdTJta2NwMHU3bjNxOUcwTE5QcExGWVFSMWhn?oc=5	tragedy	A
@@ -110,7 +108,6 @@ var DATA_TRAGEDY = `
 2026-09-23	維園泳池女子遇溺 一度昏迷送院救治	https://hk.on.cc/hk/bkn/cnt/news/20260923/bkn-20260923074844651-0923_00822_001.html	tragedy	A
 2026-09-23	天水圍男子遇溺身亡 (11:13) - 20260923 - 港聞	https://news.mingpao.com/ins/港聞/article/20260923/s00001/1790132430558/天水圍男子遇溺身亡	tragedy	A
 2026-09-23	天水圍河男子遇溺 當場證實氣絕身亡	https://hk.on.cc/hk/bkn/cnt/news/20260923/bkn-20260923093101435-0923_00822_001.html	tragedy	A
-2026-09-18	屯门蝴蝶湾泳滩六旬男泳客疑遇溺 昏迷送院抢救	https://global.hk01.com/突发/60391406/屯门蝴蝶湾泳滩六旬男泳客疑遇溺-昏迷送院抢救	tragedy	A
 2026-09-18	屯门蝴蝶湾泳滩六旬汉遇溺昏迷送院抢救｜即时新闻｜中港台｜on.cc东网	https://hk.on.cc/hk/bkn/cnt/news/20260918/mobile/bkn-20260918155510111-0918_00822_001_cn.html	tragedy	A
 2026-09-18	六旬漢屯門龍門路泳灘遇溺 昏迷送院 (17:25) - 20260918 - 港聞	https://news.mingpao.com/ins/港聞/article/20260918/s00001/1789721957727/六旬漢屯門龍門路泳灘遇溺-昏迷送院	tragedy	A
 2026-09-18	一週內遭老師體罰8次 山東10歲男孩投河溺亡	https://www.epochtimes.com/b5/26/9/18/n14851822.htm	tragedy	A
@@ -125,8 +122,6 @@ var DATA_TRAGEDY = `
 2026-09-06	喝完酒竟體膚發藍死僵！印度村落爆假酒慘劇至少12死	https://www.setn.com/ampnews/1902558	tragedy	B
 2026-09-04	【少年结伴戏水遇溺】丹绒峇劳海滩“隐形杀手” 地形如排水沟易形成强离岸流	https://www.orientaldaily.com.my/news/society/2026/09/04/845525	tragedy	A
 2026-09-03	中国留学生意大利溺亡：距岸边仅约5米，当地出动潜水专业人员乘直升机赶赴现场	https://news.ifeng.com/c/8w7BpJMdXby	tragedy	A
-2026-09-02	火炭屋苑七旬婦遇溺亡 消息指死者為全球大型社交媒體高層	https://hk.on.cc/hk/bkn/cnt/news/20260902/bkn-20260902000054403-0902_00822_001.html	tragedy	B
-2026-09-02	火炭屋苑七旬妇遇溺亡消息指死者为全球大型社交媒体高层｜即时新闻｜中港台｜on.cc东网	https://hk.on.cc/hk/bkn/cnt/news/20260902/bkn-20260902000054403-0902_00822_001_cn.html?refer=hn2	tragedy	B
 2026-09-02	戏水遇溺 2少年获救 4人仍失踪	https://www.orientaldaily.com.my/news/society/2026/09/02/844870	tragedy	A
 2026-09-01	（有片）火炭麗峰花園遇溺意外女死者為全球大型社交媒體高層- 香港	https://www.wenweipo.com/a/202609/01/AP6a965575e4b0c1e50027109d.html	tragedy	A
 2026-09-01	火炭麗峯花園71歲婦游泳遇溺亡 消息：為全球知名社交媒體高層	https://www.hk01.com/突發/60385813/火炭麗峯花園71歲婦游泳遇溺亡-消息-為全球知名社交媒體高層	tragedy	A
@@ -153,7 +148,6 @@ var DATA_TRAGEDY = `
 2026-08-20	喜事變慘劇…四川低保戶辦升學宴 臨時雨棚積水牆塌5死17傷	https://www.worldjournal.com/wj/amp/story/121344/9703395	tragedy	B
 2026-08-18	溺水亡送太平間 亞利桑納州1歲半男童奇蹟生還	https://www.worldjournal.com/wj/story/121177/9696356	tragedy	A
 2026-08-18	來自卡利亞里的法國足球員在差點溺水後陷入誘導昏迷	https://www.gamereactor.cn/french-footballer-from-cagliari-in-induced-come-after-nearly-drowning-in-a-swimming-pool-1390983/	tragedy	A
-2026-08-18	2岁童浴缸溺水险丧命！医警告：“倒立控水”看似救命实则送命	https://global.hk01.com/article/60376367	tragedy	A
 2026-08-17	印度東部寺廟發生人踩人慘劇 至少7人亡	https://www.kinliu.hk/news/環球/印度東部寺廟發生人踩人慘劇-至少7人亡/232570.html?id=80&from=home&bc1=首頁&bc1to=/	tragedy	B
 2026-08-17	卡利亞里小將泳池昏迷遇溺	https://hk.sports.yahoo.com/news/卡利亞里小將泳池昏迷遇溺-134225149.html	tragedy	A
 2026-08-15	千葉暴雨｜致8死包括四人車內溺斃 逾千車棄置道路急加緊清理 JR部分路線續全日停駛	https://www.i-cable.com/%E6%96%B0%E8%81%9E%E8%B3%87%E8%A8%8A/494610/%E5%8D%83%E8%91%89%E6%9A%B4%E9%9B%A8-%E8%87%B48%E6%AD%BB%E5%8C%85%E6%8B%AC%E5%9B%9B%E4%BA%BA%E8%BB%8A%E5%85%A7%E6%BA%BA%E6%96%83-%E9%80%BE%E5%8D%83%E8%BB%8A%E6%A3%84%E7%BD%AE%E9%81%93	tragedy	A
@@ -169,7 +163,6 @@ var DATA_TRAGEDY = `
 2026-08-10	屯門藍地水塘男子疑遇溺亡重案組到場調查- 港聞	https://www.dotdotnews.com/s/202608/10/AP6a79b50fe4b04b6c5d364634.html	tragedy	A
 2026-08-08	新咖啡灣水中親熱 夫婦遇溺昏迷 - 20260808 - 港聞	https://news.mingpao.com/pns/港聞/article/20260808/s00002/1786125079746/新咖啡灣水中親熱-夫婦遇溺昏迷	tragedy	A
 2026-08-07	西貢吊鐘洲對開海面一名男子遇溺 送院後不治	https://news.tvb.com/tc/1187693-%E8%A5%BF%E8%B2%A2%E5%90%8A%E9%90%98%E6%B4%B2%E5%B0%8D%E9%96%8B%E6%B5%B7%E9%9D%A2%E4%B8%80%E5%90%8D%E7%94%B7%E5%AD%90%E9%81%87%E6%BA%BA%E9%80%81%E9%99%A2%E5%BE%8C%E4%B8%8D%E6%B2%BB	tragedy	A
-2026-08-07	西貢吊鐘洲中年漢遇溺 昏迷送院搶救	https://hk.on.cc/hk/bkn/cnt/news/20260807/bkn-20260807145013345-0807_00822_001.html	tragedy	A
 2026-08-07	西貢吊鐘洲50多歲中年漢遇溺海中浮沉 水警救起送院不治 西貢吊鐘洲發生遇溺事件，今(7日)下午2時31分，警方接獲報案指一名年約50多歲男子在海中浮沉，懷疑他遇溺，其間有人將事主救上一艘快艇上，惟事主已陷入昏迷。	https://www.stheadline.com/breaking-news/3602001/%E8%A5%BF%E8%B2%A2%E5%90%8A%E9%90%98%E6%B4%B250%E5%A4%9A%E6%AD%B2%E4%B8%AD%E5%B9%B4%E6%BC%A2%E9%81%87%E6%BA%BA%E6%B5%B7%E4%B8%AD%E6%B5%AE%E6%B2%89-%E6%B0%B4%E8%AD%A6%E6%95%91%E8%B5%B7%E9%80%81%E9%99%A2%E4%B8%8D%E6%B2%BB	tragedy	A
 2026-08-07	年輕夫婦屯門新咖啡灣嬉水同遇溺昏迷	https://www.wenweipo.com/a/202608/07/AP6a75ef2de4b0c1e50023f5c5.html	tragedy	A
 2026-08-07	屯門新咖啡灣夫婦疑嬉水遇溺 雙雙昏迷送院	https://www.hk01.com/突發/60377973/屯門新咖啡灣夫婦疑嬉水遇溺-雙雙昏迷送院	tragedy	A
@@ -226,7 +219,6 @@ var DATA_TRAGEDY = `
 2026-07-02	墨西哥海灘傳呼救聲 加州情侶以為有人遇溺 趕至現場驚見巨鱷噬殺1男	https://www.bastillepost.com/hongkong/article/16273888-墨西哥海灘傳呼救聲-加州情侶以為有人遇溺-趕至現	tragedy	A
 2026-07-01	（有片）西貢破邊洲岸邊男子遇溺昏迷直升機送院搶救- 港聞	https://www.dotdotnews.com/a/202607/01/AP6a44d19de4b04b6c5d320d05.html	tragedy	A
 2026-07-01	西貢破邊洲岸男子遇溺昏迷直升機送院搶救- 香港 - 香港文匯網	https://www.wenweipo.com/a/202607/01/AP6a44b559e4b0b49ad1c19026.html	tragedy	A
-2026-07-01	男子西貢近破邊洲岸邊遇溺 直升機送院搶救	https://www.hkcd.com.hk/hkcdweb/content/2026/07/01/content_8762688.html	tragedy	A
 2026-07-01	河南女河中遇溺狂掙扎 8歲兒哭着扯母上岸救命：媽媽還在真好	https://www.hk01.com/大國小事/60365599/河南女河中遇溺狂掙扎-8歲兒哭着扯母上岸救命-媽媽還在真好	tragedy	A
 2026-06-30	閩刺刀峽探險 9人遇溺5亡	https://www.hkej.com/dailynews/cntw/article/4443294/%E9%96%A9%E5%88%BA%E5%88%80%E5%B3%BD%E6%8E%A2%E9%9A%AA-9%E4%BA%BA%E9%81%87%E6%BA%BA5%E4%BA%A1	tragedy	A
 2026-06-30	西貢白腊男子遇溺昏迷 直升機救起送院	https://www.singtao.ca/7552375/2026-06-30/news-西貢白腊男子遇溺昏迷+直升機救起送院/?variant=zh-hk&appedition=toronto	tragedy	A
@@ -239,14 +231,12 @@ var DATA_TRAGEDY = `
 2026-06-27	女子溪谷玩水被急流沖走溺斃 多人施救無果	https://hk.on.cc/hk/bkn/cnt/news/20260627/bkn-20260627150144922-0627_00822_001.html	tragedy	A
 2026-06-25	九龍公園游泳池 33歲女泳客游夜水遇溺 昏迷送院搶救命危	https://www.hk01.com/突發/60363634/九龍公園游泳池-33歲女泳客游夜水遇溺-昏迷送院搶救命危	tragedy	A
 2026-06-24	歐洲多國熱浪持續法國錄破紀錄高溫 最少40 人游泳消暑遇溺亡	https://www.bastillepost.com/hongkong/article/16226624-歐洲多國熱浪持續法國錄破紀錄高溫 最少40人游泳	tragedy	A
-2026-06-24	九龍公園游泳池女子遇溺 救生員救起昏迷送院	https://hk.on.cc/hk/bkn/cnt/news/20260624/bkn-20260624232223142-0624_00822_001.html	tragedy	A
 2026-06-24	九龍公園泳池發生遇溺事件 33歲女泳客昏迷送院搶救	https://www.singtaousa.com/2026/06/24/news/china/kowloon-park-pool-woman-drowning-rescue/	tragedy	A
-2026-06-23	銅鑼灣維園泳池女泳客疑遇溺 昏迷送院搶救	https://www.hk01.com/突發/60362891/銅鑼灣維園泳池女泳客疑遇溺-昏迷送院搶救	tragedy	A
-2026-06-23	銅鑼灣維園泳池73歲女泳客疑遇溺 昏迷送院搶救	https://www.am730.com.hk/article/1037525	tragedy	A
 2026-06-19	有片｜青山灣泳灘男子疑游龍舟水遇溺亡 消防拯救岸邊心外壓	https://www.hk01.com/突發/60362035/有片-青山灣泳灘男子疑游龍舟水遇溺亡-消防拯救岸邊心外壓	tragedy	A
 2026-06-19	屯門青山灣泳灘男子疑遇溺 昏迷送院治理	https://news.rthk.hk/rthk/ch/component/k2/1859194-20260619.htm	tragedy	A
 2026-06-19	屯門青山灣泳灘有男子遇溺 昏迷送院	https://hkcd.com/hkcdweb/content/2026/06/19/content_8760850.html	tragedy	A
 2026-06-18	陸媒揭公務員陪領導釣魚溺亡 醜聞遭全網下架	https://vct.news/news/陸媒揭公務員陪領導釣魚溺亡-醜聞遭全網下架	tragedy	B
+2026-06-17	青沙公路離世消防員上周救墮海翁 消防處發文悼念	https://www.hkcd.com.hk/hkcdweb/content/2026/06/17/content_8760434.html	tragedy	A
 2026-06-17	重慶青年遭漁政追趕溺亡 民眾遊行遭鎮壓	https://hk.epochtimes.com/news/2026-06-17/83841184	tragedy	A
 2026-06-17	蓄水塔实习24岁大学生遇溺身亡| 国内 | 2026-06-17	https://guangming.com.my/蓄水塔实习-24岁大学生遇溺身亡	tragedy	A
 2026-06-17	加州海灘突發奪命巨浪 兩名校女大生礁石睡覺被捲入大海不幸溺斃	https://www.hk01.com/article/60361259	tragedy	A
@@ -301,7 +291,6 @@ var DATA_TRAGEDY = `
 2026-04-21	印度男子昏倒栽进泳池溺亡 漂浮3分钟无人察觉 旁边人还在戏水	https://c.m.163.com/news/v/VYQ2G6HQM.html	tragedy	A
 2026-04-20	青衣海面男子遇溺 当场证实气绝身亡	https://hk.on.cc/cnt/news/20260420/bkn-20260420070931339-0420_00822_001_cn.html	tragedy	A
 2026-04-20	男子深水埗公園泳池遇溺 昏迷送院救治	https://www.881903.com/news/local/2627972	tragedy	A
-2026-04-20	深水埗公園游泳池男子疑遇溺 昏迷送院搶救	https://www.hk01.com/突發/60341763/深水埗公園游泳池男子疑遇溺-昏迷送院搶救	tragedy	A
 2026-04-20	深水埗公園游泳池六旬翁疑遇溺 昏迷送院搶救	https://www.am730.com.hk/本地/1025836/深水埗公園游泳池六旬翁疑遇溺-昏迷送院搶救	tragedy	A
 2026-04-20	深水埗公園游泳池六旬男子游早水遇溺昏迷- 香港 - 香港文匯網	https://www.wenweipo.com/a/202604/20/AP69e59b01e4b0b49ad1b79d65.html	tragedy	A
 2026-04-13	到河中游泳 梧州4名中學生遇溺亡	https://hk.on.cc/hk/bkn/cnt/news/20260413/bkn-20260413083030326-0413_00822_001.html	tragedy	A
@@ -316,10 +305,8 @@ var DATA_TRAGEDY = `
 2026-03-24	龜山島外海驚傳意外！遊艇載客出海遊憩 1男溺水搶救不治	https://www.setn.com/news/1812188	tragedy	A
 2026-03-16	灣仔摩理臣山泳池女泳客遇溺 昏迷送院搶救	https://std.stheadline.com/breaking-news/3553184/灣仔摩理臣山泳池女泳客遇溺-昏迷送院搶救	tragedy	A
 2026-03-16	摩理臣山游泳池六旬女泳客遇溺 昏迷送院	https://www.hk01.com/突發/60330773/摩理臣山游泳池六旬女泳客遇溺-昏迷送院	tragedy	A
-2026-03-16	摩理臣山游泳池八旬女泳客遇溺 昏迷送院	https://www.hk01.com/突發/60330773/摩理臣山游泳池八旬女泳客遇溺-昏迷送院	tragedy	A
 2026-03-15	西貢碼頭驚現女浮屍 身纏尼龍繩及磚塊	http://hk.on.cc/hk/bkn/cnt/news/20260315/mobile/bkn-20260315065358834-0315_00822_001.html?editorpickDate=20260316&editorpickUuid=402882b15990b2a90159a58b78f0780f&eventID=402882b15aad00a2015aae03e731261b&eventPath=hk_news	tragedy	A
 2026-03-15	西貢碼頭對開海面發現浮屍 據悉女死者被尼龍繩綑綁	https://news.tvb.com/sc/local/69b66195d45d9a49e838bc05/港澳-西貢碼頭對開海面發現浮屍-據悉女死者被尼龍繩綑綁	tragedy	A
-2026-03-10	男子外地出差钓鱼遇山体滑坡溺亡 工伤认定争议	https://news.china.com/socialgd/10000169/20260310/49307013.html	tragedy	A
 2026-03-08	鯉魚潭翻船溺斃案業者遭暫停業花縣府盼說明依據| 地方 - 中央社 CNA	https://www.cna.com.tw/news/aloc/202603080161.aspx	tragedy	A
 2026-03-08	鯉魚潭孩童溺斃餘波 縱管處要求縣府制訂法規前暫停營業	https://tw.news.yahoo.com/%E9%AF%89%E9%AD%9A%E6%BD%AD%E5%AD%A9%E7%AB%A5%E6%BA%BA%E6%96%83%E9%A4%98%E6%B3%A2-%E7%B8%B1%E7%AE%A1%E8%99%95%E8%A6%81%E6%B1%82%E7%B8%A3%E5%BA%9C%E5%88%B6%E8%A8%82%E6%B3%95%E8%A6%8F%E5%89%8D%E6%9A%AB%E5%81%9C%E7%87%9F%E6%A5%AD-041025872.html	tragedy	A
 2026-03-08	男童年初三鯉魚潭溺斃 縱管處「口頭」要求業者停止營業 - 花蓮最速報	https://www.hsnews.com.tw/political-news/nan-tong-nian-chu-san-li-yu-tan-ni-bi-zong-guan-chu-kou-tou-yao-qiu-ye-zhe-ting-zhi-ying-ye.html	tragedy	A
@@ -381,25 +368,26 @@ var DATA_TRAGEDY = `
 2025-12-26	大埔下黃宜坳女子魚池遇溺 消防救起昏迷送院	https://std.stheadline.com/breaking-news/3530183/大埔下黃宜坳女子魚池遇溺-消防救起昏迷送院	tragedy	A
 2025-12-25	澳洲珀斯海灘十二歲女童遇溺昏迷 送院後情況危殆	https://news.tvb.com/tc/world/694ce438b392e5851f5f0936/國際-澳洲珀斯海灘十二歲女童遇溺昏迷-送院後情況危殆	tragedy	A
 2025-12-23	鰂魚涌公園男子游泳疑遇溺 消防到場救起 送院治理	https://www.hk01.com/突發/60306060/鰂魚涌公園男子游泳疑遇溺-消防到場救起-送院治理	tragedy	A
-2025-12-23	鰂魚涌公園男子海邊游泳遇溺 警方消防救起送院	https://std.stheadline.com/breaking-news/3529384/鰂魚涌公園男子海邊游泳遇溺-警方消防救起送院	tragedy	A
 2025-12-23	鰂魚涌公園69歲老翁游泳疑遇溺 獲救送院	https://www.am730.com.hk/本地/鰂魚涌公園69歲老翁游泳疑遇溺-獲救送院/630486	tragedy	A
 2025-12-23	六旬漢鰂魚涌游早泳 疑抽筋遇溺獲救	https://www.i-cable.com/新聞資訊/422311/六旬漢鰂魚涌游早泳-疑抽筋遇溺獲救	tragedy	A
 2025-12-22	鰂魚涌公園男子海邊游泳遇溺 警方消防救起送院	https://www.singtao.ca/7368867/2025-12-22/news-%E9%B0%82%E9%AD%9A%E6%B6%8C%E5%85%AC%E5%9C%92%E7%94%B7%E5%AD%90%E6%B5%B7%E9%82%8A%E6%B8%B8%E6%B3%B3%E9%81%87%E6%BA%BA+%E8%AD%A6%E6%96%B9%E6%B6%88%E9%98%B2%E6%95%91%E8%B5%B7%E9%80%81%E9%99%A2/	tragedy	A
 2025-12-22	高空墜落重度昏迷! 奇美醫院跨團隊治療 中旬男擺脫植物人狀態		tragedy	B
 2025-12-19	高空墜落重度腦傷昏迷 奇美醫院跨團隊7次手術治療擺脫植物人	https://www.taiwanhot.net/news/1123119/%E9%AB%98%E7%A9%BA%E5%A2%9C%E8%90%BD%E9%87%8D%E5%BA%A6%E8%85%A6%E5%82%B7%E6%98%8F%E8%BF%B7+%E5%A5%87%E7%BE%8E%E9%86%AB%E9%99%A2%E8%B7%A8%E5%9C%98%E9%9A%8A7%E6%AC%A1%E6%89%8B%E8%A1%93%E6%B2%BB%E7%99%82%E6%93%BA%E8%84%AB%E6%A4%8D%E7%89%A9%E4%BA%BA	tragedy	B
 2025-12-18	大學生在校內溺亡 疑遊戲時不慎墮湖	https://hk.on.cc/hk/bkn/cnt/news/20251218/bkn-20251218080029484-1218_00822_001.html	tragedy	A
+2025-12-13	昂船洲躉船工人疑失足墮海 消防救起 送院搶救後不治 (15:25) - 20251213 - 港聞		tragedy	B
 2025-12-07	民宿泳池溺水 4歲男童救不回 ｜ 中國報 China Press	https://www.chinapress.com.my/20251207/%E6%B0%91%E5%AE%BF%E6%B3%B3%E6%B1%A0%E6%BA%BA%E6%B0%B4-4%E5%B2%81%E7%94%B7%E7%AB%A5%E6%95%91%E4%B8%8D%E5%9B%9E/	tragedy	A
 2025-12-07	民宿泳池溺水 4岁男童救不回	https://www.chinapress.com.my/20251207/民宿泳池溺水-4岁男童救不回/	tragedy	A
 2025-12-05	女兒叢林小屋猝死！失明母伴屍6天靠爬行2天求救 人倫悲劇震撼社會	https://tw.news.yahoo.com/女兒叢林小屋猝死-失明母伴屍6天靠爬行2天求救-人倫悲劇震撼社會-120643387.html	tragedy	B
 2025-12-02	16歲少年救落水女子溺亡 家屬：她獲救後直接離開，不顧恩人性命	https://www.hk01.com/大國小事/60299808/16歲少年救落水女子溺亡-家屬-她獲救後直接離開-不顧恩人性命	tragedy	A
 2025-11-29	轿车受困水中 3人自救 1人遇溺下落不明	https://www.chinapress.com.my/20251129/轿车受困水中-3人自救-1人遇溺下落不明/	tragedy	A
 2025-11-27	老妇遭急流冲走溺亡 “别丢下我”成遗言	https://www.8tvnews.my/localnews/laofuzaojiliuchongzouniwang-biediuxiawochengyiyan/	tragedy	A
+2025-11-25	迪士尼郵輪發生悲劇 73歲男子死亡 一名澳洲男子乘搭前往奧克蘭的迪士尼郵輪中墮海死亡。 全文：https://www.sbs.com.au/	https://www.facebook.com/SBSCantonese/posts/%E8%BF%AA%E5%A3%AB%E5%B0%BC%E9%83%B5%E8%BC%AA%E7%99%BC%E7%94%9F%E6%82%B2%E5%8A%87-73%E6%AD%B2%E7%94%B7%E5%AD%90%E6%AD%BB%E4%BA%A1%E4%B8%80%E5%90%8D%E6%BE%B3%E6%B4%B2%E7%94%B7%E5%AD%90%E4%B9%98%E6%90%AD%E5%89%8D%E5%BE%80%E5%A5%A7%E5%85%8B%E8%98%AD%E7%9A%84%E8%BF%AA%E5%A3%AB%E5%B0%BC%E9%83%B5%E8%BC%AA%E4%B8%AD%E5%A2%AE%E6%B5%B7%E6%AD%BB%E4%BA%A1%E5%85%A8%E6%96%87httpswwwsbscomaulanguagechinesezh-han/1370347481769201/	tragedy	A
 2025-11-24	筲箕灣避風塘發現浮屍 身份及死亡原因待查	https://hk.on.cc/cnt/news/20251124/bkn-20251124144940236-1124_00822_001.html	tragedy	C
+2025-11-23	彰化兩死意外！ 伸港海尾蚵道兩名釣客落海溺斃	https://www.marketersgo.com/media-collaboration/202511/%E5%BD%B0%E5%8C%96%E5%85%A9%E6%AD%BB%E6%84%8F%E5%A4%96%EF%BC%81%E3%80%80%E4%BC%B8%E6%B8%AF%E6%B5%B7%E5%B0%BE%E8%9A%B5%E9%81%93%E5%85%A9%E5%90%8D%E9%87%A3%E5%AE%A2%E8%90%BD%E6%B5%B7%E6%BA%BA%E6%96%83/	tragedy	A
 2025-11-23	廈門男泳池溺亡 沉水底30分鐘方獲撈起 家屬質疑救生員延遲施救	https://www.hk01.com/大國小事/60296863/廈門男泳池溺亡-沉水底30分鐘方獲撈起-家屬質疑救生員延遲施救	tragedy	A
 2025-11-23	佐敦76 歲老翁疑進食鯁喉亡	https://www.bastillepost.com/hongkong/article/15449974-佐敦76歲老翁疑進食鯁喉亡	tragedy	A
 2025-11-20	灣仔摩理臣山游泳池疑有人遇溺男泳客昏迷送院搶救- 東張+	https://www.mytvsuper.com/tc/scoopplus/news/headlines/16290787429900/即時新聞-灣仔摩理臣山游泳池疑有人遇溺-男泳客昏迷送院搶救	tragedy	A
 2025-11-20	灣仔摩理臣山游泳池男泳客疑遇溺 昏迷送院搶救	https://www.hk01.com/article/60296125?utm_source=01articlecopy&utm_medium=referral	tragedy	A
-2025-11-20	摩理臣戈泳池男子遇溺 昏迷送院搶救	https://hk.on.cc/hk/bkn/cnt/news/20251120/bkn-20251120145030484-1120_00822_001.html	tragedy	A
 2025-11-20	堅尼地城女子墮海 送院不治	https://www.stheadline.com/breaking-news/3519531/%E5%A0%85%E5%B0%BC%E5%9C%B0%E5%9F%8E%E5%A5%B3%E5%AD%90%E5%A2%AE%E6%B5%B7-%E9%80%81%E9%99%A2%E4%B8%8D%E6%B2%BB	tragedy	B
 2025-11-17	将军澳游泳池六旬汉遇溺昏迷 翌日不治	https://global.hk01.com/突发/60295032/将军澳游泳池六旬汉遇溺昏迷-翌日不治	tragedy	A
 2025-11-16	將軍澳游泳池有67歲男子懷疑遇溺昏迷	https://news.tvb.com/tc/1134078-%E5%B0%87%E8%BB%8D%E6%BE%B3%E6%B8%B8%E6%B3%B3%E6%B1%A0%E6%9C%8967%E6%AD%B2%E7%94%B7%E5%AD%90%E6%87%B7%E7%96%91%E9%81%87%E6%BA%BA%E6%98%8F%E8%BF%B7	tragedy	A
@@ -413,8 +401,15 @@ var DATA_TRAGEDY = `
 2025-11-01	女童酒店戲水溺亡 兩企業被罰85萬人民幣	https://hk.on.cc/hk/bkn/cnt/news/20251101/bkn-20251101100314064-1101_00822_001.html	tragedy	A
 2025-10-21	驴友新疆徒步未开发区域溺亡，家属起诉搭子、文体局等索赔85万，法院：驳回	https://news.sina.cn/gn/2025-10-21/detail-infurpnr4448522.d.html?oid=1eDkZt1EimdkZwoTbRAMMuDusepzAY5Y.1130h&vt=4&cid=56261&node_id=56261	tragedy	A
 2025-10-21	赤柱圣士提反湾泳滩女泳客疑遇溺 获救半昏迷送院	https://global.hk01.com/突发/60287162/赤柱圣士提反湾泳滩女泳客疑遇溺-获救半昏迷送院	tragedy	A
+2025-10-21	機場貨機衝落海｜迪拜抵港貨機滑出跑道撞巡邏車 車上兩人墮海死亡(江瓔庭報道)		tragedy	A
 2025-10-21	機場兩死｜機管局：貨機撞爛鐵絲網與巡邏車同墮海 消防蛙人搜救兩人送院不治｜Yahoo		tragedy	A
 2025-10-21	枋寮漁港傳車輛墜海 駕駛不幸溺亡	https://www.msn.com/zh-tw/news/national/%E6%9E%8B%E5%AF%AE%E6%BC%81%E6%B8%AF%E5%82%B3%E8%BB%8A%E8%BC%9B%E5%A2%9C%E6%B5%B7-%E9%A7%95%E9%A7%9B%E4%B8%8D%E5%B9%B8%E6%BA%BA%E4%BA%A1/ar-AA1O1cGi?apiversion=v2&domshim=1&noservercache=1&noservertelemetry=1&batchservertelemetry=1&renderwebcomponents=1&wcseo=1	tragedy	A
+2025-10-20	突发！香港一架波音747货机意外坠海，2人死亡！		tragedy	A
+2025-10-20	機場貨機墮海｜機管局對兩名機場員工離世深表哀痛 盡力支援死者家屬	https://www.stheadline.com/breaking-news/3510154/%E6%A9%9F%E5%A0%B4%E8%B2%A8%E6%A9%9F%E5%A2%AE%E6%B5%B7%E6%A9%9F%E7%AE%A1%E5%B1%80%E5%B0%8D%E5%85%A9%E5%90%8D%E6%A9%9F%E5%A0%B4%E5%93%A1%E5%B7%A5%E9%9B%A2%E4%B8%96%E6%B7%B1%E8%A1%A8%E5%93%80%E7%97%9B-%E7%9B%A1%E5%8A%9B%E6%94%AF%E6%8F%B4%E6%AD%BB%E8%80%85%E5%AE%B6%E5%B1%AC	tragedy	A
+2025-10-20	機場死亡事故｜華航 99 年墜毀「反肚」釀 3 死 93 年降啟德墮海｜Yahoo	https://hk.news.yahoo.com/%E6%A9%9F%E5%A0%B4%E6%AD%BB%E4%BA%A1%E4%BA%8B%E6%95%85%EF%BD%9C%E8%8F%AF%E8%88%AA-99-%E5%B9%B4%E5%A2%9C%E6%AF%80%E3%80%8C%E5%8F%8D%E8%82%9A%E3%80%8D%E9%87%80-3-%E6%AD%BB-93-%E5%B9%B4%E9%99%8D%E5%95%9F%E5%BE%B7%E5%A2%AE%E6%B5%B7%EF%BD%9Cyahoo-024448524.html	tragedy	A
+2025-10-20	機場意外｜阿聯酋航空貨機降落機場滑落海 警方：一人死亡		tragedy	A
+2025-10-20	機場意外丨杜拜來港貨機衝落海 地勤車被撞墮海2人死亡	https://m.hkej.com/landing/mobarticle2/id/4226358/%E6%A9%9F%E5%A0%B4%E6%84%8F%E5%A4%96%E4%B8%A8%E6%9D%9C%E6%8B%9C%E4%BE%86%E6%B8%AF%E8%B2%A8%E6%A9%9F%E8%A1%9D%E8%90%BD%E6%B5%B7%20%E5%9C%B0%E5%8B%A4%E8%BB%8A%E8%A2%AB%E6%92%9E%E5%A2%AE%E6%B5%B72%E4%BA%BA%E6%AD%BB%E4%BA%A1	tragedy	A
+2025-10-20	杜拜抵港貨機降落期間衝出跑道 地勤車墮海 車上兩人被救起後不治	https://www.stheadline.com/breaking-news/3510071/%E6%9D%9C%E6%8B%9C%E6%8A%B5%E6%B8%AF%E8%B2%A8%E6%A9%9F%E9%99%8D%E8%90%BD%E6%9C%9F%E9%96%93%E8%A1%9D%E5%87%BA%E8%B7%91%E9%81%93-%E5%9C%B0%E5%8B%A4%E8%BB%8A%E5%A2%AE%E6%B5%B7-%E8%BB%8A%E4%B8%8A%E5%85%A9%E4%BA%BA%E8%A2%AB%E6%95%91%E8%B5%B7%E5%BE%8C%E4%B8%8D%E6%B2%BB	tragedy	B
 2025-10-19	女子上環墮海亡 跑步男落水救人扭傷腳送院	https://www.bastillepost.com/hongkong/article/15355324-女子上環墮海亡-跑步男落水救人扭傷腳送院	tragedy	A
 2025-10-19	60歲女子上環墮海亡 男子落水救人腳傷送院｜本地｜商業電台 881903	https://www.881903.com/news/local/2601762	tragedy	A
 2025-10-19	4人嘉義青雲瀑布玩水「1人溺水失蹤」 2小時後被找到不治	https://www.ettoday.net/news/20251019/3053066.htm	tragedy	A
@@ -426,15 +421,19 @@ var DATA_TRAGEDY = `
 2025-10-15	貼近自然竟奪命...竹北女嬰跌落幼兒園20公分生態池溺斃	https://news.housefun.com.tw/news/article/474616475170.html	tragedy	A
 2025-10-15	男子疑於將軍澳遇溺身亡(14:13) - 20251015 - 港聞- 即時新聞	https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20251015/s00001/1760507019552/%E7%94%B7%E5%AD%90%E7%96%91%E6%96%BC%E5%B0%87%E8%BB%8D%E6%BE%B3%E9%81%87%E6%BA%BA%E8%BA%AB%E4%BA%A1	tragedy	A
 2025-10-15	將軍澳男子遇溺 當場斃命	https://hk.on.cc/hk/bkn/cnt/news/20251015/bkn-20251015101819671-1015_00822_001.html	tragedy	A
+2025-10-15	将军澳男子堕海 救起证实死亡	https://hk.on.cc/cnt/news/20251015/bkn-20251015101819671-1015_00822_001_cn.html	tragedy	A
+2025-10-14	將軍澳日出康城對開男子墮海 獲救昏迷不治	https://www.singtao.ca/7301582/2025-10-14/news-%E9%8A%80%E8%A1%8C%E7%B6%93%E7%90%86%E6%98%A8%E6%99%9A%E5%8F%83%E5%8A%A0%E5%85%AC%E5%8F%B8%E6%B4%BB%E5%8B%95%E5%BE%8C%E5%A4%B1%E8%81%AF+%E4%BB%8A%E6%97%A9%E8%A2%AB%E7%99%BC%E7%8F%BE%E6%B5%AE%E5%B1%8D%E6%97%A5%E5%87%BA%E5%BA%B7%E5%9F%8E%E5%B0%8D%E9%96%8B%E6%B5%B7%E9%9D%A2/?variant=zh-hk	tragedy	A
+2025-10-12	青衣北橋男子墮海昏迷 送院不治 (17:36) - 20251012 - 港聞	https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20251012/s00001/1760256830696/%E9%9D%92%E8%A1%A3%E5%8C%97%E6%A9%8B%E7%94%B7%E5%AD%90%E5%A2%AE%E6%B5%B7%E6%98%8F%E8%BF%B7-%E9%80%81%E9%99%A2%E4%B8%8D%E6%B2%BB	tragedy	B
+2025-10-12	青衣北橋男子墮海昏迷 船家聞聲報警 水警助救起送院惜不治	https://www.hk01.com/突發/60284585/青衣北橋男子墮海昏迷-船家聞聲報警-水警助救起送院惜不治	tragedy	B
 2025-10-12	前州议员女儿度假村溺毙 警列猝死案处理	https://www.orientaldaily.com.my/news/society/2025/10/12/768108	tragedy	A
 2025-10-10	印度婦河邊洗澡突遭巨鱷拖落水溺斃 岸邊村民目睹全程驅趕無果	https://www.bastillepost.com/hongkong/article/15327888-印度婦河邊洗澡突遭巨鱷拖落水溺斃-岸邊村民目睹	tragedy	A
 2025-10-09	馬鞍山游泳池24歲男泳客疑遇溺 昏迷送院 危殆留醫	https://news.google.com/rss/articles/CBMi3wJBVV95cUxQSmhONGZsb1dmbzc5WkxrcktpU2JUNG5ibHdYaUtnbWpEbHFFZmd4RThROXFWWjBaZWYzd1pQdnhwdGV3djlvZmRFYlpJaVVxazI0Wm1YSzhtRUI3Zm5Ea3ZXRlFQTHgwaXlfQ3NtaVRTV0lobVlHM29NdzhfLWxwcmEwbkdDSVhxWDhxQ0tfTC0teWdab1NqT3BNSUREY2xtblRJWW5IMmhueGw3T1p0TEQtdmdNcGktNzZvMkt3eWNVVXlfeDFOSC1YSTlrMzNlaGFCMUYtWENJcWhwSTBvdVdpakJBTHVLNGZfSDJnRlozNnZqb1gxSkd3MTktaEtiQVZnQ0FmQVRDTThKTHZtek9yN2NhOWk4UFlTZjRtajJTRUY4U2ZpRmo3M25ubmlnM2pyaFVWbjNrc1pMTkRjanlPRFczcHJqVlN5ZG51ZFROOTBxblVNWk44RkxzbHc?oc=5	tragedy	A
 2025-10-09	操作起重機不慎 基隆港碼頭工人墮海溺斃	https://news.pchome.com.tw/society/ctinews/20251009/index-75997934934059309002.html	tragedy	A
-2025-10-09	66歲高向鵬意外昏迷10個月 謝雷心疼曝病況 ｜ 討論牆 ｜ LINE TODAY	https://today.line.me/tw/v3/reposts/article/l2vVQr3	tragedy	B
 2025-10-08	西澳父親因救落水兒童溺亡	https://www.epochtimes.com/b5/25/10/8/n14612232.htm/amp	tragedy	A
 2025-10-08	男子馬鞍山游泳池遇溺昏迷送院(22:09) - 20251008 - 港聞- 即時新聞	https://news.mingpao.com/ins/港聞/article/20251008/s00001/1759931179133/男子馬鞍山游泳池遇溺-昏迷送院	tragedy	A
 2025-10-08	男子在馬鞍山游泳池遇溺昏迷送院搶救｜本地｜商業電台 881903	https://www.881903.com/news/amp/local/2600235	tragedy	A
-2025-10-08	元朗奪命工傷｜七旬工起重機運鋼筋 疑機件故障致擊中頭部墮地亡	https://hk.news.yahoo.com/%E5%B1%AF%E9%96%80%E5%85%AC%E8%B7%AF%E4%B9%9D%E5%B7%B4%E8%BB%8A%E9%95%B7%E9%A7%95%E8%BB%8A%E6%9C%9F%E9%96%93%E6%9A%88%E5%80%92-%E7%8C%9B%E6%92%BC%E8%B7%AF%E7%89%8C-%E5%BA%A6%E8%A2%AB%E5%9B%B0-042247267.html	tragedy	A
+2025-10-08	小客車連人帶車墜海 經搶救７旬男仍不治亡	https://taiwanreports.com/archives/943152	tragedy	A
+2025-10-05	影／颱風外圍環流琉球籍膠筏返港途中男落海救起送醫不治| 時事	https://video.udn.com/news/1313321	tragedy	A
 2025-10-05	小琉球膠筏翻覆 漁民落海獲救送醫仍不治	https://tw.news.yahoo.com/%E5%B0%8F%E7%90%89%E7%90%83%E8%86%A0%E7%AD%8F%E7%BF%BB%E8%A6%86-%E6%BC%81%E6%B0%91%E8%90%BD%E6%B5%B7%E7%8D%B2%E6%95%91%E9%80%81%E9%86%AB%E4%BB%8D%E4%B8%8D%E6%B2%BB-073537829.html	tragedy	A
 2025-10-05	小伙河边喝茶时溺亡 涉事茶摊回应 护栏缺失引争议	https://news.china.com/socialgd/10000169/20251005/48880135.html	tragedy	A
 2025-10-05	信阳一小伙河边喝茶时溺亡，涉事茶摊回应-腾讯新闻	https://news.qq.com/rain/a/20251005A03FXF00	tragedy	A
@@ -453,11 +452,14 @@ var DATA_TRAGEDY = `
 2025-09-16	(有片)親身落水拍攝 難忘蔣璐霞險遇溺 林超賢無懼流言 務實求變 - 香港文匯網	https://www.wenweipo.com/a/202509/16/AP68c80e02e4b0d238cfd02cfd.html	tragedy	A
 2025-09-15	摸黑河边洗澡 原住民男遇溺失踪	https://www.chinapress.com.my/?p=4588519	tragedy	A
 2025-09-15	少女玩水溺斃！ 倖存者夢見亡友「邀我一起玩」嚇醒	https://www.ettoday.net/news/20250915/3033619.htm	tragedy	A
+2025-09-14	紅磡渡輪碼頭驚現男浮屍 警調查墮海原因	https://www.hk01.com/%E7%AA%81%E7%99%BC/60276207/%E7%B4%85%E7%A3%A1%E6%B8%A1%E8%BC%AA%E7%A2%BC%E9%A0%AD%E9%A9%9A%E7%8F%BE%E7%94%B7%E6%B5%AE%E5%B1%8D-%E6%AD%BB%E8%80%85%E8%BA%AB%E4%BB%BD%E5%BE%85%E6%9F%A5	tragedy	A
 2025-09-12	男子西環遇溺亡(11:33) - 20250912 - 港聞- 即時新聞	https://news.mingpao.com/ins/港聞/article/20250912/s00001/1757647856651/男子西環遇溺亡	tragedy	A
 2025-09-08	北投80歲阿公跌落「社區蓄水池」溺水 送醫不治身亡 ｜ EBC 東森新聞 ｜ LINE TODAY	https://today.line.me/tw/v3/article/Kwm5N30	tragedy	A
 2025-09-06	河邊釣魚救落水老婦 17歲少年溺亡	https://hk.on.cc/hk/bkn/cnt/news/20250906/bkn-20250906070213373-0906_00822_001.html	tragedy	A
 2025-09-05	尖沙咀內地漢墮海 送院證實不治	https://hk.on.cc/hk/bkn/cnt/news/20250905/bkn-20250905222518279-0905_00822_001.html	tragedy	A
 2025-09-04	大欖屋苑泳池男子遇溺 送院後不治	https://www.hkcd.com.hk/hkcdweb/content/2025/09/04/content_8712272.html	tragedy	A
+2025-09-03	鯉魚門男子疑墮海不治料為失蹤人士(21:38) - 20250903 - 港聞- 即時新聞	https://news.mingpao.com/ins/港聞/article/20250903/s00001/1756904557054/鯉魚門男子疑墮海不治-料為失蹤人士	tragedy	A
+2025-09-03	鯉魚門海傍道中對開有人墮海 消防救起惜不治 為兩日前失蹤漢	https://www.hk01.com/article/60272956?utm_source=01articlecopy&utm_medium=referral	tragedy	A
 2025-09-03	清大泳池驚傳溺水！男校友「漂浮水面」無呼吸心跳送醫ICU搶救 ｜ 太報 ｜ LINE TODAY	https://today.line.me/tw/v3/article/qo9YMvw	tragedy	A
 2025-09-03	清大泳池溺水！畢業校友「突昏厥」飄浮水面 急送醫搶救	https://news.google.com/rss/articles/CBMiT0FVX3lxTE5haDExZ0xQRHo4ekNSNkFFZzJFRFJGMUowNUVzZWtSQWtOckdQTGVDYkppQVZiVzNYUEhwNTVxcEVtWFE3d3Fwa0JlWC1CV2M?oc=5	tragedy	A
 2025-09-03	清大泳池傳溺水！校友昏迷「水中靜止約1分鐘」送醫搶命	https://www.knews.com.tw/news/BB485F8134F4A0285639C57E4AFE1F79	tragedy	A
@@ -468,18 +470,16 @@ var DATA_TRAGEDY = `
 2025-08-31	假期海邊野餐 少年戲水溺斃 ｜ 中國報 China Press	https://www.chinapress.com.my/20250831/%E5%81%87%E6%9C%9F%E6%B5%B7%E8%BE%B9%E9%87%8E%E9%A4%90-%E5%B0%91%E5%B9%B4%E6%88%8F%E6%B0%B4%E6%BA%BA%E6%AF%99/	tragedy	A
 2025-08-30	男子在三亚下海游泳溺亡，妻子当场崩溃大哭_无忧资讯	https://tw.yahoo.com/autos/video/影-人妻移民澳洲盼到台灣鳳梨-寶寶吃-口-好吃到拍桌-063119918.html?format=embed	tragedy	A
 2025-08-30	男子在三?下海游泳溺亡，妻子??崩?大哭_????	https://tw.yahoo.com/autos/video/%E5%BD%B1-%E4%BA%BA%E5%A6%BB%E7%A7%BB%E6%B0%91%E6%BE%B3%E6%B4%B2%E7%9B%BC%E5%88%B0%E5%8F%B0%E7%81%A3%E9%B3%B3%E6%A2%A8-%E5%AF%B6%E5%AF%B6%E5%90%83-%E5%8F%A3-%E5%A5%BD%E5%90%83%E5%88%B0%E6%8B%8D%E6%A1%8C-063119918.html?format=embed	tragedy	A
-2025-08-29	桂林龍脊峽漂流點｜兩人「離隊」遊玩 男子救落水女子雙雙溺亡	https://www.stheadline.com/realtime-china/3494567/桂林龍脊峽漂流點兩人離隊遊玩-男子救落水女子雙雙溺亡	tragedy	A
 2025-08-28	海南三亞有男子下海游泳遇溺 妻子崩潰痛哭：他非要去	https://www.hk01.com/即時中國/60270831/海南三亞有男子下海游泳遇溺-妻子崩潰痛哭-他非要去	tragedy	A
 2025-08-28	桂林龍脊峽漂流點｜兩人「離隊」遊玩 男子救落水女子雙雙溺亡	https://ctinews.com/news/items/M9n63QKqWR	tragedy	A
 2025-08-28	新州華醫出海遇巨浪落水 遭自家船撞亡		tragedy	A
 2025-08-28	屯門加多利灣泳灘女泳客遇溺 獲救昏迷送院	https://tw.news.yahoo.com/女大生返家途中自撞彩券行-昏迷送醫男友目睹全程-024553452.html	tragedy	A
-2025-08-28	上水游泳池6旬女泳客怀疑遇溺 救生员救起送院治理	https://www.blocktempo.com/openai-chatgpt-suicide-lawsuit-ethics/	tragedy	A
 2025-08-27	男子三亞下海游泳遇溺 妻子崩潰痛哭--萬維讀者網	https://news.creaders.net/society/2025/08/27/2908703.html	tragedy	A
 2025-08-27	澳洲遇溺死亡人數增 近半兒童畢業前無法遊 50 米	https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/drowning-deaths-surge-in-australia-nearly-half-of-children-unable-to-swim-50-metres-before-finishing-school/githlop61	tragedy	A
 2025-08-27	加多利灣泳灘女泳客懷疑遇溺昏迷 - 香港文匯網	https://www.wenweipo.com/a/202508/27/AP68ae8349e4b0b662de20b759.html	tragedy	A
-2025-08-27	加多利灣泳灘八旬女泳客疑遇溺 昏迷送院	https://www.hk01.com/article/60270406?utm_source=01articlecopy&utm_medium=referral	tragedy	A
 2025-08-27	上水游泳池6旬女泳客懷疑遇溺 救生員救起送院治理	https://hk.on.cc/hk/bkn/cnt/news/20250827/bkn-20250827080506897-0827_00822_001.html	tragedy	A
 2025-08-26	白石角海濱長廊女子疑遇溺 消防救起 昏迷送院	https://www.hk01.com/突發/60270050/白石角海濱長廊女子疑遇溺-消防救起-昏迷送院	tragedy	A
+2025-08-26	大埔白石角女子墮海 送院搶救不治	https://hk.on.cc/hk/bkn/cnt/news/20250826/mobile/bkn-20250826070932354-0826_00822_001_cn.html	tragedy	B
 2025-08-26	8歲華遊客PP群島溺斃 泰警介入調查	https://hk.on.cc/hk/bkn/cnt/news/20250826/bkn-20250826140537838-0826_00822_001.html	tragedy	A
 2025-08-25	埃及校外活動釀悲劇 6生溺斃知名海灘24傷	https://www.worldjournal.com/wj/amp/story/121488/8961445	tragedy	A
 2025-08-24	海灘學生大規模溺水事故 致6死28傷	https://hk.on.cc/hk/bkn/cnt/intnews/20250824/bkn-20250824070318818-0824_00992_001.html	tragedy	A
@@ -489,6 +489,7 @@ var DATA_TRAGEDY = `
 2025-08-22	托兒所1歲女童溺亡案 父母誓言控經營者疏忽	https://www.singtaousa.com/2025-10-15/%E6%89%98%E5%85%92%E6%89%801%E6%AD%B2%E5%A5%B3%E7%AB%A5%E6%BA%BA%E4%BA%A1%E6%A1%88-%E7%88%B6%E6%AF%8D%E8%AA%93%E8%A8%80%E6%8E%A7%E7%B6%93%E7%87%9F%E8%80%85%E7%96%8F%E5%BF%BD/5354174	tragedy	A
 2025-08-22	女子墮日本驚濤海岸命懸一線 陝西漢捨身爬崖落水救人	https://www.singtaousa.com/2025-09-17/%E5%A5%B3%E5%AD%90%E5%A2%AE%E6%97%A5%E6%9C%AC%E9%A9%9A%E6%BF%A4%E6%B5%B7%E5%B2%B8%E5%91%BD%E6%87%B8%E4%B8%80%E7%B7%9A-%E9%99%9D%E8%A5%BF%E6%BC%A2%E6%8D%A8%E8%BA%AB%E7%88%AC%E5%B4%96%E8%90%BD%E6%B0%B4/5332215	tragedy	A
 2025-08-22	8歲女童被鄰居擅自帶去長江游泳溺亡 家屬批未全力施救索賠109萬	https://www.hk01.com/即時中國/60269091/8歲女童被鄰居擅自帶去長江游泳溺亡-家屬批未全力施救索賠109萬	tragedy	A
+2025-08-21	灣仔金紫荊廣場對開男子墮海 昏迷送院不治	https://hk.on.cc/hk/bkn/cnt/news/20250821/bkn-20250821063745801-0821_00822_001.html	tragedy	B
 2025-08-21	湖北襄阳一网红水域有儿童不幸溺亡，救援人员：小孩坐在充气小鸭子上掉下来，家长没抓住	https://i.ifeng.com/c/8lzpNvdGyjh	tragedy	A
 2025-08-21	士嘉堡一父陪子遊泳遇溺 送院證實死亡	https://www.singtao.ca/7247032/2025-08-21/news-士嘉堡一父陪子遊泳遇溺 送院證實死亡/	tragedy	A
 2025-08-21	中年男子灣仔金紫荊廣場對開海面遇溺 消防救起 昏迷送院搶救	https://www.hk01.com/突發/60268608/中年男子灣仔金紫荊廣場對開海面遇溺-消防救起-昏迷送院搶救	tragedy	A
@@ -499,7 +500,6 @@ var DATA_TRAGEDY = `
 2025-08-18	有片东张西望报料 | 一号风球下石澳泳滩泳客遇溺 救生员风高浪急下出动拯救 - 东张+	https://www.mytvsuper.com/sc/scoopplus/scoop/reports/15770663101641/有片東張西望報料---一號風球下石澳泳灘泳客遇溺--救生員風高浪急下出動拯救	tragedy	A
 2025-08-17	石澳泳灘游水遇溺 男子送院救治	https://hk.on.cc/hk/bkn/cnt/news/20250817/bkn-20250817161407029-0817_00822_001.html	tragedy	A
 2025-08-17	石澳泳灘一號風球「紅旗」下男子遇溺一度昏迷 救生員築人鏈拯救	https://www.hk01.com/%E7%AA%81%E7%99%BC/60267452/%E7%9F%B3%E6%BE%B3%E6%B3%B3%E7%81%98%E4%B8%80%E8%99%9F%E9%A2%A8%E7%90%83-%E7%B4%85%E6%97%97-%E4%B8%8B%E7%94%B7%E5%AD%90%E9%81%87%E6%BA%BA%E4%B8%80%E5%BA%A6%E6%98%8F%E8%BF%B7-%E6%95%91%E7%94%9F%E5%93%A1%E7%AF%89%E4%BA%BA%E9%8F%88%E6%8B%AF%E6%95%91	tragedy	A
-2025-08-15	泰國長公主昏迷2年多！近期嚴重血液感染	https://news.ltn.com.tw/news/world/breakingnews/5145187	tragedy	B
 2025-08-14	陳鍵鋒無懼捲潛水學員溺斃風波影響 赴沙巴潛水新樣曝光變肥大叔	https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60266245/%E9%99%B3%E9%8D%B5%E9%8B%92%E7%84%A1%E6%87%BC%E6%8D%B2%E6%BD%9B%E6%B0%B4%E5%AD%B8%E5%93%A1%E6%BA%BA%E6%96%83%E9%A2%A8%E6%B3%A2%E5%BD%B1%E9%9F%BF-%E8%B5%B4%E6%B2%99%E5%B7%B4%E6%BD%9B%E6%B0%B4%E6%96%B0%E6%A8%A3%E6%9B%9D%E5%85%89%E8%AE%8A%E8%82%A5%E5%A4%A7%E5%8F%94	tragedy	A
 2025-08-14	屯門新圍苑男工人墮水缸 手臂卡去水口遇溺送院 與死神搏鬥近半月離世	https://www.singtao.ca/7240217/2025-08-14/news-%E5%B1%AF%E9%96%80%E6%96%B0%E5%9C%8D%E8%8B%91%E7%94%B7%E5%B7%A5%E4%BA%BA%E5%A2%AE%E6%B0%B4%E7%BC%B8+%E6%89%8B%E8%87%82%E5%8D%A1%E5%8E%BB%E6%B0%B4%E5%8F%A3%E9%81%87%E6%BA%BA%E9%80%81%E9%99%A2%C2%A0%E8%88%87%E6%AD%BB%E7%A5%9E%E6%90%8F%E9%AC%A5%E8%BF%91%E5%8D%8A%E6%9C%88%E9%9B%A2%E4%B8%96/	tragedy	A
 2025-08-13	麗都灣泳灘16歲女遇溺 昏迷送院	https://hk.on.cc/hk/bkn/cnt/news/20250813/bkn-20250813165327535-0813_00822_001.html	tragedy	A
@@ -509,6 +509,7 @@ var DATA_TRAGEDY = `
 2025-08-13	淺水灣泳灘男泳客遇溺身亡	https://www.hk01.com/突發/60266030	tragedy	A
 2025-08-13	淺水灣泳灘男子晨泳期間遇溺 當場氣絕	https://hk.on.cc/hk/bkn/cnt/news/20250813/bkn-20250813065651191-0813_00822_001.html	tragedy	A
 2025-08-13	北角海面驚現數日大女嬰浮屍 身份原因待查	https://hk.on.cc/hk/bkn/cnt/news/20250813/bkn-20250813162941850-0813_00822_001.html	tragedy	C
+2025-08-13	(鰂魚涌男疑墮海不治 料為失蹤人士)	https://hkfeature.com/local/%E8%97%9D%E8%A1%93%E9%A4%A8%E5%A4%9C%E6%9B%B4%E4%BF%9D%E5%AE%89%E6%9C%AA%E8%83%BD%E6%89%93%E6%9C%80%E5%BE%8C%E4%B8%80%E9%90%98-%E9%81%BA%E5%AD%80%E8%B3%AA%E7%96%91%E5%85%AC%E5%8F%B8%E7%96%8F%E5%BF%BD/	tragedy	B
 2025-08-10	酒店戲水池底管道扯腳 6歲女童溺斃	https://hk.on.cc/hk/bkn/cnt/news/20250810/bkn-20250810080020983-0810_00822_001.html	tragedy	A
 2025-08-07	摩理臣山游泳池男子遇溺 獲救昏迷送院	https://hk.on.cc/hk/bkn/cnt/news/20250807/bkn-20250807144607674-0807_00822_001.html	tragedy	A
 2025-08-02	香港仔24歲女疑失足墮海 及時獲泳客救起 腳傷送院	https://www.hk01.com/article/60262964?utm_source=01articlecopy&utm_medium=referral	tragedy	A
@@ -517,12 +518,14 @@ var DATA_TRAGEDY = `
 2025-07-22	將軍澳維景灣畔女子疑遇溺昏迷 送院搶救	https://www.hk01.com/article/60259144?utm_source=01articlecopy&utm_medium=referral	tragedy	A
 2025-07-12	檢無人機時掉進海中 中國女遊客溺斃	https://hk.on.cc/hk/bkn/cnt/intnews/20250712/bkn-20250712040027384-0712_00992_001.html	tragedy	A
 2025-07-12	內地年約3萬兒童溺斃 農村死亡率高城市5倍	https://www.singtao.ca/7208055/2025-07-12/news-%E5%85%A7%E5%9C%B0%E5%B9%B4%E7%B4%843%E8%90%AC%E5%85%92%E7%AB%A5%E6%BA%BA%E6%96%83++%E8%BE%B2%E6%9D%91%E6%AD%BB%E4%BA%A1%E7%8E%87%E9%AB%98%E5%9F%8E%E5%B8%825%E5%80%8D/	tragedy	A
+2025-07-10	紅磡海面男子墮海 消防救上岸證實已死亡	https://www.stheadline.com/breaking-news/3472189/%E7%B4%85%E7%A3%A1%E6%B5%B7%E9%9D%A2%E7%94%B7%E5%AD%90%E5%A2%AE%E6%B5%B7-%E6%B6%88%E9%98%B2%E6%95%91%E4%B8%8A%E5%B2%B8%E8%AD%89%E5%AF%A6%E5%B7%B2%E6%AD%BB%E4%BA%A1	tragedy	A
 2025-07-09	清水灣二灘男泳客疑遇溺 救生員救起昏迷送院亡	https://www.hk01.com/article/60255084?utm_source=01articlecopy&utm_medium=referral	tragedy	A
 2025-07-08	長洲東灣泳灘女泳客疑遇溺 昏迷不醒 由直升機送院	https://www.hk01.com/article/60254487?utm_source=01articlecopy&utm_medium=referral	tragedy	A
 2025-07-08	新店溺水案救援翻船1消防員送醫搶救不治| 社會	https://www.cna.com.tw/news/asoc/202507080407.aspx	tragedy	A
 2025-07-08	勇消吳恩碩救人溺水「遭壓湖底」 醫師：打35 強心針仍宣告不治	http://www.msn.com/zh-tw/news/other/勇消吳恩碩救人溺水-遭壓湖底-醫師-打35強心針仍宣告不治/ar-AA1IbYk6?apiversion=v2&domshim=1&noservercache=1&noservertelemetry=1&batchservertelemetry=1&renderwebcomponents=1&wcseo=1	tragedy	A
 2025-07-05	東平洲中年婦遇溺 送院不治	https://www.stheadline.com/breaking-news/3470765/%E6%9D%B1%E5%B9%B3%E6%B4%B2%E4%B8%AD%E5%B9%B4%E5%A9%A6%E9%81%87%E6%BA%BA-%E9%80%81%E9%99%A2%E4%B8%8D%E6%B2%BB	tragedy	A
 2025-06-26	蒲台島海面垂釣意外墮海 釣魚郎遇溺送院亡	https://hk.on.cc/hk/bkn/cnt/news/20250626/bkn-20250626183624422-0626_00822_001.html	tragedy	A
+2025-06-14	西區中山紀念公園對開女子墮海 消防救起送院搶救不治	https://www.hk01.com/article/60247617?utm_source=01articlecopy&utm_medium=referral	tragedy	B
 2025-06-10	获救者回应60岁老人救人不幸溺亡 ：太对不起叔叔了	https://cj.sina.cn/articles/view/5953741034/v162dee0ea06702j3z8?froms=ggmp&vt=4	tragedy	A
 2025-06-10	小琉球「掀3.5公尺浪」打翻漁船 51歲漁民落水不治	https://tw.news.yahoo.com/%E5%B0%8F%E7%90%89%E7%90%83-%E6%8E%803-5%E5%85%AC%E5%B0%BA%E6%B5%AA-%E6%89%93%E7%BF%BB%E6%BC%81%E8%88%B9-51%E6%AD%B2%E6%BC%81%E6%B0%91%E8%90%BD%E6%B0%B4%E4%B8%8D%E6%B2%BB-100500867.html	tragedy	A
 2025-06-10	60岁老人勇救落水父子后体力透支溺亡：离退休仅剩23天，儿子刚刚结婚	https://www.sohu.com/a/941333280_120388781?edtsign=C4F2FC6F3C61943551660216189E69F64BFFDBD6&edtcode=GlpUypdz%2Fo7EEJFbmXnCRA%3D%3D&scm=thor.280_14-200000.0.0.&spm=smpc.home.top-news2.17.1759676400020A5oXoZw_1467&_trans_=060008_lym	tragedy	A
@@ -538,20 +541,20 @@ var DATA_TRAGEDY = `
 2025-04-26	三亞遊客非遊覽區域躍入海中遇溺亡 官方排除他殺	https://www.stheadline.com/realtime-china/3450429/%E4%B8%89%E4%BA%9E%E9%81%8A%E5%AE%A2%E9%9D%9E%E9%81%8A%E8%A6%BD%E5%8D%80%E5%9F%9F%E8%BA%8D%E5%85%A5%E6%B5%B7%E4%B8%AD%E9%81%87%E6%BA%BA%E4%BA%A1-%E5%AE%98%E6%96%B9%E6%8E%92%E9%99%A4%E4%BB%96%E6%AE%BA	tragedy	A
 2025-04-23	阿翔女兒飯店泳池溺水！倒頭栽進水裡「沒人發現」 Grace急跳水搶救| 三立新聞網	https://today.line.me/tw/v3/article/vX9RyWK	tragedy	A
 2025-04-23	阿翔女兒飯店泳池溺水！倒頭栽進水裡「沒人發現」 Grace急跳水搶救	https://news.google.com/rss/articles/CBMiSEFVX3lxTE1jb0g4aFFwNGd0NndQS1B6Mzg2VndNTThrY2xOMzd5aC1iRURBdXlzRnZ2WHVleEVsYjNvV0x0dVBPYnVYV3VFQtIBTEFVX3lxTFBveEN1N2x0MXhuclFzQVZQYk1HYkp3T2FZb19QOXBDSUtjQ013bFY1TWFUTlZnb25fVUh5ODdwY21McHRjNGliSXcwM3M?oc=5	tragedy	A
-2025-04-09	內地女星因心臟驟停成植物人 昏迷3個月奇跡甦醒	https://www.singtao.ca/7115682/2025-04-09/news-%E5%85%A7%E5%9C%B0%E5%A5%B3%E6%98%9F%E5%9B%A0%E5%BF%83%E8%87%9F%E9%A9%9F%E5%81%9C%E6%88%90%E6%A4%8D%E7%89%A9%E4%BA%BA++%E6%98%8F%E8%BF%B73%E5%80%8B%E6%9C%88%E5%A5%87%E8%B7%A1%E7%94%A6%E9%86%92/	tragedy	B
-2025-04-09	28歲女星過勞心臟驟停！成植物人「昏迷3月奇蹟甦醒」	https://ent.ltn.com.tw/news/breakingnews/5006518	tragedy	B
 2025-04-01	將軍澳中年婦遇溺 送院命殞	https://hk.on.cc/hk/bkn/cnt/news/20250401/bkn-20250401200741862-0401_00822_001.html	tragedy	A
+2025-03-26	荃灣碼頭對開海面男子墮海 送院搶救不治	https://www.hk01.com/article/60223420?utm_source=01articlecopy&utm_medium=referral	tragedy	B
 2025-03-14	坪洲碼頭女子登渡輪時失足墮海 獲消防救起惜不治	https://www.hk01.com/article/60219667?utm_source=01articlecopy&utm_medium=referral	tragedy	A
 2025-03-13	21歲青年浮屍上水梧桐河 警列「屍體發現」處理	https://www.hk01.com/article/60219522?utm_source=01articlecopy&utm_medium=referral	tragedy	A
 2025-03-12	人倫悲劇！妻助夫自殺被訴 審理期間輕生亡判決不受理	https://news.ltn.com.tw/news/society/breakingnews/4977944	tragedy	A
 2025-03-09	誤入蜿蜒「蛇洞」潛水客、教練溺斃沖繩 專家揭危險真相：恐找不到出口	http://www.msn.com/zh-tw/entertainment/news/%E8%88%87%E5%B0%8F%E9%AC%BC%E7%BD%B9%E5%90%8C%E7%97%85-%E5%90%8D%E5%98%B4%E6%98%94-%E4%B8%BB%E5%8B%95%E8%84%88%E5%89%9D%E9%9B%A214%E5%85%AC%E5%88%86-%E6%9C%80%E6%96%B0%E7%8F%BE%E7%8B%80%E6%9B%9D%E5%85%89/ar-AA1JND9V?apiversion=v2&noservercache=1&domshim=1&renderwebcomponents=1&wcseo=1&batchservertelemetry=1&noservertelemetry=1	tragedy	A
 2025-03-08	安達臣道冧天秤奪命慘劇 死者家屬向精進等7公司索償	https://news.google.com/rss/articles/CBMiuwNBVV95cUxPRGpxVVFLbnRLVkZqRnVUSTNTN3BzV2QyeXJfZmc2RG1leEl1RldzX0ZmY3dzWXFVcF9lYkM1SEI3NjZfUHZEeThWMTJrMUZHemlxelRKbzlXTmI1aTJqMHRoUEVNSzZndC1RZnVGU0FhVWJZRTVLbDc1WnVGVkk1b3AwN0hKZUxzTkJkSDBQMGx6Rm5MUDRNTDFXZmxpUFQzV2VEMFBRZFNaZ0JwY3ZpWTJ3VXZPSTl0dzNQTUtWbkNaTWNlYjVsTUJxcmF3amk2TVZwQmN3S05OOGRpM1kxZkFpaG1RdFd0dEF2QTc1YjY0UE1fakxmaU9sSzI3ZmtncVFaeDdoRzk0N2ZLamZucUhxQWZLalk0UWFxNVV0RlhLMVpfQkZ4SkRBOTNMcnBqMEo2b1lxOWZnNlEyYUFxeU5tcUpQR2dsd0dnTU5oQnlfUEpRQnotQmpIenZEQmVfM0F4REZ4VTJkUHdWZ0R2MTgwdExWd1NOOXRBQzNwQTIzVkU5djJzUFZ6STV1RTU0Y2h5YlFXQ1F5QnhJVkk0WFk1OW90d2pxdk5yNTJZNlo2emE1TEloMFZMVQ?oc=5	tragedy	A
 2025-03-08	大浪灣泳灘男子被困石隙 當場不治	https://www.hk01.com/article/60217669?utm_source=01articlecopy&utm_medium=referral	tragedy	A
-2025-02-14	昏迷前救全車乘客 司機成植物人卻不屬工傷？ 旅遊巴公司願補償	https://www.hk01.com/article/1103104?utm_source=01articlecopy&utm_medium=referral	tragedy	A
+2025-02-19	坪洲七旬翁墮海昏迷 送院不治	https://hk.on.cc/hk/bkn/cnt/news/20250219/bkn-20250219115833973-0219_00822_001.html	tragedy	B
 2025-02-13	屯門舊咖啡灣越南女遇溺 救生員救起急救 送院死亡	https://news.google.com/rss/articles/CBMi5gJBVV95cUxNd2J2ZTRxT0FOdTZFYTBzbld2Nkt4UlZkSkZRRW1wa1RXNUpZTFhkblM2UDFHNDlVM0FmZjFqNnkzb2JhX3JVUURPbEt6cnlyRFBVeU1uaTFHTUJBdW5xTHJiS281eGJMcVlDTlJobFctVV9qT3Fwc19RbGY4TTE0bVduYTNfZ25RT1JuemRSZ3NWbUtJSUJydmNNU1FmS3NiaXdralhHMEVoS0c1SlNsTXFpeTl2QnRRNWJ4dkpmeEdkY2oyZ1l3OGdFQUZmUjhtTEN2ZGt1LWVaLWRPRlR1V0pYMmY4ek1BU1VkdDZoMVNsYnJWMzBoYmxNUHM4eXNqd013NGl0cFlsNHNHdG1SbncxcVI4akM2Q1U5SS1ZeHlhS19WNXJITmVXcDl6V1JxcUxhOTBLVU5tUUpObjFtZnFxVkZvNkt4a3JoTDBSN2I1Sm9PVVRGV3lTbTZaNnhEQU9lNnhB?oc=5	tragedy	A
 2025-02-09	民都魯7歲男童溺斃水池 警方排除刑事成分	https://news.seehua.com/post/1367528	tragedy	A
 2025-02-03	女童縫針心臟驟停涉虐兒 控方申交高院處理 仁濟2員工續准保釋	https://hk.on.cc/hk/bkn/cnt/news/20250203/bkn-20250203163221767-0203_00822_001.html	tragedy	A
 2025-02-01	金山郊野公园一部车堕九龙水塘 警方怀疑有人遇溺	https://news.tvb.com/sc/811581-金山郊野公园一部车堕九龙水塘警方怀疑有人遇溺	tragedy	A
+2025-01-25	為拍片放上網丟命！25歲男躍下15米高瀑布慘溺斃 遺體5天後尋回	https://www.hk01.com/article/1096783?utm_source=01articlecopy&utm_medium=referral	tragedy	A
 2025-01-12	警员开车遭急流冲走 失踪两天证实遇溺	https://www.8tvnews.my/localnews/jingyuankaichezaojiliuchongzou-shizongliangtianzhengshiyuni/	tragedy	A
 2025-01-10	古晋住宅区惨剧 少年凌晨猝亡警方介入	https://news.seehua.com/post/1381311	tragedy	B
 2025-01-09	西貢海面現女浮屍 警查原因	http://www.hk01.com/article/1092186?utm_source=01articlecopy&utm_medium=referral	tragedy	A
@@ -561,6 +564,7 @@ var DATA_TRAGEDY = `
 2024-11-28	貴州13歲男童失聯5日河邊發現遺體溺亡 父：每日淩晨3點起床背書	https://www.hk01.com/article/1080091?utm_source=01articlecopy&utm_medium=referral	tragedy	A
 2024-11-23	屯門蝴蝶灣泳灘老翁疑遇溺昏迷 救生員救起送院	https://www.hk01.com/article/1078703?utm_source=01articlecopy&utm_medium=referral	tragedy	A
 2024-11-14	青衣男子墮海 泳客發現救起報警 送院後證實不治	https://www.hk01.com/article/1075882?utm_source=01articlecopy&utm_medium=referral	tragedy	A
+2024-11-14	桃芝颱風｜青衣男子墮海 送院不治	https://www.stheadline.com/breaking-news/3401281/%E6%A1%83%E8%8A%9D%E9%A2%B1%E9%A2%A8%E9%9D%92%E8%A1%A3%E7%94%B7%E5%AD%90%E5%A2%AE%E6%B5%B7-%E9%80%81%E9%99%A2%E4%B8%8D%E6%B2%BB	tragedy	B
 2024-10-28	瀑布灣女屍案｜公園一女子倒斃瀑布底 疑遇溺死亡 - 東張+	https://www.mytvsuper.com/tc/scoopplus/news/headlines/14144044241097/即時新聞-瀑布灣女屍案-公園一女子倒斃瀑布底-疑遇溺死亡	tragedy	A
 2024-10-24	石澳泳灘35歲男釣魚墮海送院不治 友人親睹欲救無從	https://www.hk01.com/article/1069498?utm_source=01articlecopy&utm_medium=referral	tragedy	B
 2024-10-16	10岁男童石澳泳滩 遇溺 救生员1分钟内迅速救人 获赞：全球最强救生团队	https://www.stheadline.com/zh-hans/columnists/stbusiness/501300089/10岁男童石澳泳滩-遇溺-救生员1分钟内迅速救人-获赞全球最强救生团队	tragedy	A
@@ -572,13 +576,14 @@ var DATA_TRAGEDY = `
 2024-09-29	葵涌永順街海邊現馬騮浮屍 惹有人墮海疑雲 猴屍交食環署處理	https://www.hk01.com/article/1061428?utm_source=01articlecopy&utm_medium=referral	tragedy	A
 2024-09-26	灣仔海濱女子墮海 送院不治	https://www.stheadline.com/breaking-news/3386243/%E7%81%A3%E4%BB%94%E6%B5%B7%E6%BF%B1%E5%A5%B3%E5%AD%90%E5%A2%AE%E6%B5%B7-%E9%80%81%E9%99%A2%E4%B8%8D%E6%B2%BB	tragedy	B
 2024-09-25	長洲東灣泳灘男子疑遇溺昏迷 與妻周末渡假獨自游水出意外	https://www.hk01.com/article/1060489?utm_source=01articlecopy&utm_medium=referral	tragedy	A
-2024-09-19	1岁女童「倒竖葱」跌入浴盆 遇溺 医生警告：5cm水深、2分钟足以致儿童溺亡	https://www.stheadline.com/zh-hans/columnists/stbusiness/501299893/1歲女童倒豎葱跌入浴盆-遇溺-醫生警告5cm水深2分鐘足以致兒童溺亡	tragedy	A
 2024-09-13	屯門蝴蝶灣泳灘男泳客遇溺 昏迷送院搶救	https://www.hk01.com/article/1056938?utm_source=01articlecopy&utm_medium=referral	tragedy	A
 2024-09-09	大埔龍尾泳灘男子疑練浮潛遇溺 一度昏迷送院搶救	https://www.hk01.com/article/1055730?utm_source=01articlecopy&utm_medium=referral	tragedy	A
 2024-09-08	直升機後送！五星飯店泳池溺水 9歲童命危	https://news.tvbs.com.tw/local/2611679	tragedy	A
 2024-09-08	內地27歲健身男網紅意外溺亡 擁10萬粉絲 曾獲多個健體比賽冠軍	https://www.hk01.com/article/1055424?utm_source=01articlecopy&utm_medium=referral	tragedy	A
 2024-09-07	屯門瑜翠園對開泳灘男子載浮載沉 救起證實當場不治	https://www.hk01.com/%E7%AA%81%E7%99%BC/1055272/%E5%B1%AF%E9%96%80%E7%91%9C%E7%BF%A0%E5%9C%92%E5%B0%8D%E9%96%8B%E6%B3%B3%E7%81%98%E7%94%B7%E5%AD%90%E8%BC%89%E6%B5%AE%E8%BC%89%E6%B2%89-%E6%95%91%E8%B5%B7%E8%AD%89%E5%AF%A6%E7%95%B6%E5%A0%B4%E4%B8%8D%E6%B2%BB	tragedy	A
 2024-09-02	遊日本沖繩宮古島樂極生悲：65歲中國男玩浮潛 落水僅20分鐘溺斃	https://www.hk01.com/article/1053494?utm_source=01articlecopy&utm_medium=referral	tragedy	A
+2024-08-22	尖東男子墮海 送院不治 (12:16) - 20240822 - 港聞	https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20240822/s00001/1724299906613/%E5%B0%96%E6%9D%B1%E7%94%B7%E5%AD%90%E5%A2%AE%E6%B5%B7-%E9%80%81%E9%99%A2%E4%B8%8D%E6%B2%BB	tragedy	B
+2024-08-21	上環港澳碼頭對開老婦墮海昏迷 獲救送院惟終證不治	https://www.hk01.com/article/1049789?utm_source=01articlecopy&utm_medium=referral	tragedy	A
 2024-08-05	一男童疑竹灣酒店泳池遇溺	https://www.tdm.com.mo/zh-hant/news-detail/993829?lang=zh&date=2024-08-05&isvideo=true&shortvideo=0&category=all	tragedy	A
 2024-08-04	西貢甕缸灣42歲男遊船河 游泳時遇溺嗌救命 昏迷送院亡	https://www.hk01.com/article/1044582?utm_source=01articlecopy&utm_medium=referral	tragedy	A
 2024-08-02	据报52岁香港男子周三布吉芭东海滩遇溺亡 其子欲救不果	https://news.tvb.com/sc/822467-据报52岁香港男子周三布吉芭东海滩遇溺亡其子欲救不果	tragedy	A
@@ -593,6 +598,7 @@ var DATA_TRAGEDY = `
 2024-05-18	大馬網紅夫妻2歲兒 酒店泳池溺水不治 - 国内 - 全国综合	https://www.sinchew.com.my/news/20240518/nation/5617342?variant=zh-hant	tragedy	A
 2024-05-10	發燒｜5歲女童浸浴溺斃！即睇8大降溫須知 退熱貼、沖涼只能治標	https://www.hk01.com/article/1018262?utm_source=01articlecopy&utm_medium=referral	tragedy	A
 2024-05-01	五一假期菲女偕友赴屯門舊咖啡灣泳灘燒烤 落水玩耍遇溺昏迷命危	https://www.hk01.com/article/1015493?utm_source=01articlecopy&utm_medium=referral	tragedy	A
+2024-04-15	鴨脷洲墮海少女 留醫2天不治	https://paper.hket.com/article/3742727?r=cpsdlc	tragedy	A
 2024-04-02	大角咀新油麻地避風塘女子墮海 消防撈起證實不治	https://www.hk01.com/article/1006240?utm_source=01articlecopy&utm_medium=referral	tragedy	A
 2024-03-29	赤鱲角海面現男子浮屍 消防撈起身份待確定	https://hk.on.cc/hk/bkn/cnt/news/20240329/bkn-20240329110336324-0329_00822_001.html	tragedy	A
 2024-03-26	4歲童浴缸暈倒 母涉虐兒保釋候訊	https://paper.hket.com/article/3731388?r=cpsdlc	tragedy	A
@@ -616,7 +622,9 @@ var DATA_TRAGEDY = `
 2023-10-12	男童泳池溺水！救生員恰巧不在 掙扎7分鐘無人救援慘死	https://www.setn.com/news/1366241	tragedy	A
 2023-10-06	深諳水性離奇遇溺 婦女送院不治 ｜ 聯合早報網	https://www.zaobao.com/news/singapore/story20231006-1440107	tragedy	A
 2023-10-06	女遊客溺亡！涉事景區回應	https://portal.sina.com.hk/news-china/sina/2023/10/06/557914/女遊客溺亡！涉事景區回應/	tragedy	A
+2023-10-01	西環青年墮海 送院不治 (15:52) - 20231001 - 港聞	https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20231001/s00001/1696139347496/%E8%A5%BF%E7%92%B0%E9%9D%92%E5%B9%B4%E5%A2%AE%E6%B5%B7-%E9%80%81%E9%99%A2%E4%B8%8D%E6%B2%BB	tragedy	B
 2023-09-15	(女子西環懷疑遇溺 送院不治)	https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20230915/s00001/1694751533239/%E5%A5%B3%E5%AD%90%E5%80%92%E6%96%83%E8%88%82%E7%A3%A1%E8%A7%92%E7%9F%B3%E7%81%98	tragedy	A
+2023-09-13	西貢斬竹灣生日船P 男子疑拍照時墮海 黃宜洲近岸救起證實不治	https://www.hk01.com/%E7%AA%81%E7%99%BC/940713/%E8%A5%BF%E8%B2%A2%E6%96%AC%E7%AB%B9%E7%81%A3%E7%94%9F%E6%97%A5%E8%88%B9p-%E7%94%B7%E5%AD%90%E7%96%91%E6%8B%8D%E7%85%A7%E6%99%82%E5%A2%AE%E6%B5%B7-%E9%BB%83%E5%AE%9C%E6%B4%B2%E8%BF%91%E5%B2%B8%E6%95%91%E8%B5%B7%E8%AD%89%E5%AF%A6%E4%B8%8D%E6%B2%BB	tragedy	A
 2023-09-11	觀塘游泳池41歲男泳客遇溺 吐血昏迷送院搶救	https://www.hk01.com/article/939759?utm_source=01articlecopy&utm_medium=referral	tragedy	A
 2023-09-08	張衛健做孝順仔陪八旬母撐枱腳！張母曾遇溺險死 胞弟5年前暴斃難向母交代	https://www.singtao.ca/6368589/2023-09-08/news-%E5%BC%B5%E8%A1%9B%E5%81%A5%E5%81%9A%E5%AD%9D%E9%A0%86%E4%BB%94%E9%99%AA%E5%85%AB%E6%97%AC%E6%AF%8D%E6%92%90%E6%9E%B1%E8%85%B3%EF%BC%81%E5%BC%B5%E6%AF%8D%E6%9B%BE%E9%81%87%E6%BA%BA%E9%9A%AA%E6%AD%BB+%E8%83%9E%E5%BC%9F5%E5%B9%B4%E5%89%8D%E6%9A%B4%E6%96%83%E9%9B%A3%E5%90%91%E6%AF%8D%E4%BA%A4%E4%BB%A3/	tragedy	B
 2023-09-04	將軍澳19歲救生員抽搐墮池遇溺亡 消息稱患有癲癇症7年	https://www.hk01.com/%E7%AA%81%E7%99%BC/936992/%E5%B0%87%E8%BB%8D%E6%BE%B319%E6%AD%B2%E6%95%91%E7%94%9F%E5%93%A1%E6%8A%BD%E6%90%90%E5%A2%AE%E6%B1%A0%E9%81%87%E6%BA%BA%E4%BA%A1-%E6%B6%88%E6%81%AF%E7%A8%B1%E6%82%A3%E6%9C%89%E7%99%B2%E7%99%87%E7%97%877%E5%B9%B4	tragedy	A
@@ -646,6 +654,7 @@ var DATA_TRAGEDY = `
 2023-03-12	將軍澳婦人墮海 送院不治	https://hk.on.cc/hk/bkn/cnt/news/20230312/bkn-20230312084210025-0312_00822_001.html	tragedy	B
 2023-03-06	顯田游泳池中年婦遇溺 昏迷送院搶救	https://hk.on.cc/hk/bkn/cnt/news/20230306/bkn-20230306084735360-0306_00822_001.html	tragedy	A
 2023-03-04	海怡半島男子疑醉酒墮魚池 遇溺當場不治	https://hk.on.cc/hk/bkn/cnt/news/20230304/bkn-20230304091026661-0304_00822_001.html	tragedy	A
+2023-02-18	觀塘公眾碼頭中年漢墮海 送院搶救後不治	https://www.hk01.com/article/868527?utm_source=01articlecopy&utm_medium=referral	tragedy	B
 2023-02-15	男子浪茄玩滑翔傘墮海 直升機送院後不治	https://www.hk01.com/article/867496?utm_source=01articlecopy&utm_medium=referral	tragedy	A
 2023-02-14	北角碼頭男子昨日墮海 今浮屍海面	https://www.hk01.com/article/866976?utm_source=01articlecopy&utm_medium=referral	tragedy	A
 2023-02-13	北角碼頭對開疑有人遇溺 消防蛙人落水搜索	https://hk.on.cc/hk/bkn/cnt/news/20230213/bkn-20230213094338103-0213_00822_001.html	tragedy	A
@@ -653,7 +662,6 @@ var DATA_TRAGEDY = `
 2023-01-29	8歲男童到海邊戲水慘遭閃電擊中 當場沒呼吸心跳緊急送醫│TVBS新聞網	https://news.tvbs.com.tw/world/2028202	tragedy	A
 2023-01-16	台南安平運河水域驚見男浮屍 死者為75歲獨居老人	https://udn.com/news/story/7320/6913735?from=udn-catelistnews_ch2	tragedy	A
 2023-01-11	竹圍漁港驚傳溺水！8旬婦送醫不治	https://tw.news.yahoo.com/竹圍漁港驚傳溺水-8旬婦送醫不治-051308119.html	tragedy	A
-2023-01-11	書店老闆染疫引發併發症 韓國昏迷3個月仍未蘇醒 ｜ 國際	https://www.orientaldaily.com.my/news/international/2023/01/11/539466	tragedy	B
 2023-01-11	偷情悲劇！19歲媽與前男友酒店激戰 7月大孩子遺車內中毒窒息亡	https://www.hk01.com/article/854954?utm_source=01articlecopy&utm_medium=referral	tragedy	A
 2023-01-11	三亞皇后灣沙灘驚現屍體 證為16歲失蹤少年 一家四口遊客全溺亡	https://www.hk01.com/article/856180?utm_source=01articlecopy&utm_medium=referral	tragedy	A
 2023-01-08	傳奇衝浪手溺斃！遭「4.9km巨浪」擊倒 躺沙灘斷氣│TVBS新聞網	https://news.tvbs.com.tw/world/2012196	tragedy	A
@@ -670,6 +678,7 @@ var DATA_TRAGEDY = `
 2022-12-01	移工魂斷異鄉！海邊獨自游泳不幸溺斃 遺體被沖上岸 │TVBS新聞網	https://news.tvbs.com.tw/local/1977774	tragedy	A
 2022-11-27	竹南假日之森溺水意外 外籍移工不治 (圖)	https://tw.news.yahoo.com/竹南假日之森溺水意外-外籍移工不治-圖-043223959.html	tragedy	A
 2022-11-27	流亡加拿大畫家華涌遇溺亡	https://news.mingpao.com/ins/兩岸/article/20221127/s00004/1669552400769/流亡加拿大畫家華涌遇溺亡	tragedy	A
+2022-11-26	保安失蹤 揭墮海不治	https://news.mingpao.com/pns/港聞/article/20221126/s00002/1669401920603/保安失蹤-揭墮海不治	tragedy	B
 2022-11-26	58歲男延誤送醫喪命 中國清零悲劇不斷重演	https://hk.epochtimes.com/news/2022-11-26/63334126	tragedy	B
 2022-11-25	人倫慘劇！一家四口疑家中活活餓死變乾屍 調查揭更恐怖死亡內情	https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/839441/%E4%BA%BA%E5%80%AB%E6%85%98%E5%8A%87-%E4%B8%80%E5%AE%B6%E5%9B%9B%E5%8F%A3%E7%96%91%E5%AE%B6%E4%B8%AD%E6%B4%BB%E6%B4%BB%E9%A4%93%E6%AD%BB%E8%AE%8A%E4%B9%BE%E5%B1%8D-%E8%AA%BF%E6%9F%A5%E6%8F%AD%E6%9B%B4%E6%81%90%E6%80%96%E6%AD%BB%E4%BA%A1%E5%85%A7%E6%83%85	tragedy	A
 2022-11-24	5歲女上堂跌倒嘔吐送院亡 家長投訴校方疏忽延誤救援：不聞不問	https://www.hk01.com/article/839196?utm_source=01articlecopy&utm_medium=referral	tragedy	B
@@ -702,6 +711,7 @@ var DATA_TRAGEDY = `
 2022-09-18	8旬翁大埔龍尾泳灘遇溺 一度昏迷送院搶救	https://hk.on.cc/hk/bkn/cnt/news/20220918/bkn-20220918104356266-0918_00822_001.html	tragedy	A
 2022-09-16	疫情期間澳洲溺水人數激增 達25年最高點 ｜ 溺水死亡 ｜ 人數上升 ｜ 大紀元	https://www.epochtimes.com/b5/22/9/16/n13826114.htm	tragedy	A
 2022-09-14	維園游泳池七旬男泳客遇溺昏迷 送院搶救	https://www.hk01.com/sns/article/814947?utm_source=01articlecopy&utm_medium=referral	tragedy	A
+2022-09-14	普廷親信離奇死亡+1！39歲能源高層「搭船一半墜海亡」 - 國際 - 自由時報電子報	https://news.ltn.com.tw/news/world/breakingnews/4058293	tragedy	B
 2022-09-14	七旬婦城門河獅子橋墮河 送院後不治	https://www.hk01.com/sns/article/814691?utm_source=01articlecopy&utm_medium=referral	tragedy	B
 2022-09-11	西貢6小時兩宗遇溺 三星灣浮潛男一度昏迷 救生員施CPR救一命	https://www.hk01.com/sns/article/813849?utm_source=01articlecopy&utm_medium=referral	tragedy	A
 2022-09-11	(男子迪欣湖遇溺身亡)	https://guangming.com.my/%E7%94%B7%E5%AD%90%E5%80%92%E6%96%83%E5%A4%A9%E6%A9%8B%E5%BA%95%E4%B8%8B-%E8%AD%A6%E6%9A%AB%E5%88%97%E7%8C%9D%E6%AD%BB%E6%A1%88%E8%99%95%E7%90%86	tragedy	A
@@ -715,6 +725,7 @@ var DATA_TRAGEDY = `
 2022-09-07	颱風讓母子天人永隔！少年跟著媽媽到停車場 意外溺斃獨留母倖存	https://www.ettoday.net/news/20220907/2332995.htm	tragedy	A
 2022-09-06	2人魂斷墾丁祕境 1男1女浮潛溺水雙亡│TVBS新聞網	https://news.tvbs.com.tw/local/1899128	tragedy	A
 2022-09-04	快訊／高雄鳥松濕地浮屍！7旬婦漂棧道邊 散步民眾嚇壞│TVBS新聞網	https://news.tvbs.com.tw/local/1896873	tragedy	A
+2022-09-02	馬鞍山女子墮海昏迷 送院不治	https://www.hk01.com/sns/article/810676?utm_source=01articlecopy&utm_medium=referral	tragedy	B
 2022-09-01	斬竹灣男子遊艇落海游水久久未回 同船友人報警 送院不治	https://www.hk01.com/sns/article/810237?utm_source=01articlecopy&utm_medium=referral	tragedy	B
 2022-08-29	豐原翁離奇溺斃！排水溝水位僅小腿高 死因待釐清	https://www.ettoday.net/news/20220829/2326950.htm	tragedy	A
 2022-08-29	弟潛水抓魚失聯！ 兄隔天報警 警消劃竹筏尋獲已溺斃│TVBS新聞網	https://news.tvbs.com.tw/local/1891486	tragedy	A
@@ -762,10 +773,12 @@ var DATA_TRAGEDY = `
 2022-07-10	深水灣泳灘男童遇溺昏迷 救生員心外壓救一命	https://www.hk01.com/sns/article/790844	tragedy	A
 2022-07-09	東北角溺水意外！潛水客被教練拉起 送醫急救不治	https://news.ltn.com.tw/news/society/breakingnews/3986661	tragedy	A
 2022-07-01	土瓜灣老婦疑梯間自焚滾下樓梯頭傷送院亡	https://www.hk01.com/sns/article/787862	tragedy	A
+2022-06-29	觀塘碼頭女子墮海送院搶救後不治警追查身份	https://www.hk01.com/sns/article/786739	tragedy	B
 2022-06-29	女子觀塘碼頭墮海 送院不治	https://hk.on.cc/hk/bkn/cnt/news/20220629/bkn-20220629003743720-0629_00822_001.html	tragedy	B
 2022-06-28	大嶼山男子浮屍海面 水警列屍體發現案調查	https://www.hk01.com/sns/article/786645	tragedy	A
 2022-06-27	女童去年泳池遇溺亡 泳池負責人及救生員認誤導警員被判社服令與感化	https://news.tvb.com/tc/869005-%E5%A5%B3%E7%AB%A5%E5%8E%BB%E5%B9%B4%E6%B3%B3%E6%B1%A0%E9%81%87%E6%BA%BA%E4%BA%A1%E6%B3%B3%E6%B1%A0%E8%B2%A0%E8%B2%AC%E4%BA%BA%E5%8F%8A%E6%95%91%E7%94%9F%E5%93%A1%E8%AA%8D%E8%AA%A4%E5%B0%8E%E8%AD%A6%E5%93%A1%E8%A2%AB%E5%88%A4%E7%A4%BE%E6%9C%8D%E4%BB%A4%E8%88%87%E6%84%9F%E5%8C%96	tragedy	A
 2022-06-25	西貢清水灣二灘老翁遇溺 昏迷送院搶救	https://www.hk01.com/sns/article/785538	tragedy	A
+2022-06-25	天星小輪婦人墮海 水警救起送院搶救不治	https://hk.on.cc/hk/bkn/cnt/news/20220625/bkn-20220625073911945-0625_00822_001.html	tragedy	B
 2022-06-21	33歲男西貢露營灣潛水遇溺 送院危殆	https://www.hk01.com/sns/article/783918	tragedy	A
 2022-06-20	男學生日月潭戲水 疑腳抽筋溺斃	https://hk.on.cc/hk/bkn/cnt/cnnews/20220620/bkn-20220620030910007-0620_00952_001.html	tragedy	A
 2022-06-06	內地電視劇《一路向前》2名劇組人員溺亡 暫停拍攝	https://www.hk01.com/sns/article/778175	tragedy	A
@@ -781,6 +794,7 @@ var DATA_TRAGEDY = `
 2022-05-07	尖沙咀女子墮海獲救 送院不治	https://hk.on.cc/hk/bkn/cnt/news/20220507/bkn-20220507021017985-0507_00822_001.html	tragedy	B
 2022-03-17	去年凱琴居會所女童遇溺亡 負責人及兩救生員涉瞞僅一人當值 被控誤導警務人員罪 - i-cable.com	https://www.i-cable.com/%E6%96%B0%E8%81%9E%E8%B3%87%E8%A8%8A/22389/%E5%8E%BB%E5%B9%B4%E5%87%B1%E7%90%B4%E5%B1%85%E6%9C%83%E6%89%80%E5%A5%B3%E7%AB%A5%E9%81%87%E6%BA%BA%E4%BA%A1-%E8%B2%A0%E8%B2%AC%E4%BA%BA%E5%8F%8A%E5%85%A9%E6%95%91%E7%94%9F%E5%93%A1%E6%B6%89	tragedy	A
 2021-11-23	戲水安全︳2歲女貪玩跌落充氣泳池溺水 母親鎮定做CPR 5分鐘救回一命︳附6步急救遇溺方法	https://skypost.hk/article/3113454/%E6%88%B2%E6%B0%B4%E5%AE%89%E5%85%A8-2%E6%AD%B2%E5%A5%B3%E8%B2%AA%E7%8E%A9%E8%B7%8C%E8%90%BD%E5%85%85%E6%B0%A3%E6%B3%B3%E6%B1%A0%E6%BA%BA%E6%B0%B4-%E6%AF%8D%E8%A6%AA%E9%8E%AE%E5%AE%9A%E5%81%9ACPR-5%E5%88%86%E9%90%98%E6%95%91%E5%9B%9E%E4%B8%80%E5%91%BD-%E9%99%846%E6%AD%A5%E6%80%A5%E6%95%91%E9%81%87%E6%BA%BA%E6%96%B9%E6%B3%95	tragedy	A
+2021-11-08	【錯誤】網傳影片「23日突發！據美國福布斯新聞網報導稱，76噸美B-2轟炸機硬闖南海撞航母迫降墜海！2飛行員斃命」？	https://tfc-taiwan.org.tw/fact-check-reports/migration-6541/	tragedy	B
 2021-10-30	男子西貢火石洲潛水遇溺 送院治理	https://news.google.com/rss/articles/CBMiiwJBVV95cUxQRHp4WWp4VGlYUTI1THdQeFV2MHNtU1A3bElUWFl2UWNNSHE2TWp6VTM5OUlCVWlWTkcxU2xpdDlEbEhJY3RndmZ4d0FZRDFGZ2huOGI0Tno0S25VNU14N2c2b2FhTlhCbkI1UmZfd1dER0dQdFZLZEtqX3Jkekc0MHphUHRJMUFUYmlVamh2VE9td2Nic1Y1NUVwQzFQT1FTbkk3WU9uNVdvWlpZRUV4UW1hRlU3b0VNY2h2emxPMnBvMHhYT0JSMXozYktuSEJoZHJmbGoxRWg2S0daVC1Ndjd4VFlrWGtTWHd6T2Iyd2Z0OHpZRGs2X2lUbWNBZ25YZGVNeENVcWF0LXc?oc=5	tragedy	A
 2021-10-07	人倫悲劇 母殺子再輕生	https://tw.news.yahoo.com/%E4%BA%BA%E5%80%AB%E6%82%B2%E5%8A%87-%E6%AF%8D%E6%AE%BA%E5%AD%90%E5%86%8D%E8%BC%95%E7%94%9F-201000104.html	tragedy	B
 2021-10-06	中年漢銀線灣遇溺 泳客與救生員合力救上岸送院	https://news.google.com/rss/articles/CBMi0wJBVV95cUxObTVIR2lPSzJlUjluNnN2b3FhamM4ZUZZX2o4NUZVU1BnNzZGWi04MzBuWW5TS3FqZFF0R1VuYURJdVJXOUFfWXR3R0s5RWtISUd5OENSRlZ6MENRdFZyZ0xTa0ZrQmZOLWpFN2ZPZ2pJdnM3QzFvTkVRdXNFdGpmM19IdGNienVFWTctSHF2Zl9hQ2xkUWhkdXVhNHJlLUJpVFJMS3pPRHNzTXoyaDgyNnBfdTJoQ3VBRGNwSlVMZWtLb1FUQktsUlpJMDFFVDRHS2tZcGc3QW5BTGMtWV9POTJBNE9pUUJXT2xiRmE0RmQzTTA3YTVaN0h2VWt6Tl9KZHlLRVQ4Q0x0Ty1nNlFiTXFsUmg4dmtock96eUM5Vk9ZRWFJbDRUcDFHZHF5ZDJYcWUzVk4tUkUzZFU0dF9LdXBqbGE5MDJmNnBGdVcyd1dmMW8?oc=5	tragedy	A
@@ -796,6 +810,7 @@ var DATA_TRAGEDY = `
 2021-08-13	太子警察體育遊樂會七旬翁泳池遇溺 昏迷送院命危	https://news.google.com/rss/articles/CBMi5AJBVV95cUxNY2FBZlVTblhmUl9QWXFLYnFSVFFfelBYVE9MdGpvRC13Z2dCTGE3anFTOVczRkRXaG9WZnRLRmxTQ2hMeVozbTczSm81RURFa0xLVEp4V2p4TTQ3bVdQeXZGRGc5N0JWcU9TWDMwOFRuWXM4N05zNlpaWjZyOURYZTdQLVpIUXJmajlneXFjRTNpc0lRb0U3YnNaNUt2QlNIUTJONXZSUGI0Qm9ORW5OUEdIOGJHTkdRNC1vaEdGWHRndmExQXdGTmRqeWNfOTVCT09DRkJsX3YtOUJaSHpyRmRKcjZfS0pVUXI4QTAxcW4wS0dyUmtaak1TNDVQVUc5cTFtMjltbXlYYXF6RGtsQy1UZ0thQjJjaUc4bWI1amVQZWhZc2RodGV1MzhJRDBSMGpOZXJRVWVxTGVsMG00Y1NMd3FjUG12bjFSaE55Ty0tRDBGZDNKbDRmLVZ6dWdNbVI1aQ?oc=5	tragedy	A
 2021-08-12	警察體育遊樂會七旬翁游水遇溺 昏迷送院急救	https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcHFxVHEta0s3SDdscG1iclUwY3dPWk5sQld1NXJ6VmI4aVpZcnY3VWRRS1ppQm9NZU1VYlBwMTRPaDBqZDdlZmQxVnFHUF9GWDl2aGoxcjFwTzJ0TjBDY1Y2ckxYVEdDUWVPYnFld1d0WVpwWDNqandrc3RRZnhZNlp6Vk9FdGx2dFRF?oc=5	tragedy	A
 2021-08-05	堅尼地城泳池老婦遇溺 昏迷送院	https://news.google.com/rss/articles/CBMi_wFBVV95cUxQNTBleFdWS0Q1MmdNNVpLejAwYXllU2ZpU1hkUk92QUFGbGlsQVEzRjdVcXZLZGFqNE9JOWNFLUhOYTRkZ1gyT21UN1hxYW5mTWdpLXVNUVpEajF5Ml9iWnJkSkhNVFBpanZhaDh6ZTNBcHBIVkI4QktYaDRySmlXOVV2SU5NYmNHR3VqcEFvdDZrdW41Y2ZkQzNIOWtxOVpLVUljMkJEbGFTc203OGstaTN6V1hyX1lKdUpIVEJCbEhiV25HUjJtVkVmSm5OZWZXRGtKcmtDQ2lCVzRrVWJ2VXN6dG9lQWNkMml1UHVTQ2dlUExURkpGd29BVkNHaHc?oc=5	tragedy	A
+2021-08-02	女子紅磡墮海昏迷 送院搶救不治	https://hk.on.cc/hk/bkn/cnt/news/20210802/bkn-20210802063011690-0802_00822_001.html	tragedy	B
 2021-07-26	退休救生員小西灣遇溺送院亡 友人：他熱愛游水每朝都來	https://news.google.com/rss/articles/CBMi9wJBVV95cUxONmhLN2xsSG5yT29HbElidnU3NjNsbHJKZTB5NkwxZ09lY05vVDhINktWR0ltdkV3YWdFRDEwYy1GUXVrWjZpMlVPSGRsRTVuaFhPQUpuN1lRRUVjNm1Yd2R5cDRZQjI3YjA3X1RZRXJzaU9TQUxGbC14UmdsUTRKZ0pMZ2Y1c1cxSkRrQzM0LXNORnRneC1FRVRCTEZyMDVkckVQaEc2NHVuSjVFbUZ4Ty12bFgtMF81LWU2WDFWVF8xLWM4YmV3M2p4ell1T0M0aDhjVEpXcWlCN1QzSURRTEtWTjRyOWZBeUZRanp1aHJwaUZZSUhmUC1SSHExdEwtWENYV2ZGRzlrSHluU1k2aE45d0p3Qno2SWNka2s0VXlNTm9XVi1Nd3RhZlB4VTluVmhPbDVITFBLMF9aalI4NG00Y29tcXprdUxqcTUtb3VjaFBrWjRwZWRiWTlSQzRMMGZoS0E0RW9OU1BfVlV6ZVc3WE5XMDg?oc=5	tragedy	A
 2021-07-26	小西灣68歲退休救生員 游早泳遇溺亡	https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOE5vSXVCRkNCTjR4eWprVVZRMENqaDZ5SDFFbDJnS2t1dXdNMTRHdEhoeTVkbDR4OGtZS0xKM1JKS3JjcWZFb2hWSzFXMGs2U2NBMzF4VTJ1dGV6ckRSVU12OG1XWHpaZHA3M0JxMjh0aUR6SDVPMVdiRlowaHAyZVdIb28zOEZtRGxR?oc=5	tragedy	A
 2021-07-26	七旬婦青衣泳池遇溺 昏迷送院搶救	https://news.google.com/rss/articles/CBMiiwJBVV95cUxPMHFlYzVpVkR5a3dyRl93SnJnX3QyMlNGbWJhdGVzTUJ0RWV6MTJjTzMzeVZGTHZsTDRVR2UyZ1Z2V001SzIwc3UxMHNwaHdER1Y0N21ESm5fQWlmLUNuRzRuZjJmYUhTb0xkWXFZbFN2dTlpUzRYeXE3Q1ZEa2JTSEkxMXdZS1NhRHpYQW5iQkQ4aW9IYndYVlhrNTAyaXNwN3Z6YTFsa3hXY29lZHhfaUJyVmJEa1dZdXZXS25WX3JtWWFCemV0Rk5ILVdCN2tmakZSSDZMWWllYkhWTFd0eHVNVWluOGlIZGVRcFV2RGQxQmJFbmR6Y2JNR254R3M0Q2FwUE1vV1VMVTg?oc=5	tragedy	A
@@ -803,6 +818,8 @@ var DATA_TRAGEDY = `
 2021-07-25	戲水遇溺 女子命喪曹公潭瀑布	https://news.google.com/rss/articles/CBMiwgJBVV95cUxQcElDVmxzZURUTFpmT010dU16VWI2b010M0FTNXQ1VVFETUtpQjNjbHJNd25qY1U5dzdzMkRGbndpMFNjWEtjV2FObkt3d3cyelFnVVlxbzBLb2JDcXBjdUlCeTVUMXRhd3h5TDg2dzA2Zldpd1ZsNXlzRDBIeW81Ry1vZFVNRTl5YXQ3V3J5R3AwLTNCaHZEbjF4aVg2RTNjRXdMYlNBWk1Md2NpR1FNazEtaFd1R2pQQ0dXby1JVHVIeVlHa25Wc1dvTXpUZ0NjdGhNWjY5ZDd4Yi1INjYxNXhoRF9qQ2tCcFlXLVJIc0RhdW5qU1NLLWNyU1BsWVJia1dfdWlnUmowaktwdDkxbHZvOWp2N3FKMVhTc0ItOGV2aTBhTmNPSzBrTHNvdF9NUXhlMElBbFNMcjVyMHQ4Vktn?oc=5	tragedy	A
 2021-07-25	六女出遊樂極生悲 尼籍女曹公潭游泳遇溺亡	https://news.google.com/rss/articles/CBMiuwJBVV95cUxQUHViRk1RSmdRS0s0Qi1jVVgyaktGcXJ6Tkg3Y0QzQk84aG52M3JxSnE1QjU1aTYxUExaVjlmWF9FZ1gwZFBRV1JvTEdaVUFLTDY1cEZENzJBRXJPdUs1OERUS3NNMFRsZWZEaHR0VURtNWtUbU9YZDVsZFJaV05JcUdQSGdkRWJiS1Y0X0x4cDhSN19TTk44OUZOd3hlcTF1LU92cjAtYzNyQWY0YjBfLU5nQTNCYTkwd0lzY3FkT1I5T0ktVVBtOTFRcGlqbG1hSzF2aWtRMVBmY0ZlU0VwaGJDRFZ0b2t6VVFoMVFRQW4tbDlZZ3NISXlraV82WlprbHJMNjRaUEhIRlhXbUJ3SVVQd0FjSjc5TnFqRXhEN3ZDUS1pempqLTlRdVdJWnNwMno0QXpFSUZEUzg?oc=5	tragedy	A
 2021-07-18	西貢鹹田灣2巴漢遇溺失蹤 1人獲救送院亡	https://hk.on.cc/hk/bkn/cnt/news/20210718/bkn-20210718151614193-0718_00822_001.html	tragedy	A
+2021-07-15	尖沙咀海濱花園男子墮海昏迷 送院不治	https://www.hk01.com/%E7%AA%81%E7%99%BC/651181/%E5%B0%96%E6%B2%99%E5%92%80%E6%B5%B7%E6%BF%B1%E8%8A%B1%E5%9C%92%E7%94%B7%E5%AD%90%E5%A2%AE%E6%B5%B7%E6%98%8F%E8%BF%B7-%E9%80%81%E9%99%A2%E4%B8%8D%E6%B2%BB	tragedy	B
+2021-07-14	尖沙咀海旁女子墮海昏迷 送院不治	https://www.hk01.com/%E7%AA%81%E7%99%BC/650666/%E5%B0%96%E6%B2%99%E5%92%80%E6%B5%B7%E6%97%81%E5%A5%B3%E5%AD%90%E5%A2%AE%E6%B5%B7%E6%98%8F%E8%BF%B7-%E9%80%81%E9%99%A2%E4%B8%8D%E6%B2%BB	tragedy	B
 2021-07-14	3小時3宗遇溺及墮海意外 3男女送院不治	https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdjZ1aS0ta2UzWjhVbVpNdVBqc2RwbHRNMWtwa3RPNW81NjI1UDRMMDJsMkJfemlIUEVteXVrU2I3M1lxNVg2TnRja1FzdndwaWVpZm8ySzF3ZnBLWS1yQ1BRUnpZRVh3NGszYWcwWHQ3ck5CRUgxZGZNcGZQN0FSYzZTQV81YWZqbW93?oc=5	tragedy	A
 2021-07-11	青大石澗打卡失足墮潭遇溺 32歲行山女殞命	https://www.hk01.com/%E7%AA%81%E7%99%BC/649051/%E9%9D%92%E5%A4%A7%E7%9F%B3%E6%BE%97%E6%89%93%E5%8D%A1%E5%A4%B1%E8%B6%B3%E5%A2%AE%E6%BD%AD%E9%81%87%E6%BA%BA-32%E6%AD%B2%E8%A1%8C%E5%B1%B1%E5%A5%B3%E6%AE%9E%E5%91%BD	tragedy	A
 2021-07-07	佐敦谷游泳池老婦遇溺 昏迷送院搶救	https://news.google.com/rss/articles/CBMilwJBVV95cUxPOWZLRHYwOHdQOVVZX1FmYTgzX1V3WDJKcUtGTWJCTUwzQ3hfMGlrdEJ0QUZJaDE3WFhRTnJOTTRzbmpvQk1sSkNkUzZndDNsdUJKY25uODBsYnM3WllGbm1IaXpudzB0aXVaaFM5LUFrd3NHLTFZSkhpenROdFJ6bkZmZ2ZOdTM2TU9YTEdMSEVvUVNjLWd0QTJxaWFtRW9rQk0wVnYyVWZBYV90aDk2cnJhbm9Ga21YNElxM1FXVnk0YnpmNFd5VmNRQ21oVFVyek9ESGtZNlJqRjY3V3lzV2owN1o3SkRIY3ZfOHdiSjdJMmpRYnhFU09TU3ZiMVV2UGJXcHdqQy1Eb2I5TVU1UlNtd21SX1U?oc=5	tragedy	A
@@ -824,7 +841,6 @@ var DATA_TRAGEDY = `
 2020-11-26	14歲男生石澳泳灘嬉水溺斃 筲箕灣東官中副校長：同窗情緒波動	https://www.hk01.com/%E7%AA%81%E7%99%BC/554104/14%E6%AD%B2%E7%94%B7%E7%94%9F%E7%9F%B3%E6%BE%B3%E6%B3%B3%E7%81%98%E5%AC%89%E6%B0%B4%E6%BA%BA%E6%96%83-%E7%AD%B2%E7%AE%95%E7%81%A3%E6%9D%B1%E5%AE%98%E4%B8%AD%E5%89%AF%E6%A0%A1%E9%95%B7-%E5%90%8C%E7%AA%97%E6%83%85%E7%B7%92%E6%B3%A2%E5%8B%95	tragedy	A
 2020-11-25	石澳沙灘少年遇溺昏迷送院搶救	https://news.google.com/rss/articles/CBMickFVX3lxTE9QN2NFWUk1eGpvZFlieGg5TjVCV0p0M3FJaGxnal8tZUxzVUxzYzQxSXRSekI1Q211SFU2UkY3RWgwOWlZLUR4c1NTZWxkUWlfYzRlY2k0dnNYS0pKX05YOFpwWjgzcWI4aEwzUEE4ZEJlQQ?oc=5	tragedy	A
 2020-11-24	水底燒焊出事 潛水員溺斃	https://orientaldaily.on.cc/cnt/news/20201124/00176_063.html	tragedy	A
-2020-11-23	奪命工傷｜葵涌貨櫃碼頭對開 潛水員海底燒焊遇溺亡	https://www.hk01.com/%E7%AA%81%E7%99%BC/552690/%E5%A5%AA%E5%91%BD%E5%B7%A5%E5%82%B7-%E8%91%B5%E6%B6%8C%E8%B2%A8%E6%AB%83%E7%A2%BC%E9%A0%AD%E5%B0%8D%E9%96%8B-%E6%BD%9B%E6%B0%B4%E5%93%A1%E6%B5%B7%E5%BA%95%E7%87%92%E7%84%8A%E9%81%87%E6%BA%BA%E4%BA%A1	tragedy	A
 2020-11-09	高雄16歲男學生「校內泳池溺水」 命危送醫搶救	https://news.google.com/rss/articles/CBMiT0FVX3lxTE5MQTNxWWxlZTgwTUdLQU5aSTlTejRJdFhWYWtxSDZGblJTU05nRzlsVjFUM1BOMk1aaVIwZ2RDR2VIZ1E5Q2p2YmNBZ1kzdkE?oc=5	tragedy	A
 2020-11-05	九龍塘會泳池七旬婦遇溺命危	https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTkhpUGUzN0hISUQtVFZIM09BNU5JdkNORWtUYTlrLWY2YlRUQTdzNnVnODNsTkRvenlmUnlkbG5INmJ3aG53Y2xNV3ZidG9GYWdxVjZxdWE3SkNyUnpRbkVDOHZtMGlfTWlvcmdaZ0o0eEtuYzJwanpUS2dXY2syeU1jLXAtblg2bTBV?oc=5	tragedy	A
 2020-11-05	九龍塘會泳池七旬婦遇溺 昏迷送院	https://www.hk01.com/%E7%AA%81%E7%99%BC/545014/%E4%B9%9D%E9%BE%8D%E5%A1%98%E6%9C%83%E6%B3%B3%E6%B1%A0%E4%B8%83%E6%97%AC%E5%A9%A6%E9%81%87%E6%BA%BA-%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2	tragedy	A
@@ -835,6 +851,7 @@ var DATA_TRAGEDY = `
 2020-08-29	小琉球潛水客溺水卡消波塊 後送搶救不治	https://news.ltn.com.tw/news/society/breakingnews/3275836	tragedy	A
 2020-08-17	屏東神山瀑布再傳溺斃！高中生送醫搶救不治 3年內已奪走5遊客性命 | 中央社 | 新聞	https://www.storm.mg/article/2951269	tragedy	A
 2020-08-06	桃園大園16歲少年外出 疑掉落水溝溺斃	https://news.ltn.com.tw/news/society/breakingnews/3251480	tragedy	A
+2020-08-05	筲箕灣避風塘老婦墮海 送院搶救不治	https://www.stheadline.com/article/2044819/%E7%AD%B2%E7%AE%95%E7%81%A3%E9%81%BF%E9%A2%A8%E5%A1%98%E8%80%81%E5%A9%A6%E5%A2%AE%E6%B5%B7-%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91%E4%B8%8D%E6%B2%BB	tragedy	B
 2020-08-02	東大教官活水湖勇救遇溺美眉 上岸自拍卻遇靈異「黃衣女孩」	https://news.ltn.com.tw/news/society/breakingnews/3247219	tragedy	A
 2020-07-19	龍洞海域潛水卻在海中溺水 男子被救起送醫搶救仍不治	https://news.ltn.com.tw/news/society/breakingnews/3233475	tragedy	A
 2020-07-18	台南漁光島2遊客溺水 1人送醫急救無效死亡	https://news.ltn.com.tw/news/society/breakingnews/3232494	tragedy	A
@@ -861,6 +878,7 @@ var DATA_TRAGEDY = `
 2020-01-11	女子鳳凰山墮崖重創 直升機送院後不治	https://hk.on.cc/hk/bkn/cnt/news/20200111/bkn-20200111155258008-0111_00822_001.html	tragedy	A
 2019-12-22	青年溺亡 一日兩宗	https://orientaldaily.on.cc/cnt/news/20191222/00176_047.html	tragedy	A
 2019-12-21	【城門河遇溺】沙田城門河金髮男遇溺 由蛙人救起送院不治	https://www.hk01.com/%E7%AA%81%E7%99%BC/412623/%E5%9F%8E%E9%96%80%E6%B2%B3%E9%81%87%E6%BA%BA-%E6%B2%99%E7%94%B0%E5%9F%8E%E9%96%80%E6%B2%B3%E9%87%91%E9%AB%AE%E7%94%B7%E9%81%87%E6%BA%BA-%E7%94%B1%E8%9B%99%E4%BA%BA%E6%95%91%E8%B5%B7%E9%80%81%E9%99%A2%E4%B8%8D%E6%B2%BB	tragedy	A
+2019-12-20	腳綁啞鈴墮海 失蹤男變浮屍	https://news.google.com/rss/articles/CBMijgFBVV95cUxNRjZIV1BuN25TZGw2cWt1N1VMTEFySEdBbHJwWXd0c1BaN19QdkdkUEtCZFdYNjNlYldUc2pkQzRuSndHZjJKd1BMY1ZxNTUwSkpGUkVtS2FvTDk4dzF2ZnF0SXBjc1F2VGZaN2xIRmZfd1dkWGVMbWRmUS03Vjgtb29Benl6UDNia19mdy1n?oc=5	tragedy	A
 2019-11-28	【有片】嬉水遇溺岸邊苦苦掙扎 旁人拍片不施救19歲仔遇溺亡	https://skypost.hk/column/article/2507414/	tragedy	A
 2019-11-27	【高以翔猝死】浙江衛視節目玩命多前科 溺斃、骨折、缺氧樣樣有	https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/403077/%E9%AB%98%E4%BB%A5%E7%BF%94%E7%8C%9D%E6%AD%BB-%E6%B5%99%E6%B1%9F%E8%A1%9B%E8%A6%96%E7%AF%80%E7%9B%AE%E7%8E%A9%E5%91%BD%E5%A4%9A%E5%89%8D%E7%A7%91-%E6%BA%BA%E6%96%83-%E9%AA%A8%E6%8A%98-%E7%BC%BA%E6%B0%A7%E6%A8%A3%E6%A8%A3%E6%9C%89	tragedy	B
 2019-11-23	南方澳內埤情人灣傳溺水意外 輪休消防人員適時成功救援	https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xRDRtU28xdWhXNGVFYldBX1R2VWMtLXhXdGVtMkhKLU5oYk14NUxMY1VCQlFITUMzbWRZYWNHcFJRcS1QYm9MOUZudmRSVTdqSnBUMQ?oc=5	tragedy	A

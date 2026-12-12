@@ -1,7 +1,9 @@
-// AI安全 | 由 htnl_engine_v2.py 生成 | 共 430 條
+// AI安全 | 由 htnl_engine_v2.py 生成 | 共 431 條
 var DATA_TECH = `
+2026-12-12	哈利梅根、比爾蓋茲「護照個資」遭外流PO網！ 6國系統被駭客入侵	https://www.ettoday.net/news/20261212/3287490.htm	tech	A
 2026-12-11	駭客組織入侵FBI竊逾10萬人個資 美白宮官員及法官皆受害	https://www.cna.com.tw/news/aopl/202612110025.aspx	tech	A
 2026-12-11	大規模網路攻擊重創澳洲經濟 零售巨頭個資外洩市值蒸發 | 民視新聞網	https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OR1p3b1VJekFheW9OS2gySmpCYVljZ2h6QVpjRzRNTnpiS1ZpbEp3a2Npa3FtQ01HOXlPbGRpTFcxOHlqdUtVSE1kd2NJQUF4NmtzLWZ3?oc=5	tech	A
+2026-12-11	OpenAI執行長也被駭！駭入6國系統 資安研究員曬這些名人護照資料	https://news.ltn.com.tw/news/world/breakingnews/5670447	tech	A
 2026-12-10	至少17州失業救濟系統遭AI攻擊 7州被迫關閉申請入口網站	https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLekYtV3M2bWM3cklHeGxVUlNxcV9KeUxYeTR1Q1BuRHFGSWV6VkhmekN6cXQxTjQxNjhDMlNiM0l2SG1OSHk1Um9WT2V4ZFc5NlNHbnRyOVVNWXFnb2RmbXd30gFnQVVfeXFMTWlXX0VFcFNacV96SHZRcXR4ai05R1BJaXJxcnZVOWhVVDNtVzlZOTdOSnB5UGZFbm1Cd3lLbDdEMUhJWl9kT2cwaTl5R3FQQkwyYzBKc1I0QjNNNUI4UFc3djV5UU8wMA?oc=5	tech	A
 2026-12-10	美至少7州因AI网络攻击关闭失业保险门户，劳工部已启动刑事调查	https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yOVQtSGtyNlFCVXQ4eFVmODlObDJHOWtFdmhuNE51bjdEOUE2WTJPMmRLNnlMNUQ0OGtoSkFUOHZhT09jNk1ZUy1sVmNhbEpjQnR0TXh3R3NSXzhaX3Z6ZmlvWkZGZw?oc=5	tech	A
 2026-12-10	美至少17州失業系統遭AI攻擊 7 州暫關網站	https://news.google.com/rss/articles/CBMi5wJBVV95cUxPcWlRNVJ1VFM5M0RQcDVpWGZGak5GdWphX3U3d2oxN3R6Wjd3ODluR05yOFk0VTJoMWltVTkxWjFDcDV1SFZXR285Tk5rNGk5UHl2SzlJNU1yakJlY25QcGRwZzVNYzNlUURzMlZxR0NtbTNpWUpUUzZJcmdBME9NYnBDRnFjV3RqQ0ZqQVhtRGJmNWMzeVJnZFFpNGZEcXN4bWhpVHZnMTVVcmpzSkIzaEVQVmNXX2FUVnFJQ2xRM3FwX2pPdlc0Sjl2Zk9GZjI1ZGFnYmw5emk3TE1aVExaSml5Ri1NOGtLWEUwXy1ydWd3Ul9jcy1hWEhhZFZPQ3VrbVY2V0RqVTRYaVpxVVlrLXprajFxSDVpamtOSWZYM0JiT1cyNTd5b1RMNHk1X1lGcGZGemFDVnJ0NnBwUmxHV1luWm9ETkljYms1d0VkbDVURWNXMjZud0ZBLVlVZW5Qc01jaDJsdw?oc=5	tech	A
@@ -23,9 +25,7 @@ var DATA_TECH = `
 2026-12-09	澳洲連鎖超市伍爾沃思一周兩遭網絡攻擊 網購送貨緊急暫停 - i-CABLE	https://news.google.com/rss/articles/CBMi9AJBVV95cUxOM1hOdjdKZXlOVWhyMTZ0UG5DcThiNDdqLWl6cmdMdC1MVHU5ZS1sa0NWN2RFWGVYVHVRYVp6QW1aenNrY3EwSlZRQm10SzhrQXNESUhyZFNvYUgwYV84VS1odkVkOXJHV0NhMVJfRDYzcDNzTjJuM3FZelBja3NJOW5MRFFqejlnYWxkRE1FNjBwZ2F6TkFBUVhyN3Vxbkp4LWVCRWg5RmFpbFU0Q1hSZjhpMW1YZmlrWWFfZlU1S1EtM0ROZi1GbFdyLU80ZXJpZzE0OFB6Z3E5V3hESWxuSTJaWldseWVNTlRBMG0zVGI4czdmdFhXX2ttSkpWTFotd0dDS081UWxIaGFQQm9hVUNDQ2ZtLUxrVERJbElCSXFuR3lqWHhmVll4STE4Zy1xMGZaQlVPcEtWU1FvYUtIV1ZDUVF1bTFQZGxmY2ZYMTlZWUU4NzZ3NmI5M2dIaVYybUVHaTVUTWQ5NU9Md2hWQ216a2k?oc=5	tech	A
 2026-12-09	抄襲檢測網上平台疑遭非法入侵 本港五間院校通報用戶資料外洩	https://news.rthk.hk/rthk/ch/component/k2/1880941-20261209.htm	tech	A
 2026-12-09	多個美國州失業保險系統遭網絡攻擊 17 州在線服務暫停｜資安新聞	https://news.google.com/rss/articles/CBMidkFVX3lxTFA1MFRvZjhGdzRCMi1VUjFmLXhTS3ZYaWFMWVBsejh3T0U4ZkxhODQ1cnhqTktheDAzaHU2eEZ3Y0M2cjRrLU1SN0ozNEQxeXBJYlJNZzNWcTRjTTJ0VEZsV1V1b3RYMk9EYlJ2dGFBY2FpbllMcXc?oc=5	tech	A
-2026-12-08	韓企LG新能源遭網絡攻擊 一度暫停生產設施	https://news.google.com/rss/articles/CBMikgFBVV95cUxPNkhBOE9RUmhOaDl5TzVEQ242d0lZd1JwemlFWHRiM3pkSkVNLUZsRFpLaXladzktOHYzdEVweHZkbTFhUEN1dFlVallLZXN5Y1UzVTI2THdWd2VYQzFyb3cwdld0d1lleWhyMEpXVkxXV2ozQjBhMUhFUUZ4NmFRTk5rZnBaYU9zcXB5eFRxWE4zZw?oc=5	tech	A
 2026-12-08	美國務院付款系統遭駭 已修補漏洞並採替代措施	https://www.cna.com.tw/news/aopl/202612080015.aspx	tech	A
-2026-12-08	無差別AI網絡攻擊 AI Agent 成黑客新武器，下一輪 AI 算力需求或來自網絡安全	https://news.google.com/rss/articles/CBMi2ANBVV95cUxOLUs4ZDcweEh1em1HR0dYMFM4cWFsVUFYRk5PMkFPczQ3dl9SWG4tcEJHbURveTgwXzBNTFJKZVE0bjBnY190YW1KS1FXUWUydUN1NFNaWWk5T25MUlM3TzJXTTVJczRRY3M1WjNsb3FRVW5hWldxQjI2QTZYX1k0RTlPODYwU0p0NkQtR3FSZ0ZrcldBVFhNUUxFZW9WYzVjZjZBWjBxYjJTWnJTLU1tTkVuWVFxcERCUEQ2RXY0d1dJSGlWczJMV3BvMndwM3pfQ240ZEJLS1RsUjdFaWY0QTF1dm9rRk5xQ1BUSnBaQUctSzMtVFRWeFhZWThKTW5DZ3hYeG1kZ3Vod0lEcm1nMndRdklWTEViZW1BSWdSQzFJWjNEWDFYWEtiYW9Hcm5IRlhldW52VVZBalRKS1k4ZEsxVVlORjF5Y0xjUHE4UTRpNmo3cGU0dXo1Q0Q5VVN2TVFFTUFkMkVUQmdlTjk3dXBLYUJlWklsRWstRHFqS3pWNElTWWZXQ1RwSlhsVTJtVm9VYUlqd1hrQ1RWTlQ3bUZJS2dMVG9uLTg1b2pPZWVuODBIZUVoZDdCc0RmNFJoaGVXLVViMFprMFQ1YjlDdzdhbTluOTA0?oc=5	tech	A
 2026-12-08	澳洲超市巨頭遭連環網絡攻擊 逾千萬客戶資料外洩	https://news.google.com/rss/articles/CBMiXkFVX3lxTE90RkE1MHkzVjR2TmlFdnFPRHduZnE4MnhhNDF4TzlBQzRqN2F2SHZpc1lpakI3d0U2STVRWTBOUm5PcnRmMTUxemFxYng0dzlFNHpOQ3dSdld1NTc0b0HSAWNBVV95cUxPT19RNUdpSERPenJENm1ZbU1wWm45SU5FemRiZjlZcEF6Y21HRlNPdmxwRFJGV2JQUWZQOExPREVBVkVvUmhYellwdzlfT05MU2sySzhOTWZLX1Q5OFdYRURYUzQ?oc=5	tech	A
 2026-12-08	滙豐稱客戶英國遭盜提款 與網絡攻擊及筲箕灣ATM加裝讀卡器無關	https://news.google.com/rss/articles/CBMiTkFVX3lxTE02bi1ZNHJpRVE4aHJTOS1DTXhTRjlvbTdySmpZQmRUVVIwSlM4NHNvREpyb0RLNkx6WHJaZGxUSFJFcXhoTW84WmNfTkEyZw?oc=5	tech	A
 2026-12-08	加國示警湯森路透2024年恐遭中國駭客入侵 調查無證據	https://www.cna.com.tw/news/aopl/202612080096.aspx	tech	A
@@ -274,6 +274,7 @@ var DATA_TECH = `
 2026-08-06	黑客攻擊丨華爾街多家大型公司遭網絡攻擊	https://www.hkej.com/instantnews/international/article/4476876/%E9%BB%91%E5%AE%A2%E6%94%BB%E6%93%8A%E4%B8%A8%E8%8F%AF%E7%88%BE%E8%A1%97%E5%A4%9A%E5%AE%B6%E5%A4%A7%E5%9E%8B%E5%85%AC%E5%8F%B8%E9%81%AD%E7%B6%B2%E7%B5%A1%E6%94%BB%E6%93%8A	tech	A
 2026-08-06	遠程醫療平台Updoc遭入侵 客戶個資遭駭	https://www.epochtimes.com/b5/26/8/6/n14824325.htm	tech	A
 2026-08-06	網絡安全｜Orova勒索軟件威脅擴散5港企受害	https://inews.hket.com/article/4172343/網絡安全｜Orova勒索軟件威脅擴散 5港企受害?mtc=80023	tech	A
+2026-08-06	吳申梅13年資產遭駭客鳩佔鵲巢 發律師函給Meta急報案	https://tw.news.yahoo.com/吳申梅13年資產遭駭客鳩佔鵲巢-發律師函給meta急報案-012510808.html	tech	A
 2026-08-05	黑客攻擊酒店Wi-Fi 微軟揭「假更新」入侵 - 報章- 經濟日報	https://paper.hket.com/article/4171310/黑客攻擊酒店Wi-Fi 微軟揭「假更新」入侵?mtc=70034	tech	A
 2026-08-05	駭客瞄準華爾街大型對沖基金和私募公司淪為網絡攻擊目標	https://hk.finance.yahoo.com/news/駭客瞄準華爾街-大型對沖基金和私募公司淪為網絡攻擊目標-174009336.html	tech	B
 2026-08-04	美國眾議院報告料揭示數據中心連接漏洞或為中國駭客入侵 ...	https://hk.finance.yahoo.com/news/美國眾議院報告料揭示數據中心連接漏洞-或為中國駭客入侵打開大門-202721268.html	tech	A
