@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+<title>七年大災難</title>
+<link>https://greattribulation2028.github.io/lifeiswhat/m/intro_all.html</link>
+<language>yue</language>
+<description>天使三禍。日子、經文、事實，自己對，自己諗。</description>
+<itunes:author>tribulation20271002</itunes:author>
+<itunes:image href="https://greattribulation2028.github.io/lifeiswhat/podcast/cover.jpg"/>
+<itunes:category text="Religion &amp; Spirituality"><itunes:category text="Christianity"/></itunes:category>
+<itunes:explicit>false</itunes:explicit>
+<item>
+<title>天使三禍・簡序（廣東話真人聲）</title>
+<description>廣東話真人聲。聽完自己諗。</description>
+<pubDate>Sun, 13 Dec 2026 00:45:00 GMT</pubDate>
+<enclosure url="https://greattribulation2028.github.io/lifeiswhat/podcast/angel_woes_yue_intro.mp3" length="2032748" type="audio/mpeg"/>
+<guid isPermaLink="false">angel-woes-yue-intro-20261213</guid>
+<itunes:duration>02:49</itunes:duration>
+</item>
+</channel>
+</rss>
