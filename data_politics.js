@@ -1,8 +1,13 @@
-// 政治 | 由 htnl_engine_v2.py 生成 | 共 209 條
+// 政治 | 由 htnl_engine_v2.py 生成 | 共 214 條
 var DATA_POLITICS = `
+2026-12-14	回應法國超市遭網攻 歐盟制裁伊朗革命衛隊網軍	https://news.ltn.com.tw/news/world/breakingnews/5672735	politics	A
+2026-12-14	南韓戒嚴案首例定讞！前內政部長李祥敏涉內亂9年徒刑確定	https://news.google.com/rss/articles/CBMid0FVX3lxTE4ybXZXZXJXVVhmWkhfeFZDdWcydkt6eW90aXFlWE4xSjZ2M0VZOHYwZXhiYmhKdWhjTlRMOW00YjJpaDN1bFRtZzBSUG9vaXNkdGdha21SZk1vMHM1M1gtTlhxNWNjaVMyMHltSXZPSm1Oc1ZoeWlv?oc=5	politics	A
+2026-12-14	南韓戒嚴案首例定讞 前內政部長李祥敏涉內亂罪遭判9年	https://www.cna.com.tw/news/aopl/202612140116.aspx	politics	A
 2026-12-12	歐盟對俄羅斯實施新一輪制裁	https://news.rthk.hk/rthk/ch/component/k2/1881226-20261212.htm	politics	A
+2026-12-11	無視伊朗否認網攻 歐盟擬強推制裁	https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtckNTNExKRXJ1a2cyZUlPdUhCeEQ0M09YSXB3Q3RualV4bUVIcENOMFA1X3Fab0tWSXI0RnBwXzAyN2NldXlKMGM4MGxjd2R2WUVDbWtqejNpRnRtQld6RkJOY0g2VFE?oc=5	politics	A
 2026-12-11	日本記者遭俄拘捕！矢板明夫提「3質疑」：獨裁政權一貫做法	https://news.ltn.com.tw/news/world/breakingnews/5669584	politics	A
 2026-12-11	川普獲頒FBI榮譽特別探員頭銜 英媒大酸：34項重罪非阻礙	https://news.ltn.com.tw/news/world/breakingnews/5670017	politics	A
+2026-12-11	南韓史上首位大法院長遭彈劾 在野黨痛批政治報復 | 民視新聞網	https://news.google.com/rss/articles/CBMicEFVX3lxTE5nQlVDV0d5YU43MnFZcTJGQmFXM2Y2bmY3OUhaSHI1QmREMGdzVDZLQzByRTk3OVlMc1N4Ukx0SmJiZUVVV3pWandNekEweHlDalVnczlDUHRpUzNLUXdqVGRWb285dElaTDhwdXV6dU4?oc=5	politics	A
 2026-12-10	南韓國會彈劾最高法院院長 創憲政史首例 | 太報	https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TNDRhQUttdGU4U042WER3U3JvTndQTjB4M2NuQjBrVnlSR3Q3SlpuM3FONEhiTWVvakUzWW0xTWxVNDVMeUFuSGl6TVBzVE91SkV3dVF3?oc=5	politics	A
 2026-12-09	尹錫悅戒嚴司法爭端延燒 南韓執政黨提案彈劾最高法院院長	https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhTzhuOUdrM3NXR3FFVXJuTFJ4eUNUbUVTSFBhU3lGMFhxX18xVGJKNFZkS0EyeGM4N0pQR0ZId3I5M0EzcElfaWJGYlBVUzI4N2NZYnp0NlI?oc=5	politics	A
 2026-12-09	南韓執政黨提案彈劾大法院長 遭批政治報復侵害司法 | 民視新聞網	https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WN0lRWHpYV2kyZVFRaF84UHROZzNOWG1MWGFLMjJPaW42dHNqR29VNS1CcTk1NzFyZ08wZDM1ZFpmVE9CNldVWEluR3h4S2JwNTZuVnFn?oc=5	politics	A

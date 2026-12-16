@@ -1,4 +1,4 @@
-// 中暑 | 由 htnl_engine_v2.py 生成 | 共 77 條
+// 中暑 | 由 htnl_engine_v2.py 生成 | 共 76 條
 var DATA_HEATSTROKE = `
 2026-12-08	討論牆 | 赴日旅遊注意！氣溫持續飆升「慎防中暑」 日本各地迎今夏最嚴峻高溫	https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VMnkxSTFITVJVYVNOY3FGUVBCOGFORGZrdnpVQmg0MFRCLWhFTmRLenlYX2RjN3hndF8wRi1VWXNGR1RFSnlRMGo4ZC1USkpmTDZ4a0ZhQkxfV0RjdWlkU1ZxYUY?oc=5	中暑	B
 2026-12-07	那霸马拉松因异常炎热首度停赛 25人疑中暑送医 - 国际 - 即时国际	https://news.google.com/rss/articles/CBMihAFBVV95cUxOUHZJWXd6dHotY1lBcG5zek1HZTJ2c2ZzdWxsd0tvOWdEcGpFQXFsRnYwdkczYTBNYXNkT2hxLUZPWGcxSzc2SFpOQXBmZTAyY09wWVB3T1FCRnpJSVd5RFR6djFHekM4ZFllbG5sdTZXUlJwdEcyLVg1YlJZdG5oWGR6LU0?oc=5	中暑	A
@@ -32,7 +32,6 @@ var DATA_HEATSTROKE = `
 2026-06-23	中暑｜天氣酷熱隨時中暑室內都會出事5步急救患者7個無冷氣消暑妙法沖凍水涼飲冰水最錯恐中風- 東張+	https://www.mytvsuper.com/tc/scoopplus/healthcare/health/17440611328651/%E5%81%A5%E5%BA%B7%E9%86%AB%E7%BE%8E-%E4%B8%AD%E6%9A%91-%E5%A4%A9%E6%B0%A3%E9%85%B7%E7%86%B1%E9%9A%A8%E6%99%82%E4%B8%AD%E6%9A%91-%E5%AE%A4%E5%85%A7%E9%83%BD%E6%9C%83%E5%87%BA%E4%BA%8B-5%E6%AD%A5%E6%80%A5%E6%95%91%E6%82%A3%E8%80%85-7%E5%80%8B%E7%84%A1%E5%86%B7%E6%B0%A3%E6%B6%88%E6%9A%91%E5%A6%99%E6%B3%95-%E6%B2%96%E5%87%8D%E6%B0%B4%E6%B6%BC%E9%A3%B2%E5%86%B0%E6%B0%B4%E6%9C%80%E9%8C%AF%E6%81%90%E4%B8%AD%E9%A2%A8	中暑	A
 2026-06-21	屏東阿塱壹古道傳意外 美籍遊客熱衰竭送醫治療	https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vSmlDNGVIdWF5VnhhZjdfUFNLUnloMnA2T2NsclY5RVgwLTBvV1lxMWxoOTRtNUtyN0cxZTFzVU5jdWNhaXVhaEpVeVUxbUtlQlFnZA?oc=5	嚴重熱射病	A
 2026-06-20	夏日頭暈 恐是熱衰竭、中風警訊 | 中華日報	https://today.line.me/tw/v3/article/7N17n9Z	嚴重熱射病	B
-2026-06-19	夏天老是頭暈別輕忽！醫示警恐是「熱衰竭、中風」前兆	https://news.google.com/rss/articles/CBMi1AJBVV95cUxQLUVzbG50cU9uSUhzTDZVNjFIY2s4LU9QbkFnXy1BZ1lKM1JXTFRPd1hyeFc2U1JNTVlQNWxCQzBtZkd5TF9yZ0FzVk1fVVVmSXgzVmR5Mm1EeXVvT0pZTTIzUjJxRVBkRDIxcmZwNEhKRnR3eWd5YWxJTXhrZ2NESldFZkwzSEZZOU9NVmtaSm1zWlExUnZraFIyQ21YY3RpMHdDYU5BMGQ2OWZuUGhmcXVBSXFRdHNjcHhHb1NTcUMwaHptVmhaM2tqR2dLSkFzSHhXajhjcmNScWFMNk5iSFU0cmdpcjFBbXR6cVZ0UENmNC00Zjk2dzFxbENQSU1tZnJib2FSTmh5U0lMZk9iQTI0LUV5QnNHdFFVLXZibDVjYnBxbU5UVXNMWUx0ZzV1OWI2ZjBMaEpFdXMxZW8wZUVhYXBQYzJjWm00TmVReXpyb1Q5?oc=5	嚴重熱射病	B
 2026-05-22	旺角甘芳街工人棚搭期間疑中暑不適 一度被困17樓外牆 獲救送院	https://www.hk01.com/突發/60352525/旺角甘芳街工人棚搭期間疑中暑不適-一度被困17樓外牆-獲救送院	戶外中暑	A
 2026-05-05	巴基斯坦喀拉蚩高溫近46℃ 中暑民眾擠滿急診室	https://news.pts.org.tw/article/806905	中暑	A
 2025-11-11	石鼓洲英泥船工遭製冰機夾斃 死因庭引述意外報告指事主前一日曾中暑暈倒 (15:39) - 20251111 - 港聞	https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20251111/s00001/1762844132397/%E7%9F%B3%E9%BC%93%E6%B4%B2%E8%8B%B1%E6%B3%A5%E8%88%B9%E5%B7%A5%E9%81%AD%E8%A3%BD%E5%86%B0%E6%A9%9F%E5%A4%BE%E6%96%83-%E6%AD%BB%E5%9B%A0%E5%BA%AD%E5%BC%95%E8%BF%B0%E6%84%8F%E5%A4%96%E5%A0%B1%E5%91%8A%E6%8C%87%E4%BA%8B%E4%B8%BB%E5%89%8D%E4%B8%80%E6%97%A5%E6%9B%BE%E4%B8%AD%E6%9A%91%E6%9A%88%E5%80%92	中暑	A

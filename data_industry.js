@@ -1,5 +1,15 @@
-// 意外 | 由 htnl_engine_v2.py 生成 | 共 1112 條
+// 意外 | 由 htnl_engine_v2.py 生成 | 共 1136 條
 var DATA_INDUSTRY = `
+2026-12-15	起重機超重翻覆壓死兒！工程行老闆判4月 沒裝安全設備釀悲劇	https://www.ettoday.net/news/20261215/3288870.htm	industry	A
+2026-12-15	葵涌新豐中心食品工場爆炸 機電署：與工業加熱夾層油鍋有關	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261215/s00001/1797317900671/%e8%91%b5%e6%b6%8c%e6%96%b0%e8%b1%90%e4%b8%ad%e5%bf%83%e9%a3%9f%e5%93%81%e5%b7%a5%e5%a0%b4%e7%88%86%e7%82%b8-%e6%a9%9f%e9%9b%bb%e7%bd%b2-%e8%88%87%e5%b7%a5%e6%a5%ad%e5%8a%a0%e7%86%b1%e5%a4%be%e5%b1%a4%e6%b2%b9%e9%8d%8b%e6%9c%89%e9%97%9c	industry	A
+2026-12-14	起重機超載翻覆壓死兒子 宜蘭工程行負責人被判4月緩刑2年	https://news.ltn.com.tw/news/society/breakingnews/5672416	industry	A
+2026-12-14	印度東部煤礦驚爆已知2死 約50人受困搜救困難	https://news.ltn.com.tw/news/world/breakingnews/5672456	industry	A
+2026-12-14	印度東部煤礦爆炸 至少2死近50人被困 通風系統受損增救援難度	https://news.mingpao.com/ins/%e5%9c%8b%e9%9a%9b/article/20261214/s00005/1797239819727/%e5%8d%b0%e5%ba%a6%e6%9d%b1%e9%83%a8%e7%85%a4%e7%a4%a6%e7%88%86%e7%82%b8-%e8%87%b3%e5%b0%912%e6%ad%bb%e8%bf%9150%e4%ba%ba%e8%a2%ab%e5%9b%b0-%e9%80%9a%e9%a2%a8%e7%b3%bb%e7%b5%b1%e5%8f%97%e6%90%8d%e5%a2%9e%e6%95%91%e6%8f%b4%e9%9b%a3%e5%ba%a6	industry	A
+2026-12-13	長沙灣道地盤兩男工墮深坑昏迷 其中一人當場證實不治	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261213/s00001/1797127225231/%e9%95%b7%e6%b2%99%e7%81%a3%e9%81%93%e5%9c%b0%e7%9b%a4%e5%85%a9%e7%94%b7%e5%b7%a5%e5%a2%ae%e6%b7%b1%e5%9d%91%e6%98%8f%e8%bf%b7-%e5%85%b6%e4%b8%ad%e4%b8%80%e4%ba%ba%e7%95%b6%e5%a0%b4%e8%ad%89%e5%af%a6%e4%b8%8d%e6%b2%bb	industry	A
+2026-12-13	長沙灣道地盤兩工人墮深坑後昏迷 被困逾兩小時後先後獲救	https://news.google.com/rss/articles/CBMiYkFVX3lxTE54aW5PRElmbTRVVWR0bTd3MzlMeUJEVmJDZWxnME5vSWZsOHRCWGNwNWlsUkpPMHBtU2QxN1ZkcTF1WmhpWFJmX0dKYkRjYXlCaDVzRkhwRGVmU1VReWNDY2lB?oc=5	industry	A
+2026-12-13	長沙灣道地盤兩工人墮水缸後被困逾兩小時 其中一人現場傷重不治	https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjNnpfcC16b1dLWExIZlJiSUpmeS15a2R1cENqM3ZDcmFZVnF5R18xV2VYQUlkdjdBeWhEajBLajZaQWE4QXVzUEFIOEdXT1NQd2FsT0EwcmxablVUd1l5ODZ3?oc=5	industry	A
+2026-12-13	深水埗地盤2男工墮深坑 逾2小時後獲救 1清醒1昏迷送院	https://news.google.com/rss/articles/CBMi4wJBVV95cUxQLXo1NnR5Q053VHNwX3ZGLW8yZjh1Q0tpSDBJbmRpSHdZTFdBN0lKb09NdFE0RnJRU1FWMnh0X0d4dDRLUlVmLUJHdWVUV3JwOXFabFF0M1JzNVh4ODZvT2JIVVJpTGkzd1kzNXN1UFdFa2EtQzM1SVVlME9kTXFwOXZyeHk3NEk2djhtdktDM3BvY1I1b3Vscm1KLTN4VW1aWThSTFRvQzJSd2x4VklMSDZpLVVudFRWbndFbV9Ba1FvNFMzcW1QX0RmbzlnWVBNNmRMWV83QTUxM2RtYXV1OVJ0Qzgxb1NXZ1VxMFExdk1KRFlZYm0xazZRbnlNMWJKemNPQUtycDZfMGM0OWlpTlBOSmVDQUtYaEF2MVlHdExzUlZSYWY3Y1BYVWlyVmExSE9QQmpQWVhfdExSZGdvMnplc2dzWG1EWXl6dU9DeFQ0NUNUbXZnODM2bEZzVHlUa0U0?oc=5	industry	A
+2026-12-12	八分鐘國際新聞重點｜黃樂控制中國公司疑轉運輝達晶片／塞爾維亞炸藥工廠爆炸	https://news.google.com/rss/articles/CBMi3wNBVV95cUxQNUFoUWlDYS1VaVBuZ25vZWpaVkdCcG43NF9yc2pUV1NmZzlWSHRUQzdscV9uQUZxNVB4emFvUHZBS2M4OXZneW9FSVFGN3Vqd2x3RXBRakpnTzJnUWtfMTkweGVrNllxZlFUNTh3Y20zdHN2S0xsNFVKb3UtT1RqRkZsQ0Z2N0FKcFNjcUljM0dDTnQyLVVPOFBOODNvUFotYzBOdklTQmxYcE8zcUhvZWZRUURxQzgycktxRTlCVURyaUdXZm5YVFZoUjc1aENSTmVGTDB2OXBxT0NvQ28xYmduX0lTZ0xGeTBYbFlmbXhMalcxZU5hVkIyRmxsejdueTVZdFZ1Um02ZGdKZzRfajZ2azBjUERzQjF1YXVEQnN1TnBhdGkxV3RqWm1DVDlydzExeG5mQVZVcERsZ1UwSmw1N3NjOEI0aDJhY0FXbEh0Zm1rRHMxYzV5ZXQybWE5aGxNaHZVa0g2WnNwRy1QRWluSkw4eG92V1Fyc2J4RnB4Slhxd1V0WjFPWXhzUjJCN3ZlOEZVSEdRaGRsWkpnaUxvdlNQc0pUakxNYmJkUzFoR29XdkFJTzVISnd2MlVma3ZhS3U2aUJsemZIUmNHUGZDc1pXblZtRXI2eXZ5QQ?oc=5	industry	A
 2026-12-11	浙江寧波工廠爆炸釀3死33傷 涉事人員被控制	https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RLXZ5MHd0SjhveXQtWjVKMXdSbzRJOHpXUEZPelN0dVBBQmJPTkdCY2hETGVUMk1BZ0xzNjQ2SmlRV0lVaGRZWlZjaXZuejMwU3Z30gFYQVVfeXFMT2lmQUpldG5DV2cxQjVSZEtYUlZpY2RrOFg3ekZmLWtVVHNHRUo5WUZOV2VvSU9KY0xGc0ZRNlJKMFo4TXdFU05mWXo2cVc0R2J0UDJ4c3NNdA?oc=5	industry	A
 2026-12-11	恐怖畫面曝！2男誤踩下水道「瞬間觸電身亡」 友人目睹崩潰	https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GYnNKeVNSOVNUbzZyU3YwOVcyNy1pT2I5OC0zcHo1aGRBcUVhZDBUYVBIU0tHZkxQN3Q2enM1Y0owc2JFSXdJYWxRVEd3UkxrUzZBWllFdGRWVzlwa2o2dXMxeWg?oc=5	industry	A
 2026-12-10	美孚新邨二期大廈搭棚架 單位傳出爆炸聲玻璃窗飛脫 兩人受傷	https://news.google.com/rss/articles/CBMipANBVV95cUxPb0d0cC1ZM2VjNkxSeWRtYzZacHl3c2FpOE1ZaTZvd0d2TG01M0E4MFJCWVpLckxyOE01UndNdDZRZFFET01SdEhuTWluTV9yYUVJMVRvd3VrU1J4UU8yVUpHb0g5SElrMXE1dEJnNS1FUnNwVk5FSThNYkIyeVN1eC1pRXZUSkdObmxQWFdSaDlqbWVoOUhnVnVxX2xDM3ZMbVhuUkEtLUhOc0I4bWkwZGZmeVZsZ0J0U0ktdG5KbjBUNXNBaUJxOHg4aThDeGZvVVdqRXN3bm5JTmpQOHNQZmVaSy1pMzh5VGQ3YTBXb3dFaW1kTnM4dWF3T0puTms4N2tKLVJVbTJ1d3htLTU2SmpvVS1qOElwRWgxQlF1R1didnNyU2NJTEhLSnJZdGRHUFdPVUFUd0trZ1JGS1paS1lDQV9lQ01iRE5jdHBFMUFtZkQyYXQ4RFBQR3NicmlYZHczQ2RXZ2FBWEh3M2xZUEZkdmJRVXlRY0poUUJtQ3NmTzdidHNuMzNoOHdnUDdBbF9fWnQ1YlQ5TGlXQXNIa2NubzY?oc=5	industry	A
@@ -9,7 +19,9 @@ var DATA_INDUSTRY = `
 2026-12-09	竹市焚化廠工安意外 員工失聯停爐跨縣清運	https://news.google.com/rss/articles/CBMiUkFVX3lxTE4zVm5faF9STEt6ekZTSE5xdmtRZmdrS2poM0JWN0ZjTDZjTXpRaFVfRkh1X2J5VGY0RF90R2ZMOHZZOFB4LU9qWEM2WU9COVZLYXc?oc=5	industry	A
 2026-12-09	快訊／楠梓交流道旁工地挖出人骨！施工緊急喊停 警方拉封鎖線採證	https://news.google.com/rss/articles/CBMiS0FVX3lxTFBmQ2wzZ196Z0w1bW9NZkFVTHhNT2lBc0xOZ04xWkVrQVhURzBwNlhXWDhOMHc2Ul8tRUd5SnlSM1RmcmpmV2lzNFoyQQ?oc=5	industry	A
 2026-12-09	九龍塘滅火筒爆炸傷及換筒男工 消防處指傷者非註冊承辦商 正查違規否	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261209/s00001/1796824186418/%e4%b9%9d%e9%be%8d%e5%a1%98%e6%bb%85%e7%81%ab%e7%ad%92%e7%88%86%e7%82%b8%e5%82%b7%e5%8f%8a%e6%8f%9b%e7%ad%92%e7%94%b7%e5%b7%a5-%e6%b6%88%e9%98%b2%e8%99%95%e6%8c%87%e5%82%b7%e8%80%85%e9%9d%9e%e8%a8%bb%e5%86%8a%e6%89%bf%e8%be%a6%e5%95%86-%e6%ad%a3%e6%9f%a5%e9%81%95%e8%a6%8f%e5%90%a6	industry	A
+2026-12-08	青衣地盤52歲男工人工作期間昏迷送院亡 警正調查死因	https://news.google.com/rss/articles/CBMi9gJBVV95cUxNZkNucWpETWVNUmFnSWNrOVFWVG55cy1zNkdRc3hkSnBlR0VQVFlIamdFMzFSQ2t2OVVPMDJyWmtXb1lDQVQzdEFQcVBMOUREand6enFnQW1rLWc1ZjFfSVhfUEptX3E1UXdBVzlxekhWenRBVHg5cDZySm9YOUh1WEdlMFFvWDR3U3BoMEN4Y0c3ZkZlbUswVGFRRmktRXAyUzlPYkJSSDdKMGZOUWgwUmVHbnVKa3JDaDlFVGo1X0lnd2psVDZwVEJIREpmZk1SVWQ5T0F2enFIbjRhRmt4YmItWmQ2NVdfQUNYYzBITVBoNEVrcUg4cVdCNmpEQ3Y4N3BtNzVIU0tuSjg4d1V0WXZpSFk1NlluemdhanJ2MDNUTXdHelRDUlI0eURHZlhLd0VSbjduUjRRcTN3UmtCY0IwVGRQWTRYVnV3dUJPcXdJcGxqY1JUb1RIR25kaVdCaEg1U0cza09oRklTNnAxM0Q1T1J2UQ?oc=5	industry	A
 2026-12-08	葵涌貨櫃碼頭物流中心地盤52歲男工暈倒 同事揭發 送院搶救不治	https://news.google.com/rss/articles/CBMipwNBVV95cUxNMnB0Y3RLM3dWZy02enNwT3ZIbUdYUWkwS3d4STBQOTZYeW1sbnFma3J0Wkh3aVpxZEVqQlZWNkxNSkJ6Y2kxb3AwOWJ4aWREU21KWWdrMFhiRHB3c21ZRmR5TGMyWko1NW5BWW9FRkZoNlJrNWgwckQ0YWZUdjRoVFFBUkZuaUxWelpKODE1aEY4MHJGelJFS0RUZy1JeXpMbUlGSmpDc1B4UW9wUlpxdmJwMVRDSkV3WmJiRjdIMjFnWGMzZ0xkUHRZSGlwbExzaWtyYUp3SGpoWFFWdk94SFNJRXF5NXNmaGVGclYwUlNBUEJ6aDJyTGJwSFlfWVp5RlNMcmh4UU10dVRjeWRlQTVHSmQzeHlzcHFPMzNrOE05Q0wyZVBMMW9xRkQzNzgzOFVfTi1Hc214UlRuYVRKdkRNaV93bnJfbkc0QWFNUjE3ZTZqQWtLNEZIN2pRV3EtU3p0cWI3cFhFN2dQczFiMHVDVktiTDFMLXhLVTlZcEVzWUJnZkN0SVB3UVViRkpxVjFLZzBvcmJyaGVKYl9vXzZzc29JWFk?oc=5	industry	B
+2026-12-08	葵涌貨櫃碼頭地盤52歲男工昏迷送院亡 死因待查	https://news.google.com/rss/articles/CBMi0gJBVV95cUxNM0s1MGNBUjBUUUlsR0pxNC1LLUZnWUdvU3c5MVU3d3BmRWsxeF90NmxIQ1p6N3BGUFNmN2tpTFhBUXZXdWh2V054Ql9NOHRLSjhkWktERHdKSVUwTXFSQVFwS2JmUTM3emVnU1g2WEN5N1FLMFN1WnpOMTdscVZRMTJ3NFA4V3VPMlp3WUY2LW9xWFVxNG9IdHZCTmQ5N1NoSHphTkRfalVKNURPejlQQ2R1dkl0V2Z5VnFtOUs3d3pTb2lFeTNjRmZPbXJnN1dNaDdEU1NLVUVUcHVpYU4wRXNpelp4aDhqZ3hyTXdwRnpMV202N0hzMjNNdlFhQUdreTk0eVo0S0dyazZyWUVXLXNJNXlFb3ljMmtIRTJhdmd6dUF0OEdZOEcwemtWRnM1aEZCd3dpS2s1UzZKZUczX1BiWFpET1ZJdHBMT1RZZHBzZw?oc=5	industry	C
 2026-12-08	52歲男工於貨櫃碼頭南路地盤昏迷 送院不治 (17:50) - 20261208 - 港聞	https://news.google.com/rss/articles/CBMi6wJBVV95cUxNV1p0LWdFN1dtUkJPOWU5ekZDQ3lKNG9rbmR5c2w1dWpKVEY0cF94ZHlYbUFhbGNkUnJtVGtsdjIwRW9kZk83ODZ2ekpjWmpDX0hIM3Eyc2xTWVRUUHNnYWVtSmJyTXQxaW1XODFwMi1KZUt2TkpQS2lYRnAtZ1ZTQ0VoUU1GWWItQ1BaaFJVaVBIX182d3l0azh0aWNNNE1WeURRUlBWTFZfdkpJNXd6bDhDOGF1UmQxSmcwUm9rQTBNS0dzTHdjU1NEUmVZcXNHN01wVmFkRVhYWkxwdVkwVXk1aHYtNUx1NmFQQWlHWEVSblVoejRqZzZJWEJObUVwYUdVWlc1a0RmQzdKQWxzclNObG1CZXV0eG55SkxKVHcxM21PaUpRWE5nc3gxVFhlVTZiY0FmQVVrcmppRmZaZ2VvUExLa1pmYU9lQVBaVXE0Z1YxdmZhMnV5X3dnVUJLVXlyd05NeWs2eGs?oc=5	industry	A
 2026-12-08	383公斤管線墜落！台積電嘉義廠工安意外奪命和解 包商判緩刑	https://news.ltn.com.tw/news/society/breakingnews/5666271	industry	A
 2026-12-07	觀塘起重機吊運時墮坡 一名工人受傷	https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2TVdBb3RLOHd0R04tN29DVXVQZlJROTlNMVBPSk1ZdWExNXczS3dhN3NoUEp0czhzMHNkWGJxalhlUzUtZzdEYWZ1YnpEMVFEQkhNMFVKa28wcnVfcWpRckNR?oc=5	industry	A
@@ -18,7 +30,6 @@ var DATA_INDUSTRY = `
 2026-12-07	荃錦公路工業意外 物件高處墮下擊中男工 昏迷送院搶救	https://news.google.com/rss/articles/CBMigANBVV95cUxONWZkUjM2dm56RmYxUzFuNVNWWTJZV0JDNnd5VG04VUx4SDk4TW55dHdYNndNTXBPQnAwTUNIS3l3Z1YtWGpnMjdMMDJ2aHZ4Vk9pVGJ3VFJoMjRVcjMzV1lVZFZ4VHdiV0JRcXYzQVFMU1FlcWhVUXdKdk5zT0JKbWJzdFJXaXdoQW9kYnlyYVNNbjhRWW1NeVBvT2tEeGZ5em9TenFDWDYxdkRvUEZ4LVk0a0xKeFVQb0dfZVVhNDNCUThlbUhRd0FTeXVldzhmT20tUThGTkJ4cTU4REg3OGU4aE9IaTZnSmVfSjNCVENJdlVaWW9aQWZwb3U2V0haSXBmcm1hUG5HeDlrTnpFNjk5RDVNTTM2dXg3cjJJUzY4eHlTRjB0dEl6WnVTQVZqSk1ZZDZ2ay12TnZvR3BxYTN2Zk05SXVMWmJGY3E5amVaTzVLNmotOXUxbDY4VVFyR1BWb2t1YUt5ZTFncDFiS3o4bXJleGdpd3FseVE1VEo?oc=5	industry	B
 2026-12-07	荃錦公路工人高處墮下 當場昏迷送院搶救	https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOTNtRExBNy1MMEFQUm9lWE9uRVlvZjQ2NkNXb3BNbi1sMjJsaUROdlVJckpaRkxfdkpmbndKOVdNWkItTGFQWDhkdXNLcVlrZ2hoaGVUaE1JNXZLQUZJaXNuVzBWdWFqNWQxZDVudjhtNGZDQlp4TTZhN2REa0VaSnkxV092NFhWal9B?oc=5	industry	B
 2026-12-07	荃錦公路七旬翁疑攀梯期間高處墮下 頭傷昏迷送院搶救	https://news.google.com/rss/articles/CBMi_wJBVV95cUxNRkp6aHJqR25nOGUyTFBBcnJtN3M2OGVqRzVCbl9MM1ZrY0toN1VsZUxRVThaZ3JTYWNNdmZSNjVoZlFwLXhvU254cERaQmljRnB1WWxBUWQ2WC1IdUh3TnlBSS1oNEpsQi1iNlFCcjRhd0xNb0ZIZFFtVzlRSHpicjFrRUlnQjVIN1dhakRJZ0d2SjJDRF9DZFhyMWFUWV82X042WWxjenBfWHRUWmU1ZWZCMERlMlFmSEpmRVd3VGludjd3bWpZYzFMYk5LSWFhb0N5QUoxZ1lDSUhtc1pxblMtQzBwS0tuWFpKWE1LVlFaSlpEVWpmeGlwSE1QUjBGZjlCeVowc0ZiWFYzeGFaWllZSXJvdzZ3NVNnd2dncjZKRjFGNHhTM1prekpVSlRmWXNSSVJjVnpCSDdDeF9HUWQ3ZTNNSEtKZXp2bDgtMDdBRFFGelROVUhwdl9reXMxWDB1U05BTGs4alR2MDFqU1BaNk9Tb3RLS2pQQXljcw?oc=5	industry	B
-2026-12-07	荃灣七旬男工攀梯高處墮下 頭傷昏迷送院	https://news.google.com/rss/articles/CBMiuwJBVV95cUxQakpXSXJaLVNyUG9Da3U1OGs3TUp1UjNSUjR2Qy1FVjZhNkszamkxT2dnMjNueVUwc3dzWTRHZ21SYWplM2k3WW1pMmV1akM5YjhuYWltQ0ZhU250NlFRVzQ0UnF2VUt3X003cEtuWW11bGFGRkY4MlFrYTN4YkdiRHUwdldUMXNEOUI5RVF0WlRvendxSVZmOHdPcVlkNWFDeUhsaklZQUtzcUM2dE9YckgzM2xPdGo0NVVpSHY5TW1qR1pJR1JVNUxpa3pzUW1oM2VMVHFBdWZ6MDZTSUxOWGJnQnZlZzdRZ0xBeEppaFBPR2tiTFdncnVoTXJTRi1TU1ZrWE1EOENsUW5wRmRxLTVZTGlfcC1Va0pRNHgxSDZaZXdmaEszblAxTGVBd1ZmUndKZk1wOVl5Mkk?oc=5	industry	B
 2026-12-07	江西已停產煙花爆竹工廠爆炸 一重傷一輕傷 - i-CABLE	https://news.google.com/rss/articles/CBMijgNBVV95cUxQazlWQW9vN1kxek9Iakx5NUVCMWR3TVVfckpHQURiN2Z6b2U4RkhERzVDM1RwUW1xS0hTN0ljaW56OFBIeEswTzYyeERPZ1FCU2pseFlnWF9WX0NyVkx3dEV4LURObzFsM1JRMnFuVTVJWEJaTDVyNlZJZWpLbTRtMXh2XzFQcm1JWXFhbzB1NU1BWGs1dmJ1aEZXT0tqekxfb0liS18yTGxRZldRcGtJcnhlVncyanhXWHQ2cGRvd3ZlUmlzWXNfVWxxdURPeW9GWC16ZVZaVEYzRzN4bG9UOHAyM1E2UTlQMnZJcFZLVG9QV0FmdUdHNG51YUVNNTUxZDIzU0tGeWgxZTJlazBnWWo1VzBvSHZKR0FIbUowS2p0REs2VFlmVXFvaUVaeGNyTnVOb2xVZWVQYUdjR1hHY21FMUNFbFlxNW42VTI1OVdiSUlOLXNxWDVOdFBHTzNid1hSeF96SFJQNktOOEtCVXFyOEhoejY5d0hoQk5ic2RPdGV4M29LMXJTY2Z0dw?oc=5	industry	A
 2026-12-07	影/驚！台中工地傳工安事故 挖土機壓傷女工人右腳急送醫	https://news.google.com/rss/articles/CBMi6gJBVV95cUxNbmU1c1ExVjI4RUwyRzExdWlLT2NKUTJzbGpLTl9uT0twa0NMRjdhUXB3V1lTSkdqNlNYSF9zZFZla3dTQ2NkcDJCTDV3Y0p3UHp5a1NBa1c5TFhYOWNjQzVmSVVXWm53cGRiMVNhR2J6a3psOVltOU0zWHlmRnRXLTlSaFFUOVh3elhaS05tNEgzVlA0N29XQVZ3MlZkNkdnRlhIZm1tU3psNTc1anpybXlZbGYtVWdBY1JfT3c0OGtYZ2p6LXQzSFE2VUxOR0VqNzhEcEdNQXpTZXVESFpYcXhPd2FyNGF4aFJIbDNSeF9MWG5lWnQ4UnZNQ2ZTQjlOX0Q3S2REQmNsWjBZd0NiazlERkxETlRHbjhMeXhlNmlnMS1TTVJIWmRYWlUwWVFEWDRBTUdzSzZud3hsYVF1OVFuckRhMjRkZFpuR3g0MzRvVnBhdHpLX2h5ZC1wUlQtZVN6Vm44RFdtZw?oc=5	industry	A
 2026-12-07	台中工安意外！女工人施作擋土牆 右腳遭挖土機壓傷急送醫	https://news.ltn.com.tw/news/society/breakingnews/5665669	industry	A
@@ -226,6 +237,8 @@ var DATA_INDUSTRY = `
 2026-08-03	九龍城地盤工人高處墮下昏迷被困棚架 消防到場救出送院	https://www.bastillepost.com/hongkong/article/16493625-九龍城地盤工人高處墮下昏迷被困棚架-消防到場救	industry	A
 2026-08-03	九龍城地盤工人高處墮下 送院後不治	https://hk.news.yahoo.com/九龍城地盤工人高處墮下-送院後不治-101034007.html	industry	B
 2026-08-02	內蒙古年初鋼板材工廠爆炸事故 62人遭問責	https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3TlFhZC1VRVhMSXRLWThIeWF4ZkVxQ2t6WVJEMFEzVzd0TkpBUGdmZFBvRVYtSjh3QlZ0QjE2ZnJTcFFhQ1BpV1J1TEt1RjI2U1Vv0gFYQVVfeXFMTkEyQXp1ak1MOFdDcVl5S1YxT0Q1aTdHcm8tYnRNME1rWWF4YUYwSTVSempVckp5MlR3MmxTUzdKc1pUekJsV0lJbmVGRVRDSno5RmdvVFVVNA?oc=5	industry	A
+2026-07-31	巴基斯坦西南部煤礦爆炸至少34名礦工死亡	https://news.rthk.hk/rthk/ch/component/k2/1864452-20260731.htm	industry	A
+2026-07-31	巴基斯坦煤礦爆炸釀32死10 人被困當局料死亡人數或再增	https://www.bastillepost.com/hongkong/article/16473279-巴基斯坦煤礦爆炸至少11死31人被困-甲烷氣體積聚引	industry	A
 2026-07-29	學徒觸電亡 總承辦商等3公司全數罪成	https://std.stheadline.com/daily-hongkong/3598674/學徒觸電亡-總承辦商等3公司全數罪成	industry	A
 2026-07-28	飛機維修工墮下不治 勞工處：徹查肇因	https://www.wenweipo.com/epaper/view/newsDetail/2081795063217786880.html	industry	B
 2026-07-28	科學園電工學徒觸電亡 承建商及分判商涉未採措施裁罪成	https://www.hk01.com/article/60374624	industry	A
@@ -282,6 +295,7 @@ var DATA_INDUSTRY = `
 2026-06-08	勞工處派員調查屯門欣寶路地盤致命工業意外	https://news.rthk.hk/rthk/ch/component/k2/1857692-20260608.htm	industry	A
 2026-06-07	恐怖工业意外●有片│工人被强行卷入研磨机 搅成肉碎亡 凄厉尖叫	https://global.hk01.com/人气话题/60349166/恐怖工业意外-有片-工人被强行卷入研磨机-搅成肉碎亡-凄厉尖叫	industry	A
 2026-06-03	蘇州工廠爆炸 火光沖天現蘑菇雲 有人全身燒傷皮膚脫落｜有片	https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60356529/%E8%98%87%E5%B7%9E%E5%B7%A5%E5%BB%A0%E7%88%86%E7%82%B8-%E7%81%AB%E5%85%89%E6%B2%96%E5%A4%A9%E7%8F%BE%E8%98%91%E8%8F%87%E9%9B%B2-%E6%9C%89%E4%BA%BA%E5%85%A8%E8%BA%AB%E7%87%92%E5%82%B7%E7%9A%AE%E8%86%9A%E8%84%AB%E8%90%BD-%E6%9C%89%E7%89%87	industry	A
+2026-06-03	山西沁源縣委書記趙永進被查 此前當地煤礦爆炸事故致82人死亡	https://www.hk01.com/即時中國/60356277/山西沁源縣委書記趙永進被查-此前當地煤礦爆炸事故致82人死亡	industry	A
 2026-06-02	韓國航天工廠爆炸5死2傷	https://epaper.tkww.hk/a/202606/02/AP6a1de7ede4b04773b06f4bf1.html	industry	A
 2026-06-01	葵涌男子墮樓 疑扯甩棚網撞穿棚架 送院不治	https://www.singtao.ca/7521222/2026-06-01/news-葵涌男子墮樓輕生+疑扯甩棚網撞穿棚架+送院不治/	industry	B
 2026-06-01	嘉義某國中工安意外! 工人「肚子被砸破」 臟器外露亡相驗結果曝	http://www.msn.com/zh-tw/news/other/嘉義某國中工安意外-工人-肚子被砸破-臟器外露亡-相驗結果曝/ar-AA24woGl?apiversion=v2&domshim=1&noservercache=1&noservertelemetry=1&batchservertelemetry=1&renderwebcomponents=1&wcseo=1	industry	A
@@ -295,6 +309,11 @@ var DATA_INDUSTRY = `
 2026-05-25	新油麻地貨物裝卸區工業意外 男工兩米高墮下頭部重創昏迷	https://www.singtaousa.com/2026/05/25/news/china/worker-falls-platform-head-injury-coma/	industry	A
 2026-05-23	荃灣肉類加工場工業意外 兼職男工洗碎肉機遭夾手 清醒送院	https://www.stheadline.com/breaking-news/3575633/%E8%8D%83%E7%81%A3%E8%82%89%E9%A1%9E%E5%8A%A0%E5%B7%A5%E5%A0%B4%E5%B7%A5%E6%A5%AD%E6%84%8F%E5%A4%96-%E5%85%BC%E8%81%B7%E7%94%B7%E5%B7%A5%E6%B4%97%E7%A2%8E%E8%82%89%E6%A9%9F%E9%81%AD%E5%A4%BE%E6%89%8B-%E6%B8%85%E9%86%92%E9%80%81%E9%99%A2	industry	A
 2026-05-23	新店工安事故！工人疑從高處墜落 送醫傷重不治	https://tw.news.yahoo.com/新店工安事故-工人疑從高處墜落-送醫傷重不治-052412737.html	industry	A
+2026-05-23	山西長治市沁源縣煤礦爆炸 新華社︰超過50死	https://news.tvb.com/sc/greaterchina/6a1132325023e5291fd74301/两岸-山西長治市沁源縣煤礦爆炸-新華社超過50死	industry	A
+2026-05-23	山西煤礦爆炸死亡人數增至82人 習近平強調要全力救治傷者	https://news.tvb.com/sc/greaterchina/6a1132325023e5291fd74301/两岸-山西煤礦爆炸死亡人數增至82人-習近平強調要全力救治傷者	industry	A
+2026-05-23	山西煤礦爆炸增至90死 張國清已趕赴現場指導救援	https://news.tvb.com/tc/greaterchina/6a11647e5023e5291fd8ddab/兩岸-山西煤礦爆炸據報90死-張國清已趕赴現場指導救援工作	industry	A
+2026-05-23	山西煤礦氣體爆炸造成逾50死 習近平要求依法嚴肅追責	https://news.rthk.hk/rthk/ch/component/k2/1855797-20260523.htm	industry	A
+2026-05-23	山西煤矿爆炸事故幸存者讲述遇险经过：没听见任何响声，就是出现一股烟，跑的过程中晕倒了，躺了一个多小时自己醒过来	https://news.qq.com/rain/a/20260523A06J8C00?adChannelId=news_news_top	industry	B
 2026-05-21	女清潔工遭貨梯奪命慘死！台南眼科診所致歉了	https://tw.news.yahoo.com/女清潔工遭貨梯奪命慘死-台南眼科診所致歉了-030504206.html	industry	A
 2026-05-20	新竹竹東工安意外 清潔工化糞池昏迷命危	https://news.pchome.com.tw/society/ctinews/20260520/index-77926806520634309002.html	industry	A
 2026-05-20	影／嚴重工安意外！工人被龍門銑床捲入 瞬間騰空高速狂轉	https://www.teepr.com/1892521/mollylin/工廠意外-2/	industry	A
@@ -308,6 +327,7 @@ var DATA_INDUSTRY = `
 2026-05-14	新莊工安意外！ 死者遭萬斤鷹架重壓「身分出爐」	https://www.chinatimes.com/realtimenews/20260514003504-260402	industry	A
 2026-05-07	廟會打工幫補家計 泰少年疑遭電擊昏迷卡鷹架上獲熱心民眾「三角錐」救出	https://www.bastillepost.com/hongkong/article/15968809-廟會打工幫補家計-泰少年疑遭電擊昏迷卡鷹架上獲	industry	B
 2026-05-01	高雄洲際碼頭槽體工程傳憾事 工人猝倒搶救不治	https://udn.com/news/amp/story/7320/9476475	industry	B
+2026-05-01	日本血染的星期六：同日火車出軌撞電車＋煤礦大爆炸 共619人死	https://www.hk01.com/article/60272525	industry	A
 2026-05-01	僱主藉私醫評估停病假錢 工傷紮鐵工陷財困嘆迷茫 - 20260501 - 港聞	https://news.google.com/rss/articles/CBMimANBVV95cUxQWXp6RVU0a1MtUnR5eVo5ZFJGQk9FTmJfbzFjUTlMUFlBMGJkUm1nUGdycEl2TllHbl8tOWxGajRQQXBtckRac1prSlhLYlhleDh5dk82MU5HUHBuN19abXpKRnA5YWZ6VmdmQVhzN21JLXo4OFhwcjJhT0U5OUgtM3NUSnZxeENodjg0Umd1OFVhY2pSYk9iOFN5Vjlqalk5cHp6dUcwdGQ0bG1aZVpBT3BaeEtmZnJxY1REQkU2dzBKMzhBR3BYSncxaGp5aTdJcjRmaGYtMktkYk5XRmx3LVRfbDBxUTJOdDFSLUQyRlhtWHFHcEJaZWc5SFNzYXc0a0pYd3dzd0VCTGMxUXFnSlBpeDM3N0ctZjk4Z3hRYTladVc0UkFnN0pWSFhqeTltdUJqbUFsNEx3V216bVNRSkFXVG51QVEtYmxjQUl3RzlWTWVaWU1VZGhuaV9YeTFicEtKVGZ6Q3FNYmUzMkNOUkxueXZuMHhOUkoyZGpwemx2aVpIaVZhOW4wbktGQjJWbkFfTmU4Vmg?oc=5	industry	B
 2026-04-30	及時雨 - 冷氣技工意外亡 遺八旬老父 | 及時雨	https://www.stheadline.com/columnists/lifestyle/3567350/及時雨-冷氣技工意外亡-遺八旬老父-及時雨	industry	B
 2026-04-28	恐怖工安意外！工人「被機器夾扁」慘死	https://news.ebc.net.tw/news/world/549047	industry	A
@@ -350,7 +370,6 @@ var DATA_INDUSTRY = `
 2026-03-04	工安意外釀1死長春化工廠停工- 台灣社會- 新聞	https://www.chinesedaily.com/article/detail-679697.html	industry	A
 2026-03-04	台灣燈會工安事故 工人手卡迎賓門送醫救治	https://news.pts.org.tw/article/797450	industry	A
 2026-03-03	大寮長春化工廠工安意外釀1死3傷 勞檢勒令停工追究雇主責任	https://udn.com/news/amp/story/7320/9356871	industry	A
-2026-03-02	香港仔男船工觸電 昏迷送院搶救	https://www.stheadline.com/breaking-news/3548977/香港仔男船工觸電-昏迷送院搶救	industry	B
 2026-03-02	香港仔男工船上觸電昏迷送院搶救- 香港 - 香港文匯網	https://www.wenweipo.com/a/202603/02/AP69a55752e4b04d7d56d60e4b.html	industry	A
 2026-03-02	香港仔男工疑船上工作時觸電 昏迷送院搶救	https://www.hk01.com/突發/60326519/香港仔男工疑船上工作時觸電-昏迷送院搶救	industry	B
 2026-03-02	六旬男子漁船工作期間疑觸電 昏迷送院	https://news.tvb.com/tc/local/69a56bb8a98b202ef3a94465/港澳-六旬男子漁船工作期間疑觸電-昏迷送院	industry	B
@@ -385,11 +404,14 @@ var DATA_INDUSTRY = `
 2026-01-17	3日3宗奪命工業意外｜孫玉菡 : 短期內進行大型地盤執法行動 更新升降台實務守則	https://www.singtao.ca/7391521/2026-01-17/news-3%E6%97%A53%E5%AE%97%E5%A5%AA%E5%91%BD%E5%B7%A5%E6%A5%AD%E6%84%8F%E5%A4%96%EF%BD%9C%E5%AD%AB%E7%8E%89%E8%8F%A1+%3A+%E5%B0%87%E5%8A%A0%E5%BC%B7%E7%AA%81%E6%93%8A%E5%B7%A1%E6%9F%A5++%E6%9B%B4%E6%96%B0%E5%8D%87%E9%99%8D%E5%8F%B0%E5%AF%A6%E5%8B%99%E5%AE%88%E5%89%87/	industry	A
 2026-01-16	高雄台塑林園廠工安意外 1人油漆作業昏倒「緊急送氧」	https://news.ttv.com.tw/news/11501160001700W	industry	A
 2026-01-16	高雄台塑林園廠傳工安意外 3員工桶槽內昏倒	https://tw.news.yahoo.com/高雄台塑林園廠傳工安意外-3員工桶槽內昏倒搶救中-052224450.html	industry	A
+2026-01-16	泰國再發生起重機倒塌意外 砸2車已知2死5傷｜#公視新聞網 #Shorts	https://news.pts.org.tw/video/15977	industry	A
+2026-01-16	泰國再有起重機倒塌釀2死 揭與昨日意外屬同一承建商		industry	A
 2026-01-16	林園石化廠儲槽作業驚傳工安意外 勞工昏倒送醫、勞檢勒令停工	https://news111.com.tw/news/47/10513	industry	A
 2026-01-16	台塑林園廠工安意外！3員工粉槽刷漆疑缺氧昏倒送醫	https://tw.news.yahoo.com/台塑林園廠工安意外-3員工粉槽刷漆疑缺氧昏倒送醫-062701744.html	industry	A
 2026-01-16	台塑林園廠傳工安意外！3工人儲槽內油漆疑中毒 1人昏倒急送醫	https://www.ftnn.com.tw/news/516384	industry	A
 2026-01-15	荃灣地盤墮風煤樽致命工業意外 死者家屬傷心認屍	https://www.wenweipo.com/a/202601/15/AP69686586e4b069b7ebf85ac4.html	industry	A
 2026-01-15	田北辰：一日兩單致命工業意外 仲要死幾多人政府先肯做嘢？	https://news.google.com/rss/articles/CBMipANBVV95cUxOVU1Gcm12Q2FOTDhKYk5qYjVtSTdiRk5VRFZodnV1Q2VLc1poYklNRlMxVFFWMEQzSldxQjVlQjR0VVMydURPSEx3bTFsMGNGam90TXY4VHluaFdhSWpNdnZQLWNYMlJmYW1USkU4X0lLeFFoVHZfODVuRkIwQnN2N2VrNXZDRllVbHM0eXR2dGR4NHN6NWwtY2R2cnYwbkEtX2hWOUpjelh6ZGRHY3VuWWhGdXNLUlpTQzVrY3E0TUFHZk1Ec0JFR1R0SDhRUDR4YjdoZURyUkR0RWdpNmNGMWNuUmY3ZmF2UWgySG5FbEx4Mmh3S0pYbzI4RDNBZHVwaEhmamxTYUNnQ1h1YWNWc1RqVWhRa0pyUGhOclNZbnZEcGJubkN3R05NbWVYYy1VZlRrR0NMSlpfZzYtdGxBYUZyRjVYdjZrSjBfc2tFUnp5SUpWR0xCNkdLZFlvLXYwNkJUYklyU2g2aFR6RVZPSVE1bVVSMk94NkNmVEppeGU0WUhjanFEei1UMnduLVJlZEtCT1VGT1FnM253bmRnMFNUNE4?oc=5	industry	A
+2026-01-15	泰國高架橋上起重機倒塌砸中汽車至少2人死亡-新華網	http://big5.news.cn/gate/big5/www.news.cn/20260115/7ab567753fd94718b1f10fce3b046e90/c.html	industry	A
 2026-01-15	奪命工傷3日3宗紮鐵男遭砸斃	https://www.stheadline.com/daily-hongkong/3535615/奪命工傷3日3宗紮鐵男遭砸斃	industry	A
 2026-01-15	啟德承豐里工傷｜疑升降台失重心夾斃男工 遺孀斥地盤遲通知死訊	https://www.hk01.com/突發/60312886/啟德承豐里工傷-疑升降台失重心夾斃男工-遺孀斥地盤遲通知死訊	industry	A
 2026-01-14	泰國地盤吊機意外跌墜擊中火車 增至32死｜有片	https://www.hk01.com/即時國際/60312584/泰國地盤吊機意外跌墜擊中火車-增至32死-有片	industry	A
@@ -406,6 +428,7 @@ var DATA_INDUSTRY = `
 2026-01-09	男生被指以磚襲警暴動罪成 判後逾兩年被律政司追討賠償4警工傷費	https://thewitnesshk.com/%E7%94%B7%E7%94%9F%E8%A2%AB%E6%8C%87%E4%BB%A5%E7%A3%9A%E8%A5%B2%E8%AD%A6%E6%9A%B4%E5%8B%95%E7%BD%AA%E6%88%90-%E5%88%A4%E5%BE%8C%E9%80%BE%E5%85%A9%E5%B9%B4%E8%A2%AB%E5%BE%8B%E6%94%BF%E5%8F%B8%E8%BF%BD/	industry	A
 2026-01-09	屯門女子高處墮下不治 男友報案後突失聯 重案組接手跟進 附詳細經過	https://www.sundaykiss.com/熱話/屯門友愛邨-愛德樓-36歲-墮樓-男友-失聯-重案組-2337481/	industry	B
 2026-01-08	電工觸電不治 承建商判罰26萬 政府上訴要求罰款加至84萬 (16:39) - 20260107 - 港聞		industry	A
+2026-01-05	澳洲昆士蘭煤礦坍塌 被困地底礦工證實死亡	https://news.tvb.com/tc/world/695b5ba2c26d920e366a5403/國際-澳洲昆士蘭煤礦坍塌被困地底礦工證實死亡	industry	A
 2026-01-05	沙田威爾斯親王醫院地盤意外 男工疑遭機器傷頭 半昏迷一度被困	https://www.hk01.com/突發/60309825/沙田威爾斯親王醫院地盤意外-男工疑遭機器傷頭-半昏迷一度被困	industry	A
 2026-01-05	威院重建地盤男工疑遭機器夾頭 陷半昏迷一度被困	https://www.orangenews.hk/hongkong/V7Q36Q6/威院重建地盤男工疑遭機器夾頭-陷半昏迷一度被困.shtml	industry	B
 2026-01-02	上環消防局兩男工遭鐵架壓傷 雙雙受傷送院	https://www.am730.com.hk/本地/上環消防局兩男工遭鐵架壓傷-雙雙受傷送院/632899	industry	A
@@ -500,6 +523,7 @@ var DATA_INDUSTRY = `
 2025-12-02	大埔工業邨電業廠意外 男工墮2米深機器被困	https://hk.on.cc/hk/bkn/cnt/news/20251202/bkn-20251202140941880-1202_00822_001.html	industry	A
 2025-12-02	大埔工業邨男工疑吸入氣體 一度暈倒被困機器內 獲救送院	https://www.hk01.com/%E7%AA%81%E7%99%BC/60299710/%E5%A4%A7%E5%9F%94%E5%B7%A5%E6%A5%AD%E9%82%A8%E7%94%B7%E5%B7%A5%E7%96%91%E5%90%B8%E5%85%A5%E6%B0%A3%E9%AB%94-%E4%B8%80%E5%BA%A6%E6%9A%88%E5%80%92%E8%A2%AB%E5%9B%B0%E6%A9%9F%E5%99%A8%E5%85%A7-%E7%8D%B2%E6%95%91%E9%80%81%E9%99%A2	industry	A
 2025-12-01	葵涌浩景臺地盤 工人被機器及泥頭車夾頭 當場不治	https://tw.news.yahoo.com/%E9%AD%82%E6%96%B7%E7%95%B0%E9%84%89-%E5%8F%B0%E6%9D%B1%E5%A4%96%E7%B1%8D%E9%A8%8E%E5%A3%AB-%E9%AB%98%E9%80%9F%E6%92%9E%E7%89%86-%E8%BB%8A%E6%AF%80%E4%BA%BA%E4%BA%A1-233341641.html	industry	A
+2025-12-01	捆綁性侵燒炭威脅妻子 地盤工不認罪	https://hk.on.cc/hk/bkn/cnt/news/20251201/bkn-20251201183003642-1201_00822_001.html	industry	A
 2025-12-01	恐怖！15歲少女屋頂自拍觸電亡 「懸掛電纜」數秒後身首分離墮地	https://www.ettoday.net/news/20251201/3076230.htm	industry	A
 2025-12-01	屯門稔灣堆填區擴建地盤 48歲男工遭石塊擊中不治	https://www.i-cable.com/新聞資訊/415617/屯門稔灣堆填區擴建地盤-48歲男工遭石塊擊中不治	industry	A
 2025-12-01	大埔工業邨工人維修機器疑吸入氣體 一度暈倒受困獲救送院	https://www.singtao.ca/7348484/2025-12-01/news-大埔工業邨男工維修機器疑吸入氣體+一度暈倒被困送院/	industry	A

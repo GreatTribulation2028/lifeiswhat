@@ -1,5 +1,6 @@
-// 糧食 | 由 htnl_engine_v2.py 生成 | 共 207 條
+// 糧食 | 由 htnl_engine_v2.py 生成 | 共 208 條
 var DATA_FOOD = `
+2026-12-16	日本11月出口年增11.5% 創2月以來最低增幅	https://www.cna.com.tw/news/aopl/202612160043.aspx	food	A
 2026-12-11	聯合國：阿拉伯地區飢餓問題加劇 投資農業減少衝突	https://news.ltn.com.tw/news/world/breakingnews/5670445	food	A
 2026-12-10	聯合國：緬甸罌粟種植面積創20年新高	https://news.ltn.com.tw/news/world/breakingnews/5669416	food	A
 2026-12-10	伊朗天然氣短缺全國放假一天 政府機關停班、學校改線上教學	https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zNVBIQmFadVIzOEdVTEg0cGFKR1ZsLVItSXk2ZFMyeWRteV83NWlycXg3WVVUb2VFeUtwRVdabWxvNDUzUy1Ka2hSeU9BYUxVX3c?oc=5	food	A
