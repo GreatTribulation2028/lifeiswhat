@@ -1,4 +1,4 @@
-// 糧食 | 由 htnl_engine_v2.py 生成 | 共 208 條
+// 糧食 | 由 htnl_engine_v2.py 生成 | 共 206 條
 var DATA_FOOD = `
 2026-12-16	日本11月出口年增11.5% 創2月以來最低增幅	https://www.cna.com.tw/news/aopl/202612160043.aspx	food	A
 2026-12-11	聯合國：阿拉伯地區飢餓問題加劇 投資農業減少衝突	https://news.ltn.com.tw/news/world/breakingnews/5670445	food	A
@@ -42,7 +42,6 @@ var DATA_FOOD = `
 2026-10-20	聯合國示警阿富汗冬季糧食危機 逾1900萬人陷急性飢餓	https://news.google.com/rss/articles/CBMiYEFVX3lxTE43czlBMnhEMzhlUjQxTVRVeXgwSjc0czJiZUZiaU1mLVliNzFLQVFGTE5rQ2hEQTE2WVJHNTU3YnZKYUVuaWVGT3dQajZUNlBhaDBnek5HTmdRVDEzeDZJSA?oc=5	food	A
 2026-10-19	黑海戰火與聖嬰乾旱夾擊，全球糧食通膨恐延燒至2027年	https://news.google.com/rss/articles/CBMiekFVX3lxTE12WnZSTXpoYkVCckFONDJyUjJRWm9oZDd4cTVELThYMjloOUdFUmVjVV84S05JNURuUTdIMi0talhjaDh5REhtNURraS11RUxRR2drSTV4RFc4aFBsWDNacWd4WjJnXzkzS2NEOGNubFpRS09lMmdvQ1d3?oc=5	food	B
 2026-10-17	菲律賓世界糧食日面臨飢餓挑戰 慶祝背後是糧食危機 - 商傳媒	https://news.google.com/rss/articles/CBMirgJBVV95cUxPSUl3SE5JYkxsZWd1Z1ZVVlpMdGVXQTU3V3VKLWFpQUN4bG85d19IQTk4ZTQxYlJZZTIwZE0tZHVISTF6bWFvMm81akdHNlNyWHhTM2pUXzZRSk1kLVJ4azRNbk42Rk50QVBZNHNxRjhWRUktam1tb0lKMFFxSEpUMzh4M0RnQ0x2bmxoVFFsVjJGd1JhTzF0TzJ5S2lRdFlHRWRlU2JmWC04ZldHOFJzTGh1dVpSSGQ5bVBkNUpRMnBMMHB0T2VUWF9Xa0YwdlVJWElYU3lDX05OYUtoWXdwYVE2UU1Vd2R3UWNmSDFlc1k5bUtiR2R4WUMtMVREZ1dPby1tR0RVLTdiYnVEeC1wS2ZsYzFQWWVXek44UjhQYjZJZHB4SEEtUEJ1VlhkZw?oc=5	food	B
-2026-10-16	聯合國力推荷莫茲化肥運輸協議 示警糧食危機	https://news.google.com/rss/articles/CBMilwFBVV95cUxPb3plY0U1M1ZESHZ2WTJKalpXZG5YZTY1QVNjRnQ4OExEbjI5YlRUNmRXZVREeGczTXFtUHlzcXgtX3EweWZ6cFFoOGtOTFdiN2gxVG10NDdmaEp4SzItQncxTHktTHUtaGthVHR2Tm01dUVzaktwZS1fXzRydEI5eEt1UmNUY1Y2UlAxYW56a2hCSFJsSFFv?oc=5	food	A
 2026-10-16	美伊戰爭引爆「硫磺爭奪戰」！礦商搶贏肥料廠 恐推升全球糧價	https://news.google.com/rss/articles/CBMiT0FVX3lxTE13TFR6MWEtNGl0eVNqU2NfeGU1VHJOWVlUbzQ0ZVB5cjdBeElJQzNrRnBMeWpNVl83SGZva0Z4NXdTcUFPN2VyYXU1a3dVWkE?oc=5	food	A
 2026-10-15	荷姆茲海峽化肥運輸受阻 聯合國警告亞洲非洲恐爆糧食危機	https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sWndJZmhnS1ozelFOUE53SFd3LTI4aTJVWUVic2VnUXRCWXdEWi1sOTBuN2RabVV1N1lucXVkOENFSlhiWDhpVm5GMWJvaGJYQlpGUWpUdEkxdmJjWXhwQnB2eFdEQdIBa0FVX3lxTE9GdGNfN09nUDk2QndySXMxVVc3V2dxNmdzM01kck1ZSTB1ckRWdko3QTdYR2RTVm9Jc0lnUEdTNF92SzBwNm1MZTI2Qy1Wa2hmRmJvanNIU3Q4M0o2S0FaR0Q0OURuNFNJcllr?oc=5	food	A
 2026-10-15	亞、非糧食危機 山雨欲來 數周內若無法重啟荷莫茲化肥運輸 恐衝擊農產品生產 | 國際焦點 | 國際	https://news.google.com/rss/articles/CBMigAFBVV95cUxNOVVsdHdsUDJEVlM3Mkd5bzFaMWxOTXFyd0hNd1gybFZ4NUJDcDR4cDdkRVJSQ1p1NVhjSFJnbmJxRUplUUJFWjE1UnlzRWcyNzY3MzNHUV9XZ08yY0pKUVN4X19hZlZqc2VwX2g3QWxEdlRjU29MbWFTM08xRU9rYQ?oc=5	food	A
@@ -69,7 +68,6 @@ var DATA_FOOD = `
 2026-09-28	視后佘詩曼自爆食物中毒屙足一星期 只得98.4磅體重創新低	https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60394383/%E8%A6%96%E5%90%8E%E4%BD%98%E8%A9%A9%E6%9B%BC%E8%87%AA%E7%88%86%E9%A3%9F%E7%89%A9%E4%B8%AD%E6%AF%92%E5%B1%99%E8%B6%B3%E4%B8%80%E6%98%9F%E6%9C%9F-%E5%8F%AA%E5%BE%9798-4%E7%A3%85%E9%AB%94%E9%87%8D%E5%89%B5%E6%96%B0%E4%BD%8E	food	A
 2026-09-28	烏南遭俄占領城鎮淪「人間煉獄」傳糧食已耗盡	https://www.ntdtv.com/b5/2026/09/28/a104136919.html	food	B
 2026-09-28	港星佘詩曼食物中毒 體重降不足90斤	https://www.ntdtv.com/b5/2026/09/27/a104136848.html	food	A
-2026-09-28	佘詩曼自曝食物中毒 腹瀉一週體重驟降至新低	https://www.epochtimes.com/b5/26/9/28/n14859367.htm	food	B
 2026-09-24	厄爾尼諾“烤”全球：近50萬人或將因高溫超額死亡	https://news.google.com/rss/articles/CBMiSEFVX3lxTE9CQ3NYZm1vNjlWeWd4SEgySUFTeXRhV3lRSUxpLXRqY3ZIendVeHpjNzF1cEctVXp5Sy1tSWpjcjNObURlYUZPWA?oc=5	food	A
 2026-09-23	金華國中傳集體食物中毒 教育局駁斥不實指控	https://money.udn.com/money/story/7307/9773662	food	A
 2026-09-22	葉門戰亂升溫恐爆飢荒 世界糧食計劃署緊急擴大援助	https://www.ftvnews.com.tw/news/detail/2026922W0026	food	A
