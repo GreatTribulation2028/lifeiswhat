@@ -1,4 +1,4 @@
-// 治安 | 由 htnl_engine_v2.py 生成 | 共 3998 條
+// 治安 | 由 htnl_engine_v2.py 生成 | 共 3997 條
 var DATA_SOCIAL = `
 2026-12-17	男強拉前妻上車 活活打死 載屍丟包路邊	https://news.ltn.com.tw/news/society/paper/1782570	social	A
 2026-12-17	2嫌落網! 板橋薑母鴨店前爆衝突 男子腿部遭砍2刀	https://tw.news.yahoo.com/2%E5%AB%8C%E8%90%BD%E7%B6%B2-%E6%9D%BF%E6%A9%8B%E8%96%91%E6%AF%8D%E9%B4%A8%E5%BA%97%E5%89%8D%E7%88%86%E8%A1%9D%E7%AA%81-%E7%94%B7%E5%AD%90%E8%85%BF%E9%83%A8%E9%81%AD%E7%A0%8D2%E5%88%80-150102850.html	social	A
@@ -3512,7 +3512,6 @@ var DATA_SOCIAL = `
 2024-02-15	三門仔奪命意外｜37歲男泳客遭快艇撞斷腳亡 消息：死者任職醫生	https://www.hk01.com/%E7%AA%81%E7%99%BC/991209/%E4%B8%89%E9%96%80%E4%BB%94%E5%A5%AA%E5%91%BD%E6%84%8F%E5%A4%96-37%E6%AD%B2%E7%94%B7%E6%B3%B3%E5%AE%A2%E9%81%AD%E5%BF%AB%E8%89%87%E6%92%9E%E6%96%B7%E8%85%B3%E4%BA%A1-%E6%B6%88%E6%81%AF-%E6%AD%BB%E8%80%85%E4%BB%BB%E8%81%B7%E9%86%AB%E7%94%9F	social	A
 2024-02-09	醫療事故丨5歲男童拔乳齒突失心跳腦死 牙醫：95%乳齒不用拔【附拔乳齒須知】	https://topick.hket.com/article/3705074?r=cpsdlc	social	A
 2024-02-07	肯亞邪教稱「餓死見耶穌」 教主被控謀殺191名兒童- 國際	https://news.google.com/rss/articles/CBMieEFVX3lxTE5PeHRhMFh4MjYyWXJqOE9Za1NfVGYzMkxuZDAxOUtDVk05ckZISDdEVFJXODVMMk5aemIzR1pFLVVMRm0xNWs3dDJrZHFUVk9MdGVQb3lKTkM1ZXR0VHZZbVJNRU5wSDEwOVBWS3V6RWJrd0hLa0hFOQ?oc=5	social	A
-2024-02-07	漫威影集《神力人》發生死亡意外！劇組緊急停拍	https://pronews.tw/2024/02/07/23280/	social	B
 2024-01-23	美芝加哥連環槍擊案釀8死 兇嫌與警方槍戰後飲彈自盡	https://news.pts.org.tw/article/677725	social	A
 2023-12-28	赤鱲角機場地勤設備工程大樓奪命意外 男工遭升降台車夾斃	https://www.msn.com/zh-tw/news/national/%E5%96%AE%E8%A6%AA%E5%A5%B3%E4%BB%A3%E6%9B%B8%E9%81%AD%E5%AE%AE%E5%BB%9F%E8%A9%9016%E5%84%84%E8%B2%A0%E5%82%B5%E5%A2%9C%E6%A8%93-%E5%AE%B6%E5%B1%AC%E5%98%86-%E8%99%94%E8%AA%A0%E4%BB%98%E5%87%BA%E4%B8%80%E5%88%87/ar-AA1O4mYo?apiversion=v2&domshim=1&noservercache=1&noservertelemetry=1&batchservertelemetry=1&renderwebcomponents=1&wcseo=1	social	A
 2023-12-28	上半年145宗職業死亡意外 近3年新高	https://news.google.com/rss/articles/CBMiYkFVX3lxTE02d0U4dUNtR2dvZ3FQRVJlOUNhQk90WG9sRUZkdTRGalp3emc4N3FvdEYyRWkzUlVCX2VWZjI4Q3FtQWxtVW1pam9iRjF1MUhuNGdvT3E1SS12aG5aZW9kREdR?oc=5	social	A

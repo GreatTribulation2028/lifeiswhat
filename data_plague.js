@@ -1,5 +1,6 @@
-// 醫藥 | 由 htnl_engine_v2.py 生成 | 共 1614 條
+// 醫藥 | 由 htnl_engine_v2.py 生成 | 共 1615 條
 var DATA_PLAGUE = `
+2026-12-16	食河馬肉染炭疽病 肯尼亞至少5死23人留醫	https://news.mingpao.com/ins/%e5%9c%8b%e9%9a%9b/article/20261216/s00005/1797419378744/%e9%a3%9f%e6%b2%b3%e9%a6%ac%e8%82%89%e6%9f%93%e7%82%ad%e7%96%bd%e7%97%85-%e8%82%af%e5%b0%bc%e4%ba%9e%e8%87%b3%e5%b0%915%e6%ad%bb23%e4%ba%ba%e7%95%99%e9%86%ab	plague	A
 2026-12-16	本港新增一宗猴痘確診個案 患者情況穩定	https://news.rthk.hk/rthk/ch/component/k2/1881796-20261216.htm	plague	A
 2026-12-16	慘！美佛州4個月大女嬰 托育中心遭浣熊襲擊致死	https://news.ltn.com.tw/news/world/breakingnews/5674245	plague	A
 2026-12-16	廣華醫院3男嬰確診帶有耐藥性金黃葡萄球菌	https://news.rthk.hk/rthk/ch/component/k2/1881790-20261216.htm	plague	A

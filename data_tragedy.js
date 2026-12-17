@@ -1,4 +1,4 @@
-// 遇溺 | 由 htnl_engine_v2.py 生成 | 共 893 條
+// 遇溺 | 由 htnl_engine_v2.py 生成 | 共 897 條
 var DATA_TRAGEDY = `
 2026-12-11	淡水河驚見男浮屍警、消確認為台北橋落水男- 臺北市	https://news.google.com/rss/articles/CBMibEFVX3lxTE5fWHJ6a0hwelRTejloaDh1ckN1S1E5TjRHYi1lSzhhaUdVaGp1ZDQzUFNpYWc2V3VTT2cyd19IV1BMbUxXV2ZTRDd5QnhQNEpyUGpMczFpeTd1VHROTzZDMWNtd1JNTDdrd3kwNg?oc=5	tragedy	A
 2026-12-11	淡水河驚見男浮屍警、消確認為台北橋落水男- 社會	https://news.google.com/rss/articles/CBMiaEFVX3lxTE1melo1QUt6THVUMXJZbzhLUk1Ud3ZhTjg5bGJRcHJTcVFuT0RsOGYxeWQzWThjb1ZuejlpZkZSQ0VhcVJRYmVaTXdMZ3V6YXF1d29wanhSN2xaMXZUbTNpTm90djE0MXVD?oc=5	tragedy	A
@@ -369,6 +369,7 @@ var DATA_TRAGEDY = `
 2025-11-20	堅尼地城女子墮海 送院不治	https://www.stheadline.com/breaking-news/3519531/%E5%A0%85%E5%B0%BC%E5%9C%B0%E5%9F%8E%E5%A5%B3%E5%AD%90%E5%A2%AE%E6%B5%B7-%E9%80%81%E9%99%A2%E4%B8%8D%E6%B2%BB	tragedy	B
 2025-11-17	将军澳游泳池六旬汉遇溺昏迷 翌日不治	https://global.hk01.com/突发/60295032/将军澳游泳池六旬汉遇溺昏迷-翌日不治	tragedy	A
 2025-11-16	將軍澳游泳池有67歲男子懷疑遇溺昏迷	https://news.tvb.com/tc/1134078-%E5%B0%87%E8%BB%8D%E6%BE%B3%E6%B8%B8%E6%B3%B3%E6%B1%A0%E6%9C%8967%E6%AD%B2%E7%94%B7%E5%AD%90%E6%87%B7%E7%96%91%E9%81%87%E6%BA%BA%E6%98%8F%E8%BF%B7	tragedy	A
+2025-11-15	馬灣珀麗灣88歲翁疑晾衫失足 墮樓當場死亡	https://www.hk01.com/%E7%AA%81%E7%99%BC/60294685/%E9%A6%AC%E7%81%A3%E7%8F%80%E9%BA%97%E7%81%A388%E6%AD%B2%E7%BF%81%E7%96%91%E6%99%BE%E8%A1%AB%E5%A4%B1%E8%B6%B3-%E5%A2%AE%E6%A8%93%E7%95%B6%E5%A0%B4%E6%AD%BB%E4%BA%A1	tragedy	A
 2025-11-14	沙田城門河女子疑遇溺呼救 途人聞聲報警求助	https://www.am730.com.hk/本地/沙田城門河女子疑遇溺呼救-途人聞聲報警求助/618440	tragedy	A
 2025-11-13	澳洲母親救跌落河六歲兒子雙雙浸死 八歲男童泳池玩水遇溺身亡	https://news.tvb.com/tc/world/69145e6ac17f94bd583eb8f5/%E5%9C%8B%E9%9A%9B-%E6%BE%B3%E6%B4%B2%E6%AF%8D%E8%A6%AA%E6%95%91%E8%B7%8C%E8%90%BD%E6%B2%B3%E5%85%AD%E6%AD%B2%E5%85%92%E5%AD%90%E9%9B%99%E9%9B%99%E6%B5%B8%E6%AD%BB-%E5%85%AB%E6%AD%B2%E7%94%B7%E7%AB%A5%E6%B3%B3%E6%B1%A0%E7%8E%A9%E6%B0%B4%E9%81%87%E6%BA%BA%E8%BA%AB%E4%BA%A1	tragedy	A
 2025-11-13	四川男溺亡被同伴运回家摆成睡姿 家属质疑隐瞒死讯是否犯罪	https://global.hk01.com/大国小事/60294133/四川男溺亡被同伴运回家摆成睡姿-家属质疑隐瞒死讯是否犯罪	tragedy	A
@@ -467,11 +468,13 @@ var DATA_TRAGEDY = `
 2025-08-22	8歲女童被鄰居擅自帶去長江游泳溺亡 家屬批未全力施救索賠109萬	https://www.hk01.com/即時中國/60269091/8歲女童被鄰居擅自帶去長江游泳溺亡-家屬批未全力施救索賠109萬	tragedy	A
 2025-08-21	灣仔金紫荊廣場對開男子墮海 昏迷送院不治	https://hk.on.cc/hk/bkn/cnt/news/20250821/bkn-20250821063745801-0821_00822_001.html	tragedy	B
 2025-08-21	湖北襄阳一网红水域有儿童不幸溺亡，救援人员：小孩坐在充气小鸭子上掉下来，家长没抓住	https://i.ifeng.com/c/8lzpNvdGyjh	tragedy	A
+2025-08-21	旺角花園街自閉症男子墮樓亡 疑無帶門匙爬入屋失足斃命	https://hk.on.cc/hk/bkn/cnt/news/20250821/bkn-20250821114139316-0821_00822_001.html	tragedy	A
 2025-08-21	士嘉堡一父陪子遊泳遇溺 送院證實死亡	https://www.singtao.ca/7247032/2025-08-21/news-士嘉堡一父陪子遊泳遇溺 送院證實死亡/	tragedy	A
 2025-08-21	中年男子灣仔金紫荊廣場對開海面遇溺 消防救起 昏迷送院搶救	https://www.hk01.com/突發/60268608/中年男子灣仔金紫荊廣場對開海面遇溺-消防救起-昏迷送院搶救	tragedy	A
 2025-08-21	七旬翁金紫荊廣場對出海面疑遇溺身亡(09:48) - 20250821 - 港聞- 即時新聞	https://news.mingpao.com/ins/港聞/article/20250821/s00001/1755737916704/七旬翁金紫荊廣場對出海面疑遇溺身亡	tragedy	A
 2025-08-21	4歲男童在市政泳池溺斃 父母擬司法投訴	https://hk.on.cc/hk/bkn/cnt/intnews/20250821/bkn-20250821074718181-0821_00992_001.html	tragedy	A
 2025-08-21	(上環14歲女童意外墜海)	https://newstaiwan.net/2025/08/21/350380/	tragedy	A
+2025-08-20	22歲自閉男旺角墮樓不治 疑忘帶鎖匙天台爬回家失足	https://www.wenweipo.com/a/202508/20/AP68a5acf1e4b0a29c28a717e9.html	tragedy	B
 2025-08-19	11歲自閉女童溺斃 被游水教練發現	https://hk.on.cc/hk/bkn/cnt/intnews/20250819/bkn-20250819070641589-0819_00992_001.html	tragedy	A
 2025-08-18	有片东张西望报料 | 一号风球下石澳泳滩泳客遇溺 救生员风高浪急下出动拯救 - 东张+	https://www.mytvsuper.com/sc/scoopplus/scoop/reports/15770663101641/有片東張西望報料---一號風球下石澳泳灘泳客遇溺--救生員風高浪急下出動拯救	tragedy	A
 2025-08-17	石澳泳灘游水遇溺 男子送院救治	https://hk.on.cc/hk/bkn/cnt/news/20250817/bkn-20250817161407029-0817_00822_001.html	tragedy	A
@@ -830,6 +833,7 @@ var DATA_TRAGEDY = `
 2020-08-06	桃園大園16歲少年外出 疑掉落水溝溺斃	https://news.ltn.com.tw/news/society/breakingnews/3251480	tragedy	A
 2020-08-05	筲箕灣避風塘老婦墮海 送院搶救不治	https://www.stheadline.com/article/2044819/%E7%AD%B2%E7%AE%95%E7%81%A3%E9%81%BF%E9%A2%A8%E5%A1%98%E8%80%81%E5%A9%A6%E5%A2%AE%E6%B5%B7-%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91%E4%B8%8D%E6%B2%BB	tragedy	B
 2020-08-02	東大教官活水湖勇救遇溺美眉 上岸自拍卻遇靈異「黃衣女孩」	https://news.ltn.com.tw/news/society/breakingnews/3247219	tragedy	A
+2020-07-20	疑因大雨失足！新北三重水電工墜樓頭部變形不治	https://news.ltn.com.tw/news/society/breakingnews/3234215	tragedy	B
 2020-07-19	龍洞海域潛水卻在海中溺水 男子被救起送醫搶救仍不治	https://news.ltn.com.tw/news/society/breakingnews/3233475	tragedy	A
 2020-07-18	台南漁光島2遊客溺水 1人送醫急救無效死亡	https://news.ltn.com.tw/news/society/breakingnews/3232494	tragedy	A
 2020-07-15	在台就讀本澳男生武潭瀑布溺斃 高教局協助家屬赴台善後	https://www.exmoo.com/article/153275.html	tragedy	A

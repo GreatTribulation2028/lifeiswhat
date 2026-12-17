@@ -1,4 +1,4 @@
-// 猝死 | 由 htnl_engine_v2.py 生成 | 共 3251 條
+// 猝死 | 由 htnl_engine_v2.py 生成 | 共 3250 條
 var DATA_SUDDEN = `
 2026-12-14	大喊喘不上氣倒地亡！雪見遊憩區55歲男猝死 距登山口僅100米	https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVZUpTakZESDBvM3BOSlZKWVd4WlRLVWR6R0FLWkxSd0VRVWdYQWg5akF5X3VQNDV0QlVYeXI4RGp1V1BwSTc3dWZxV0tVc25kRU13VWtqZnR3NDd0a3fSAUtBVV95cUxOMGVNMGJMVEhlVkhzbkZ1RzZ1OUszU25KWXZ6RlUtRkNqckl1clhXUThJTFRqbVU3cE4xeS1zMG1fRVFGTnNMZ3QwVGs?oc=5	運動猝死	A
 2026-12-14	多部門調查｜陝西初中生跑1000米後猝死 家屬質疑校方是否實施有效救援	https://news.google.com/rss/articles/CBMib0FVX3lxTFBjVVpkVFY2TzRxZXhuUjJTZ05BVUdJLUtBMldJUndIWS16Y2U0ZlhlTHgzTl9fcDd4VWRraC1QR242Tks4T0hHY3VzMEJNcy1xZTZ5QW5tY1R6ZlgyMkF5RHgwVFVDZmNTbXFlT214OA?oc=5	心腦猝死	B
@@ -2957,7 +2957,6 @@ var DATA_SUDDEN = `
 2021-08-11	盤點趙本山身邊死去的人 搭檔猝死 6徒弟身亡	https://www.ntdtv.com/b5/2021/08/11/a103187630.html	心腦猝死	B
 2021-08-10	幸福死亡方式：猝死 | 快樂退休 - 財富管理 - 生活	https://www.etnet.com.hk/www/tc/lifestyle/294554/%E5%B9%B8%E7%A6%8F%E6%AD%BB%E4%BA%A1%E6%96%B9%E5%BC%8F%EF%BC%9A%E7%8C%9D%E6%AD%BB	心腦猝死	B
 2021-07-22	科技大廠總座52歲心梗猝死醫說無胸痛等前兆的心臟病更致命，3大族群快控制- 營養好食	https://health.tvbs.com.tw/nutrition/328988	心腦猝死	B
-2021-07-20	五招安心睡 預防嬰兒猝死症有訣竅	https://news.google.com/rss/articles/CBMiVEFVX3lxTFBHX0NDZXRDUnhPM0pOSDRkWG82UHNkd0ZLekZQZFQ1bjdLREZHUXk1cmpidlcwdjI5dmd1NFJXY2RNUm91emRLT1dyUUU3NDB3RHRZbg?oc=5	心腦猝死	B
 2021-07-16	高雄工人打完莫德納傍晚回家猝死 妻悲慟：明明很健康的人	https://www.setn.com/news/968197	心腦猝死	B
 2021-06-25	打疫苗親餵母乳女嬰猝死 黃立民：關聯性不大	https://www.healthnews.com.tw/article/50541	心腦猝死	A
 2021-06-22	猝死頻傳！該不該打疫苗？聽專家怎麼說	https://news.google.com/rss/articles/CBMiU0FVX3lxTE0ycU4tT3JmSmdWZVY0MFEtMS10NHluUjBYeVZXTXVWYUZZY0h6UlBMNEdNMXgtdUhRRTZpc213VUpZSUVVdzh6dmJCS3kzTFFKRmN3?oc=5	心腦猝死	B

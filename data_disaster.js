@@ -1,4 +1,4 @@
-// 天災 | 由 htnl_engine_v2.py 生成 | 共 1251 條
+// 天災 | 由 htnl_engine_v2.py 生成 | 共 1249 條
 var DATA_DISASTER = `
 2026-12-16	尼泊爾證實：8月洪災造成4627人死亡或失蹤	https://www.cna.com.tw/news/aopl/202612160367.aspx	disaster	A
 2026-12-14	厄瓜多宣布進入緊急狀態 因應聖嬰現象引發豪雨洪災	https://news.ltn.com.tw/news/world/breakingnews/5672374	disaster	A
@@ -814,12 +814,10 @@ var DATA_DISASTER = `
 2026-06-22	歐州遭熱浪襲擊 多國發布紅色高溫預警	https://hk.epochtimes.com/news/2026-06-22/74254066	disaster	A
 2026-06-22	極端熱浪襲歐多地高溫逾40̊C創紀錄- 國際	https://www.dotdotnews.com/a/202606/22/AP6a388504e4b09ea233192901.html	disaster	A
 2026-06-22	伊莱·莱沃托洛克火山喷发，喷出高达 600 米的灰烬	https://voi.id/zh/news/581098	disaster	A
-2026-06-20	被譽為「也門蜘蛛俠」 極限攀岩者徒手攀120 米火山口失足墜高溫硫磺湖亡	https://www.bastillepost.com/hongkong/article/16170008-被譽為「也門蜘蛛俠」-極限攀岩者徒手攀120米火山	disaster	A
 2026-06-19	連日大雨 農作物受害 6月接連豪雨屏東農損逾4000萬元 縣府呼籲農民用天災APP通報	https://n.yam.com/Article/20260619813732	disaster	A
 2026-06-19	北京老人院遭洪水淹浸32死 17名公職人員失職被問責	https://news.tvb.com/en/1177865-北京老人院遭洪水淹浸32死17名公職人員失職被問責	disaster	A
 2026-06-18	美国夏威夷基拉韦厄火山喷发与龙卷风同现 形成罕见“火山龙卷”奇观	https://www.jpchinapress.com/static/content/SS/2026-06-18/1517136430522212352.html	disaster	B
 2026-06-17	世界气象组织：2025年亚洲遭遇极端高温、洪水和干旱 冰川持续退缩	https://news.un.org/zh/story/2026/06/1142342	disaster	A
-2026-06-16	無繩攀火山淪死亡直播「也門蜘蛛俠」墜落火山口- 國際	https://www.dotdotnews.com/s/202606/16/AP6a310a6de4b09ea2331898a4.html	disaster	B
 2026-06-13	阿蘇火山墜機 | 2台人亡 天價遺體回收費4.4億將由日本國庫支付	https://www.hk01.com/台灣新聞/60359921/阿蘇火山墜機-2台人亡-天價遺體回收費4-4億將由日本國庫支付	disaster	A
 2026-06-08	（有片）菲律賓7.9級強震印尼日本等多國發海嘯預警- 國際	https://www.dotdotnews.com/a/202606/08/AP6a26125ee4b09ea23317a8b9.html	disaster	A
 2026-06-08	菲律賓地震日本測得數公分海嘯氣象廳籲提高警覺| 國際	https://www.cna.com.tw/news/aopl/202606080104.aspx	disaster	A

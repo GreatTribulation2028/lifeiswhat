@@ -1,4 +1,4 @@
-// 自殺 | 由 htnl_engine_v2.py 生成 | 共 4953 條
+// 自殺 | 由 htnl_engine_v2.py 生成 | 共 4945 條
 var DATA_SUICIDE = `
 2026-12-16	英籍馬術教練企圖自殺認藏毒等4罪 判囚9個月	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261216/s00001/1797412395308/%e8%8b%b1%e7%b1%8d%e9%a6%ac%e8%a1%93%e6%95%99%e7%b7%b4%e4%bc%81%e5%9c%96%e8%87%aa%e6%ae%ba%e8%aa%8d%e8%97%8f%e6%af%92%e7%ad%894%e7%bd%aa-%e5%88%a4%e5%9b%9a9%e5%80%8b%e6%9c%88	其他方式	A
 2026-12-16	珍惜生命｜田灣邨六旬婦膠袋笠頭輕生 胞妹揭發惜太遲	https://hk.news.yahoo.com/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD-%E7%94%B0%E7%81%A3%E9%82%A8%E5%85%AD%E6%97%AC%E5%A9%A6%E8%86%A0%E8%A2%8B%E7%AC%A0%E9%A0%AD%E8%BC%95%E7%94%9F-%E8%83%9E%E5%A6%B9%E6%8F%AD%E7%99%BC%E6%83%9C%E5%A4%AA%E9%81%B2-023037165.html	其他方式	B
@@ -235,11 +235,10 @@ var DATA_SUICIDE = `
 2026-12-01	法院認證「Meta演算法」是少女輕生幫兇：茉莉羅素案，揭開社群巨頭不敢說的暗黑機制	https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwVnE1QmVES0stMlpsTGJqb0V2QS1XVXlTdjdfaHB1SkNqTHZ1NmwxanJMa001dzFENzJHWkpoa0l4NkZ5blQ1V3luem45aG10NUhF?oc=5	其他方式	B
 2026-12-01	永和豪宅牙醫墜樓亡家屬揭「蛇蠍女騙局害命」｜鏡週刊X鏡新聞- 鏡週刊Mirror Media	https://news.google.com/rss/articles/CBMibEFVX3lxTFBFa3I5M2tWa1lEMTV5Skl4UmhCc3IwU0YxdVlSS3FIWmRkTjRuWVdjWWthRmFJdVZNcXp5elJLMkJMdGNZUzZ0UkZaUGRGOWJCb25qUDVGOVpRQmdBQlJpSmdkMHlYdXlTSHpWYQ?oc=5	跳樓墮樓	B
 2026-12-01	新北永和男子住處社區墜樓 保全驚見緊急報案送醫不治	https://news.ltn.com.tw/news/society/breakingnews/5659516	跳樓墮樓	B
+2026-12-01	快訊／選後噩耗！基隆無黨籍議員候選人林廷奕與愛女陳屍住處 疑因敗選想不開	https://news.google.com/rss/articles/CBMiS0FVX3lxTE83amVuaHR1aG90TGNxcnB3czhYcW9EbDR1N2VKTUI3OHZJS2E4T3ZxVVdGU0xMQlBfQVozNlhOVy1GdkNRVjcycE41OA?oc=5	其他方式	A
 2026-12-01	屯門掃管笏新村私家車起火 揭男子車內燒炭昏迷送院	https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRFZwYzhLUmh5eUp5T19fVUZDQUZQRi0wdGptckYwVDVaQjJudEpSVFNoNXl0WmFkQWl3eENXanpJUkVIcERmeFFqamdWRzRmQjNiUVhUS2xQSERYNGhJdGgzd0RTNzlHYmlDRVI1U281dmFkeFprcnlwV1lsT3F2MkZyeW9ERGh3MnJB?oc=5	燒炭一氧化碳	A
 2026-12-01	女牙助捲院長墜樓案！遭爆掏空診所逾千萬 10年前私吞公款糾紛曝	https://news.google.com/rss/articles/CBMiT0FVX3lxTE5nTjZ6eElvNlBWRE9qMklrNzVSamJqeV8xTlhCNWU0RUNURWQtSldGbXlRcHgtVUh2ejZLcTh2T1FRaFQ0ZlhEdlJQUl9PTUk?oc=5	跳樓墮樓	A
 2026-12-01	太和邨人瑞輕生案｜99歲老婦太和邨翠和樓單位上吊身亡 女兒發現報警	https://news.google.com/rss/articles/CBMi0wNBVV95cUxOSmUyYS1ERWd0R2Y2c1BuSi1zOWpQQkhqbEx6ZTFkMTRkTWtlT1FMV29jY0RNcUlRVnRUeEsxaXM5cmdJZlpTRlNRbUlnNUhjYkZSVDRtTktrNmZwS3NSeHBHbFBtODVtRHFXOUQ2blhZa1VqUjN5blk1ckxHVDM3V2tzMkFRZ0JUUWYzZWxqSzZwb2ItQmlTRHVDdHFSTEZHOXo4WC1QZEVwMVY4NUdGdk5yUk90NUFvQmJNLWZWY01vT0RwTUdPR01ZUlFtWWtqN3lvLTZHZnJERUpCWG84cy1wRlNudEduT2FWT3l5amFncnFKeDBGcGxpcVlYVHBrdkNVZ2lxbkp2eGFYakV2OW1RS2VkUVNtUlZBUXhnTjNjWEhOTXJvRHFxU2w2T3VDU1BqUEN0THVpV2x6eVlSdXBoM3p3LUExVi0wZm5VWVFCNU1IZlJmUG9zQ3d0cGNhMDdrLWpOQ0V0Y0M3QjJGQ21EQ2I4aW1nLXBScGlXRXNfNTU1UlFnUUkwcGZ6WlVvdnpUV2FISnV6X2Z5d2xMelNkbjVLMzFDUmJhOFNMN3BTOWszRmhlTzI0X2hkb1VDRFZPNWZwWktXNkhHbVJLTVd5WQ?oc=5	上吊懸吊	A
-2026-12-01	基隆議員參選人落選「陳屍住處」！謝國樑發聲哀悼	https://news.google.com/rss/articles/CBMiV0FVX3lxTE5EdTFzdVl6ekZ3bGFkR3dBbFlQNnpXbDB4YmJJYzNVUHZKNDNMNll1Z3N1OTVxTi1maXlWZjRNN1pMVWhyNVl3dnk4Zkg3bVN6eHRhTDZ4Yw?oc=5	其他方式	A
-2026-12-01	基隆市議員落選人失聯3天 今與10歲女兒陳屍租屋處	https://news.ltn.com.tw/news/society/breakingnews/5659330	其他方式	A
 2026-12-01	上海女花¥16.5萬磁波刀治抑鬱術後輕生 醫涉隔空斷症兼違規動刀	https://news.google.com/rss/articles/CBMitgNBVV95cUxNTEt6ekJNVEhVeEIxQlVuUnQtZEt1Z2plMXFTMVJhSDk3MGZ5QVp5S2kxbTdweTdMV2xoamZmd3V2NWxZM0drTmRQOElCM3ZwWkpjNXhnTWszVE1Pa0ppLWtnV0l4VU5PWkxjdTBIbV9EWDUwSEJBdXA1TGdycGxYWWxmeGdLUzBDQW85Tkp4V1Ayb1dDWTZUWVRKLXFxUzlzN1lGSGR6MUg5YUZMdm1lRjlZZV9scG0xVUJBZmxDRmlGbTItODJRdWMzdFktOUZVelEtMUU5UVo4TlEwVVJ1OFdxM0ZiSTdRb25QOE1zMDB3WnFjZmF3RU9ZbjMtOHg3Zm9rN0FDX2l2ZWJ2QXZMSk9oTmgyZlItRzY4MjhqX2lycldqaWxDeWdjLTVrTFVmQkpkMWx2OHNsR0N5Xzc2T0RDN01UQWRPQVFfOUY1dFZLWVJVUnJVOWVld1VFZXVHNUs2NWVrd3JkYUxmN1g2S2NxMjNTNTR1d1Q0NEg0VWdCRFd1OGdCVUN3eWNONkJ5TU5pNmhCNnVENTY2dkxteElSMGpPQU9mTHg2bHpUMk1rbXJuSFE?oc=5	其他方式	B
 2026-12-01	「音樂教父」南京柱性侵留遺書！妻子、女兒痛喊：他是溫柔的爸爸	https://news.google.com/rss/articles/CBMiTkFVX3lxTFBvZGpaY0tqTGVfNWRrUXk0QlRuOENqZnZsUzRnU3N4ZU5RWW1vYWo0Qm4xX2R0aFpQZHNTYWhzWG9SYTlsMWxRZmRlNC1Yd9IBTEFVX3lxTE5WbDFzTm5LdksySVl0RWNrZjVNejFCZjdjMDZqOXc5dklDbEdCUzZyNDFUSkVMcGU2bmprbUplMXBBOE9pUHNxTFp4dmw?oc=5	其他方式	B
 2026-12-01	10歲女兒陪跑行程不喊累！單親爸落選共赴黃泉 檢要查有無加工自殺	https://news.google.com/rss/articles/CBMiSEFVX3lxTE9tV2FpZ1BLOVBqaHc0REZGTHd5TUpxMDNWOFFrcGJZVERoaWZpOWwyeUxYaGJRRE03TUtiWDg0SGNFblJFamhaYdIBTEFVX3lxTFAteGdza3JzY2JxZzJUbGRxOUxrdUVfbk5iSkpLN0NIcngyWWttQ1JRWVlFQ1F2R0F2TWtZbWFyUGw0SzNVYXpSWXo0V3M?oc=5	其他方式	A
@@ -1252,7 +1251,6 @@ var DATA_SUICIDE = `
 2025-11-17	珍惜生命│筲箕灣老翁高處墮下 肢體分離當場不治	https://www.hk01.com/突發/60295057/珍惜生命-筲箕灣老翁高處墮下-肢體分離當場不治	跳樓墮樓	B
 2025-11-17	梁云菲輕生獲救報平安 「或許我的人生還有使命」	https://news.videoland.com.tw/article/9e6bed19-b9e0-48ee-9a8d-fa55c35d701c.html	其他方式	B
 2025-11-17	桃園商辦大樓男子墜樓亡！ 身分死因待查	https://www.tcpttw.com/other/other_local/2025/11/17/218802/	跳樓墮樓	C
-2025-11-15	馬灣珀麗灣88歲翁疑晾衫失足 墮樓當場死亡	https://www.hk01.com/%E7%AA%81%E7%99%BC/60294685/%E9%A6%AC%E7%81%A3%E7%8F%80%E9%BA%97%E7%81%A388%E6%AD%B2%E7%BF%81%E7%96%91%E6%99%BE%E8%A1%AB%E5%A4%B1%E8%B6%B3-%E5%A2%AE%E6%A8%93%E7%95%B6%E5%A0%B4%E6%AD%BB%E4%BA%A1	跳樓墮樓	A
 2025-11-15	慈樂邨護老院老翁自縊 昏迷送院不治	https://hk.on.cc/hk/bkn/cnt/news/20251115/bkn-20251115075025499-1115_00822_001.html	上吊懸吊	A
 2025-11-15	台中驚傳14歲少年墜樓倒臥馬路雙黃線身亡- 社會	https://news.ltn.com.tw/news/society/breakingnews/5247294	跳樓墮樓	B
 2025-11-14	天水圍男子樹上自縊 證實當埸氣絕	https://hk.on.cc/hk/bkn/cnt/news/20251114/bkn-20251114145252219-1114_00822_001.html	上吊懸吊	A
@@ -1282,7 +1280,6 @@ var DATA_SUICIDE = `
 2025-11-10	ChatGPT教唆致多名用户自杀：已出现七宗诉讼！OpenAI：无比痛心	https://finance.sina.com.cn/tech/discovery/2025-11-10/doc-infwvpzm2145864.shtml	其他方式	A
 2025-11-09	珍惜生命｜財困男尖東停車場墮樓 當場不治	https://www.am730.com.hk/本地/珍惜生命-財困男尖東停車場墮樓-當場不治/616584	跳樓墮樓	B
 2025-11-09	割胶工疑情绪低落上吊亡 警方列猝死案处理	https://www.orientaldaily.com.my/news/society/2025/11/09/774799	上吊懸吊	A
-2025-11-09	元朗家傭墮樓 疑抹窗失足釀意外	https://www.ettoday.net/news/20251109/3064571.htm	跳樓墮樓	B
 2025-11-08	紅磡男子墮樓倒卧平台 送院搶救後不治 (13:25) - 20251108 - 港聞	https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20251108/s00001/1762580465056/%E7%B4%85%E7%A3%A1%E7%94%B7%E5%AD%90%E5%A2%AE%E6%A8%93%E5%80%92%E5%8D%A7%E5%B9%B3%E5%8F%B0-%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91%E5%BE%8C%E4%B8%8D%E6%B2%BB	跳樓墮樓	B
 2025-11-07	躲警攔查 NFL牛仔隊員倪蘭德逃逸後疑自殺	https://www.worldjournal.com/wj/story/121618/9123741	其他方式	A
 2025-11-07	生涯首達陣後傳噩耗！牛仔24歲小將輕生亡 警方揭悲痛真相	https://tw.news.yahoo.com/生涯首達陣後傳噩耗-牛仔24歲小將輕生亡-警方揭悲痛真相-020400940.html	其他方式	A
@@ -1738,7 +1735,6 @@ var DATA_SUICIDE = `
 2025-08-25	油塘高怡邨8旬嫗家中服藥圖輕生 女兒揭發半清醒送院	https://hk.on.cc/hk/bkn/cnt/news/20250825/bkn-20250825115215851-0825_00822_001.html	服藥服毒	B
 2025-08-25	戀童癖被判死刑「處決前自殺」 美檢察官驚語：幫納稅人省錢	https://www.ettoday.net/news/20250825/3021365.htm	其他方式	A
 2025-08-25	大埔村屋六旬漢自縊 家人發現已太遲	https://hk.on.cc/hk/bkn/cnt/news/20250825/bkn-20250825185836949-0825_00822_001.html	上吊懸吊	B
-2025-08-25	墮樓意外｜22歲自閉男忘帶疑八達通、鎖匙，疑心急爬回家失足墮斃。父心痛道：我摸摸佢個鼻都仲有溫度	https://hk.news.yahoo.com/墮樓意外-22歲自閉男忘帶疑八達通-鎖匙-疑心急爬回家失足墮斃-父心痛道-025444449.html	跳樓墮樓	A
 2025-08-25	吃了誠實豆沙包？戀童癖性侵犯執行死刑前「自殺」 檢察官：省下大錢	https://tw.nextapple.com/entertainment/20250825/A82333E3C6A76950C16C9F565B44067E	其他方式	A
 2025-08-25	印尼14歲懷孕少女自殺！屍體胸部「可疑抓痕」 男友、親哥落網	https://www.ettoday.net/news/20250825/3021709.htm	其他方式	A
 2025-08-25	【速讀】吃了誠實豆沙包？戀童癖性侵犯執行死刑前「自殺」 檢察官：省下大錢	https://tw.nextapple.com/international/20250825/A82333E3C6A76950C16C9F565B44067E/lazypack	其他方式	A
@@ -1783,7 +1779,6 @@ var DATA_SUICIDE = `
 2025-08-21	芬蘭政治新星議員疑國會內自殺亡 - 20250821 - 國際	https://news.mingpao.com/pns/國際/article/20250821/s00014/1755710108079/芬蘭政治新星議員疑國會內自殺亡	其他方式	C
 2025-08-21	珍惜生命︱石硤尾邨美如樓男子疑高處墮下 當場不治	https://www.hk01.com/article/60268638?utm_source=01articlecopy&utm_medium=referral	跳樓墮樓	B
 2025-08-21	珍惜生命︱大圍金獅花園男子疑燒炭尋短 昏迷送院搶救	https://www.hk01.com/article/60268738?utm_source=01articlecopy&utm_medium=referral	燒炭一氧化碳	B
-2025-08-21	旺角花園街自閉症男子墮樓亡 疑無帶門匙爬入屋失足斃命	https://hk.on.cc/hk/bkn/cnt/news/20250821/bkn-20250821114139316-0821_00822_001.html	跳樓墮樓	A
 2025-08-21	大圍單位傳異味 揭男子屋內燒炭	https://hk.on.cc/hk/bkn/cnt/news/20250821/bkn-20250821123900299-0821_00822_001.html	燒炭一氧化碳	B
 2025-08-21	20歲女生赴大馬留學遭電詐 9天後跳樓自殺	https://www.epochtimes.com/b5/25/8/21/n14578149.htm	跳樓墮樓	B
 2025-08-20	馬頭圍邨男子與家人失聯 被揭家中燒炭亡	https://hk.on.cc/hk/bkn/cnt/news/20250820/bkn-20250820104047622-0820_00822_001.html	燒炭一氧化碳	B
@@ -1795,7 +1790,6 @@ var DATA_SUICIDE = `
 2025-08-20	珍惜生命｜旺角花園街22歲男子高處墮下 送院不治	https://www.hk01.com/突發/60268323/珍惜生命-旺角花園街22歲男子高處墮下-送院不治	跳樓墮樓	B
 2025-08-20	珍惜生命｜太子單位老僱主上吊 家傭揭發送院救治	https://www.singtao.ca/7246527/2025-08-20/news-珍惜生命｜太子單位老僱主上吊	上吊懸吊	B
 2025-08-20	灣景花園八旬翁因病厭世 墮樓送院不治	https://hk.on.cc/hk/bkn/cnt/news/20250820/bkn-20250820193935830-0820_00822_001.html	跳樓墮樓	B
-2025-08-20	22歲自閉男旺角墮樓不治 疑忘帶鎖匙天台爬回家失足	https://www.wenweipo.com/a/202508/20/AP68a5acf1e4b0a29c28a717e9.html	跳樓墮樓	B
 2025-08-19	珍惜生命│紅磡馬頭圍邨男子財困燒炭 胞兄發現已太遲	https://www.singtao.ca/7245673/2025-08-19/news-珍惜生命│紅磡馬頭圍邨男子財困燒炭+胞兄發現已太遲/	燒炭一氧化碳	B
 2025-08-18	珍惜生命｜粉嶺華明邨女子墮樓 當場死亡	https://www.stheadline.com/breaking-news/3491323/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD%E7%B2%89%E5%B6%BA%E8%8F%AF%E6%98%8E%E9%82%A8%E5%A5%B3%E5%AD%90%E5%A2%AE%E6%A8%93-%E7%95%B6%E5%A0%B4%E6%AD%BB%E4%BA%A1	跳樓墮樓	B
 2025-08-18	珍惜生命｜屯門友愛邨老婦割腕自殺 女兒發現報警惜太遲	https://www.hk01.com/article/60267560?utm_source=01articlecopy&utm_medium=referral	割腕自殘	B
@@ -4384,7 +4378,6 @@ var DATA_SUICIDE = `
 2020-07-21	暑輔請假 秀水單親父帶兒女燒炭 有家暴、毒品紀錄	https://www.chinatimes.com/realtimenews/20200721005954-260402	燒炭一氧化碳	B
 2020-07-21	天倫慘劇！彰化單親爸爸帶著3個小孩疑似輕生	https://news.ltn.com.tw/news/society/breakingnews/3235418	其他方式	B
 2020-07-21	【家庭慘劇】台彰化縣驚傳四屍命案 單親父帶同三孩子燒炭自殺	https://www.hk01.com/%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E/500853/%E5%AE%B6%E5%BA%AD%E6%85%98%E5%8A%87-%E5%8F%B0%E5%BD%B0%E5%8C%96%E7%B8%A3%E9%A9%9A%E5%82%B3%E5%9B%9B%E5%B1%8D%E5%91%BD%E6%A1%88-%E5%96%AE%E8%A6%AA%E7%88%B6%E5%B8%B6%E5%90%8C%E4%B8%89%E5%AD%A9%E5%AD%90%E7%87%92%E7%82%AD%E8%87%AA%E6%AE%BA	燒炭一氧化碳	B
-2020-07-20	疑因大雨失足！新北三重水電工墜樓頭部變形不治	https://news.ltn.com.tw/news/society/breakingnews/3234215	跳樓墮樓	B
 2020-07-20	母親太和邨住所上吊 兒子發現惜太遲	https://hk.on.cc/hk/bkn/cnt/news/20200720/bkn-20200720063705601-0720_00822_001.html	上吊懸吊	B
 2020-07-20	三浦春馬自殺更多令人心碎的細節曝光！使用衝浪板腳繩上吊，被發現時仍有微弱心跳	https://www.cosmopolitan.com/tw/entertainment/celebrity-gossip/g33361182/haruma-miura-suicide-detail/	上吊懸吊	B
 2020-07-19	「藍鯨遊戲」入侵花蓮！引導青少年輕生，起源手法大公開	https://technews.tw/2020/07/19/blue-whale-challenge/	其他方式	B
@@ -4477,7 +4470,6 @@ var DATA_SUICIDE = `
 2020-03-23	法醫法官把關 怎可能「被自殺」	http://paper.wenweipo.com/2020/03/23/YO2003230015.htm	其他方式	A
 2020-03-20	北市民生社區驚見婦人輕生	https://news.ltn.com.tw/news/society/breakingnews/3106550	其他方式	B
 2020-03-17	女子感情問題困擾 北角「疫廈」燒炭亡	https://hk.on.cc/hk/bkn/cnt/news/20200317/bkn-20200317220709195-0317_00822_001.html	燒炭一氧化碳	B
-2020-03-14	觀塘工廈紋身漢墮樓亡 疑爬牆失足 涉事單位疑是「毒品飯堂」	https://www.hk01.com/%E7%AA%81%E7%99%BC/447786/%E8%A7%80%E5%A1%98%E5%B7%A5%E5%BB%88%E7%B4%8B%E8%BA%AB%E6%BC%A2%E5%A2%AE%E6%A8%93%E4%BA%A1-%E7%96%91%E7%88%AC%E7%89%86%E5%A4%B1%E8%B6%B3-%E6%B6%89%E4%BA%8B%E5%96%AE%E4%BD%8D%E7%96%91%E6%98%AF-%E6%AF%92%E5%93%81%E9%A3%AF%E5%A0%82	跳樓墮樓	A
 2020-03-12	切爾西‧曼寧自殺未遂被送醫	https://www.dw.com/zh-hant/%E5%88%87%E7%88%BE%E8%A5%BF%E6%9B%BC%E5%AF%A7%E8%87%AA%E6%AE%BA%E6%9C%AA%E9%81%82%E8%A2%AB%E9%80%81%E9%86%AB/a-52736643	其他方式	B
 2020-03-07	【珍惜生命】坪石邨男子墮樓 當場死亡	https://www.hk01.com/%E7%AA%81%E7%99%BC/444550/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD-%E5%9D%AA%E7%9F%B3%E9%82%A8%E7%94%B7%E5%AD%90%E5%A2%AE%E6%A8%93-%E7%95%B6%E5%A0%B4%E6%AD%BB%E4%BA%A1	跳樓墮樓	A
 2020-03-02	疑受感情學業雙重困擾 18歲少女墮樓不治	https://hk.on.cc/hk/bkn/cnt/news/20200302/bkn-20200302044222797-0302_00822_001.html	跳樓墮樓	B

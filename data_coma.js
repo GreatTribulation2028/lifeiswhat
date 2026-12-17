@@ -1,4 +1,4 @@
-// 昏迷 | 由 htnl_engine_v2.py 生成 | 共 1256 條
+// 昏迷 | 由 htnl_engine_v2.py 生成 | 共 1254 條
 var DATA_COMA = `
 2026-12-14	葵涌工廈疑電磁爐爆炸 3女受傷2人昏迷 有人88%皮膚燒傷	https://hk.news.yahoo.com/%E8%91%B5%E6%B6%8C%E5%B7%A5%E5%BB%88%E7%96%91%E9%9B%BB%E7%A3%81%E7%88%90%E7%88%86%E7%82%B8-3%E5%A5%B3%E5%8F%97%E5%82%B72%E4%BA%BA%E6%98%8F%E8%BF%B7-%E6%9C%89%E4%BA%BA88%E7%9A%AE%E8%86%9A%E7%87%92%E5%82%B7-113043044.html	昏迷送院	A
 2026-12-14	校內走廊墮下 12歲男生危殆	https://news.mingpao.com/pns/%e6%b8%af%e8%81%9e/article/20261215/s00002/1797271379077/%e6%a0%a1%e5%85%a7%e8%b5%b0%e5%bb%8a%e5%a2%ae%e4%b8%8b-12%e6%ad%b2%e7%94%b7%e7%94%9f%e5%8d%b1%e6%ae%86	急症昏迷	B
@@ -6,7 +6,7 @@ var DATA_COMA = `
 2026-12-13	油麻地食肆62歲男員工意外跌倒 昏迷送院治理	https://news.google.com/rss/articles/CBMixAJBVV95cUxNWlpMMlp5ZXdWNE1tSE13bVRrRXdMdG5KT0QtRE1PRzAxUnQyMzgyeVQ5azBXZ0ZRcWctMlE0eGRSUkV2dmcyMFE0VmI2THctVGFrVm9WdU9qRExNRkRaZkZ0dGRHekVBUHNZUVRmaFNyMlRkSjhGRlJYYVpjaUtsUnpnVjczOEZ5Q1RPNmNoTnFMZlNNaFdPQUl4OTl3c1lqQUNrNzJkV0lOUjZrb2hTOEY4YjAycTg3NnZQaU4wY0d0dDZFUFVpOEtqMjd4X1B0RVRsSlJETjdMTXFNekJOVy1HQU1KdE1aRThwS1BrUXMxRk9wR0lVTVVRQVRmdHlLNUZpQlp5M1dIbmVqN1BPanhsb1BXTk9qdDQ0a2cyZkZkWGo3X3p3d0RSeDdhMDdMZDFxenRZQ3BmU2d5YkVpYVRrLW8?oc=5	昏迷送院	B
 2026-12-12	灣仔酒吧52歲男職員暈倒 同事報案 昏迷送院搶救	https://news.google.com/rss/articles/CBMi0wJBVV95cUxQV0RkSVNCbG84NElTaGR5MDFzaWpUc2IwQUJrZ19Rakt3dnZ6akxVek1aeVVBVzQxbHl6TzliMUtJd05Vc19jYUoxdEtRcTlxbWNjSDV6c3dRYTRWYy1xd3ZzU19Sa0RuZFotd1pydUZDMXktYlZQU3JrUW5EMUJmR2JnNVpkNFd1R2ZWRWNubWd2NDB6ZEk4ME1YbXRqQzNKbmF6eXlva2JxNDl3dW1US3d6bXdaYTMwUGtqMnVudmJxZ2lKcEZyOENHVGJQYnMzQm5mdUNGSFVwTGdNLXluUWRudTVMdXZ2RFQxanQzaTBDYkY2M1I1Sm9BeVdYLXlHNzlYWFQ1NHR4dzBTOFQ4dlczMFF0VWcwd3lhT3JtTzZISU1hYVNrX3VWTVNibHFuSG5pc1JxSjM2V3U4UjRGNHB1NTBCQUNCNDRjV1R4bHJzcVE?oc=5	急症昏迷	B
 2026-12-12	灣仔52歲男子酒吧內暈倒 昏迷送院搶救	https://news.google.com/rss/articles/CBMiogJBVV95cUxNYzIxRV9jVlVDMG5YVEFfVUxtWnJzY3JBX193RVhubEQ5Mmk5Tnl4Zm42TWVtWFBxTVZwTy1FRDVrVExjN2FiX3gtZnhNd3YtclMzbFdzTXRwOUdBOGJfWjlDUjJGQUQ3d1N4YV9McGI4eTdfWWZiWDByeVI4aHRoZThYU016TnFXeWphM0NtcHR2WUF1UzFTMHQ2THNSVWtWcUpwVVlrVjl2V3dodFV4SkY2ZDFhbGs3Z2dGcEJobTRBNy1CTy1td2JOWnd1eWdoM2poT3l6UTNqOE80bldNdDVfV3h0RGJIWF91RVRVT25GdkFnbVByV29VaEFpQUdfb0k2VEIxTGJEWnVvT3RkSk9kR3JqLWpGVUp1bnNaWld1Zw?oc=5	急症昏迷	B
-2026-12-12	樂富廣場中年婦人意外跌倒一度昏迷 送院後恢復清醒	https://news.google.com/rss/articles/CBMilwFBVV95cUxQdnR0QWF3QkoweVYyVVd3bjV5UEJxTHoxanRxUzh2R0Z6UXIyVjBUWFdYOHFpYXBnazdjLWpOU1FhdzR5S0UyMUVyb3pvTS1CZm9ic3p4cXBzYUtiX1pjLXpvVlhVNXRuX2gwZ3R5cThNM1lmaTExLWM1eFhjMFdBb1ZLNlFVaDBJUUcyUlV1X2l4RXFPUTIw?oc=5	昏迷送院	B
+2026-12-12	樂富中年婦跌倒一度昏迷 送院救治後清醒	https://news.google.com/rss/articles/CBMitwJBVV95cUxOMS0yTXFKMkhfbDBYNE9HbGRHakM3OVM1TGtjWDgwT0xjY0VnS3Y5VVNEVzJxLUNYeVBiZ2dBX1VMSVFJeG1sSVdSekNheTdGdzVGUmlzT3FkaTRWZWVSZE56MEE3RmpvUUhiS1dtZEk5andtd1ItU182YTZwZUtpM0Y0Y2lhRG5SbjJCbVE3elBLMzI4QjZPb1hsWHotM2k5YmZLUzhPSkdrd2tIMVBXbFg0UUdiRDFpS1BzTnh0RG9GN2NrcHhvZXU1bDA0eG52SmhSX3JHMUFybUVpNVN6S2NBZ09PUW95RFk1ZHROMy1BUUNRbkdHamNNbWlQWFlrVnd5eDIwR0NSVDgwWWE1czR1Y1NoUEpORnFKclBxUG1uNXl3Zmk3N3BfVFZVQ1ZUZldVWlFkTQ?oc=5	昏迷送院	B
 2026-12-11	湖北7 旬老翁街頭突然暈倒熱心市民接力施救守護至救護車抵達	https://news.google.com/rss/articles/CBMi8AJBVV95cUxPaTJNVG1McUxfVUZxRk9tZjY2VUo4amNqTVU4YWM5Sy1jNERmUnJ4MGVhM1BBN1d4aWllNzRudWN4WFNRbk53UlEzaGFJYVRlRVRRcUhQb25HWHZJX0hobHRMeENqYkVJSlNxTkdsRE41SUE1Z3M5ckxIcWtJTzJUSFdFMmR1WlBrdjk4ZUg2WnpQdTkzNldBbS1zaHVadGUzWGNSS0JDVlpEMHdCMnBkUDMwVW5aRi01cnNaWk5OWlNYdDYtd2QtYmZJVHpHakdQWGNlV2RhYUx3aWJZYlRUVm9oekYwS1ZORmc2Y2FJSnlYLWRwMFZoS2NHX2YzTGtmMXFENWpmUFhubW0wU0Y4TWh6cVdmWEFKOXQ2Yy1KMjdqMUhzUFFwb2Vfd2xxUGhoUldrZnkxc0RNLThoeVRXdll6UXZUSUNGdzRmRVdHWjNIbEJ1ZjZfaS01R2I4U3RqNzJNcWZubVREbFYxdWxpQQ?oc=5	街頭/公眾暈倒	A
 2026-12-11	寶林邨59歲男子天橋墮下 昏迷送院救治	https://news.google.com/rss/articles/CBMiiwFBVV95cUxORFdGb25HTlJMWkJ1MFBKOUNuTXhIb0xjY1NaYVh6OU8walN2eGtiN3UzWmFxMUg3Mjg5TEZsODRuRFFnNjlOS013cU9hRkoxejNmbDhyU0Jtb21XbDlGLURIbkwzcVBpZUs4aHlVMEt5ejRfZnZ6cHFGbjZ1el95Y1NKdk5CZkVfTXVF?oc=5	昏迷送院	B
 2026-12-11	七旬老翁院舍內昏迷 氣道塞有大量膠狀物體 死因庭一致裁定死因存疑	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261211/s00001/1796966892714/%e4%b8%83%e6%97%ac%e8%80%81%e7%bf%81%e9%99%a2%e8%88%8d%e5%85%a7%e6%98%8f%e8%bf%b7-%e6%b0%a3%e9%81%93%e5%a1%9e%e6%9c%89%e5%a4%a7%e9%87%8f%e8%86%a0%e7%8b%80%e7%89%a9%e9%ab%94-%e6%ad%bb%e5%9b%a0%e5%ba%ad%e4%b8%80%e8%87%b4%e8%a3%81%e5%ae%9a%e6%ad%bb%e5%9b%a0%e5%ad%98%e7%96%91	昏迷送院	A
@@ -434,7 +434,6 @@ var DATA_COMA = `
 2026-01-09	腹脹噁心掛急診⋯醫師聽他說「快暈倒」轉送ICU：竟是心肌梗塞！	https://tw.news.yahoo.com/腹脹噁心掛急診-醫師聽他說-快暈倒-轉送icu-竟是心肌梗塞-053533848.html	急症昏迷	A
 2026-01-08	瀝源邨清潔工捱撞昏迷送院 涉T牌左軚「吉利銀河V900」 全球預售首日出意外		昏迷送院	A
 2026-01-07	機場離境大堂美籍女子跌倒 頭傷昏迷送院救治	https://hk.news.yahoo.com/機場離境大堂美籍女子跌倒-頭傷昏迷送院救治-035949673.html	昏迷送院	A
-2026-01-05	漫威「黃蜂女」伊凡潔琳莉莉腦損傷 突昏倒頭撞岩石病況曝光	https://tw.news.yahoo.com/漫威「黃蜂女」伊凡潔琳莉莉腦損傷-突昏倒頭撞岩石病況曝光-125635547.html	昏迷送院	B
 2026-01-05	喝珍奶嗆咳昏迷 揪腦瘤破裂	https://tw.news.yahoo.com/喝珍奶嗆咳昏迷-揪腦瘤破裂-220058768.html	昏迷送院	B
 2026-01-03	騎單車男子大埔「自炒」昏迷送院 (11:59) - 20260102 - 港聞		昏迷送院	A
 2026-01-02	比賽中戲劇性瞬間：一名足球運動員暈倒抽搐被救護車帶走 ｜ 市民時報	https://citytimes.tw/資訊/比賽中戲劇性瞬間：一名足球運動員暈倒抽搐被救/694762/	昏迷送院	A
@@ -1130,7 +1129,6 @@ var DATA_COMA = `
 2022-10-05	工人暈倒在幾十米高塔吊駕駛室 消防到場救助_上海灘_新民網	https://news.xinmin.cn/2022/10/05/32242682.html	昏迷送院	A
 2022-10-02	疑心肌梗塞昏迷！環南市場晚會傳意外市議員CPR搶命	https://news.tvbs.com.tw/local/1922943	昏迷送院	A
 2022-10-02	快新聞／疑心肌梗塞昏迷環南市場晚會驚傳有人倒地緊急CPR搶命	https://www.ftvnews.com.tw/news/detail/2022A02W0139	昏迷送院	A
-2022-09-29	深井中年男子疑跑步暈倒 救護員急救後恢復清醒	https://www.hk01.com/article/820042?utm_source=01articlecopy&utm_medium=referral	昏迷送院	B
 2022-09-29	女子暴怒大吵男友！下秒突暈倒抽搐 檢查竟是「腦出血」│TVBS新聞網	https://news.tvbs.com.tw/health/1919654	急症昏迷	A
 2022-09-29	北角中年漢淌血倒臥遊樂場 昏迷送院	https://www.hk01.com/article/820431?utm_source=01articlecopy&utm_medium=referral	昏迷送院	A
 2022-09-28	六旬翁紅磡站廁格暈倒失救亡 港鐵調查指廁內求助掣失靈	https://hk.on.cc/hk/bkn/cnt/news/20220928/bkn-20220928180807082-0928_00822_001.html	街頭/公眾暈倒	A
