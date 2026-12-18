@@ -1,6 +1,10 @@
-// 天災 | 由 htnl_engine_v2.py 生成 | 共 1249 條
+// 天災 | 由 htnl_engine_v2.py 生成 | 共 1228 條
 var DATA_DISASTER = `
+2026-12-18	秘魯發生山泥傾瀉 至少13人死亡	https://news.rthk.hk/rthk/ch/component/k2/1881955-20261218.htm	disaster	A
+2026-12-18	秘魯山泥傾瀉 至少19死12傷【短片】	https://news.mingpao.com/ins/%e5%9c%8b%e9%9a%9b/article/20261218/s00005/1797556755605/%e7%a7%98%e9%ad%af%e5%b1%b1%e6%b3%a5%e5%82%be%e7%80%89-%e8%87%b3%e5%b0%9119%e6%ad%bb12%e5%82%b7%e3%80%90%e7%9f%ad%e7%89%87%e3%80%91	disaster	A
+2026-12-17	愛秩序灣爆鹹水管 水務署：涉及鹹水管疑配件鏽蝕肇禍 附近大廈沖廁水一度暫停	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261217/s00001/1797487445932/%e6%84%9b%e7%a7%a9%e5%ba%8f%e7%81%a3%e7%88%86%e9%b9%b9%e6%b0%b4%e7%ae%a1-%e6%b0%b4%e5%8b%99%e7%bd%b2-%e6%b6%89%e5%8f%8a%e9%b9%b9%e6%b0%b4%e7%ae%a1%e7%96%91%e9%85%8d%e4%bb%b6%e9%8f%bd%e8%9d%95%e8%82%87%e7%a6%8d-%e9%99%84%e8%bf%91%e5%a4%a7%e5%bb%88%e6%b2%96%e5%bb%81%e6%b0%b4%e4%b8%80%e5%ba%a6%e6%9a%ab%e5%81%9c	disaster	A
 2026-12-16	尼泊爾證實：8月洪災造成4627人死亡或失蹤	https://www.cna.com.tw/news/aopl/202612160367.aspx	disaster	A
+2026-12-15	斐濟小鎮百年首度11月無雨聖嬰肆虐多處嚴重乾旱| 國際	https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oR1BsUDNyRURkZWZGbnFHWF9qVHBfbTVySnlBcm50LTRlVDlZSnN0bWVVZGdxM1lHY2k4eXE3NnFmQ2tmZG0zRkxyeXJBYjFaVldtbXFGZUFDRllHOWNV?oc=5	disaster	B
 2026-12-14	厄瓜多宣布進入緊急狀態 因應聖嬰現象引發豪雨洪災	https://news.ltn.com.tw/news/world/breakingnews/5672374	disaster	A
 2026-12-14	中國甘肅規模5.8強震 已知61死、121傷｜#公視新聞網 #Shorts ｜ 公視新聞 PNN	https://news.google.com/rss/articles/CBMiS0FVX3lxTFBLU1FGTF9WVkM2TG9vRm1aNkloYXFNMGMxcUlsTkM5SURMMHpYZklPTURRNlRCVmpvdEw3N3EyOG02QWlEMjlIMmt1dw?oc=5	disaster	A
 2026-12-14	中國甘肅地震致61人死亡 應急人員在嚴寒下搜救	https://www.bbc.com/zhongwen/articles/cmx2rzpqvzq3o/trad?at_medium=RSS&at_campaign=rss	disaster	A
@@ -95,7 +99,6 @@ var DATA_DISASTER = `
 2026-11-16	地震速報／07:47台南安南規模4.0地震！最大震度3級 4縣市有感	https://news.google.com/rss/articles/CBMiTEFVX3lxTFAtZWtxR0VSazgxelJRbW9hV2diSDNHeWJfNEsxUTNMbVFjUjJtWG5SNl9XeWw2UWpVdm1YVC1nRUNPajh6QXBvWEVSOVbSAVJBVV95cUxPZVpjWFFzTGZNQngwMl9rQVg4eUpsWXRIMXppSG1RSUo5UHB3bTVmQU5NdTRLUlJqRXk1Sm5qcmYtbi1hVEpKbGtDck9tUFFtUXVB?oc=5	disaster	A
 2026-11-16	【4日4死】河水暴漲湧急流 史戈米殊再有覆舟奪命事故	https://news.google.com/rss/articles/CBMi_wJBVV95cUxQcFdtRUV3THRFbUFpdTdleHdMcFhSOG5CMklFbC1qdUs5aEpOQU9qMWZLRVE0ZDRxbHRaZG1vV1BHRXJzcG1JYlhtczI3RnFKd3M5RFNPanpuc1Zfc0dLTTVMY0I1aW1IOWt1YUlhclQ0TjRtMUx2Smx6ZzdPOXlKZE1WbkpwYnhJOTkzLTRkUW1ybENRdkllQVVraWViVW4wVnlDRmVtWTEwVkJnQzBFMy1UVEF1UXN6bk5VcVVJcjBuLU9aYjQ1UDkwb2F0Q18tM29FYzQ2ZHEtX091ZTJuVEhwWTBlYzFLclpfbnNXQ004MTVad0JrU3JsTUtwdjRSemZsclhrRkpUT2lPRlpwVFcxSEVfY3NsMGcwbldOTG1RcXNiakY1cEhKY1M3R0hlTVRNemRva21Nd09ZcDVMaktFTjhITGhrZm9vajF5NFpSTnNnLXBUeGVFN0E0RXczTHBqTnFsQVZQVkpXU3hseVFKdmdTXzNsbEFfbnQ5MNIBigFBVV95cUxQRnUzZ2JPMFlXRG9vU3NLbHV5cDhrQ0d4ZXNGMkl4bW5VS2prS2tPTGgtVDZ3Ym1uQUtmSkdQeE8xRDk0Q1U4YkxTdWFsZEdjcS13S2VSYmx6dW00YUZEb0dDenlsb3hLMjZmMldaSl91eUV4R09SQzB6ajM5NEdWWEV6N2RaZXRseXc?oc=5	disaster	A
 2026-11-15	影音／油罐車遭追撞「槽體破洞」！2萬公升汽油狂噴 如火山爆發	https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BX3hBUURCSUpKVXVRWVQ2NHhPZV9xTWc4QlJDV1NHb0oyVlNrZE5EUjFvRjlzUjNabGh4Tmh3QmM4WHNkRzV0NVo3RC1xbjg?oc=5	disaster	A
-2026-11-14	新疆庫車5級地震 文物暫無影響	https://news.google.com/rss/articles/CBMigwFBVV95cUxPdDlDYS1EMnF2OTZJN2VadHQyVlJReW9NWFdOeUlqRlN2d25mSERQaEhXRVE3dW5FcTZCdU1nSnFkZXZCY1hpWHA0aTl1N0hQWXpHRkdQM2FfalFDNGJGX1cxUS0tUUhfMkJZX0VjUTBxM2QwLUtxS3ctU1lVTDFERV9sRQ?oc=5	disaster	A
 2026-11-13	貴州威寧凌晨4.5級地震 內六鐵路受阻列車延誤	https://news.google.com/rss/articles/CBMilANBVV95cUxOMUlVSm1WcUdhcTlTWmg1X2lGMkQ4clVlNnAzSXNnQ0NTV1pTRE94VkpIZFZuXzZXWnFDdGdMeFJZU0phdklzUVVXbThRb2Zsaloxb2VXZkZDaU00MmVmYUhfeERmVmxDYUktTjdnWlpBR29zcGhVX0ZZQU9CaTIxbTl0UHNiU1VzdGR2YWJhUXFISGh3OTg3R0tuc0hwMDhEZjd5Y0huYjhtc2w3S0hfcTZjTzNGaFF2ZTZiRVVnNnZURzd0bHpuTXYwMlRySUp4M2pZNmduM2xaVGxpYXZOODU2STg4X1M3eVRLMU9TZ3d6b3BEVHBaTmZGbURwY01PNWRHZDFib2U4TUhLLTFfUUFUU1hRMnhXT1JoWVJBZnd6V1BYc2dLUUZJa25ramJJaGd3TlBaVkdmQkRmd3hoQXZQdWZaaUM2aENpazRYcHhxMGJPa1R0bl8zWEhISHRyZjIzRXM0QjhoaE5IUHJXZmkxUWxrcWdwMzYzOW9BeUNQV2M5a0xUMy1KUjIwV1J2UkhaYQ?oc=5	disaster	A
 2026-11-13	討論牆 | 歐洲6月熱浪來襲！9國超額死亡破萬人 專家憂熱浪被當氣象而非急症	https://news.google.com/rss/articles/CBMiZEFVX3lxTFAySHhhUFNYMS0wMUtsTWJhX1RuOEIyOENJbUk1ZTZRcTFBTjUwVVhPQ2dkeWNfX1NXSWlOWkhUdXB5N2gtQU5hMWNmREZOenZzWTRYcS1hVXNHWXdtWlBqTXF3NGo?oc=5	disaster	B
 2026-11-13	疑泡棉船翻覆！東港舊港區長浪湧入 4釣客落水獲救	https://news.ltn.com.tw/news/society/breakingnews/5639286	disaster	A
@@ -347,7 +350,6 @@ var DATA_DISASTER = `
 2026-09-28	哥倫比亞暴雨街道氾濫成災男子如廁期間連同流動廁所遭洪水沖走「廁所漂流記」奇蹟獲救- 東張+	https://www.mytvsuper.com/tc/scoopplus/news/headlines/17905785210029/%E9%87%8D%E9%BB%9E%E6%96%B0%E8%81%9E-%E5%93%A5%E5%80%AB%E6%AF%94%E4%BA%9E%E6%9A%B4%E9%9B%A8%E8%A1%97%E9%81%93%E6%B0%BE%E6%BF%AB%E6%88%90%E7%81%BD-%E7%94%B7%E5%AD%90%E5%A6%82%E5%BB%81%E6%9C%9F%E9%96%93%E9%80%A3%E5%90%8C%E6%B5%81%E5%8B%95%E5%BB%81%E6%89%80%E9%81%AD%E6%B4%AA%E6%B0%B4%E6%B2%96%E8%B5%B0-%E5%BB%81%E6%89%80%E6%BC%82%E6%B5%81%E8%A8%98-%E5%A5%87%E8%B9%9F%E7%8D%B2%E6%95%91	disaster	B
 2026-09-28	印度北部暴雨洪災釀至少62 人死亡	https://www.bastillepost.com/hongkong/article/16862383-印度北部暴雨洪災釀至少62人死亡	disaster	A
 2026-09-28	一名南韓公民在泰國遭洪水卷走身亡	https://cb.yna.co.kr/gate/big5/cn.yna.co.kr/view/ACK20260928003700881	disaster	A
-2026-09-28	【直播】曼谷遭遇洪水襲擊後街頭洪澇景象	https://www.ntdtv.com/b5/2026/09/28/a104136978.html	disaster	B
 2026-09-27	日本暴雨｜九州北部雨量破紀錄 南部又迎颱風舒力基威脅	https://hk.news.yahoo.com/%E6%97%A5%E6%9C%AC%E6%9A%B4%E9%9B%A8-%E4%B9%9D%E5%B7%9E%E5%8C%97%E9%83%A8%E9%9B%A8%E9%87%8F%E7%A0%B4%E7%B4%80%E9%8C%84-%E5%8D%97%E9%83%A8%E5%8F%88%E8%BF%8E%E9%A2%B1%E9%A2%A8%E8%88%92%E5%8A%9B%E5%9F%BA%E5%A8%81%E8%84%85-142124180.html	disaster	B
 2026-09-27	哥倫比亞男子流動廁所遇洪水 遭連人帶廁沖走 路人幫營救｜有片	https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60394219/%E5%93%A5%E5%80%AB%E6%AF%94%E4%BA%9E%E7%94%B7%E5%AD%90%E6%B5%81%E5%8B%95%E5%BB%81%E6%89%80%E9%81%87%E6%B4%AA%E6%B0%B4-%E9%81%AD%E9%80%A3%E4%BA%BA%E5%B8%B6%E5%BB%81%E6%B2%96%E8%B5%B0-%E8%B7%AF%E4%BA%BA%E5%B9%AB%E7%87%9F%E6%95%91-%E6%9C%89%E7%89%87	disaster	B
 2026-09-26	美東沿岸強風暴雨 恐引發嚴重洪水	https://www.singtaousa.com/2026/09/26/news/usa/nor-easter-flood-warning/	disaster	B
@@ -456,7 +458,6 @@ var DATA_DISASTER = `
 2026-08-23	印尼山火造成霧霾波及鄰國 至少72人涉放火被捕	https://news.tvb.com/tc/1190845-%E5%8D%B0%E5%B0%BC%E5%B1%B1%E7%81%AB%E9%80%A0%E6%88%90%E9%9C%A7%E9%9C%BE%E6%B3%A2%E5%8F%8A%E9%84%B0%E5%9C%8B%E8%87%B3%E5%B0%9172%E4%BA%BA%E6%B6%89%E6%94%BE%E7%81%AB%E8%A2%AB%E6%8D%95	disaster	A
 2026-08-22	遲到的真相！梅莎颱風肆虐廣西逾月 死亡數「失真6倍」急校正至159死	https://tw.news.yahoo.com/遲到的真相-梅莎颱風肆虐廣西逾月-死亡數-失真6倍-急校正至159死-045311050.html	disaster	A
 2026-08-22	熱浪酷暑侵襲歐洲夏季超額死亡逾3萬人| 國際	https://www.cna.com.tw/news/aopl/202608220173.aspx	disaster	A
-2026-08-22	熱浪乾旱襲歐洲 今夏至少3.2萬人超額死亡	https://www.stheadline.com/realtime-world/3607077/熱浪乾旱襲歐洲-今夏至少32萬人超額死亡	disaster	B
 2026-08-22	台灣東部海域11時40分5.1級地震 花蓮最大震度3級 台北市民有感	https://www.hk01.com/台灣新聞/60382586/台灣東部海域11時40分5-1級地震-花蓮最大震度3級-台北市民有感	disaster	A
 2026-08-22	今夏歐洲熱浪已造成超3萬例超額死亡- 國際	https://www.wenweipo.com/a/202608/22/AP6a893eace4b0c1e50025cb5f.html	disaster	A
 2026-08-21	歐洲熱浪｜德國今年逾1.4萬人熱死 創單年最高紀錄	https://news.google.com/rss/articles/CBMi7AJBVV95cUxObUxGREktUWFNSlFhbzQwT1lrWkhjd2VvQWZxdEVrS3VnM0plem9mbVlibjVxa29VbEJ4clpqQVN4NjBpQmEtT0Q2UVkyOG1hOEtkTXFEYUtjSnEySm1QOFBYZzlhQTEzLVhhWnpkbU5MZjdkbTdsc293WXBwNFc1d3dFcHcxLU1URzJxVE9QX2tKMks0R3ZhaS15VVRhWUNaaVpUQVdDb2pJUVZtRFo5NTdobnNYZG9sbVEtQjZHV1NEemx2aWNVX0JGUXBxS0l3OEJRTDZSOGxTTVR5bjZscWhxUzNyWUVxa3RkczA5RG1IRnRmSmJTUkxlTmFxalZCTVVDZ0U1blVLcFNIS1R6Q0FxS2tXWjE4dktQNWdpaUtJOHE4enRKTzcycEItN0hwTmwzb1JEemJzTmVOZFl3Tm1BMWktZGFwOVpwdm1lY3VEMFl2b1kwYnMzZlJGbkpRTGdGUVVoUWlCTV9y?oc=5	disaster	A
@@ -579,7 +580,6 @@ var DATA_DISASTER = `
 2026-08-04	廣東汕尾海豐縣錄2.9 級地震	https://www.bastillepost.com/hongkong/article/16501638-廣東汕尾海豐縣錄2-9級地震	disaster	A
 2026-08-04	危地马拉富埃戈火山喷发 启动橙色警报	https://www.chinanews.com.cn/gj/2026/08-04/10671818.shtml	disaster	A
 2026-08-04	危地馬拉富埃戈火山噴發 政府疏散多個村莊	https://big5.cctv.com/gate/big5/news.cctv.cn/2026/08/04/ARTIKsDkpS9zcSBoL99clhLY260804.shtml	disaster	A
-2026-08-04	南韓｜首爾首發高溫警報 熱浪致16死	https://inews.hket.com/article/4171052	disaster	A
 2026-08-04	南韓熱浪釀16死 氣象廳對首爾發高溫預警	https://www.am730.com.hk/國際/1045500/南韓熱浪釀16死-氣象廳對首爾發高溫預警	disaster	A
 2026-08-04	卑詩山火威脅社區約8000人接疏散令 已燒毀230間房屋	https://www.singtao.ca/7587115/2026-08-04/news-卑詩山火威脅社區約8000人接疏散令++++已燒毀230間房屋/	disaster	A
 2026-08-04	加拿大卑詩省面臨近年最嚴重山火 墨西哥、澳洲派數百救援人員協助	https://www.rfi.fr/tw/美洲/20260804-加拿大卑詩省面臨近年最嚴重山火-墨西哥-澳洲派數百救援人員協助	disaster	B
@@ -643,9 +643,7 @@ var DATA_DISASTER = `
 2026-07-25	山西臨汾黃土邊坡坍塌 民宅被埋 至少5死	https://www.epochtimes.com/b5/26/7/25/n14817221.htm	disaster	A
 2026-07-25	山西洪洞山體崩塌 一戶民宅被埋 多人死傷	https://www.ntdtv.com/b5/2026/07/25/a104118502.html/amp	disaster	A
 2026-07-24	法熱浪超額死亡個案逾5700宗	https://www.wenweipo.com/a/202607/24/AP6a62751ce4b0c1e50021f656.html	disaster	A
-2026-07-24	法國熱浪肆虐 超額死亡5764宗	https://www.plataformamedia.com/zh-hant/2026/07/24/%E6%B3%95%E5%9C%8B%E7%86%B1%E6%B5%AA%E8%82%86%E8%99%90-%E8%B6%85%E9%A1%8D%E6%AD%BB%E4%BA%A15764%E5%AE%97/	disaster	A
 2026-07-24	法國山火肆虐逾2萬人緊急疏散- 國際	https://epaper.tkww.hk/a/202607/24/AP6a627667e4b04773b072fbf0.html	disaster	A
-2026-07-24	歐洲山火蔓延 法國4萬人緊急撤離	https://www.ntdtv.com/b5/2026/07/24/a104118301.html	disaster	A
 2026-07-23	西班牙法國意大利山火持續 3名消防員殉職數千人撤離	https://www.am730.com.hk/國際/1043305/西班牙法國意大利山火持續-3名消防員殉職數千人撤離	disaster	A
 2026-07-23	法國遭異常乾旱、熱浪重創農業！乳製品減產2成 部分地區玉米0收成	https://ubrand.udn.com/ubrand/amp/story/123658/9641334	disaster	B
 2026-07-23	法國山火蔓延近31平方公里 逾2 萬人疏散	https://www.bastillepost.com/hongkong/article/16424985-法國山火蔓延近31平方公里-逾2萬人疏散	disaster	A
@@ -676,8 +674,6 @@ var DATA_DISASTER = `
 2026-07-17	超強熱浪席捲美加 逾億人處高溫預警	https://www.wenweipo.com/a/202607/17/AP6a593a1ce4b0b49ad1c3adc9.html	disaster	A
 2026-07-17	規模7.4強震襲墨西哥！氣象署發「海嘯警報」：將嚴密監視後續影響	https://tw.news.yahoo.com/%E8%A6%8F%E6%A8%A17-4%E5%BC%B7%E9%9C%87%E8%A5%B2%E5%A2%A8%E8%A5%BF%E5%93%A5-%E6%B0%A3%E8%B1%A1%E7%BD%B2%E7%99%BC-%E6%B5%B7%E5%98%AF%E8%AD%A6%E5%A0%B1-%E5%B0%87%E5%9A%B4%E5%AF%86%E7%9B%A3%E8%A6%96%E5%BE%8C%E7%BA%8C%E5%BD%B1%E9%9F%BF-153700260.html	disaster	A
 2026-07-17	日本九州清晨5.2地震 多地有感	https://news.ebc.net.tw/news/world/561586	disaster	A
-2026-07-17	快訊／墨西哥規模7.3地震 存在海嘯風險	https://tw.news.yahoo.com/快訊-墨西哥規模7-3地震-存在海嘯風險-154110908.html	disaster	A
-2026-07-17	墨西哥海域7.3級淺層大地震 美國預警系統發海嘯警報	https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60371154/%E5%A2%A8%E8%A5%BF%E5%93%A5%E6%B5%B7%E5%9F%9F7-3%E7%B4%9A%E6%B7%BA%E5%B1%A4%E5%A4%A7%E5%9C%B0%E9%9C%87-%E7%BE%8E%E5%9C%8B%E9%A0%90%E8%AD%A6%E7%B3%BB%E7%B5%B1%E7%99%BC%E6%B5%B7%E5%98%AF%E8%AD%A6%E5%A0%B1	disaster	A
 2026-07-17	墨西哥恰帕斯州沿岸近海發生7.2級地震- 國際	https://www.dotdotnews.com/a/202607/17/AP6a5a44b1e4b04b6c5d33bf1b.html	disaster	A
 2026-07-17	加國山火擴大 烈燄險吞噬列車	https://www.hkej.com/dailynews/international/article/4459298/加國山火擴大+烈燄險吞噬列車	disaster	A
 2026-07-16	逾800處山火熱浪夾擊加拿大 多倫多空氣嚴重污染官方籲減戶外活動	https://std.stheadline.com/realtime-world/3594265/逾800處山火熱浪夾擊加拿大-多倫多空氣嚴重污染官方籲減戶外活動	disaster	A
@@ -689,15 +685,12 @@ var DATA_DISASTER = `
 2026-07-15	大暴雨令七城告急！最大水庫二度洩洪 40個西湖水灌入瀋陽！（視頻）	https://renminbao.com/rmb/articles/2026/7/15/95905b.html	disaster	A
 2026-07-15	吉林連日暴雨 多座水庫洩洪以及決堤	https://www.ntdtv.com/gb/2026/07/15/a104115542.html/amp	disaster	A
 2026-07-14	科羅拉多州撲救山火直升機墜毀 機師殉職	https://www.bastillepost.com/hongkong/article/16356150-科羅拉多州撲救山火飛機墜毀-機師死亡	disaster	A
-2026-07-14	熱浪襲歐6月下旬逾萬人超額死亡- 國際	https://m.dotdotnews.com/s/202607/14/AP6a559c32e4b04b6c5d335132.html	disaster	A
 2026-07-14	熱浪來襲 英國10天熱死2,700人	https://m.cnyes.com/news/id/6533112	disaster	B
 2026-07-14	歐洲熱浪6月底超萬例死亡 65歲以上占大多數	https://www.ntdtv.com/gb/2026/07/13/a104115025.html/amp	disaster	A
 2026-07-14	山區爆發山火 波及北加三縣	https://www.singtaousa.com/2026/07/14/news/usa/wildfire-northern-california/	disaster	B
 2026-07-13	西班牙野火13死 法國山火延燒楓丹白露	https://tw.news.yahoo.com/%E8%A5%BF%E7%8F%AD%E7%89%99%E9%87%8E%E7%81%AB13%E6%AD%BB-%E6%B3%95%E5%9C%8B%E5%B1%B1%E7%81%AB%E5%BB%B6%E7%87%92%E6%A5%93%E4%B8%B9%E7%99%BD%E9%9C%B2-153800681.html	disaster	A
 2026-07-13	直擊義大利火山島 無人機潛入測氣體	https://www.cna.com.tw/video/news/4355311	disaster	A
-2026-07-13	熱浪席捲歐洲 6月下旬錄逾1萬宗超額死亡	https://www.kinliu.hk/news/%E7%86%B1%E6%B5%AA%E5%B8%AD%E6%8D%B2%E6%AD%90%E6%B4%B2-6%E6%9C%88%E4%B8%8B%E6%97%AC%E9%8C%84%E9%80%BE1%E8%90%AC%E5%AE%97%E8%B6%85%E9%A1%8D%E6%AD%BB%E4%BA%A1/173683.html?id=80&from=home&bc1=%E9%A6%96%E9%A0%81&bc1to=%2F	disaster	A
 2026-07-13	歐洲熱浪 | 歐洲多國1周內超額死亡破萬 英至少2700人熱死	https://www.stheadline.com/realtime-world/3593007/%E6%AD%90%E6%B4%B2%E7%86%B1%E6%B5%AA-%E6%AD%90%E6%B4%B2%E5%A4%9A%E5%9C%8B1%E5%91%A8%E5%85%A7%E8%B6%85%E9%A1%8D%E6%AD%BB%E4%BA%A1%E7%A0%B4%E8%90%AC-%E8%8B%B1%E8%87%B3%E5%B0%912700%E4%BA%BA%E7%86%B1%E6%AD%BB	disaster	A
-2026-07-13	歐洲6月底熱浪期間錄得逾萬例超額死亡	https://www.epochtimes.com/b5/26/7/13/n14808396.htm	disaster	A
 2026-07-13	極端天氣｜湖北暴雨呈水柱狀傾瀉 河北寬城暴雨成災多車被沖走居民受困｜有片	https://www.stheadline.com/realtime-china/3593195/極端天氣湖北暴雨呈水柱狀傾瀉-河北寬城暴雨成災多車被沖走居民受困有片	disaster	B
 2026-07-13	快訊/巴威颱風首例死亡？新竹剛剛驚傳噩耗	https://ctinews.com/news/items/rbW4gq9jnL	disaster	B
 2026-07-13	巴黎楓丹白露森林大火觸發疏散 西班牙山火仍有10 人失蹤	https://www.bastillepost.com/hongkong/article/16355547-%E5%B7%B4%E9%BB%8E%E6%A5%93%E4%B8%B9%E7%99%BD%E9%9C%B2%E6%A3%AE%E6%9E%97%E5%A4%A7%E7%81%AB%E8%A7%B8%E7%99%BC%E7%96%8F%E6%95%A3-%E5%BD%B1%E9%9F%BF%E4%BA%A4%E9%80%9A	disaster	A
@@ -767,10 +760,8 @@ var DATA_DISASTER = `
 2026-07-02	世紀熱浪︱法國南部山火近3000人撤離 美國體感逼46℃多班鐵路取消	https://www.singtao.ca/7554413/2026-07-02/news-世紀熱浪︱法國南部山火近3000人撤離++美國體感逼46℃多班鐵路取消/	disaster	A
 2026-07-01	熱浪超額死亡累計破千 巴黎殯葬系統不堪重負	https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RQ0tFdk4xNW1XY1FkNmhEQmpsNmJRMGlVRXM5VWtNMWQ5RU5yR0RkSlpCeTlDUEVETE5QSkNiNTExVUl0SnRETGMxRHFuU0VhUWJfY1laVGZNUlA0T1ZRcdIBZkFVX3lxTE84aWRZdHhvRmpMRkFkakNhUUcwTjR3RG9BSTVLZm5yaXhwbTVjcVNMdGhxVW9Lb2dJbkRxQ29Nbzl0eVRmbXpsVWMxdFVjVnh4c2FCTU90bWFYS1R4RXlkUDFFNF90QQ?oc=5	disaster	B
 2026-07-01	熱浪襲歐美｜西班牙上月逾千人熱死 加州海岸最近幾個月有大量海鳥餓死	https://news.tvb.com/sc/1180252-熱浪襲歐美西班牙上月逾千人熱死加州海岸最近幾個月有大量海鳥餓死	disaster	B
-2026-06-30	（有片）歐洲熱浪｜法國高溫致三天超額死亡逾千例- 國際	https://www.dotdotnews.com/a/202606/30/AP6a4287a0e4b04b6c5d31dacf.html	disaster	A
 2026-06-30	科羅拉多州山火奪三消防員命 亞利桑那州致命山火陰霾再現	https://www.bastillepost.com/hongkong/article/16267082-科羅拉多州山火三消防員殉職-情況與亞利桑那州致	disaster	A
 2026-06-30	法國熱浪釀千死！巴黎太平間爆滿 官方：死亡人數恐再上修	https://news.ltn.com.tw/news/world/breakingnews/5488395	disaster	A
-2026-06-30	法國熱浪奪命 三天超額死千人	https://www.hkej.com/dailynews/international/article/4443310/%25E6%25B3%2595%25E5%259C%258B%25E7%2586%25B1%25E6%25B5%25AA%25E5%25A5%25AA%25E5%2591%25BD-%25E4%25B8%2589%25E5%25A4%25A9%25E8%25B6%2585%25E9%25A1%258D%25E6%25AD%25BB%25E5%258D%2583%25E4%25BA%25BA	disaster	A
 2026-06-30	川陝魯粵洪水、冰雹、地震 中國天災人禍不斷	https://www.ntdtv.com/b5/2026/06/29/a104110531.html	disaster	B
 2026-06-30	委內瑞拉地震｜在委中資企業已捐逾115噸物資 另200噸本周陸續運抵	https://www.orangenews.hk/international/VNzJXhl/委內瑞拉地震-在委中資企業已捐逾115噸物資-另200噸本周陸續運抵.shtml	disaster	A
 2026-06-30	委內瑞拉地震｜中國外交部追加1億人民幣援助 用於救災及重建	https://www.am730.com.hk/中國/1038800/委內瑞拉地震-中國外交部追加1億人民幣援助-用於救災及重建	disaster	A
@@ -783,7 +774,6 @@ var DATA_DISASTER = `
 2026-06-28	美西部山火肆虐 3名消防員遇難	https://www.tdm.com.mo/zh-hant/news-detail/1215396?lang=zh-ha&isvideo=false&category=all&shortvideo=0	disaster	A
 2026-06-28	猶他山火失控 滑雪村慘變焦土	https://www.singtaousa.com/2026/06/28/news/usa/utah-wildfire-ski-resort-destroyed/	disaster	B
 2026-06-28	日本岩手縣近海發生6級以上地震 暫無海嘯風險	https://news.rthk.hk/rthk/ch/component/k2/1860201-20260628.htm	disaster	A
-2026-06-28	世衛：歐洲已記錄到與高溫相關的1300多宗超額死亡	https://news.rthk.hk/rthk/ch/component/k2/1860270-20260628.htm	disaster	A
 2026-06-28	世紀熱浪︱法國錄約千宗超額死亡 歐洲多國破高溫紀錄 世衛警告歐洲成升溫最快地區	https://www.singtao.ca/7549666/2026-06-28/news-%E4%B8%96%E7%B4%80%E7%86%B1%E6%B5%AA%EF%B8%B1%E6%B3%95%E5%9C%8B%E9%8C%84%E7%B4%84%E5%8D%83%E5%AE%97%E8%B6%85%E9%A1%8D%E6%AD%BB%E4%BA%A1+%E6%AD%90%E6%B4%B2%E5%A4%9A%E5%9C%8B%E7%A0%B4%E9%AB%98%E6%BA%AB%E7%B4%80%E9%8C%84+%E4%B8%96%E8%A1%9B%E8%AD%A6%E5%91%8A%E6%AD%90%E6%B4%B2%E6%88%90%E5%8D%87%E6%BA%AB%E6%9C%80%E5%BF%AB%E5%9C%B0%E5%8D%80/	disaster	A
 2026-06-27	歐洲熱浪｜英國連3日破高溫紀錄 法國月內有4名兒童困車內焗死	https://www.hk01.com/即時國際/60364363/歐洲熱浪-英國連3日破高溫紀錄-法國月內有4名兒童困車內焗死	disaster	A
 2026-06-27	歐洲熱浪持續 德國西部錄得破紀錄41.3度高溫	https://news.rthk.hk/rthk/ch/component/k2/1860140-20260627.htm	disaster	B
@@ -802,12 +792,8 @@ var DATA_DISASTER = `
 2026-06-25	西歐熱浪籠罩釀數十人亡 英法創6月最高溫紀錄	https://money.udn.com/money/amp/story/5599/9588037	disaster	A
 2026-06-25	法國高溫破紀錄熱浪席捲西歐，多國發布紅色警報並造成多人死亡	https://www.singtaousa.com/2026/06/25/news/world/france-records-hottest-day-ever-as-europe-suffers-brutal-heat-wave/	disaster	A
 2026-06-25	委內瑞拉7.5級地震︱專家指卑詩位於火山地震帶：汲取教訓非常重要	https://www.singtao.ca/7546998/2026-06-25/news-委內瑞拉7.5級地震︱專家指卑詩位於火山地震帶：汲取教訓非常重要-st-topic/	disaster	A
-2026-06-23	熱浪下法國最少18死 包括兩名被留於汽車內兒童	https://news.rthk.hk/rthk/ch/component/k2/1859539-20260623.htm	disaster	A
 2026-06-23	法國熱浪持續致至少18人死亡 包括兩名被遺留在高溫車內兒童	https://www.hk01.com/即時國際/60362878/法國熱浪持續致至少18人死亡-包括兩名被遺留在高溫車內兒童	disaster	A
-2026-06-23	歐洲熱浪｜消暑變奪命 法國40人溺斃錄43度高溫	https://www.am730.com.hk/國際/1037710/歐洲熱浪-消暑變奪命-法國40人溺斃錄43度高溫	disaster	A
-2026-06-23	歐洲熱浪｜法包括兩童釀最少18死 多地氣溫創新高	https://inews.hket.com/article/4150526/歐洲熱浪｜法包括兩童釀最少18死 多地氣溫創新高	disaster	A
 2026-06-23	歐洲熱浪致18人死亡法國2幼童遺車內熱死- 國際	https://www.dotdotnews.com/a/202606/23/AP6a39ea76e4b09ea2331945ae.html	disaster	A
-2026-06-23	歐洲熱浪加劇蔓延 法國5天40人溺水身亡 意英西紅色預警	https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20260623-%E6%AD%90%E6%B4%B2%E7%86%B1%E6%B5%AA%E5%8A%A0%E5%8A%87%E8%94%93%E5%BB%B6-%E6%B3%95%E5%9C%8B5%E5%A4%A940%E4%BA%BA%E6%BA%BA%E6%B0%B4%E8%BA%AB%E4%BA%A1-%E6%84%8F%E8%8B%B1%E8%A5%BF%E7%B4%85%E8%89%B2%E9%A0%90%E8%AD%A6	disaster	A
 2026-06-23	日本富士山7月初開山倒數 山梨縣新建2座火山爆發避難設施(有片)	https://www.am730.com.hk/article/1037676	disaster	A
 2026-06-22	美國西部多處山火 猶他州小鎮疏散	https://www.bastillepost.com/hongkong/article/16212404-美國西部多處山火蔓延-猶他州小鎮居民疏散	disaster	A
 2026-06-22	歐洲遭遇強烈熱浪襲擊 法國創6月歷史最高溫紀錄	https://www.rfi.fr/tw/中國/20260622-歐洲遭遇強烈熱浪襲擊-法國創6月歷史最高溫紀錄	disaster	B
@@ -819,12 +805,8 @@ var DATA_DISASTER = `
 2026-06-18	美国夏威夷基拉韦厄火山喷发与龙卷风同现 形成罕见“火山龙卷”奇观	https://www.jpchinapress.com/static/content/SS/2026-06-18/1517136430522212352.html	disaster	B
 2026-06-17	世界气象组织：2025年亚洲遭遇极端高温、洪水和干旱 冰川持续退缩	https://news.un.org/zh/story/2026/06/1142342	disaster	A
 2026-06-13	阿蘇火山墜機 | 2台人亡 天價遺體回收費4.4億將由日本國庫支付	https://www.hk01.com/台灣新聞/60359921/阿蘇火山墜機-2台人亡-天價遺體回收費4-4億將由日本國庫支付	disaster	A
-2026-06-08	（有片）菲律賓7.9級強震印尼日本等多國發海嘯預警- 國際	https://www.dotdotnews.com/a/202606/08/AP6a26125ee4b09ea23317a8b9.html	disaster	A
-2026-06-08	菲律賓地震日本測得數公分海嘯氣象廳籲提高警覺| 國際	https://www.cna.com.tw/news/aopl/202606080104.aspx	disaster	A
-2026-06-08	菲律賓地震引海嘯！日本氣象廳向關東至沖繩發預警 逾14萬人避難	https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60358046/%E8%8F%B2%E5%BE%8B%E8%B3%93%E5%9C%B0%E9%9C%87%E5%BC%95%E6%B5%B7%E5%98%AF-%E6%97%A5%E6%9C%AC%E6%B0%A3%E8%B1%A1%E5%BB%B3%E5%90%91%E9%97%9C%E6%9D%B1%E8%87%B3%E6%B2%96%E7%B9%A9%E7%99%BC%E9%A0%90%E8%AD%A6-%E9%80%BE14%E8%90%AC%E4%BA%BA%E9%81%BF%E9%9B%A3	disaster	A
 2026-06-08	菲律賓8.2地震引海嘯！日本沿海10縣發布警報 18萬人驚接「避難指示」	https://newtalk.tw/news/view/2026-06-08/1039980	disaster	A
 2026-06-08	強震襲菲律賓！棉蘭老島發生8.2級大地震 日本沖繩至關東地區發海嘯警報	https://utravel.com.hk/news/detail/20099099/%E5%BC%B7%E9%9C%87%E8%A5%B2%E8%8F%B2%E5%BE%8B%E8%B3%93-%E6%A3%89%E8%98%AD%E8%80%81%E5%B3%B6%E7%99%BC%E7%94%9F-%E7%B4%9A%E5%A4%A7%E5%9C%B0%E9%9C%87-%E6%97%A5%E6%9C%AC%E6%B2%96%E7%B9%A9%E8%87%B3%E9%97%9C%E6%9D%B1%E5%9C%B0%E5%8D%80%E7%99%BC%E6%B5%B7%E5%98%AF%E8%AD%A6%E5%A0%B1	disaster	A
-2026-06-08	​菲律賓群島發生7.8級地震 太平洋海嘯預警中心發布海嘯警報	https://www.orangenews.hk/international/VLuKQga/%E8%8F%B2%E5%BE%8B%E8%B3%93%E7%BE%A4%E5%B3%B6%E7%99%BC%E7%94%9F7-8%E7%B4%9A%E5%9C%B0%E9%9C%87-%E5%A4%AA%E5%B9%B3%E6%B4%8B%E6%B5%B7%E5%98%AF%E9%A0%90%E8%AD%A6%E4%B8%AD%E5%BF%83%E7%99%BC%E5%B8%83%E6%B5%B7%E5%98%AF%E8%AD%A6%E5%A0%B1.shtml	disaster	A
 2026-06-02	意大利南部海域發生6.2級地震	https://news.rthk.hk/rthk/ch/component/k2/1856885-20260602.htm	disaster	A
 2026-06-01	有片／猶如火山爆發！ 馬爾他煙火工廠大爆炸全島都聽見、至今2人傷	https://tw.news.yahoo.com/有片-猶如火山爆發-馬爾他煙火工廠大爆炸全島都聽見-至今2人傷-095007987.html	disaster	A
 2026-06-01	中國天災人禍不斷 頻發火災、水災、沙塵暴	https://www.ntdtv.com/b5/2026/06/01/a104101908.html	disaster	B
@@ -965,8 +947,6 @@ var DATA_DISASTER = `
 2025-12-05	火山爆發或是引發歐洲致命黑死病瘟疫的原因	https://www.bbc.com/zhongwen/articles/cly0mz5y64yo/trad	disaster	B
 2025-12-03	超1400人死亡亞洲多國為何在洪災中遭受重創- 國際	https://www.tkww.hk/a/202512/03/AP69305c74e4b032040a15187f.html	disaster	A
 2025-12-03	東南亞多國洪災增至逾1400人死亡 逾千人失蹤	https://hk.news.yahoo.com/東南亞多國洪災增至逾1400人死亡-逾千人失蹤-074034744.html	disaster	A
-2025-12-03	東南亞世紀水災 共逾1200人死八百失蹤 印尼淪重災區百萬人大疏散	https://std.stheadline.com/realtime-world/3523415/東南亞世紀水災-共逾1200人死八百失蹤-印尼淪重災區百萬人大疏散	disaster	A
-2025-12-03	東南亞3國洪災 致合共超過1500人亡	https://hk.on.cc/hk/bkn/cnt/intnews/20251203/bkn-20251203184348180-1203_00992_001.html	disaster	A
 2025-12-03	印尼連日暴雨同山泥傾瀉增至770人死亡 習近平致慰問電	https://news.tvb.com/sc/world/693051d6ada134dbdf42cc2a/国际-印尼連日暴雨同山泥傾瀉增至770人死亡-習近平致慰問電	disaster	A
 2025-12-03	印尼連日暴雨及山泥傾瀉增至770死 習近平致慰問電	https://news.tvb.com/sc/world/693051d6ada134dbdf42cc2a/国际-印尼連日暴雨及山泥傾瀉增至770死-習近平致慰問電	disaster	A
 2025-12-02	極端天氣已致斯里蘭卡390人死亡- 國際 - 香港文匯網	https://www.wenweipo.com/a/202512/02/AP692e50a4e4b0b42c2c426c8f.html	disaster	A
@@ -1189,7 +1169,6 @@ var DATA_DISASTER = `
 2022-07-20	持續高溫刷新記錄，熱浪山火肆虐西歐	https://www.bbc.com/zhongwen/trad/world-62235369	disaster	B
 2022-07-18	熱浪襲歐洲過千人亡高溫引發多國山火頻生	https://www.hk01.com/sns/article/793559	disaster	A
 2022-07-18	熱浪持續襲歐 多國爆發山火 Warming	https://hd.stheadline.com/news/realtime/wo/2355989/%E5%8D%B3%E6%99%82-%E5%9C%8B%E9%9A%9B-%E7%86%B1%E6%B5%AA%E6%8C%81%E7%BA%8C%E8%A5%B2%E6%AD%90-%E5%A4%9A%E5%9C%8B%E7%88%86%E7%99%BC%E5%B1%B1%E7%81%AB	disaster	B
-2022-07-18	熱浪持續襲歐 多國爆發山火	https://www.stheadline.com/realtime-world/3116936/%E7%86%B1%E6%B5%AA%E6%8C%81%E7%BA%8C%E8%A5%B2%E6%AD%90-%E5%A4%9A%E5%9C%8B%E7%88%86%E7%99%BC%E5%B1%B1%E7%81%AB	disaster	B
 2022-07-18	死亡破千! 熱浪襲歐洲山火肆虐數萬民眾被迫撤離葡萄牙迎來47度超高溫| 國際	https://newtalk.tw/news/view/2022-07-18/787441	disaster	A
 2022-07-16	歐洲熱浪持續 多國嚴重山火 葡萄牙及西班牙逾200人死亡	https://www.exmoo.com/article/202773.html	disaster	A
 2022-07-14	歐洲多國遭受熱浪侵襲 葡萄牙及西班牙山火持續	https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/792477/%E6%AD%90%E6%B4%B2%E5%A4%9A%E5%9C%8B%E9%81%AD%E5%8F%97%E7%86%B1%E6%B5%AA%E4%BE%B5%E8%A5%B2-%E8%91%A1%E8%90%84%E7%89%99%E5%8F%8A%E8%A5%BF%E7%8F%AD%E7%89%99%E5%B1%B1%E7%81%AB%E6%8C%81%E7%BA%8C	disaster	B

@@ -1,5 +1,6 @@
-// 中暑 | 由 htnl_engine_v2.py 生成 | 共 73 條
+// 中暑 | 由 htnl_engine_v2.py 生成 | 共 74 條
 var DATA_HEATSTROKE = `
+2026-12-18	夏普搶攻企業健康管理市場 穿戴裝置結合熱中暑預警預計明春上線 - 商傳媒	https://news.google.com/rss/articles/CBMizgJBVV95cUxOTDdCNjFQWWJvRWxhYmVKM3JnVGM4OFNVMzRBRkZlLUR6WTdsVzFuakRxajZfaURfNTJWNEpHT0NKYVZVZlRCQldNSG1DR045OWNpbUVLX09uV2VmMFAtWmMxc1BHNjBTanF6WjJETHhfTFFqLWlTc2RUZnJnVjl5TXJUT21JS3d1dVFYVDhTVlJKVzV6VzFEQmJaa0ZBbDlFRGxTLWlSdHRLY2k0LW12dXFrdnNReWJSSG1nQzdfSVFENV8wd2UyaWxSRDFVNE9aN3Fwa2JVMzl1NG5KRkJMZ3R4d0Q1RlItM2lPMll0ZmhGbjFZTlk5M1BYMVczZGhwOFRBRHF1akN0TGFHV2VKdGxWNlBLeUl3N3A0TjhWbnVISjBNYmJiOEdGRk1fcm9VWTA0QWN5enVZWFkzV3NxTHBMVF90a1l3Q2hsTFR3?oc=5	中暑	B
 2026-12-08	討論牆 | 赴日旅遊注意！氣溫持續飆升「慎防中暑」 日本各地迎今夏最嚴峻高溫	https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VMnkxSTFITVJVYVNOY3FGUVBCOGFORGZrdnpVQmg0MFRCLWhFTmRLenlYX2RjN3hndF8wRi1VWXNGR1RFSnlRMGo4ZC1USkpmTDZ4a0ZhQkxfV0RjdWlkU1ZxYUY?oc=5	中暑	B
 2026-12-07	那霸马拉松因异常炎热首度停赛 25人疑中暑送医 - 国际 - 即时国际	https://news.google.com/rss/articles/CBMihAFBVV95cUxOUHZJWXd6dHotY1lBcG5zek1HZTJ2c2ZzdWxsd0tvOWdEcGpFQXFsRnYwdkczYTBNYXNkT2hxLUZPWGcxSzc2SFpOQXBmZTAyY09wWVB3T1FCRnpJSVd5RFR6djFHekM4ZFllbG5sdTZXUlJwdEcyLVg1YlJZdG5oWGR6LU0?oc=5	中暑	A
 2026-12-07	杭州12月30℃ 19歲女跑半馬熱射病倒地 醫生稱罕見(圖) - 社會百態 - - (移動版)	https://news.google.com/rss/articles/CBMia0FVX3lxTE5nWnhHbHN4LWk0STdzY3l3em9tUDctUDhmcmszTXpCNEwxYWo0VlFPdlVOODFYWEVUTm10QnNCLTJHNnMtS2JWSDFhWm1xeGVEdk9LMktpaHdldlF4cWVKeVFTZC15S2VWQ1Br?oc=5	嚴重熱射病	A

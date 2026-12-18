@@ -1,5 +1,8 @@
-// 經濟 | 由 htnl_engine_v2.py 生成 | 共 1565 條
+// 經濟 | 由 htnl_engine_v2.py 生成 | 共 1566 條
 var DATA_ECON = `
+2026-12-18	吸金旅行團2-1》28年老牌公司爆捲款疑雲 200名受害者財損1263萬	https://tw.news.yahoo.com/%E5%90%B8%E9%87%91%E6%97%85%E8%A1%8C%E5%9C%982-1-28%E5%B9%B4%E8%80%81%E7%89%8C%E5%85%AC%E5%8F%B8%E7%88%86%E6%8D%B2%E6%AC%BE%E7%96%91%E9%9B%B2-200%E5%90%8D%E5%8F%97%E5%AE%B3%E8%80%85%E8%B2%A1%E6%90%8D1263%E8%90%AC-080820980.html	econ	B
+2026-12-17	銅鑼灣樂文書店明年休業 深水埗獵人書店門市將結束	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261217/s00001/1797473710867/%e9%8a%85%e9%91%bc%e7%81%a3%e6%a8%82%e6%96%87%e6%9b%b8%e5%ba%97%e6%98%8e%e5%b9%b4%e4%bc%91%e6%a5%ad-%e6%b7%b1%e6%b0%b4%e5%9f%97%e7%8d%b5%e4%ba%ba%e6%9b%b8%e5%ba%97%e9%96%80%e5%b8%82%e5%b0%87%e7%b5%90%e6%9d%9f	econ	B
+2026-12-17	網絡攻擊擾亂失業救濟申請！美國初請失業金人數降至18.1萬觸及上世紀60年代以來最低水平作者智通財經 - Investing.com 香港	https://news.google.com/rss/articles/CBMicEFVX3lxTE1wZEtDbmlDMEFKX1Y0SkZKdUZfbnN6UGtvbFNvS0lPN3dkNlhnOTBVZE5DaVJEQXJNdVR3ZXplbm9MNkoyYURNR21zSUhhZHFqa1pZV0tHTWtCWUd1NVh2dF9XajhNQkZOa3RtOUxSaDY?oc=5	econ	A
 2026-12-14	澳洲最大超市Woolworths上周遭網攻 估計損失至少9億港元	https://news.mingpao.com/ins/%e5%9c%8b%e9%9a%9b/article/20261214/s00005/1797231250477/%e6%be%b3%e6%b4%b2%e6%9c%80%e5%a4%a7%e8%b6%85%e5%b8%82woolworths%e4%b8%8a%e5%91%a8%e9%81%ad%e7%b6%b2%e6%94%bb-%e4%bc%b0%e8%a8%88%e6%90%8d%e5%a4%b1%e8%87%b3%e5%b0%919%e5%84%84%e6%b8%af%e5%85%83	econ	A
 2026-12-14	港媒：中國30高球場在反腐下結業 數千人面臨失業	https://www.cna.com.tw/news/acn/202612140026.aspx	econ	B
 2026-12-14	律師行文員涉冒簽文件 客：日期撞新冠隔離	https://news.mingpao.com/pns/%e6%b8%af%e8%81%9e/article/20261215/s00002/1797271378354/%e5%be%8b%e5%b8%ab%e8%a1%8c%e6%96%87%e5%93%a1%e6%b6%89%e5%86%92%e7%b0%bd%e6%96%87%e4%bb%b6-%e5%ae%a2-%e6%97%a5%e6%9c%9f%e6%92%9e%e6%96%b0%e5%86%a0%e9%9a%94%e9%9b%a2	econ	A
@@ -672,7 +675,6 @@ var DATA_ECON = `
 2026-07-24	韓國央行 9 月擴大 CBDC 試驗！攜 9 銀行開放 50 萬人用「存款代幣」	https://blockcast.it/2026/07/24/bank-of-korea-prepares-for-live-cbdc-transactions-with-9-banks-i/	econ	A
 2026-07-24	英國6月零售銷售意外增長1% 服裝店生意暢旺	https://hk.epochtimes.com/news/2026-07-24/3310513	econ	A
 2026-07-24	結業潮｜漢寶酒樓疑無聲結業 去年稱「內部裝修」裝升降機	https://www.am730.com.hk/article/1043546	econ	B
-2026-07-24	結業潮丨尖沙咀廣東道免稅店DFS旗艦店傳月底結業	https://m.hkej.com/landing/mobarticle2/id/4464658/結業潮丨尖沙咀廣東道免稅店DFS旗艦店傳月底結業	econ	B
 2026-07-24	歐洲央行官員淡化9月加息預期 強調等待更多數據	https://hk.finance.yahoo.com/news/歐洲央行官員淡化9月加息預期-強調等待更多數據-161417059.html	econ	A
 2026-07-24	旺角玩具店宣布結業 東主曾涉拖貨爭議被捕	https://www.hkcd.com.hk/content_app/2026-07/24/content_8766349.html	econ	B
 2026-07-24	日本核心通脹從4年低位回升 日央行仍存加息可能性	https://www.881903.com/news/international/2641707	econ	A
@@ -1020,7 +1022,6 @@ var DATA_ECON = `
 2025-08-11	美國徵晶片關稅 或重燃疫情供應鏈斷裂致通脹陰影｜方保僑	https://news.google.com/rss/articles/CBMipANBVV95cUxOWkc2N3FSZ3JRRDd2OUY3SWtjNHJNeVc3SFp5b0UyTG4tbFBHQlJpN2x5SkREekpWdWM1d3BtTUJHZmxZS0FVU0tYeExNS3pHZmF6djlPOWwyckh5bTlMYTA4SUM0X19ETHdoQlhmQW8wMjIyOS1ERXE4OEpwVVRvcGNWcE03bk1XUTh0emZPMlhzb01mR2pRaXR6ODdoeUxXXzdQUExUTFVkNUJuOXNLTmRSOUJYYmJ2VGFBSFkzZ0NVOGNqNENPMlIyRFZ3b3RRbm5ndVJUWGN3bXl6cUJLMVA5Njk4Q29fT1hHWmFmc21pUzZkVWtiMTlkX3lQQ3h0RGhreE9hRUM4RWU3V2xSZXQ1aEhELVJBU3RQVXJWTmtmME9tUjBFX3pCUDJaRE9qMUY4TUt3OXIycGI0Y1BlNXZ3aUExSnJhNWV2S1BmN1NnaXhodUNUZU4yY0xRb0pOWVp1eFp1b3FldUNmVmxfLS1BMUtuWXVlVk9xdE91RWFqak1QRWF6TDdXb1RJOU9PUnp2TFRFWVpTbmRQRjNaX0NEMHk?oc=5	econ	A
 2025-08-11	新西蘭央行據報擬未來2個月裁員兩成 涉逾140人	https://hk.on.cc/hk/bkn/cnt/finance/20250811/bkn-20250811114010073-0811_00842_001.html	econ	B
 2025-08-10	結業潮2025｜5.火鍋撚 8年歷史旺角分店結業 2025-08-10		econ	B
-2025-08-09	結業潮2025｜9. 燒肉男 日式燒肉全線結業 2025-08-09		econ	B
 2025-08-09	結業潮2025｜63.泰鳩 Mirror+Error泰國餐廳 2025-08-09		econ	B
 2025-08-09	結業潮2025｜20.吉列牛忌廉烏冬 韓國過江龍Kobekyu全線結業 2025-08-09		econ	B
 2025-08-08	結業潮2025｜16.日本金田家拉麵 攻港11年高峰曾開7間分店 2025-08-08		econ	B

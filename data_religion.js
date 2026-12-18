@@ -1,6 +1,7 @@
-// 宗教 | 由 htnl_engine_v2.py 生成 | 共 141 條
+// 宗教 | 由 htnl_engine_v2.py 生成 | 共 142 條
 var DATA_RELIGION = `
 2026-12-03	約旦河西岸：泰貝村和阿布德村的兩座聖堂遭定居者襲擊- 梵蒂岡新聞網	https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQUFNaUJ5bHF1bUl1UmVYVmJwZENHZklwSjJQM3l0MlZsZlRYR0ZfZXEwVWNESTJ3YjN1Z3FUZUJZQWJYZkpheFVqelZWRER2dk11ZXVucmNDSUFmYnR4a0JYWmduNFBSTkFiZ1ZyT0toazRCOHJNNXg2emNDZXlyMU1LWEozbWZGeTktay1XQXB5YzBtNURjZkFzX0VjTzVNOVMwTkVBOGRyQ0ZZcVAyNlMyNVZ2bVVq?oc=5	religion	A
+2026-12-03	梵蒂岡發現大量修女修士在宗教團體中遭上級虐待	https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcF9IM2h0T2pDZkF0MkhKV0N4WFJLT1pPbndPU1VWdlZEankzWkRLdWZuWklDRGpRV1R5LWN5WmlnYkhIdHBmX05xbnpJLVZ1M29EcHp2SkR1WFRSZ0tEMkQzUkNDNmtjSDZuQ1VoZzZvbnJMemNPbGk3RG9ybHJLcno4bmMzV1pwTlVMTmF5SjFxWmI0Zl9lTmhCTnZqdkRWWkJFRExwT2ZIZHg3dEJ6WHA4anBjTFZGN1UtbmY3SktPWnJabDZTSHRkVnZWZ0k0NUxxU0tYNXc?oc=5	religion	A
 2026-12-03	梵蒂岡發布兒保報告 痛批教會涉煤氣燈操弄性侵受害者	https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPS0JrYjdVYTZSRFZQZjV3Z1JVVldWcUlkVENqZDBaR2pXY2xZVjU1b2pBVy1UOUh1cjJtV1NzNHltMV96ZVdPM2FvUzU5NFpwLXhaQm16bTd4dDZTYmw5Yw?oc=5	religion	A
 2026-12-03	梵蒂岡報告示警仍有天主教神職人員性侵案遭隱匿| 國際	https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ScFBteWpNN0J4XzNxX3BaVVBzU3RqLWpWOGV4THdZNnAyWW1SMDhkaENSWWMxaUJhaVlOQXRKNVRodzZ3Z2YzSW5nbTU1ZWlnQkJ6dlFPcEtwXzBVNnpN?oc=5	religion	A
 2026-12-03	女信徒篤信「九天玄女」從北投農會提早退休 被虐死時剩不到40公斤	https://news.ltn.com.tw/news/society/breakingnews/5661445	religion	B

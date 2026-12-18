@@ -1,5 +1,9 @@
-// 昏迷 | 由 htnl_engine_v2.py 生成 | 共 1254 條
+// 昏迷 | 由 htnl_engine_v2.py 生成 | 共 1255 條
 var DATA_COMA = `
+2026-12-18	男子跑步暈倒 熱心途人接力CPR逾40分鐘救一命 妻發文尋恩人	https://hk.news.yahoo.com/%E7%94%B7%E5%AD%90%E8%B7%91%E6%AD%A5%E6%9A%88%E5%80%92-%E7%86%B1%E5%BF%83%E9%80%94%E4%BA%BA%E6%8E%A5%E5%8A%9Bcpr%E9%80%BE40%E5%88%86%E9%90%98%E6%95%91%E4%B8%80%E5%91%BD-%E5%A6%BB%E7%99%BC%E6%96%87%E5%B0%8B%E6%81%A9%E4%BA%BA-033337996.html	昏迷送院	A
+2026-12-18	林信吾殺2警改判無期 受害家屬難接受當場昏倒	https://www.cna.com.tw/news/asoc/202612180071.aspx	昏迷送院	A
+2026-12-18	55刀殘殺2警還逃死！凃明誠姊聽判完昏倒頭撞腫 清醒後仍激動	https://www.ettoday.net/news/20261218/3290863.htm	昏迷送院	A
+2026-12-17	《全民新聞台》［港聞］深水埗麗閣邨44歲男租客昏迷送院亡 警揭單位藏3類毒品拘兩室友	https://news.google.com/rss/articles/CBMi4ANBVV95cUxNMlBGZ0hJRzU3UTlzczA4d0dfSXRCdDNHVEZJTkxCeS1hYnQ3a3FoYjJEeUFLWi1CcEhSLS1HQ0ZkYTVrTFRHbk50bkwwRmJ1R0lRbVZWcEpkZmlTTGdocVdOOVNTQlBUaENQY3dlY1U3OFI0NTNQODJpTVBrenpSNVl4TzNMck9tTjczN0dnZXRwdkNnZlJGSGxiZ29Td0RlajF1VTVEbEJScUdpMnY1ZVlJUFkyTXZ1VXV2azc2Z2p3VHhzemFCX2hsRlZ2VVFXekNxTHprX1RKZWhyVnRLZUVoMzdNSm44bURkX2NGOHlFYWdWRVg3eWtsZk9mWU5Zd09VS2tTWG1WUXM5eVNGcHhVOXJ1MFE2Z080aG5EM0R3Z2hZbmFqZUJSR0JGb0cxMkl0V193d3lIR0hJeFNJb1lETGk3MDhZZnFXdm04ZFhuX2VNTDNpYXRQZnNZS2d3TXRyTzNpaWRxNDZjU2toTHBCOTYwVXRmbGlUeTJKenpsUmozTUhocFJ3Uy0wMGNHREk2c3VfWl9uQVdsZ1E3ZURBdGZEYlFZRlMzcGF6YjQxdHJlUHY5Y3NVMHI0UVFLekxkay1BNzdrTE9MT2I3MVlKVDNwNU5SLWQ2YlhzbzQ?oc=5	昏迷送院	A
 2026-12-14	葵涌工廈疑電磁爐爆炸 3女受傷2人昏迷 有人88%皮膚燒傷	https://hk.news.yahoo.com/%E8%91%B5%E6%B6%8C%E5%B7%A5%E5%BB%88%E7%96%91%E9%9B%BB%E7%A3%81%E7%88%90%E7%88%86%E7%82%B8-3%E5%A5%B3%E5%8F%97%E5%82%B72%E4%BA%BA%E6%98%8F%E8%BF%B7-%E6%9C%89%E4%BA%BA88%E7%9A%AE%E8%86%9A%E7%87%92%E5%82%B7-113043044.html	昏迷送院	A
 2026-12-14	校內走廊墮下 12歲男生危殆	https://news.mingpao.com/pns/%e6%b8%af%e8%81%9e/article/20261215/s00002/1797271379077/%e6%a0%a1%e5%85%a7%e8%b5%b0%e5%bb%8a%e5%a2%ae%e4%b8%8b-12%e6%ad%b2%e7%94%b7%e7%94%9f%e5%8d%b1%e6%ae%86	急症昏迷	B
 2026-12-14	快訊／騎電動車下山突自摔！ 土城78歲阿公「無呼吸心跳」搶救中	https://www.ettoday.net/news/20261214/3288519.htm	急症昏迷	A
@@ -181,8 +185,8 @@ var DATA_COMA = `
 2026-10-15	阿聯酋「王妃」吸毒昏迷倫敦街頭 任3歲童馬路邊亂走判社服令	https://news.google.com/rss/articles/CBMijgNBVV95cUxPcmFtOGU2MGVvVDROaUNwbkRDU0RZdTNxc1hsdHpkRVFoNUk2eXFBRUNKTUhfSVFfWDFlNlk2UzZKN2FFNTFXZVZqRVpxeHZ2ZmRpdG1fZVBxZzQtM21MTHRUc1k1ZW9MY3Y1aEJpM1N6R2ZQTnhpREdvUzZrQm92RzZHOFRVb1l1dlVEM25rTWhVX2htQ1JDWXd1UnFXQUljc2JTLXBKOXFZVmZmUnBKeEZVelcwdUF3UFJxTWd6MUFRcV9DeDZpSmM4V2RpS1p2N3kwaTFYY1JJYlN5bEtpSmFBWEV3dVdoanFiXzBSSVBHNUgwWmVLQ1pfQTBlVVNhUjlxcWZvRzBJWk5tUVktb1h3b2NYNjNkakRTSzNjUDhsdjB1QWVMTEhral9Nc1R1WXZHYURuRGg5TzJmeFBvbldfeVdudGdPM3ZLQm5qOHE3RkF3WlBKRHM0dTBLa1lPT3BHNjRJOTJrQ0tYSU8ydHU4TGprdG15a2NoUnlHZEMyd29wQ3hFLWhqMjBudw?oc=5	街頭/公眾暈倒	A
 2026-10-12	台中公益路21歲女從天橋墜落 全身擦挫傷一度意識昏迷	https://news.ltn.com.tw/news/society/breakingnews/5604037	昏迷送院	A
 2026-10-11	納豆腦中風昏迷後失去4個月記憶！依依不離不棄照顧 他淚崩自責不知怎麼回報	https://news.google.com/rss/articles/CBMi4wNBVV95cUxOdDNWVDYwRkhoOXRBaXNSYnh2cmM4dzNOVWVyWGQ4emFfMWVaVmNYU3dmNnJSMG01ZXl2eW83MTNoenVaN3E0UTUzNlNNU09ZMUI1MFNyLTJjcV9RelNlNVZ6S09VaDZBUC1KMjU2djdTbERVaU5TdXllU1RnMkhsa0F4YVBMNFNNOXB2c2stMjREdFZHZ3ZQbkZEODBzclBfbXNSd3lUN3BXS19kUFlWVzZtdDNLMTBubzQ4NVhqcWVLRmFjNzQ0b29uVm1ZdnhBNU5rZV9UR0MxTnJNRklCYll4OWRSbmtWVEk1YmQ0NkJxM0ZvbGJVU3VReG94WkRxWEwySmE2cC1KdmJ3Y211OV9sbTBLcmdmbWQzX1pLWU01STZFVU84bUxSTlRsYld4cVluT1VoejJGX05ZbU8wdmVQSWYzY1dvMHR3ZWVsZ1Foa00yZUFpUUo2Q0l2SS1yaWl6MUVGSGRyUFFTNGVza0I1bzM3akpHejBzN2dDYW9ibHlocUFXVUdoM0R4RWFxUWVwN1FTRHdNZGhxUVR3dHBBV3BwU3lMS3Y5N1kzYjBLZnNvMm1HZHNCbnFJTWh5bDVCcldOZVRwM0xoNnViVlRIeUJlelhPMWh0UjEwTUtKZ3c?oc=5	急症昏迷	B
-2026-10-10	元朗院舍八旬婦鯁喉 昏迷送院搶救後恢腹意識	https://news.google.com/rss/articles/CBMixAJBVV95cUxPMWNHWV9sQkk5UGxNRWRWYkJZVUkxaHVUMXNDcWxONFlWTzdoUGI2cTAxcnBRU1VzMDUzaVM3UWcxTEwzRUJwZ294d050dUtOSlZKSjlUMVA5OHVVdW1aRkxVeGc2M3N5Q2JudjFSTzU0R19XWThuQlNxdVllUnJkT185UEE4MEpYUzAzZXEzc2dTS0Y1cmtjeE4wM2lJN0psR3A4OUE0WkViSldTZ1k0TDZkU2hCYndHVFZISnBsc0lXYkdob1RPclVlMUJ3MEs2NHNjdGVLalY1QXo5eXN2RXgyT2hJVGtCR1NMM0ZBdlZ0aGlYaUo1bEpQUXAwV1JQdkEyUTBjVkM4REN4d05fWEdPWFdldUVGcVFMNHFGanFlZDhPRjZqRk0zbXhyeklBampDYmVsLU16a1plUlo5aXVTc0I?oc=5	急症昏迷	B
 2026-10-09	池昌旭偷吃草莓害「福岡第一美少女」昏倒 爆笑擁抱意外擦出戀愛火花	https://www.mnews.tw/story/amp/mm-20261008-90ent-220439	昏迷送院	B
+2026-10-09	元朗院舍八旬婦鯁喉 昏迷送院搶救後恢腹意識	http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24efbb8d90457da343cea1e7a4b56b&url=https%3a%2f%2fhk.news.yahoo.com%2f%25E5%2585%2583%25E6%259C%2597%25E9%2599%25A2%25E8%2588%258D%25E5%2585%25AB%25E6%2597%25AC%25E5%25A9%25A6%25E9%25AF%2581%25E5%2596%2589-%25E6%2598%258F%25E8%25BF%25B7%25E9%2580%2581%25E9%2599%25A2%25E6%2590%25B6%25E6%2595%2591%25E5%25BE%258C%25E6%2581%25A2%25E8%2585%25B9%25E6%2584%258F%25E8%25AD%2598-023000402.html&c=17572804101888568243&mkt=zh-hk	急症昏迷	B
 2026-10-09	【意外插曲】沈伯洋掃街突遇阿嬤昏倒！ 「秒中斷採訪」急忙上前關心	https://www.facebook.com/ETtoday/videos/意外插曲沈伯洋掃街突遇阿嬤昏倒-秒中斷採訪急忙上前關心/1128091276393537/	昏迷送院	B
 2026-10-08	貴州印江突發山泥傾瀉 巨石砸車釀2死 1嬰命危	https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Gd1pkRElsUENWMmh3ODNfamdyLVJMQTJkUmdCVjRpd2I2MUxHcFM0WGRpbHh4eWwwMU5wRk5LekxhM0JIRlRlOGwwZGtoLVRjUEl4aklsb2JvY2VXa0ww?oc=5	急症昏迷	A
 2026-10-02	屯赤拖頭撞壆 司機被困救出昏迷送院	https://www.stheadline.com/breaking-news/3621640/屯赤拖頭撞壆-司機被困救出昏迷送院	昏迷送院	A
@@ -231,7 +235,6 @@ var DATA_COMA = `
 2026-08-21	瀑布灣釣魚男失足 警跳入海中救人 傷者昏迷送院	https://www.am730.com.hk/本地/1048717/瀑布灣釣魚男失足-警跳入海中救人-傷者昏迷送院	昏迷送院	A
 2026-08-20	影/新北三峽大橋下紅衣女落水 失溫昏倒送醫搶救 - 社會新聞 - PChome Online 新聞	https://news.pchome.com.tw/society/ctinews/20260820/index-78721981209707309002.html	急症昏迷	B
 2026-08-20	七夕前爆意外！Albee家人「路邊突暈倒」急送醫搶救 她PO照曝路人反應	https://www.4gtv.tv/article/2026082001000009	街頭/公眾暈倒	B
-2026-08-20	Albee家人爆意外！路邊突暈倒「急送醫搶救」她PO照了	https://tw.news.yahoo.com/albee家人爆意外-路邊突暈倒-急送醫搶救-她po照了-045012922.html	街頭/公眾暈倒	B
 2026-08-19	足球｜穆斯亞拿3日2度暈倒確診「失神症」 強調病情可控無礙職業生涯	https://www.sportsroad.hk/archives/642119/足球｜穆斯亞拿3日2度暈倒確診「失神症」-強調病/	昏迷送院	B
 2026-08-19	七夕前夕驚傳意外！Albee家人街頭突然暈倒 緊急叫救護車送醫搶救	https://star.setn.com/news/1892246	街頭/公眾暈倒	A
 2026-08-18	美國遊客朝聖歐洲最高活火山！下秒「天降巨雷狂劈」 心臟驟停亡	https://tw.news.yahoo.com/美國遊客朝聖歐洲最高活火山-下秒-天降巨雷狂劈-心臟驟停亡-044500420.html	急症昏迷	A
@@ -481,7 +484,6 @@ var DATA_COMA = `
 2025-12-11	律師朋友稱演員戈文達在家中暈倒後住院	https://mtgamer.com/%E7%BB%BC%E5%90%88%E6%96%B0%E9%97%BB/%E5%BE%8B%E5%B8%AB%E6%9C%8B%E5%8F%8B%E7%A8%B1%E6%BC%94%E5%93%A1%E6%88%88%E6%96%87%E9%81%94%E5%9C%A8%E5%AE%B6%E4%B8%AD%E6%9A%88%E5%80%92%E5%BE%8C%E4%BD%8F%E9%99%A2/118559/	昏迷送院	B
 2025-12-11	女子中環商廈洗手間誕嬰嬰兒昏迷與母齊送院- 香港 - 香港文匯網	https://www.wenweipo.com/a/202512/11/AP693a625ee4b06172389a1674.html	昏迷送院	A
 2025-12-11	女子中環商廈洗手間誕嬰嬰兒昏迷與母齊送院- 港聞	https://www.dotdotnews.com/a/202512/11/AP693a6773e4b0c32d4f62e760.html	昏迷送院	A
-2025-12-11	中環歷山大廈女子廁所誕嬰 BB昏迷送院	https://std.stheadline.com/breaking-news/3525956/中環歷山大廈女子廁所誕嬰-BB昏迷送院	昏迷送院	B
 2025-12-11	中環歷山大廈女子廁所產子 初生嬰陷昏迷送院	https://www.am730.com.hk/本地/中環歷山大廈女子廁所產子-初生嬰陷昏迷送院/627044	昏迷送院	B
 2025-12-11	中環商場廁所孕婦突然分娩 嬰兒昏迷送院救治	https://hk.on.cc/hk/bkn/cnt/news/20251211/bkn-20251211130834795-1211_00822_001.html	街頭/公眾暈倒	A
 2025-12-10	疑校内吸食丧尸烟弹台女学生全身颤抖昏倒吓哭同学| 国际 | 2025-12-10	https://guangming.com.my/疑校内吸食丧尸烟弹-台女学生全身颤抖昏倒吓哭同	昏迷送院	B
@@ -539,7 +541,6 @@ var DATA_COMA = `
 2025-11-21	巴士車廂外籍西裝男疑陷昏迷 多人拍叫搖晃無反應 救護員到場證虛驚	https://std.stheadline.com/breaking-news/3519855/巴士車廂外籍西裝男疑陷昏迷-多人拍叫搖晃無反應-救護員到場證虛驚	昏迷送院	A
 2025-11-21	巴士外籍男乘客疑陷昏迷 車長叫拍多次無知覺 救護員終將其拍醒	https://www.hk01.com/突發/60296312/巴士外籍男乘客疑陷昏迷-車長叫拍多次無知覺-救護員終將其拍醒	昏迷送院	A
 2025-11-21	屯門建生邨有人飛墜平台 昏迷送院搶救	https://hk.on.cc/hk/bkn/cnt/news/20251121/bkn-20251121024203629-1121_00822_001.html	急症昏迷	B
-2025-11-20	有片| 巴士車廂外籍年青西裝男疑突失知覺陷昏迷多人拍叫搖晃毫無反應- 東張+	https://www.mytvsuper.com/tc/scoopplus/news/headlines/16289308517645/即時新聞-有片---巴士車廂外籍年青西裝男疑突失知覺陷昏迷--多人拍叫搖晃毫無反應	昏迷送院	B
 2025-11-19	鄰居相約鳳山水庫釣魚！駕車返家突昏倒衝下山坡 63歲男喪命	https://www.msn.com/zh-tw/news/other/%E9%84%B0%E5%B1%85%E7%9B%B8%E7%B4%84%E9%B3%B3%E5%B1%B1%E6%B0%B4%E5%BA%AB%E9%87%A3%E9%AD%9A-%E9%A7%95%E8%BB%8A%E8%BF%94%E5%AE%B6%E7%AA%81%E6%98%8F%E5%80%92%E8%A1%9D%E4%B8%8B%E5%B1%B1%E5%9D%A1-63%E6%AD%B2%E7%94%B7%E5%96%AA%E5%91%BD/ar-AA1xL3Jy?apiversion=v2&noservercache=1&domshim=1&renderwebcomponents=1&wcseo=1&batchservertelemetry=1&noservertelemetry=1	昏迷送院	A
 2025-11-19	泫雅演唱會昏倒挨酸作假、保鑣抱下台竟遭嘲笑！粉絲怒轟：「沒人性！」	https://www.juksy.com/article/www.imdb.com	昏迷送院	A
 2025-11-18	跑馬地住宅男工檢查電力暈倒 獲救送院治理	https://news.pchome.com.tw/society/ctinews/20251118/index-76345608634936309002.html	昏迷送院	A

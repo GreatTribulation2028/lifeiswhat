@@ -1,5 +1,7 @@
-// 意外 | 由 htnl_engine_v2.py 生成 | 共 1087 條
+// 意外 | 由 htnl_engine_v2.py 生成 | 共 1086 條
 var DATA_INDUSTRY = `
+2026-12-18	韓倉庫20公尺高貨架崩塌！2工人遭活埋受困 搜救20小時尋獲遺體	https://www.ettoday.net/news/20261218/3290940.htm	industry	A
+2026-12-18	東京29樓高塔樓吊籠突墜！3工人當場慘死 商店街屋頂被砸破	https://www.ettoday.net/news/20261218/3290724.htm	industry	A
 2026-12-16	習近平就塞爾維亞軍工廠爆炸事故 向塞國代總統丘皮奇致慰問電	https://news.rthk.hk/rthk/ch/component/k2/1881786-20261216.htm	industry	A
 2026-12-16	印度西孟加拉邦煤礦爆炸增至18死 約40名礦工仍被困	https://news.rthk.hk/rthk/ch/component/k2/1881760-20261216.htm	industry	A
 2026-12-16	印度煤礦爆炸增至18死 官員：受困礦工生還希望渺茫	https://news.ltn.com.tw/news/world/breakingnews/5674654	industry	A
@@ -155,8 +157,6 @@ var DATA_INDUSTRY = `
 2026-09-29	何文田自由道4號一地盤今早（29日）發生奪命工業意外。 ...	https://www.instagram.com/p/DaJ44fsm25d/	industry	A
 2026-09-29	九龍灣運動場致命工傷勞工處發停工令 - Good News	https://good24.news/article/1307	industry	A
 2026-09-29	上周屯門工業意外改列誤殺 挖掘機操作員及男管工被捕	https://www.passiontimes.hk/article/06-24-2026/143256	industry	A
-2026-09-27	女護士值班腦出血亡｜搶救10日後工傷申請遇一關	https://news.google.com/rss/articles/CBMi9wFBVV95cUxPTGFhQTQxcngxek5maVMzRUt6aVo4emNBV0RSalJvc1pIZ3Fjd3F5b0U4cGJQVVYzV3ZXQmZKb1I4UHVHSG5wdDZDQnRXZDlRNEY5em9tMkNpdEZ3MVhTS2M5MjZQUGJNcS1Qb0hFWWJTak05RFBReEIyMjN3MXV1TUdwMmp4bFR0TGxBZXZtekVPbFBhbFpDYlJqa0RFV1BXaXFwWk9GbngwN0d4b0tTYzZMblBJSThXQTVBZlVKbmJUYVI1Zktha244YWNmOEhJNzRkZDBwbTkzcThlaUROZGhic1hrS3kxSW1yaFowa2xUUmVKbjRB?oc=5	industry	A
-2026-09-27	值班女護士腦出血亡 因搶救超48小時不認定工傷	https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV0JTeVFRTC03UUxXeVRWQ0JNWDM1cE9tOEl4UTdRb2w5Q2hMczc1WllpTEFsTTY1ZVNnVU1fOER4ZHgyNmE1bWNJMXBydzdhTDY4aWtjUm5DS1VmbFBDSG9ORk91ZmFjREJYQ1JlZEtzc0N3X01pMHJLdHpjMGlHang4YjR0OVpuYWxZ?oc=5	industry	A
 2026-09-26	工業意外｜黃大仙女工割草遭鐮刀割傷 左手傷口見骨送院治理	https://hk.news.yahoo.com/%E5%B7%A5%E6%A5%AD%E6%84%8F%E5%A4%96-%E9%BB%83%E5%A4%A7%E4%BB%99%E5%A5%B3%E5%B7%A5%E5%89%B2%E8%8D%89%E9%81%AD%E9%90%AE%E5%88%80%E5%89%B2%E5%82%B7-%E5%B7%A6%E6%89%8B%E5%82%B7%E5%8F%A3%E8%A6%8B%E9%AA%A8%E9%80%81%E9%99%A2%E6%B2%BB%E7%90%86-081000944.html	industry	A
 2026-09-25	貴州護士在崗突發腦出血 搶救10天死亡未定工傷	https://www.epochtimes.com/b5/26/9/25/n14857320.htm	industry	A
 2026-09-25	茅台護士倒在崗位搶救10天亡 人社局稱不符工傷 網炸鍋	https://www.worldjournal.com/wj/story/121344/9777416	industry	A
@@ -633,7 +633,6 @@ var DATA_INDUSTRY = `
 2025-10-08	快訊／北市工安意外！2工人「8F摔落地面」 頂樓鐵管噴飛爆水	https://www.ettoday.net/news/20251008/3046875.htm	industry	A
 2025-10-08	工業意外】九肚山獨立屋裝修工疑失足墮地 半昏迷送院	https://www.wenweipo.com/a/202510/08/AP68e5770be4b0520b16fa9313.html	industry	B
 2025-10-08	元朗奪命工傷｜七旬工起重機運鋼筋 疑機件故障致擊中頭部墮地亡	https://hk.news.yahoo.com/%E5%B1%AF%E9%96%80%E5%85%AC%E8%B7%AF%E4%B9%9D%E5%B7%B4%E8%BB%8A%E9%95%B7%E9%A7%95%E8%BB%8A%E6%9C%9F%E9%96%93%E6%9A%88%E5%80%92-%E7%8C%9B%E6%92%BC%E8%B7%AF%E7%89%8C-%E5%BA%A6%E8%A2%AB%E5%9B%B0-042247267.html	industry	A
-2025-10-07	連假後開工首日重大工安意外！高雄小港工廠「H鋼構砸落」 1死1斷腿	https://news.pchome.com.tw/society/crwant/20251007/index-75982813065800316002.html	industry	A
 2025-10-07	油麻地致命工業意外 拉電纜工人疑由4米高墮地不治	https://finance.sina.com.cn/roll/2025-10-07/doc-infszyap1493452.shtml	industry	A
 2025-10-07	快訊／高雄死亡工安意外！上噸重H型鋼構嵌人「女死男斷腿」	https://www.setn.com/news/1732234	industry	A
 2025-10-07	快訊／女死亡男斷腿！ 高雄嚴重工安意外天車吊掛鋼構釀禍	https://www.msn.com/zh-tw/news/other/快訊-女死亡男斷腿-高雄嚴重工安意外-天車吊掛鋼構釀禍/ar-AA1NZS9M?cvid=68e543ccab2147c593aaa82e3b60b57e	industry	A
