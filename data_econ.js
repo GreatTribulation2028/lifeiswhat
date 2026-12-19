@@ -1,5 +1,6 @@
-// 經濟 | 由 htnl_engine_v2.py 生成 | 共 1566 條
+// 經濟 | 由 htnl_engine_v2.py 生成 | 共 1567 條
 var DATA_ECON = `
+2026-12-19	高通全球裁員 中國區7%員工恐受波及	https://www.cna.com.tw/news/acn/202612190074.aspx	econ	B
 2026-12-18	吸金旅行團2-1》28年老牌公司爆捲款疑雲 200名受害者財損1263萬	https://tw.news.yahoo.com/%E5%90%B8%E9%87%91%E6%97%85%E8%A1%8C%E5%9C%982-1-28%E5%B9%B4%E8%80%81%E7%89%8C%E5%85%AC%E5%8F%B8%E7%88%86%E6%8D%B2%E6%AC%BE%E7%96%91%E9%9B%B2-200%E5%90%8D%E5%8F%97%E5%AE%B3%E8%80%85%E8%B2%A1%E6%90%8D1263%E8%90%AC-080820980.html	econ	B
 2026-12-17	銅鑼灣樂文書店明年休業 深水埗獵人書店門市將結束	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261217/s00001/1797473710867/%e9%8a%85%e9%91%bc%e7%81%a3%e6%a8%82%e6%96%87%e6%9b%b8%e5%ba%97%e6%98%8e%e5%b9%b4%e4%bc%91%e6%a5%ad-%e6%b7%b1%e6%b0%b4%e5%9f%97%e7%8d%b5%e4%ba%ba%e6%9b%b8%e5%ba%97%e9%96%80%e5%b8%82%e5%b0%87%e7%b5%90%e6%9d%9f	econ	B
 2026-12-17	網絡攻擊擾亂失業救濟申請！美國初請失業金人數降至18.1萬觸及上世紀60年代以來最低水平作者智通財經 - Investing.com 香港	https://news.google.com/rss/articles/CBMicEFVX3lxTE1wZEtDbmlDMEFKX1Y0SkZKdUZfbnN6UGtvbFNvS0lPN3dkNlhnOTBVZE5DaVJEQXJNdVR3ZXplbm9MNkoyYURNR21zSUhhZHFqa1pZV0tHTWtCWUd1NVh2dF9XajhNQkZOa3RtOUxSaDY?oc=5	econ	A

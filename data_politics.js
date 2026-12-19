@@ -1,7 +1,8 @@
-// 政治 | 由 htnl_engine_v2.py 生成 | 共 178 條
+// 政治 | 由 htnl_engine_v2.py 生成 | 共 179 條
 var DATA_POLITICS = `
 2026-12-18	菲律賓副總統薩拉遭彈劾後發聲 稱接受結果未向政客低頭	https://www.cna.com.tw/news/aopl/202612180174.aspx	politics	A
 2026-12-18	俄羅斯砍穩定幣 22% 增值稅！巴西參院同週立法隔離客戶資產	https://news.google.com/rss/articles/CBMimgFBVV95cUxPb0lxRS02VXlqNTlQZ0FzQ0Jfc3BKYS1uczJhTGt0YW1PM29aLURNcS1HYkNIU2F3OGhhV25xVHJBaUxyZUxwNU1TM3hUd3Vrak9EaDloOTZCOWtSRklNRXM1ZG4zTno1d1NhdkM1MEJ3TkxhQmEtZEJqbUlCSjRCd3ZwSFczVjBBWjdSMTB1YzNFZW5lUE5mVnVR?oc=5	politics	A
+2026-12-17	特朗普政府終止蘇丹人臨時保護身份 近1800人受影響	https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQ2tabm14LU9kNTRqTjRKbmkzZGx2NXpHMTE0eXZqdTM0SkxFdGFuMXJIRXE3aldMOFlvamFTTHMtZkwxa2RMRkxqU21ubEo3MXkzN3dpaFdQcTNMNkVxU1IzdEVzVzJ5RmV6YVI1bGdxN0ZsMXJkYkRqVkxELWJfUUo1bnBTNnVncjZpYlZkZ3U0Snh1WEhndV9IdHNYZS1PbFhpeVhPeVJMN3MzWXFxRHRFODlsTF95S3pfU2ZDN1dVQXlOakJzcVRzUEd1V3JYNEhN?oc=5	politics	A
 2026-12-14	回應法國超市遭網攻 歐盟制裁伊朗革命衛隊網軍	https://news.ltn.com.tw/news/world/breakingnews/5672735	politics	A
 2026-12-14	南韓戒嚴案首例定讞！前內政部長李祥敏涉內亂9年徒刑確定	https://news.google.com/rss/articles/CBMid0FVX3lxTE4ybXZXZXJXVVhmWkhfeFZDdWcydkt6eW90aXFlWE4xSjZ2M0VZOHYwZXhiYmhKdWhjTlRMOW00YjJpaDN1bFRtZzBSUG9vaXNkdGdha21SZk1vMHM1M1gtTlhxNWNjaVMyMHltSXZPSm1Oc1ZoeWlv?oc=5	politics	A
 2026-12-14	南韓戒嚴案首例定讞 前內政部長李祥敏涉內亂罪遭判9年	https://www.cna.com.tw/news/aopl/202612140116.aspx	politics	A
