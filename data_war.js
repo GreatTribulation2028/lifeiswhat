@@ -1,8 +1,18 @@
-// 戰爭 | 由 htnl_engine_v2.py 生成 | 共 1283 條
+// 戰爭 | 由 htnl_engine_v2.py 生成 | 共 1293 條
 var DATA_WAR = `
+2026-12-20	自由說新聞》烏軍無人機反攻開轟！他酸普廷「躲碉堡保命」俄軍上戰場30分鐘陣亡	https://news.ltn.com.tw/news/world/breakingnews/5678354	war	B
+2026-12-20	美軍在東太平洋打擊販毒船 船上三人獲救	https://news.rthk.hk/rthk/ch/component/k2/1882187-20261220.htm	war	A
+2026-12-20	美副總統范斯出席保守派集會遭嗆 抗議民眾高喊結束戰爭	https://news.ltn.com.tw/news/world/breakingnews/5678298	war	A
+2026-12-20	羅馬尼亞指控俄羅斯要為黑海三宗無人機襲擊商船事件負責	https://news.rthk.hk/rthk/ch/component/k2/1882175-20261220.htm	war	B
+2026-12-20	沙特打擊也門胡塞武裝控制的港口 胡塞威脅襲擊沙特吉達港等地	https://news.rthk.hk/rthk/ch/component/k2/1882185-20261220.htm	war	A
+2026-12-20	塞國炸藥廠驚爆16死1700傷 《紐時》：美情報顯示俄應負責	https://news.ltn.com.tw/news/world/breakingnews/5678205	war	B
+2026-12-20	俄無人機逼近羅馬尼亞！F-16戰機黑海上空開火 3艘商船前一天遇襲	https://www.ettoday.net/news/20261220/3291823.htm	war	B
+2026-12-20	以色列反政府示威爆衝突數十人傷 內塔尼亞胡籲支持者續抗爭直至新政府倒台	https://news.google.com/rss/articles/CBMi3wNBVV95cUxOTml0Sk1vWXdYLTBPVWJiNmQ1VG5sWnhlY2lQT2RZSEVJSFlveEI4X3ZFbWcyUDJxZ0FfZ3gxQlRLTUtZelUyWFoyaHVEMGtCZVplMUNTQkRpOVF3VlJpX2RyU2lER3VBQmNRVzJCUENJVW5xcVpHRDBKWXktQ3dQb2JhRkhBLW5WaW5INTlLTC05a0tqanNZQVpZR01mM2lKVWNQdXZiNlhZRmkxWUFJMUpFQmFJNE9saU1zdHBaNEJqdXVSeGJlTm5HMTNfZHlPZmtCUEhNZkNmVDBTU2UzM2dlSmxva1ZPdEV2OG9HYmFZSm5HLTEybHE4VE1MX2M0djBYVUlPT001aHBXbmgxWkdSb3k5ZmlKVWt3NVlZZzg0V0p5eE95aFE2S19HSUdsbHJJck5fOW1kcENEdWwxSlhhNWM4MlhueE44OExSdHhQRVlhdTRaTnNveXItRTFXTU5FZm1MenNWRmlaQVhyd1llcGtIUVhwdGZXbDVBY3hlSWJZbUJBQWN4NTQyOU1GcVdzWGZoUDg2V0JGWU5rYVBDc2xnS2FHNWk0UU1SQmI4R0dZSHRmWnhyNFlDVTJNQk1fZTBfa29aNW9ZMjNkckVkajdSZDFVUkdVRktWaw?oc=5	war	A
 2026-12-19	自由說新聞》烏軍開火猛攻奪陣地！俄戰俘嘆「被騙了」莫斯科爆糧食危機- 國際	https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aeHp4TVdBMHRyVGNXbUlkcVlVQ3hTdE9tZHhTdXZFS0VqdF9ReTNlSjVWdEtueHRUTlFYcWpPVEdLdmY4Qmx1ckZuYjltYkE3SjB0bVF4NzcwZXR4UldpNEJLZDlPdw?oc=5	war	B
 2026-12-19	川普會李在明威脅撤駐韓美軍！稱貿易若談不攏只好離開	https://news.ltn.com.tw/news/world/breakingnews/5677479	war	A
 2026-12-19	出國高薪採水果「竟被送去俄烏戰場」？泰男遭砲擊慘死	https://tw.news.yahoo.com/%E5%87%BA%E5%9C%8B%E9%AB%98%E8%96%AA%E6%8E%A1%E6%B0%B4%E6%9E%9C-%E7%AB%9F%E8%A2%AB%E9%80%81%E5%8E%BB%E4%BF%84%E7%83%8F%E6%88%B0%E5%A0%B4-%E6%B3%B0%E7%94%B7%E9%81%AD%E7%A0%B2%E6%93%8A%E6%85%98%E6%AD%BB-080100231.html	war	B
+2026-12-19	再有駐日本沖繩美軍涉嫌酒駕被捕	https://news.rthk.hk/rthk/ch/component/k2/1882154-20261219.htm	war	A
+2026-12-19	俄軍11月1個月折損9架軍機！英國國防部拆解無人機突襲、友軍誤射與墜機主因	https://news.google.com/rss/articles/CBMiTEFVX3lxTE5yOHZJRkJnSUNQWFAySjdfb1RJa1lZZ2RuUGFTMjY2eUxaMnFJa1NGOGxQRWluVjJ0T3RERXhSRmZjUGxsWFJhTFlVTVg?oc=5	war	B
 2026-12-19	俄烏戰爭將滿5年！基輔連2個月襲擊克里米亞大橋 | 國際 | CTWANT	https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZS3NSRVJORVY0WDRxTHdqb1J5VkVGWDlmbmtTc1FHSkhzZVlhc3ZmTXduTTlBZHVNQ2JOUUZIaHpDdVRBOHRVck1rVkk3VlnSAVRBVV95cUxPc21iSUxLMGE3cG5oUjJLX1psdHBrMHZMZXk3am4xZVNZR2tQTmU5c0NVekFFMVpreDZqZFN6V0FtSnNNOXNKc29lcUg0ZmhKMHhlZEk?oc=5	war	A
 2026-12-19	俄控烏軍無人機「夜襲克里米亞大橋」！ 聖誕停火前夕戰火再起	https://www.ettoday.net/news/20261219/3291418.htm	war	A
 2026-12-19	以國總理稱計劃予哈馬斯4個月解除武裝 否則有大規模軍事行動	https://news.rthk.hk/rthk/ch/component/k2/1882125-20261219.htm	war	A
