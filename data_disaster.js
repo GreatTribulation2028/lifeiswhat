@@ -1,5 +1,7 @@
-// 天災 | 由 htnl_engine_v2.py 生成 | 共 1239 條
+// 天災 | 由 htnl_engine_v2.py 生成 | 共 1241 條
 var DATA_DISASTER = `
+2026-12-21	兩人於洪水橋受刀手襲擊 赴醫院求醫揭發事件	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261221/s00001/1797822013517/%e5%85%a9%e4%ba%ba%e6%96%bc%e6%b4%aa%e6%b0%b4%e6%a9%8b%e5%8f%97%e5%88%80%e6%89%8b%e8%a5%b2%e6%93%8a-%e8%b5%b4%e9%86%ab%e9%99%a2%e6%b1%82%e9%86%ab%e6%8f%ad%e7%99%bc%e4%ba%8b%e4%bb%b6	disaster	A
+2026-12-19	零裝備攀爬火山口21歲攀岩男失手墮硫磺水喪命- 國際	https://news.google.com/rss/articles/CBMiekFVX3lxTE5HQlhQYXBNTzN4SFBYR0w4VjAzMW8tS0dyc21UVV9HZGxINEFaSmxYRVhZb0EyemxrUXNfU3FXaElZZU05bURwbmRIQ1c2MUk3TU9RUF9Pd1hIQ09BMlc2SFF2TVZENWRuMkVZOXBpV18tOTM0T1cyLUp3?oc=5	disaster	A
 2026-12-19	蘇澳宜陽艦維修期間失火 釀1死2傷	https://news.google.com/rss/articles/CBMiT0FVX3lxTE9UNTF3dURfeWFyV1hkcmZhLWxjLTdjekFjNjlkYW9MekxpX3BuNVFCWEZ3cjAzMWtJczNvNHNDSWYyd19ySm82VG5FRy1mYkE?oc=5	disaster	A
 2026-12-19	洪水襲厄瓜多釀11死12失蹤 聖嬰現象持續發威	https://www.cna.com.tw/news/aopl/202612190116.aspx	disaster	A
 2026-12-19	智利山火酿138死 7名消防获刑21至38年 - 国际 - 即时国际	https://news.google.com/rss/articles/CBMihAFBVV95cUxNQVhNcUR6MlM4MzVaei1VTWZtZVRPOUM3QmJsV29EWm16a2cwM3Z5UXBzODRJX1FXSWZWRG5ULVpGUGJKdDFSczlvSVotYURNYzY4RHJzOFBhM3Z0MUFadDhKZnhwbDhuZ2lHN0xCa1J0MmoyVkx0dnpPN2lIVV9BdTdJVEc?oc=5	disaster	A

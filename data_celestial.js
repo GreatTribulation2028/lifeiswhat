@@ -1,5 +1,7 @@
-// 天象 | 由 htnl_engine_v2.py 生成 | 共 178 條
+// 天象 | 由 htnl_engine_v2.py 生成 | 共 180 條
 var DATA_CELESTIAL = `
+2026-12-23	SpaceX創紀錄！ 星艦太空船首次完整回收	https://www.ettoday.net/news/20261223/3293230.htm	celestial	A
+2026-12-22	NASA aims to build permanent Moon Base by 2032	https://news.google.com/rss/articles/CBMiekFVX3lxTE1NaWhZU2p3X0lYNksxTjdFdjdmQTlrVnNzYVR0N1dEQmJIRXpyVER2WmUtVEJqY2NXRS0yc3RSd0tEN0w2WXczRHE3am1hY1I1d0hEYzV0dlJhcFYtZkotRzg0a2hGSVEzaEgyZzZvSUJVaVNadG9RYXdR?oc=5	celestial	A
 2026-12-18	雙子座流星雨點亮高屏夜空 大角天文小鎮吸引近300人共賞星空	https://news.google.com/rss/articles/CBMiUkFVX3lxTE44VVpsNHVzSWRDTTM5SkFaaEpObGQxRENZOFB5QXRJb1g0amlKXzRzV0FyaVBNTzNJX0RYeHJ1c19zUENQZWo5YTRxWmRzb0F6Snc?oc=5	celestial	A
 2026-12-14	雙子座流星雨來了！今晚10點極大期每小時上看150顆！最佳觀賞時間、哪裡看最清楚與天文館直播連結一次看	https://news.google.com/rss/articles/CBMitgFBVV95cUxPa3JFZXlicjVDQnM4dldfSjV4cnNiR0VNYXRURE1iS1lDeDEyTTJldVF6dmhKeXRBY0NMZW5IVFlnOXpHMzllb0ZCOVZOQ3pUSEZORlVlRktpUDNxeEhLaXNQUXNDczNIbTgtS0wxQ1V3Tm92U2lxY3puV2JGWUxBMjRuM0l0aXNkOUtJUUF3X2ppWi1oY3l0Q3U0dlJ6OGtHUnZzYzNJZVZzdGZpV3VEQ2xZMFBRdw?oc=5	celestial	A
 2026-12-13	雙子座流星雨12月14日約22時達極大，天文館20時開直播 10地觀星天氣一覽	https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12WURSNVJQTk9NM1kzeWVaeFo0dld2VlhvUXRZZ2xoeVJqSlRMc2xfbUtNUGZOUzFwZkZRZ2ZkbUs0dzc1X0JSdjVMNmhjamotUHhjSEFvcnNuYzFQMU9YM3MzeVdWcTA?oc=5	celestial	A

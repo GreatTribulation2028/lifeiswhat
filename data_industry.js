@@ -1,8 +1,15 @@
-// 意外 | 由 htnl_engine_v2.py 生成 | 共 1086 條
+// 意外 | 由 htnl_engine_v2.py 生成 | 共 1093 條
 var DATA_INDUSTRY = `
+2026-12-23	慟！17歲少女為家計休學打工 老闆「誤觸開關」害她捲絞碎機慘死	https://news.ltn.com.tw/news/society/breakingnews/5680917	industry	B
+2026-12-22	邢台高壓線過低致農機手觸電身亡，家屬維權被鎮壓（2026.12.21）	https://news.google.com/rss/articles/CBMid0FVX3lxTFBlSGJJbGQ5Y1ZkWXRCVUVhV1pZNzJqTlBpZDNWcHEzSnFxS21hMGc4NUZCeHpmaEdOVFN4WWgtQ3Vtd3hQN0QyQXFwMjFRU3RQdnBlbXRzek1aaUNDRUM5d2ZpY1FnTlVmX204ODFuWTRXdnhZS0g00gF8QVVfeXFMTlpLMjlHR3FtSWh2WC1sZGVIWWZidGVIMUFiZEstSjZBUmNVUVlKZkhOcHAyekxSSU40V3F6MVpoLWdWamQwczhFNENrUE1KX3h4MjQ4d0todUhUT3ZsTXZTc0hkT1VvMlF1TEVFTTBhQUFFSTNQTmNCRkZMUA?oc=5	industry	A
+2026-12-22	嘉義翁農地工作！3公尺高樹上墜落頭猛撞水井 顱頂撕裂、耳漏身亡	https://www.ettoday.net/news/20261222/3292852.htm	industry	A
+2026-12-21	啟德體育園工業意外 屏幕組件拆卸時擊中男工	https://hk.news.yahoo.com/%E5%95%9F%E5%BE%B7%E9%AB%94%E8%82%B2%E5%9C%92%E5%B7%A5%E6%A5%AD%E6%84%8F%E5%A4%96-%E5%B1%8F%E5%B9%95%E7%B5%84%E4%BB%B6%E6%8B%86%E5%8D%B8%E6%99%82%E6%93%8A%E4%B8%AD%E7%94%B7%E5%B7%A5-200000487.html	industry	B
+2026-12-21	Anthropic資料中心工地結構坍塌！外媒：遭遇強風釀事故	https://www.ettoday.net/news/20261221/3292638.htm	industry	B
 2026-12-20	長沙灣道地盤意外 許澤森：黏著劑含或有毒化合物 與意外關係待查	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261220/s00001/1797740837970/%e9%95%b7%e6%b2%99%e7%81%a3%e9%81%93%e5%9c%b0%e7%9b%a4%e6%84%8f%e5%a4%96-%e8%a8%b1%e6%be%a4%e6%a3%ae-%e9%bb%8f%e8%91%97%e5%8a%91%e5%90%ab%e6%88%96%e6%9c%89%e6%af%92%e5%8c%96%e5%90%88%e7%89%a9-%e8%88%87%e6%84%8f%e5%a4%96%e9%97%9c%e4%bf%82%e5%be%85%e6%9f%a5	industry	A
 2026-12-20	強風狂襲！宜蘭頭城工地鷹架一夜兩度倒塌 路旁10輛車慘遭砸	https://www.ettoday.net/news/20261220/3291847.htm	industry	A
 2026-12-20	宜蘭頭城強風吹倒工地鷹架 壓損約10輛車幸無人傷	https://www.cna.com.tw/news/asoc/202612200076.aspx	industry	A
+2026-12-20	地盤水缸致命工傷 黏著劑含有害「二氯甲烷」 或與死因有關	https://news.mingpao.com/pns/%e6%b8%af%e8%81%9e/article/20261221/s00002/1797788726898/%e5%9c%b0%e7%9b%a4%e6%b0%b4%e7%bc%b8%e8%87%b4%e5%91%bd%e5%b7%a5%e5%82%b7-%e9%bb%8f%e8%91%97%e5%8a%91%e5%90%ab%e6%9c%89%e5%ae%b3%e3%80%8c%e4%ba%8c%e6%b0%af%e7%94%b2%e7%83%b7%e3%80%8d-%e6%88%96%e8%88%87%e6%ad%bb%e5%9b%a0%e6%9c%89%e9%97%9c	industry	A
+2026-12-20	勞工處處長許澤森： 今年24宗致命工傷偏高近半本可避免 研收緊續牌考核	https://hk.news.yahoo.com/%E5%8B%9E%E5%B7%A5%E8%99%95%E8%99%95%E9%95%B7%E8%A8%B1%E6%BE%A4%E6%A3%AE-%E4%BB%8A%E5%B9%B424%E5%AE%97%E8%87%B4%E5%91%BD%E5%B7%A5%E5%82%B7%E5%81%8F%E9%AB%98%E8%BF%91%E5%8D%8A%E6%9C%AC%E5%8F%AF%E9%81%BF%E5%85%8D-%E7%A0%94%E6%94%B6%E7%B7%8A%E7%BA%8C%E7%89%8C%E8%80%83%E6%A0%B8-100747329.html	industry	B
 2026-12-19	31年來最慘礦災！印度煤礦爆炸42死 「屍體被炸爛」難辨認	https://www.ettoday.net/news/20261219/3291549.htm	industry	A
 2026-12-18	韓倉庫20公尺高貨架崩塌！2工人遭活埋受困 搜救20小時尋獲遺體	https://www.ettoday.net/news/20261218/3290940.htm	industry	A
 2026-12-18	東京29樓高塔樓吊籠突墜！3工人當場慘死 商店街屋頂被砸破	https://www.ettoday.net/news/20261218/3290724.htm	industry	A
