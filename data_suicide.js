@@ -1,5 +1,7 @@
-// 自殺 | 由 htnl_engine_v2.py 生成 | 共 5020 條
+// 自殺 | 由 htnl_engine_v2.py 生成 | 共 5022 條
 var DATA_SUICIDE = `
+2026-12-23	粉嶺祥華邨女子墮樓昏迷 送院搶救不治	https://news.google.com/rss/articles/CBMiiwFBVV95cUxPS0QxS2F2MXVIdEdvYWZ1NW1lVUVDaXhBaFk0MUtfc1ducG5tVmlwaFZaU3V4SmV0Q3dtWWp6Z0o2Vk1zbVlnaHNDNzY5TlZNTzF2TUxBWG4xTnJ0Y3B3Mk9Ib3lDVngtYnR5LU5PVlRrb1I4WjZkMThGYlhocWJCSzBranRoVWNwWndj?oc=5	跳樓墮樓	B
+2026-12-23	珍惜生命│粉嶺祥華邨女子墮樓 昏迷送院亡	https://news.google.com/rss/articles/CBMitwJBVV95cUxPdEY4aFRvdnNlVVBkOVMzQUdFSFFiZTYtOUlNbjNJQU1pd2ZKSDFqWUFYUjd2aE9lTXAzYkNFNlUzZFhYTkkycHRydUttNFNEMDNjRDR5WmxVcWtGelphTGlnNWRqUlJKLWI4Z2NOckxGN1ZZMjVFYS1hdlpZdXpob3hPbEpCNmFzUUtrcU1fM2d6Z1ZwbFdUcG1lcmFPUDBvX0ZCa2JNOFYtNWZ1Y0h5bTNnMUZzbDNjZWozak1GeTBXQ0xmRUFHclF2V3hxd3JUekJhYzU3ZmlGRlUzeklsMWE3amhaaHFLZkhzaVc3WmZVOFNxSGxDTTJfMEhCcTMtM2pHV25vR1k2SGdhaVA5SWpVUzIya1pWMVJIbDBSZDNLUFVxN1NtVHdlQmMwLWt3WGc2VnBSYw?oc=5	跳樓墮樓	B
 2026-12-22	離奇 一彈殺兩人! 飲彈輕生卻貫穿自己後擊中妻子 美夫妻雙雙陳屍屋內	http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2af3cd632f418d8dfa030d558ea96a&url=https%3a%2f%2fnewtalk.tw%2fnews%2fview%2f2026-12-22%2f1078247&c=17299192878273243973&mkt=zh-hk	槍械方式	A
 2026-12-22	獨／台中校園一周3起學生墜樓2死！精神科醫揭殘酷主因	https://www.ettoday.net/news/20261222/3292950.htm	跳樓墮樓	B
 2026-12-22	新莊社區驚傳墜樓！ 壯年男子倒臥中庭送醫搶救不治	http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2af3c4f59f41e092d12c85611d2503&url=https%3a%2f%2fnews.nextapple.com%2flocal%2f20261222%2f94DFE88FEC3FF35F3E480D471EEB7824&c=6325730622668725715&mkt=zh-hk	跳樓墮樓	B

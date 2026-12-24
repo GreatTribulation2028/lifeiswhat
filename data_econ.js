@@ -1,6 +1,9 @@
-// 經濟 | 由 htnl_engine_v2.py 生成 | 共 1586 條
+// 經濟 | 由 htnl_engine_v2.py 生成 | 共 1589 條
 var DATA_ECON = `
+2026-12-24	加拿大央行議息會議紀錄：官員就加息降通脹風險達成明確共識	https://news.rthk.hk/rthk/ch/component/k2/1882663-20261224.htm	econ	A
+2026-12-23	韓國政府計劃把央行等174間機構遷離首爾	https://news.rthk.hk/rthk/ch/component/k2/1882571-20261223.htm	econ	A
 2026-12-20	高通全球裁員燒進中國！ 7％中國區員工恐被砍	https://ec.ltn.com.tw/article/breakingnews/5678266	econ	B
+2026-12-20	美國情報指控俄羅斯軍事情報局策動塞爾維亞工廠爆炸事件 作者 Investing.com - Investing.com 香港	https://news.google.com/rss/articles/CBMiakFVX3lxTE8tSDNvT3RucG8wWjNod1JfekgzdXdKUnJLeGM4WGlackJOVThVQ2QwWmdUek9TS09GdzFnU2ZvQkJHbGxFa1dKLVFLeUVjOF9ZT1lmd1FScDVNQkJWNWw0NXRjNmlLRHMyZFE?oc=5	econ	B
 2026-12-19	高通全球裁員 中國區7%員工恐受波及	https://www.cna.com.tw/news/acn/202612190074.aspx	econ	B
 2026-12-19	費城藥房倒閉潮引關注 議員稱已成公共衛生危機	https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kaGh0aTdRc0liM2dGdDhfZ0ZacE8tTVNFTDFUeGVRZHRDbmR4SDRVSloxdE90T3ZjcHhIUUN3RnNJV0dLQ0FadVRlQm4tRDZNT3lCRGdFcTJqem1kWHNJbF930gFnQVVfeXFMTXJIZS1HWFR1X2t0em9hWVh1VGdocTJ6R1NKQTJ3MVR6UEtoM0Y2U19hTE5qbDNpU0hNUmp1bEZfRmlnT01xOHl2WnBrVVplZHFCUUdGLWRiYUZ3NkdBYU15VEZpNlVsUQ?oc=5	econ	B
 2026-12-19	結業潮｜連鎖台式牛肉麵桂花小幸全線結業 台式食肆掀結業潮歸咎於兩大原因|香港經濟日報	https://news.google.com/rss/articles/CBMi6ANBVV95cUxORzVLN1JJaWRNWGpBNG9Rc1hBTHZ6UVB4aWJnWGtZdlNLUWktY0ptME12YzdMSnpNYlpLWHBFbXJ4aWJKSWxzbTVncmJ6VlhNQW1zTTROSEZUM1lCSW85V1E0aXAtazlXQ3VReDBnQjJzVDJsNW9sdlFKYWljVU1BMGkwRVQ0WGxDYnViUzJlek8zbXY4TzVUcHpUZTN0VWEwenl6SlRldHVwTGtrakRlUjRJRnRxb04tbnZ1V1hqRWw3U2lXVjVBd1d1WW9SYXF2d1VDV3ZvMHl0NWRnWHY3WUk5cl9UazZHeTFwekR2cU1GLXh1UXpwd3VCMmdnZXF2UHZsNy15VWZMcXdYVTZEWEZ5d1dlNk1zeHIzQ1RhNXVaT3RyaUxKcnZpQXNhcUpxNWpFazFMelA0dFd4OGdBenJZZ3VMTnVYaENQUmh4UXJrWUxsaW1aU3dIalFWTkU5SVUyZS1RVXNST2cxaVRsaWxZaGx2bjZKdTNjNGwxTUxDdm9fdlpqcTdqTDdEMTQ5d3E5ZVR2b0RaYy1yOHZZbFNJY3kzdjJIRDNYM1d4cTJHZXdTaUNrSVRQWkZHeTdKMlZyd2FWZXJuVW1GS0J2TkZIc1hTTFBZbUhPeFU3aTdTUVBWYlNDcw?oc=5	econ	B
