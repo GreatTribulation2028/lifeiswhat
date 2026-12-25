@@ -1,5 +1,7 @@
-// 天象 | 由 htnl_engine_v2.py 生成 | 共 180 條
+// 天象 | 由 htnl_engine_v2.py 生成 | 共 182 條
 var DATA_CELESTIAL = `
+2026-12-25	最年輕登月太空人：外星人是惡魔！美國副總統著迷UFO檔案…也這樣說	https://tw.news.yahoo.com/%E6%9C%80%E5%B9%B4%E8%BC%95%E7%99%BB%E6%9C%88%E5%A4%AA%E7%A9%BA%E4%BA%BA-%E5%A4%96%E6%98%9F%E4%BA%BA%E6%98%AF%E6%83%A1%E9%AD%94-%E7%BE%8E%E5%9C%8B%E5%89%AF%E7%B8%BD%E7%B5%B1%E8%91%97%E8%BF%B7ufo%E6%AA%94%E6%A1%88-%E4%B9%9F%E9%80%99%E6%A8%A3%E8%AA%AA-010800138.html	celestial	A
+2026-12-24	平安夜黑龍江伊春「超級月亮」現身天宇	https://news.mingpao.com/ins/%e5%85%a9%e5%b2%b8/article/20261224/s00004/1798126231704/%e5%b9%b3%e5%ae%89%e5%a4%9c%e9%bb%91%e9%be%8d%e6%b1%9f%e4%bc%8a%e6%98%a5%e3%80%8c%e8%b6%85%e7%b4%9a%e6%9c%88%e4%ba%ae%e3%80%8d%e7%8f%be%e8%ba%ab%e5%a4%a9%e5%ae%87	celestial	A
 2026-12-23	SpaceX創紀錄！ 星艦太空船首次完整回收	https://www.ettoday.net/news/20261223/3293230.htm	celestial	A
 2026-12-22	NASA aims to build permanent Moon Base by 2032	https://news.google.com/rss/articles/CBMiekFVX3lxTE1NaWhZU2p3X0lYNksxTjdFdjdmQTlrVnNzYVR0N1dEQmJIRXpyVER2WmUtVEJqY2NXRS0yc3RSd0tEN0w2WXczRHE3am1hY1I1d0hEYzV0dlJhcFYtZkotRzg0a2hGSVEzaEgyZzZvSUJVaVNadG9RYXdR?oc=5	celestial	A
 2026-12-18	雙子座流星雨點亮高屏夜空 大角天文小鎮吸引近300人共賞星空	https://news.google.com/rss/articles/CBMiUkFVX3lxTE44VVpsNHVzSWRDTTM5SkFaaEpObGQxRENZOFB5QXRJb1g0amlKXzRzV0FyaVBNTzNJX0RYeHJ1c19zUENQZWo5YTRxWmRzb0F6Snc?oc=5	celestial	A

@@ -1,13 +1,17 @@
-// 天災 | 由 htnl_engine_v2.py 生成 | 共 1252 條
+// 天災 | 由 htnl_engine_v2.py 生成 | 共 1256 條
 var DATA_DISASTER = `
+2026-12-25	日本神奈川縣早上發生4.3級地震 震源深度約100公里	https://news.rthk.hk/rthk/ch/component/k2/1882793-20261225.htm	disaster	A
+2026-12-25	剛果民主共和國暴雨成災造成過百人遇難	https://news.rthk.hk/rthk/ch/component/k2/1882779-20261225.htm	disaster	A
+2026-12-24	阿蘇火山直升機墜機近1年！2台人遺體仍困火山口 最新調查結果曝 | 國際要聞 | 全球	https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Hc3ptSm5OQ0xod2pLcnF5eGRBbVpWdnpJZW1Ya2VJNUhuMFc4LTY0SHdqWGZ3OFZtM1dlenVaanN4eGNyc1E1RXVvajM?oc=5	disaster	A
+2026-12-24	直升機墜機近1年！2台人遺體仍困阿蘇火山口 | NOWNEWS今日新聞	https://news.google.com/rss/articles/CBMicEFVX3lxTE40ajRNZ2lVMEJiZHJTN2FJRjhORWR1YjN3Sm55UHZES1AxeUJzNU5MU3lBazU1VHVkREVsWjdBTzNELUM3bkhhb011SGItaDdtbjdoUGg2ZTFSRXZqdXFqcFZQYTBHeG81Z0xzYWJZRFU?oc=5	disaster	A
 2026-12-24	巴西南部暴雨釀洪災2死逾430人撤離 伊泰普水壩大洩洪	https://news.ltn.com.tw/news/world/breakingnews/5682197	disaster	A
 2026-12-23	聖嬰現象引發嚴重乾旱 莫三比克農民生計受重創 | 民視新聞網	https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xbHBWQmRKQnI1Y3lGVGZtX2lnekxiMS1ZWHFFWXNnQ3pXcmlDRFFYTGN3bHU2dVR3bmdxSURaSTNfOTRpczFMQ3VlQnJBNkZmSGZUS193?oc=5	disaster	B
 2026-12-23	聖嬰現象引發嚴重乾旱 莫三比克農民生計受重創	https://news.google.com/rss/articles/CBMiYEFVX3lxTE14bmZPWno5c2tYY1h6WWRYeHlHWmxjSnIzUWpyY2hLUzdpR0ZiX3Z3aTFWTEoxM1JCNnhSc1NOMUJTdmxud3dpbW0xZVdaREcxRGlOWUxUX1VNUzZiY3REUg?oc=5	disaster	B
-2026-12-23	秘魯再有山泥傾瀉奪命 至少31死逾百人傷	https://news.mingpao.com/ins/%e5%9c%8b%e9%9a%9b/article/20261223/s00005/1797996542496/%e7%a7%98%e9%ad%af%e5%86%8d%e6%9c%89%e5%b1%b1%e6%b3%a5%e5%82%be%e7%80%89%e5%a5%aa%e5%91%bd-%e8%87%b3%e5%b0%9131%e6%ad%bb%e9%80%be%e7%99%be%e4%ba%ba%e5%82%b7	disaster	A
 2026-12-23	惡天接力襲 德州同日遇沙塵暴、暴雨、龍捲風	https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpYk9HajlmSEJ5QWJBTG9tMFo3V29meFFubDNXZElId1pkQ1NIdXA4MjFkbGowRm1jVGk1UEVKTDZCd2Zhd2JaM1RqREFoV1VNMGxB?oc=5	disaster	B
 2026-12-23	厄爾尼諾引發山洪 玻利維亞金礦35人被困	https://news.mingpao.com/ins/%e5%9c%8b%e9%9a%9b/article/20261224/s00005/1798041974803/%e5%8e%84%e7%88%be%e5%b0%bc%e8%ab%be%e5%bc%95%e7%99%bc%e5%b1%b1%e6%b4%aa-%e7%8e%bb%e5%88%a9%e7%b6%ad%e4%ba%9e%e9%87%91%e7%a4%a635%e4%ba%ba%e8%a2%ab%e5%9b%b0	disaster	A
 2026-12-22	韓江陵市發生山火 500多人疏散	https://news.google.com/rss/articles/CBMioAFBVV95cUxPY2pid243RlRWM2FvcVF4UzM4MmNCcWFZc2FyMkxObmZpaGV1a0RkVkRHTUFrd19LR2ZnZ1RwMC1kQllXdDF2ODVwYVlwQWs3QTFOOHFvd2tDSGZ0N3c0NEdraGNFUk9yMnd5WWR6SFlkalhGM1ZMUXdrd2JYVFRnT0RGUEJnR2NvNTMxaTVjS0NuY2RablZSYklheWFCcjFI?oc=5	disaster	A
 2026-12-21	日本關東規模4.3地震！最大震度3 322萬人所在地有感	https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpYTZZX0h6RHlubHRFZzRMQmVHeUtxVVE2TW83a3daV3ZHNm00RjV0RDVjWV9fT2ZtcklHQ3ZTT2Itd18xbWRZX2l4cjRwVlE?oc=5	disaster	A
+2026-12-21	印航客機墜毀釀260死 印度官方承諾調查報告將公開 | 民視新聞網	https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oUDhjY0RCc0JGV3dKblo5SUJ5ejZDWnBrVzZjYUtabk85YTA4VFNnS2FMWklBWldnekg5NlhLbWZuUDN3ejZuWl9nTGNMcEs1RG9BSWxB?oc=5	disaster	A
 2026-12-21	兩人於洪水橋受刀手襲擊 赴醫院求醫揭發事件	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261221/s00001/1797822013517/%e5%85%a9%e4%ba%ba%e6%96%bc%e6%b4%aa%e6%b0%b4%e6%a9%8b%e5%8f%97%e5%88%80%e6%89%8b%e8%a5%b2%e6%93%8a-%e8%b5%b4%e9%86%ab%e9%99%a2%e6%b1%82%e9%86%ab%e6%8f%ad%e7%99%bc%e4%ba%8b%e4%bb%b6	disaster	A
 2026-12-20	走過2026｜喜馬拉雅山崩塌夷平吉隆口岸 委內瑞拉強震奪6500命 歐洲高溫山火5萬亡 - i-CABLE	https://news.google.com/rss/articles/CBMi4wJBVV95cUxQbmR5ZERrN3FVeDJuUmFxd3hNbnJtdVE1a0Y2UU9NMGZlOXB2OHJfYWYzLUV4SzR5b1FhbGVIeXU1d2dlZzdLSnlpeDZWOEZERHhsMkNsbEs1LW1GcHlDNGpxNjR5U1FRczZNQ3Z0N3l2Nk1ENnBOYW9OUHB2bXdueTVJVUtTWTFLMk91MGRDMHZjR3VHSkluRDFTOTlyM3ZFNHBvd1FRMUNtazhJQ2ZKSGRXV3JTTmpZbFVMckh0eTIzbl91OHBzUTZadmJVd18yRHJNaG9QYWRITnZNS3N6NVViSFpyQ0VPY1VFLUw5V3VkUzYwc2YxaVVTSVlRdDNOZm1BcU5tWFMySUl3a0YzVEJSRFMyN3RoSVFTRDFuckFDTlZBekFOMERWNDRiZnNpcDdHbmN6VmdpaUIzNW82R0wwVnk5TG5JRW9XZC0zU1NDcjVhWjVRREk4VmtKU3Q5QW1n?oc=5	disaster	A
 2026-12-20	機器人潛水器馬里亞納海溝發現最深海底火山爆發證據	https://news.google.com/rss/articles/CBMiTEFVX3lxTE5BVERBWHpudEh4Wk1ENDkxc05uYVVOSVZxZmVTTlpIb1BTdkhxTEQwV2pWY2dyUHNIU2JZSmZ5Z0FnT2dqM2lmaFc2dU8?oc=5	disaster	A

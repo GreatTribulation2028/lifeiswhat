@@ -1,5 +1,6 @@
-// 政治 | 由 htnl_engine_v2.py 生成 | 共 181 條
+// 政治 | 由 htnl_engine_v2.py 生成 | 共 182 條
 var DATA_POLITICS = `
+2026-12-25	俄羅斯大幅擴大禁止入境名單 回應歐盟對俄制裁	https://news.rthk.hk/rthk/ch/component/k2/1882772-20261225.htm	politics	A
 2026-12-24	慰問殉職員警家屬 韓國瑜承諾全力協助：司法獨立非免死金牌	https://tw.news.yahoo.com/%E6%85%B0%E5%95%8F%E6%AE%89%E8%81%B7%E5%93%A1%E8%AD%A6%E5%AE%B6%E5%B1%AC-%E9%9F%93%E5%9C%8B%E7%91%9C%E6%89%BF%E8%AB%BE%E5%85%A8%E5%8A%9B%E5%8D%94%E5%8A%A9-%E5%8F%B8%E6%B3%95%E7%8D%A8%E7%AB%8B%E9%9D%9E%E5%85%8D%E6%AD%BB%E9%87%91%E7%89%8C-010948704.html	politics	A
 2026-12-20	官場醜聞不斷 對「民主」失信心 南韓民眾盼強人獨裁統治 | 國際解碼	https://news.google.com/rss/articles/CBMiugNBVV95cUxPZHl4YlNaX0xTQVZPUElfZjdlTFJXWlZOTnYwN2x3S2Z6bV93WThoVlFMblNKRE1LdmJBZkR2ZURnRmluUGJ6X2d2cEFNR2V1a2pTaEdLeXZBdHpuV05rTGNiUUZKZUJ2R1NsZ3Y1RHpuZTA1NmUwRXhYY0t1bG5ubkU0X3c2V0ZCTGVDWWdOVDFuQ1ZWdHBGRG5faEhzZGo2TXNNUTNOOHB5d2N1Q0hHY0syd0hnRXY5UTBkZ3diTkZZUE9SY2Y0MmpBQXljWFRVTlRuUUp1OE50UTJUdzE5THFPOXF0cnNLVlZpSGdmUEtuWWVtYjVlWUhTTGR4U1RTdzdTdThLRi1rNk52UG9BMmJYdWRlWjZmMVhIYlFSaF9QamNpSWtIRWJwVnJNU1RoYTVVN3hwcEJRcFBFSkt1by16aE52ZDRBeVh6anBRZmI3TzFLYkszRUVxZVNwVVE2REM5RVpudk9tU1FzSFZkdG5KYVRSaE1janVVbGN5OV9OeHNBTkIwZmwtby1LTWpncjRwOGJlcTZnSjFhY3lOSlg4T0dMbWpMRDk1eE1zaWhJRVMwZ2hvMVdn?oc=5	politics	A
 2026-12-18	菲律賓副總統薩拉遭彈劾後發聲 稱接受結果未向政客低頭	https://www.cna.com.tw/news/aopl/202612180174.aspx	politics	A

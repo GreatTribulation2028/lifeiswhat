@@ -1,5 +1,6 @@
-// 宗教 | 由 htnl_engine_v2.py 生成 | 共 144 條
+// 宗教 | 由 htnl_engine_v2.py 生成 | 共 145 條
 var DATA_RELIGION = `
+2026-12-25	澤連斯基稱已向俄方提議從天主教聖誕至東正教聖誕不間斷停火	https://news.rthk.hk/rthk/ch/component/k2/1882774-20261225.htm	religion	A
 2026-12-18	自封「新時代摩西」！挪用信徒捐款住豪宅 美牧師涉斂財被捕	https://news.ltn.com.tw/news/world/breakingnews/5677438	religion	A
 2026-12-16	以色列總統通話教宗 嚴厲譴責西岸針對基督徒攻擊事件 | 民視新聞網	https://news.google.com/rss/articles/CBMiVkFVX3lxTFBReFdtM21SSFBJSWJ6cEpLYnJkR1N2RS1qWjdKYmhJVDNuMm56SXdwU0JsaEdLSmV4S19VeHgxbEMzVTltektZZnpVM2I5bzMwN212MWxn?oc=5	religion	A
 2026-12-03	約旦河西岸：泰貝村和阿布德村的兩座聖堂遭定居者襲擊- 梵蒂岡新聞網	https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQUFNaUJ5bHF1bUl1UmVYVmJwZENHZklwSjJQM3l0MlZsZlRYR0ZfZXEwVWNESTJ3YjN1Z3FUZUJZQWJYZkpheFVqelZWRER2dk11ZXVucmNDSUFmYnR4a0JYWmduNFBSTkFiZ1ZyT0toazRCOHJNNXg2emNDZXlyMU1LWEozbWZGeTktay1XQXB5YzBtNURjZkFzX0VjTzVNOVMwTkVBOGRyQ0ZZcVAyNlMyNVZ2bVVq?oc=5	religion	A

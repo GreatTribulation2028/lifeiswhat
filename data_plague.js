@@ -1,6 +1,8 @@
-// 醫藥 | 由 htnl_engine_v2.py 生成 | 共 1651 條
+// 醫藥 | 由 htnl_engine_v2.py 生成 | 共 1653 條
 var DATA_PLAGUE = `
+2026-12-25	中國再傳致命MERS病例 世衛鎖定新疆駱駝展開調查	https://news.ltn.com.tw/news/world/breakingnews/5683346	plague	A
 2026-12-24	肯尼亞宣布本輪伊波拉疫情結束 各邊境口岸續保持高度戒備	https://news.rthk.hk/rthk/ch/component/k2/1882640-20261224.htm	plague	A
+2026-12-24	東華三院黃大仙醫院多一名病人感染甲型流感 正隔離治療情況穩定	https://news.rthk.hk/rthk/ch/component/k2/1882745-20261224.htm	plague	A
 2026-12-24	中國又有不明病毒？多間醫院大爆滿 病床0空位影片曝光	https://news.ltn.com.tw/news/world/breakingnews/5682116	plague	B
 2026-12-24	LTN經濟通》致死率高病毒 印度南部現蹤	https://ec.ltn.com.tw/article/breakingnews/5680445	plague	B
 2026-12-23	衞生防護中心：流感活躍程度連升4星期 料未來幾星期進一步上升	https://news.rthk.hk/rthk/ch/component/k2/1882622-20261223.htm	plague	A
