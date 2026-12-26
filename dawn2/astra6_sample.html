@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1c140d">
+<title>曙光聖殿 2.0｜廢墟裡，用思考點亮微光</title>
+<style>
+:root {
+  color-scheme: dark;
+  --gold: #f59e0b;
+  --sun: #fde68a;
+  --green: #065f46;
+  --mint: #34d399;
+  --earth: #1c140d;
+  --paper: #f7e9c8;
+  --muted: #c5ad7c;
+  --glass: rgba(28, 20, 13, .82);
+  --line: rgba(253, 230, 138, .18);
+}
+* { box-sizing: border-box; }
+html, body { width:100%; height:100%; margin:0; overflow:hidden; }
+body {
+  background: var(--earth);
+  color: var(--paper);
+  font-family: ui-rounded, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  user-select:none;
+  -webkit-user-select:none;
+  -webkit-tap-highlight-color:transparent;
+}
+input { user-select:text; -webkit-user-select:text; }
+button, input { font:inherit; }
+button {
+  border:1px solid rgba(253,230,138,.28);
+  border-radius:14px;
+  color:var(--paper);
+  background:linear-gradient(135deg, rgba(245,158,11,.23), rgba(6,95,70,.28));
+  padding:10px 14px;
+  min-height:42px;
+  cursor:pointer;
+  transition:transform .16s, filter .16s, border-color .16s;
+}
+button:hover { filter:brightness(1.18); border-color:rgba(253,230,138,.7); }
+button:active { transform:scale(.96); }
+button:disabled { opacity:.45; cursor:default; }
+#app { position:relative; width:100%; height:100%; overflow:hidden; isolation:isolate; }
+#sky {
+  position:absolute; inset:0; width:100%; height:100%; z-index:-2;
+  background:
+    radial-gradient(ellipse at 50% 100%, rgba(6,95,70,.42), transparent 48%),
+    radial-gradient(ellipse at 48% 55%, rgba(133,66,20,.28), transparent 52%),
+    linear-gradient(180deg,#100c08 0%,#21150b 48%,#302010 100%);
+}
+#grain {
+  position:absolute; inset:0; width:100%; height:100%; z-index:8;
+  pointer-events:none; opacity:.75;
+}
+.glow {
+  position:absolute; width:300px; height:300px; border-radius:50%;
+  background:radial-gradient(circle,rgba(245,158,11,.12),rgba(245,158,11,.04) 35%,transparent 70%);
+  pointer-events:none; z-index:-1;
+}
+#glowA { left:50%; top:20%; transform:translate(-50%,-50%); }
+#glowB { right:-120px; bottom:-110px; background:radial-gradient(circle,rgba(52,211,153,.12),transparent 68%); }
+#home {
+  position:absolute; top:max(10px,env(safe-area-inset-top)); left:12px; z-index:15;
+  padding:8px 12px; min-height:38px; border-radius:20px;
+  background:rgba(28,20,13,.84); backdrop-filter:blur(14px);
+}
+#saveBtn {
+  position:absolute; top:max(10px,env(safe-area-inset-top)); right:12px; z-index:15;
+  padding:8px 12px; min-height:38px; border-radius:20px;
+  background:rgba(28,20,13,.84); backdrop-filter:blur(14px);
+}
+#shell {
+  position:absolute; inset:58px 12px 77px; max-width:850px; margin:auto;
+  display:flex; flex-direction:column; min-height:0;
+}
+#goalbar {
+  flex:none; padding:10px 14px; border:1px solid var(--line); border-radius:17px;
+  background:var(--glass); backdrop-filter:blur(16px); box-shadow:0 10px 30px #0003;
+}
+.goalrow { display:flex; align-items:center; justify-content:space-between; gap:10px; font-size:13px; }
+.progress { height:7px; overflow:hidden; border-radius:9px; background:#100c08; margin-top:8px; }
+#progressFill { height:100%; width:0; border-radius:9px; background:linear-gradient(90deg,var(--gold),var(--sun),var(--mint)); transition:width .35s; }
+#content {
+  min-height:0; flex:1; margin-top:10px; overflow:hidden; position:relative;
+  border:1px solid rgba(253,230,138,.13); border-radius:22px;
+  background:linear-gradient(135deg,rgba(28,20,13,.77),rgba(28,20,13,.57));
+  backdrop-filter:blur(16px); box-shadow:0 14px 50px #0005;
+}
+.page { height:100%; display:none; overflow:hidden; padding:clamp(13px,3vw,24px); }
+.page.active { display:flex; flex-direction:column; }
+h1,h2,h3,p { margin-top:0; }
+h1 { font-size:clamp(22px,5vw,36px); margin-bottom:6px; color:var(--sun); }
+h2 { font-size:clamp(18px,4vw,25px); margin:0 0 8px; color:var(--sun); }
+h3 { font-size:16px; margin:0 0 7px; color:var(--sun); }
+p { line-height:1.55; color:#e8d6ad; }
+.small { font-size:12px; color:var(--muted); }
+.center { text-align:center; }
+#nav {
+  position:absolute; bottom:max(8px,env(safe-area-inset-bottom)); left:10px; right:10px;
+  z-index:15; display:flex; gap:7px; max-width:850px; margin:auto;
+  padding:7px; border:1px solid var(--line); border-radius:20px;
+  background:rgba(28,20,13,.91); backdrop-filter:blur(16px);
+}
+#nav button { flex:1; min-width:0; padding:8px 3px; min-height:47px; font-size:12px; }
+#nav button.active { color:#241609; background:linear-gradient(135deg,var(--sun),var(--gold)); border-color:transparent; font-weight:700; }
+.card {
+  background:linear-gradient(140deg,rgba(245,158,11,.09),rgba(6,95,70,.12));
+  border:1px solid var(--line); border-radius:16px; padding:13px;
+}
+.row { display:flex; gap:9px; align-items:center; flex-wrap:wrap; }
+.between { justify-content:space-between; }
+.flex1 { flex:1; }
+#sanctuaryArt { width:100%; height:min(34vh,235px); min-height:150px; display:block; }
+#sanctuaryText { text-align:center; margin:4px 0 10px; }
+#sanctuaryText strong { font-size:clamp(17px,4vw,24px); color:var(--sun); }
+#gameList { display:flex; gap:7px; flex-wrap:wrap; margin-bottom:9px; }
+#gameList button { flex:1; min-width:calc(50% - 5px); font-size:12px; padding:8px; min-height:38px; }
+#gameArea { flex:1; min-height:0; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; }
+.gameActions { display:flex; gap:8px; justify-content:center; margin-top:9px; }
+#gameStatus { min-height:23px; margin:5px 0; color:var(--mint); font-size:13px; }
+.pyramid { display:flex; flex-direction:column; align-items:center; gap:5px; padding:5px 0; }
+.pyrRow { display:flex; justify-content:center; gap:5px; }
+.orb {
+  width:clamp(26px,7vw,40px); height:clamp(26px,7vw,40px); border-radius:50%;
+  padding:0; min-height:0; border:1px solid rgba(253,230,138,.3);
+  background:radial-gradient(circle at 35% 30%,#8b5522,#29190c 66%);
+}
+.orb.lit {
+  background:radial-gradient(circle at 35% 25%,#fff6c2,#f59e0b 42%,#8a4a08 100%);
+  box-shadow:0 0 18px rgba(245,158,11,.8),0 0 34px rgba(253,230,138,.35);
+}
+input {
+  color:var(--paper); background:#120d08; border:1px solid var(--line);
+  border-radius:12px; padding:10px 12px; outline:none; min-width:0;
+}
+input:focus { border-color:var(--sun); box-shadow:0 0 0 2px #f59e0b22; }
+.whackGrid { display:grid; grid-template-columns:repeat(3,minmax(54px,76px)); gap:8px; }
+.hole {
+  width:clamp(56px,15vw,76px); height:clamp(56px,15vw,76px); min-height:0; border-radius:50%;
+  background:radial-gradient(ellipse at 50% 72%,#090805 0 35%,#4b2a13 37%,#1c140d 66%);
+  position:relative; overflow:hidden;
+}
+.mole {
+  position:absolute; left:50%; top:50%; width:39px; height:38px; transform:translate(-50%,10%);
+  border-radius:48% 48% 42% 42%; background:radial-gradient(circle at 35% 25%,#d7aa68,#79512b 68%,#412915);
+  box-shadow:inset -5px -6px 8px #201308;
+}
+.mole:before,.mole:after {
+  content:""; position:absolute; top:13px; width:4px; height:5px; border-radius:50%; background:#1c140d;
+}
+.mole:before { left:10px; } .mole:after { right:10px; }
+.mole i {
+  position:absolute; top:-6px; left:4px; width:12px; height:12px; border-radius:50%;
+  background:#a87943; border:2px solid #79512b;
+}
+.matrix { display:grid; grid-template-columns:repeat(3,58px); gap:5px; justify-content:center; }
+.matrixCell {
+  width:58px; height:58px; min-height:0; padding:4px; border-radius:9px;
+  background:#171008; display:grid; place-items:center;
+}
+.matrixCell svg { width:42px; height:42px; }
+.options { display:flex; gap:7px; justify-content:center; flex-wrap:wrap; margin-top:8px; }
+.option { width:55px; height:55px; min-height:0; padding:4px; }
+.option svg { width:40px; height:40px; }
+#observatoryContent { flex:1; min-height:0; display:flex; flex-direction:column; justify-content:center; gap:10px; }
+.quote { font-size:clamp(16px,3vw,21px); line-height:1.7; color:#f5e4bd; }
+#toast {
+  position:absolute; left:50%; bottom:86px; transform:translate(-50%,12px);
+  z-index:30; opacity:0; pointer-events:none; padding:10px 16px; border-radius:22px;
+  background:rgba(28,20,13,.96); border:1px solid rgba(253,230,138,.4);
+  color:var(--sun); transition:.25s; text-align:center; max-width:90%;
+}
+#toast.show { opacity:1; transform:translate(-50%,0); }
+#intro {
+  position:absolute; inset:0; z-index:20; display:none; place-items:center; text-align:center;
+  padding:20px; background:radial-gradient(ellipse at 50% 55%,rgba(80,44,13,.45),rgba(12,9,6,.95) 70%);
+}
+#intro.show { display:grid; }
+#lampButton { border:0; padding:0; background:none; min-height:0; }
+#lampButton svg { width:min(44vw,190px); height:min(44vw,190px); filter:drop-shadow(0 0 25px #f59e0b66); }
+#introHint { color:var(--sun); font-size:clamp(18px,4vw,24px); margin-top:8px; }
+#introSub { color:var(--muted); font-size:13px; margin-top:6px; }
+#modal {
+  display:none; position:absolute; inset:0; z-index:40; place-items:center; padding:20px;
+  background:#090704b8; backdrop-filter:blur(8px);
+}
+#modal.show { display:grid; }
+.modalBox { width:min(430px,100%); padding:18px; border-radius:20px; background:#21170d; border:1px solid var(--line); }
+#burst { position:absolute; inset:0; z-index:9; pointer-events:none; }
+@media (max-height:650px) {
+  #shell { inset:52px 10px 68px; }
+  #goalbar { padding:7px 11px; }
+  .page { padding:12px; }
+  #sanctuaryArt { height:26vh; min-height:115px; }
+  #nav button { min-height:42px; }
+}
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="sky"></div><div id="glowA" class="glow"></div><div id="glowB" class="glow"></div>
+  <canvas id="grain"></canvas><canvas id="burst"></canvas>
+  <button id="home">⌂ 首頁</button>
+  <button id="saveBtn">存檔・還原</button>
+
+  <main id="shell">
+    <section id="goalbar">
+      <div class="goalrow">
+        <span id="goalText">今日微光：點亮一顆光珠</span>
+        <span id="goalCount">0 / 5</span>
+      </div>
+      <div class="progress"><div id="progressFill"></div></div>
+    </section>
+
+    <section id="content">
+      <div class="page active" id="page-sanctuary">
+        <div class="row between">
+          <div><h1>曙光聖殿</h1><div class="small">廢墟裡，用思考點亮微光</div></div>
+          <div class="card" style="text-align:center;padding:9px 13px">
+            <div class="small">守住的微光</div><strong id="sparkCount" style="color:var(--sun);font-size:20px">0</strong>
+          </div>
+        </div>
+        <svg id="sanctuaryArt" viewBox="0 0 760 300" role="img" aria-label="晨曦下的溫室、燈火與同行者">
+          <defs>
+            <radialGradient id="sunHalo"><stop stop-color="#fde68a" stop-opacity=".85"/><stop offset=".32" stop-color="#f59e0b" stop-opacity=".27"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient>
+            <linearGradient id="skyGrad" x2="0" y2="1"><stop stop-color="#21140b"/><stop offset=".68" stop-color="#633911"/><stop offset="1" stop-color="#164936"/></linearGradient>
+            <linearGradient id="hill" x2="0" y2="1"><stop stop-color="#176345"/><stop offset="1" stop-color="#092c20"/></linearGradient>
+            <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#f6bd58" stop-opacity=".17"/><stop offset="1" stop-color="#143d2d" stop-opacity=".68"/></linearGradient>
+            <radialGradient id="lampGlow"><stop stop-color="#fff1ae"/><stop offset=".35" stop-color="#f59e0b"/><stop offset="1" stop-color="#a34f0b"/></radialGradient>
+            <filter id="soft"><feGaussianBlur stdDeviation="11"/></filter>
+            <filter id="smallGlow"><feGaussianBlur stdDeviation="3"/></filter>
+          </defs>
+          <rect width="760" height="300" rx="22" fill="url(#skyGrad)"/>
+          <circle cx="392" cy="105" r="100" fill="url(#sunHalo)"/>
+          <circle cx="392" cy="105" r="28" fill="#f9c45e" opacity=".9"/>
+          <path d="M0 205 Q150 135 290 205 T570 190 T760 188 V300 H0Z" fill="#173d2c"/>
+          <path d="M0 233 Q170 176 330 224 T760 215 V300 H0Z" fill="url(#hill)"/>
+          <g opacity=".7" fill="#f4c96f">
+            <circle cx="84" cy="80" r="1.3"/><circle cx="135" cy="54" r="1"/><circle cx="218" cy="96" r="1.5"/>
+            <circle cx="570" cy="62" r="1.2"/><circle cx="647" cy="110" r="1"/><circle cx="690" cy="48" r="1.4"/>
+          </g>
+          <g transform="translate(455 126)">
+            <path d="M0 75 L25 5 Q75 -20 125 5 L150 75 Z" fill="url(#glass)" stroke="#d8a956" stroke-width="3"/>
+            <path d="M25 5L40 75M75 -8V75M125 5L110 75M10 48H140" fill="none" stroke="#d8a956" stroke-opacity=".55" stroke-width="2"/>
+            <path d="M0 75H150" stroke="#f6c96f" stroke-width="4"/>
+            <g fill="#34d399">
+              <path d="M47 74Q34 52 48 42Q59 57 47 74Z"/><path d="M79 74Q68 48 83 38Q94 57 79 74Z"/>
+              <path d="M108 74Q96 53 111 45Q121 59 108 74Z"/>
+            </g>
+          </g>
+          <g transform="translate(315 204)">
+            <path d="M0 58 Q20 13 40 58Z" fill="#3c2717"/><path d="M7 57Q12 25 20 20Q33 27 36 57Z" fill="#89603a"/>
+            <circle cx="21" cy="34" r="10" fill="#c99a60"/>
+            <path d="M8 48Q21 40 34 49L39 75H4Z" fill="#4d371f"/>
+            <path d="M13 33Q21 29 28 33" stroke="#352311" stroke-width="2" fill="none"/>
+            <circle cx="21" cy="48" r="22" fill="#f59e0b" opacity=".18" filter="url(#soft)"/>
+          </g>
+          <g transform="translate(385 220)">
+            <path d="M0 44Q12 10 24 44Z" fill="#3c2717"/><circle cx="12" cy="25" r="8" fill="#b9814a"/>
+            <path d="M3 36Q12 31 21 37L24 58H0Z" fill="#26553b"/>
+          </g>
+          <g fill="#34d399" opacity=".88">
+            <path d="M100 262Q78 230 98 215Q114 236 100 262Z"/><path d="M128 273Q115 237 139 223Q151 250 128 273Z"/>
+            <path d="M682 268Q666 236 685 220Q699 241 682 268Z"/><path d="M716 272Q702 240 723 230Q738 254 716 272Z"/>
+          </g>
+          <g fill="#f7ce71">
+            <circle cx="286" cy="247" r="2"/><circle cx="419" cy="262" r="2"/><circle cx="601" cy="245" r="1.7"/>
+          </g>
+        </svg>
+        <div id="sanctuaryText"><strong>阿拾和明哲，替你留著一盞燈。</strong><div class="small">不用趕路。今天只要一點點，就已經很好。</div></div>
+        <div class="row">
+          <button class="flex1" onclick="openPage('games')">去玩一局，收集微光</button>
+          <button class="flex1" onclick="openPage('observatory')">到觀星台坐一會</button>
+        </div>
+      </div>
+
+      <div class="page" id="page-games">
+        <div class="row between"><div><h2>微光小遊戲</h2><div class="small">慢慢來，試一試也算前進。</div></div><div id="gameReward" class="small">每次完成都會留下微光</div></div>
+        <div id="gameList">
+          <button data-game="orbs">光珠十九粒</button>
+          <button data-game="memory">記數字</button>
+          <button data-game="moles">溫柔打地鼠</button>
+          <button data-game="matrix">瑞文 IQ 矩陣</button>
+        </div>
+        <div class="card" style="flex:1;min-height:0;display:flex;flex-direction:column">
+          <div class="row between"><h3 id="gameTitle">光珠十九粒</h3><span class="small" id="levelLabel">第 1 關</span></div>
+          <div id="gameArea"></div>
+          <div id="gameStatus"></div>
+          <div class="gameActions"><button id="restartGame">🔄 重來</button><button id="nextGame">⏭ 下一關</button></div>
+        </div>
+      </div>
+
+      <div class="page" id="page-garden">
+        <div><h2>回聲溫室</h2><p class="small">把一點委屈交給星塵，讓它在土裡變成新芽。</p></div>
+        <div class="card" style="margin-top:8px">
+          <textarea id="worry" rows="3" maxlength="180" placeholder="想放下的事，可以寫在這裡……" style="width:100%;resize:none;background:#120d08;color:var(--paper);border:1px solid var(--line);border-radius:12px;padding:11px;font:inherit;user-select:text"></textarea>
+          <div class="row between" style="margin-top:8px"><span class="small">內容只留在這部裝置上</span><button id="releaseBtn">化為星塵</button></div>
+        </div>
+        <div class="card" style="margin-top:10px;flex:1;display:flex;flex-direction:column;justify-content:center;text-align:center">
+          <svg viewBox="0 0 240 120" style="width:100%;height:120px">
+            <defs><radialGradient id="flowerGlow"><stop stop-color="#fde68a" stop-opacity=".8"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient></defs>
+            <circle cx="120" cy="57" r="48" fill="url(#flowerGlow)"/>
+            <path d="M120 105V63" stroke="#34d399" stroke-width="4"/>
+            <path d="M120 84Q87 59 91 82Q99 98 120 89M120 76Q151 51 149 74Q144 88 120 83" fill="#065f46" stroke="#34d399" stroke-width="2"/>
+            <g id="flowerHead" transform="translate(120 51)" fill="#f59e0b">
+              <ellipse rx="8" ry="20" cy="-13"/><ellipse rx="8" ry="20" cy="-13" transform="rotate(60)"/><ellipse rx="8" ry="20" cy="-13" transform="rotate(120)"/>
+              <ellipse rx="8" ry="20" cy="-13" transform="rotate(180)"/><ellipse rx="8" ry="20" cy="-13" transform="rotate(240)"/><ellipse rx="8" ry="20" cy="-13" transform="rotate(300)"/>
+              <circle r="8" fill="#fde68a"/>
+            </g>
+          </svg>
+          <div id="gardenMessage" class="quote">溫室裡有位置，給你，也給明天。</div>
+          <div class="small" id="flowerCount">新芽：0</div>
+        </div>
+      </div>
+
+      <div class="page" id="page-observatory">
+        <div class="row between"><div><h2>觀星台</h2><div class="small">今晚不用想通所有事，先歇一會。</div></div><button id="newReflection">換一段星語</button></div>
+        <div id="observatoryContent">
+          <div class="card">
+            <div class="small">一段遠方的年月</div>
+            <div id="reflection" class="quote"></div>
+          </div>
+          <div class="card">
+            <h3>曙光初衷</h3>
+            <p style="margin:0">不是要你變得更強，而是陪你在最暗的時候，找到一個仍願意照顧自己的小理由。</p>
+          </div>
+          <div class="card">
+            <h3>七災年與平安頁</h3>
+            <p style="margin:0">災難的故事提醒我們彼此守望；信仰的文字也可以只是安靜的陪伴。你可以讀，也可以先不讀。</p>
+            <div class="row" style="margin-top:9px"><button onclick="showToast('這裡留給你一段安靜的閱讀時間。')">打開溫柔閱讀</button><span class="small">沒有催促，沒有評分。</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <nav id="nav">
+    <button class="active" data-page="sanctuary">聖殿</button>
+    <button data-page="games">小遊戲</button>
+    <button data-page="garden">溫室</button>
+    <button data-page="observatory">觀星台</button>
+    <button data-page="observatory">靜心</button>
+  </nav>
+
+  <section id="intro">
+    <div>
+      <button id="lampButton" aria-label="輕觸點亮微光">
+        <svg viewBox="0 0 200 200">
+          <defs>
+            <radialGradient id="lampAura"><stop stop-color="#fde68a" stop-opacity=".9"/><stop offset=".28" stop-color="#f59e0b" stop-opacity=".26"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient>
+            <linearGradient id="lampGlass" x2="0" y2="1"><stop stop-color="#fde68a"/><stop offset=".45" stop-color="#f59e0b"/><stop offset="1" stop-color="#8a4a08"/></linearGradient>
+            <filter id="lampBlur"><feGaussianBlur stdDeviation="8"/></filter>
+          </defs>
+          <circle cx="100" cy="93" r="95" fill="url(#lampAura)"/>
+          <circle cx="100" cy="91" r="35" fill="#f59e0b" opacity=".5" filter="url(#lampBlur)"/>
+          <path d="M72 111Q76 76 100 39Q124 76 128 111Z" fill="url(#lampGlass)" stroke="#fde68a" stroke-width="2"/>
+          <path d="M83 111H117L127 145H73Z" fill="#56300f" stroke="#d89427" stroke-width="3"/>
+          <path d="M68 145H132V156H68Z" fill="#26170b" stroke="#d89427" stroke-width="3"/>
+          <path d="M94 109Q92 83 101 63Q111 88 106 109Z" fill="#fff6c5"/>
+          <path d="M90 113Q99 105 110 113" stroke="#fde68a" stroke-width="3" fill="none"/>
+        </svg>
+      </button>
+      <div id="introHint">【輕觸，點亮微光】</div>
+      <div id="introSub">慢慢來，五次輕觸就好</div>
+    </div>
+  </section>
+
+  <div id="toast"></div>
+  <div id="modal">
+    <div class="modalBox">
+      <h2>存檔・還原</h2>
+      <p class="small">進度保存在這部裝置。離開幾天也沒關係，回來時燈仍替你留著。</p>
+      <div class="row">
+        <input id="saveInput" type="text" autocomplete="off" placeholder="貼上存檔內容或輸入暗號" style="flex:1">
+      </div>
+      <div class="row" style="margin-top:10px">
+        <button id="exportSave">複製存檔</button><button id="importSave">還原進度</button><button id="closeModal">關閉</button>
+      </div>
+      <div id="saveMessage" class="small" style="margin-top:9px"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+(() => {
+  "use strict";
+  const KEY = "dawn2_local_save";
+  const state = { sparks:0, flowers:0, completed:0, opened:false, game:"orbs", level:1, streak:0 };
+  let toastTimer, gameTimer, moleTimer, gameData = {};
+  const $ = id => document.getElementById(id);
+  const pages = ["sanctuary","games","garden","observatory"];
+  const save = () => {
+    try { localStorage.setItem(KEY, JSON.stringify(state)); } catch(e) {}
+    updateHud();
+  };
+  const load = () => {
+    try {
+      const s = JSON.parse(localStorage.getItem(KEY) || "null");
+      if (s && typeof s === "object") Object.assign(state, s);
+    } catch(e) {}
+    updateHud();
+  };
+  function updateHud() {
+    $("sparkCount").textContent = state.sparks;
+    $("flowerCount").textContent = "新芽：" + state.flowers;
+    $("goalCount").textContent = Math.min(state.completed,5) + " / 5";
+    $("progressFill").style.width = Math.min(state.completed/5*100,100) + "%";
+    $("goalText").textContent = state.completed >= 5 ? "今日微光：你已經做得很好" : "今日微光：完成一個小小挑戰";
+  }
+  window.openPage = function(name) {
+    if (!pages.includes(name)) return;
+    pages.forEach(p => $("page-"+p).classList.toggle("active", p===name));
+    document.querySelectorAll("#nav button").forEach(b => b.classList.toggle("active", b.dataset.page===name));
+    window.scrollTo(0,0);
+    if (name === "games") renderGame();
+    if (name === "observatory" && !$("reflection").textContent) setReflection();
+  };
+  document.querySelectorAll("#nav button").forEach(b => b.addEventListener("click", () => openPage(b.dataset.page)));
+  $("home").addEventListener("click", () => openPage("sanctuary"));
+  $("saveBtn").addEventListener("click", () => { $("modal").classList.add("show"); $("saveInput").focus(); });
+  $("closeModal").addEventListener("click", () => $("modal").classList.remove("show"));
+  $("modal").addEventListener("click", e => { if (e.target === $("modal")) $("modal").classList.remove("show"); });
+  $("exportSave").addEventListener("click", async () => {
+    const text = btoa(unescape(encodeURIComponent(JSON.stringify(state))));
+    $("saveInput").value = text;
+    try { await navigator.clipboard.writeText(text); $("saveMessage").textContent = "存檔已複製。"; }
+    catch(e) { $("saveMessage").textContent = "已放入上方欄位，長按即可複製。"; }
+  });
+  $("importSave").addEventListener("click", () => {
+    const v = $("saveInput").value.trim();
+    if (v === "GT20271001") { state.sparks = Math.max(state.sparks,50); state.completed = Math.max(state.completed,3); save(); $("saveMessage").textContent="微光回來了。"; return; }
+    if (v === "GT20271002") { state.sparks=99; state.flowers=12; state.completed=5; state.opened=true; save(); $("saveMessage").textContent="溫室與聖殿都已點亮。"; return; }
+    if (v === "greatreset") {
+      Object.assign(state,{sparks:0,flowers:0,completed:0,opened:true,game:"orbs",level:1,streak:0});
+      save(); renderGame(); $("saveMessage").textContent="一切安靜地重新開始了。"; return;
+    }
+    try {
+      const data = JSON.parse(decodeURIComponent(escape(atob(v))));
+      if (!data || typeof data !== "object") throw new Error();
+      Object.assign(state, data); save(); renderGame();
+      $("saveMessage").textContent="進度已還原，歡迎回來。";
+    } catch(e) { $("saveMessage").textContent="這段內容讀不到；你可以再試一次。"; }
+  });
+
+  function showToast(msg) {
+    const t=$("toast"); t.textContent=msg; t.classList.add("show");
+    clearTimeout(toastTimer); toastTimer=setTimeout(()=>t.classList.remove("show"),2400);
+  }
+  function reward(msg) {
+    state.sparks++; state.completed++; save();
+    showToast(msg || "一點微光，已經留在你身邊。");
+    if (state.completed % 5 === 0) burst();
+  }
+  function burst() {
+    const c=$("burst"), ctx=c.getContext("2d");
+    c.width=innerWidth; c.height=innerHeight;
+    const parts=Array.from({length:90},()=>({x:c.width/2,y:c.height*.48,vx:(Math.random()-.5)*8,vy:(Math.random()-.65)*8,r:1+Math.random()*3,a:1}));
+    let frame=0;
+    (function draw(){
+      ctx.clearRect(0,0,c.width,c.height);
+      parts.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.045;p.a-=.012;ctx.globalAlpha=Math.max(0,p.a);ctx.fillStyle=Math.random()>.4?"#fde68a":"#34d399";ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fill();});
+      ctx.globalAlpha=1; if (++frame<90) requestAnimationFrame(draw); else ctx.clearRect(0,0,c.width,c.height);
+    })();
+    document.body.animate([{transform:"translateX(0)"},{transform:"translateX(-3px)"},{transform:"translateX(3px)"},{transform:"translateX(0)"}],{duration:180});
+  }
+
+  let taps=0;
+  const intro = $("intro");
+  try { if (!JSON.parse(localStorage.getItem(KEY) || "null")?.opened) intro.classList.add("show"); } catch(e) { intro.classList.add("show"); }
+  $("lampButton").addEventListener("click", () => {
+    taps++;
+    $("introSub").textContent = taps < 5 ? `微光正在醒來：${taps} / 5` : "霧散了，這裡有人陪你。";
+    $("lampButton").style.transform = `scale(${1 + Math.min(taps,5)*.025})`;
+    $("glowA").style.opacity = String(.4 + taps*.12);
+    if (taps >= 5) {
+      state.opened=true; save();
+      $("introHint").textContent="阿拾輕聲說：「辛苦了，先在這裡歇一歇。」";
+      $("introSub").textContent="明哲替你把溫室的燈也打開了。";
+      setTimeout(()=>intro.classList.remove("show"),1900);
+    }
+  });
+
+  const gameNames={orbs:"光珠十九粒",memory:"記數字",moles:"溫柔打地鼠",matrix:"瑞文 IQ 矩陣"};
+  document.querySelectorAll("#gameList button").forEach(b=>b.addEventListener("click",()=>{state.game=b.dataset.game;state.level=1;renderGame();}));
+  $("restartGame").addEventListener("click",()=>{state.level=1;renderGame();});
+  $("nextGame").addEventListener("click",()=>{state.level++;renderGame();});
+  function renderGame() {
+    clearInterval(gameTimer); clearTimeout(moleTimer);
+    const area=$("gameArea"); area.innerHTML=""; $("gameTitle").textContent=gameNames[state.game]; $("levelLabel").textContent="第 "+state.level+" 關"; $("gameStatus").textContent="";
+    if (state.game==="orbs") {
+      const wrap=document.createElement("div"); wrap.className="pyramid";
+      const sizes=[1,3,5,5,5]; let idx=0;
+      sizes.forEach(n=>{const row=document.createElement("div");row.className="pyrRow";for(let i=0;i<n;i++){const b=document.createElement("button");b.className="orb";b.setAttribute("aria-label","光珠");b.addEventListener("click",()=>{if(b.classList.contains("lit"))return;b.classList.add("lit");state.streak++; if(state.streak%10===0)burst(); if(++idx>=19){$("gameStatus").textContent="十九顆光珠都亮了，這份耐心真好。";reward("十九點微光，替你照亮了路。");}});row.appendChild(b);}wrap.appendChild(row);});
+      area.appendChild(wrap); $("gameStatus").textContent="輕觸光珠，一次點亮一顆。";
+    } else if (state.game==="memory") {
+      area.innerHTML='<div class="small">準備好再按開始。數字只會出現一會兒。</div><div id="numberShow" style="font-size:clamp(34px,9vw,54px);color:var(--sun);min-height:62px;padding:7px"></div><div class="row" style="justify-content:center"><button id="startMemory">▶ 開始</button><input id="memoryInput" inputmode="numeric" placeholder="輸入數字" style="width:120px;display:none"><button id="sendMemory" style="display:none">送出</button></div>';
+      $("startMemory").onclick=()=>{
+        const digits=Math.min(3+Math.floor((state.level-1)/2),7), num=String(Math.floor(Math.random()*Math.pow(10,digits))).padStart(digits,"0");
+        $("numberShow").textContent=num; $("memoryInput").style.display="none";$("sendMemory").style.display="none";
+        setTimeout(()=>{if(!$("numberShow"))return;$("numberShow").textContent="";$("memoryInput").style.display="inline-block";$("sendMemory").style.display="inline-block";$("memoryInput").focus();$("gameStatus").textContent="想起來了嗎？慢慢輸入。";},1100+digits*350);
+        const submit=()=>{if($("memoryInput").value===num){$("gameStatus").textContent="答對了，記憶也可以很溫柔。";reward("你把一串微光好好收住了。");}else{$("gameStatus").textContent="沒關係，這一局也算練習。再來一次吧。";}};
+        $("sendMemory").onclick=submit;$("memoryInput").onkeydown=e=>{if(e.key==="Enter")submit();};
+      };
+    } else if (state.game==="moles") {
+      area.innerHTML='<div class="small" style="margin-bottom:8px">輕觸冒出來的地鼠，沒有扣分。</div><div class="whackGrid" id="whackGrid"></div><div class="small" style="margin-top:7px">抓到：<span id="moleScore">0</span> / 5</div>';
+      let score=0, current=-1, ticks=0;
+      const grid=$("whackGrid");
+      for(let i=0;i<9;i++){const b=document.createElement("button");b.className="hole";b.onclick=()=>{if(i!==current)return;score++;$("moleScore").textContent=score;b.innerHTML="";current=-1;if(score>=5){clearInterval(gameTimer);$("gameStatus").textContent="地鼠也跟你說：做得好。";reward("溫柔的手，也能找到小小的快樂。");}};grid.appendChild(b);}
+      gameTimer=setInterval(()=>{if(score>=5)return;grid.querySelectorAll(".hole").forEach(x=>x.innerHTML="");current=Math.floor(Math.random()*9);grid.children[current].innerHTML='<span class="mole"><i></i></span>';ticks++;},Math.max(600,1050-state.level*30));
+    } else {
+      renderMatrix(area);
+    }
+  }
+  function shapeSvg(kind, rot, fill="#f59e0b") {
+    let shape="";
+    if(kind===0) shape='<circle cx="25" cy="25" r="15"/>';
+    if(kind===1) shape='<rect x="11" y="11" width="28" height="28" rx="2"/>';
+    if(kind===2) shape='<path d="M25 7L44 41H6Z"/>';
+    if(kind===3) shape='<path d="M25 5L30 18L44 14L37 26L46 35L32 34L25 46L19 33L5 37L13 25L5 15L20 17Z"/>';
+    if(kind===4) shape='<path d="M25 7L43 25L25 43L7 25Z"/>';
+    return `<svg viewBox="0 0 50 50"><g transform="rotate(${rot} 25 25)" fill="${fill}" stroke="#fde68a" stroke-width="1.4">${shape}</g></svg>`;
+  }
+  function renderMatrix(area) {
+    const seed=state.level*37+11, type=seed%5, rot=(seed%4)*30, fill=seed%2?"#34d399":"#f59e0b";
+    const cell=(k,r,f)=>`<div class="matrixCell">${shapeSvg(k,r,f)}</div>`;
+    const html=`<div class="small">找出規律，選擇下一格。</div><div class="matrix" style="margin-top:8px">
+      ${cell(type,rot,fill)}${cell(type,(rot+30)%360,fill)}${cell(type,(rot+60)%360,fill)}
+      ${cell(type,(rot+90)%360,fill)}${cell(type,(rot+120)%360,fill)}${cell(type,(rot+150)%360,fill)}
+      ${cell(type,(rot+180)%360,fill)}${cell(type,(rot+210)%360,fill)}<div class="matrixCell" style="border:1px dashed #f59e0b88;color:var(--sun);font-size:22px">?</div>
+    </div><div class="options" id="matrixOptions"></div>`;
+    area.innerHTML=html;
+    const correctRot=(rot+240)%360, correct=state.level%3;
+    const choices=[0,1,2].map((_,i)=>({i,rot:i===correct?correctRot:(correctRot+30+30*i)%360}));
+    choices.forEach((o,i)=>{
+      const b=document.createElement("button");b.className="option";b.innerHTML=shapeSvg(type,o.rot,fill);
+      b.onclick=()=>{if(i===correct){$("gameStatus").textContent="規律被你看見了。";reward("思考讓一格暗處亮了起來。");}else{$("gameStatus").textContent="差一點也沒關係，再觀察一次。";}};
+      $("matrixOptions").appendChild(b);
+    });
+  }
+
+  const thoughts=[
+    "很久以前，有人也在漫長的夜裡守著一盞燈。他不知道天亮幾時來，只知道今晚先讓火不要熄。",
+    "一座舊城曾經歷過缺糧與風雨。留下來的，不只是石牆，還有互相分一口熱湯的人。",
+    "在遙遠的年代，旅人靠星光辨認方向。星星沒有替他走路，卻讓他知道自己並非全然迷失。",
+    "某個時代的災厄讓許多生活改變；後來的人把彼此照顧的故事，一代一代傳了下來。",
+    "也許明天仍有難處，但一個人的重量可以被分擔。此刻，你只需要把呼吸放慢一點。"
+  ];
+  function setReflection(){ $("reflection").textContent=thoughts[Math.floor(Math.random()*thoughts.length)]; }
+  $("newReflection").addEventListener("click",setReflection);
+  $("releaseBtn").addEventListener("click",()=>{
+    const text=$("worry").value.trim();
+    if(!text){showToast("可以先寫一小句，也可以只是休息。");return;}
+    $("worry").value="";state.flowers++;state.sparks++;save();
+    $("gardenMessage").textContent="謝謝你把它交給星塵。它沒有消失，但你不必獨自捧著。";
+    burst();showToast("星塵落進溫室，新芽醒來了。");
+  });
+
+  const canvas=$("grain"), ctx=canvas.getContext("2d"); let dust=[];
+  function resize(){canvas.width=innerWidth*devicePixelRatio;canvas.height=innerHeight*devicePixelRatio;canvas.style.width=innerWidth+"px";canvas.style.height=innerHeight+"px";ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);}
+  addEventListener("resize",resize);resize();
+  for(let i=0;i<42;i++)dust.push({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*1.5+.4,v:Math.random()*.23+.08,a:Math.random()*.42+.12});
+  function animate(){
+    ctx.clearRect(0,0,innerWidth,innerHeight);
+    dust.forEach(p=>{p.y-=p.v;p.x+=Math.sin(p.y*.012)*.16;if(p.y<-5){p.y=innerHeight+5;p.x=Math.random()*innerWidth;}ctx.globalAlpha=p.a;ctx.fillStyle="#f8cb70";ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fill();});
+    ctx.globalAlpha=1;requestAnimationFrame(animate);
+  } animate();
+
+  load();
+  if(state.opened) intro.classList.remove("show");
+  renderGame();
+})();
+</script>
+</body>
+</html>
