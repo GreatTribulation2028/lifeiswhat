@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>《曙光聖殿 2.0》暖心故事畫廊 — 廢墟裡，用思考點亮微光</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  body {
+    background: radial-gradient(circle at top, #241b13 0%, #14100d 55%, #0e0b09 100%);
+    color: #f6ecdc;
+    font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang HK", sans-serif;
+    min-height: 100dvh;
+    padding-bottom: 84px;
+    line-height: 1.65;
+  }
+  button { -webkit-user-select: none; user-select: none; cursor: pointer; font-family: inherit; }
+  .wrap { max-width: 560px; margin: 0 auto; padding: 18px 14px 20px; }
+  .hero-header {
+    text-align: center;
+    padding: 18px 14px 20px;
+    border-radius: 18px;
+    background: linear-gradient(160deg, rgba(246,201,120,.12), rgba(62,184,132,.07));
+    border: 1px solid rgba(246,201,120,.26);
+    margin-bottom: 16px;
+  }
+  .hero-header h1 { font-size: 21px; color: #f8cf82; letter-spacing: 1.2px; margin-bottom: 6px; }
+  .slogan { font-size: 14px; color: #8be4b8; font-weight: 600; margin-bottom: 8px; }
+  .greeting { font-size: 13px; color: #dacbb4; max-width: 440px; margin: 0 auto; }
+  .audio-bar {
+    display: flex; align-items: center; justify-content: space-between; gap: 6px; flex-wrap: wrap;
+    background: rgba(30,23,18,.92);
+    border: 1px solid rgba(246,201,120,.22);
+    border-radius: 14px;
+    padding: 9px 12px;
+    margin-bottom: 16px;
+  }
+  .audio-bar button {
+    background: rgba(246,201,120,.14); color: #f9d896; border: 1px solid rgba(246,201,120,.3);
+    border-radius: 10px; padding: 6px 11px; font-size: 13px; font-weight: 600;
+  }
+  .audio-bar button:active { transform: scale(.96); }
+  .track-name { font-size: 12px; color: #cbbba3; flex: 1; min-width: 110px; text-align: center; }
+  .tabs {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 18px;
+    position: sticky; top: 8px; z-index: 20;
+    background: rgba(20,16,13,.88); backdrop-filter: blur(10px);
+    padding: 6px; border-radius: 14px; border: 1px solid rgba(246,201,120,.2);
+  }
+  .tab-btn {
+    padding: 10px 8px; border-radius: 10px; border: none;
+    background: transparent; color: #c9b9a3; font-size: 14px; font-weight: 600;
+  }
+  .tab-btn.active {
+    background: linear-gradient(135deg, rgba(246,201,120,.26), rgba(98,214,159,.18));
+    color: #fff2d6; border: 1px solid rgba(246,201,120,.4);
+  }
+  .section { display: none; }
+  .section.active { display: block; }
+  .card {
+    background: rgba(30,23,18,.94);
+    border: 1px solid rgba(246,201,120,.22);
+    border-radius: 18px;
+    overflow: hidden;
+    margin-bottom: 22px;
+    box-shadow: 0 14px 36px rgba(0,0,0,.48);
+  }
+  .img-wrap { position: relative; cursor: zoom-in; background: #1a1410; }
+  .img-wrap img { width: 100%; display: block; height: auto; }
+  .zoom-hint {
+    position: absolute; right: 10px; bottom: 10px;
+    font-size: 11px; padding: 4px 10px; border-radius: 99px;
+    background: rgba(18,14,11,.74); color: #f6d598; border: 1px solid rgba(246,201,120,.32);
+  }
+  .meta { padding: 15px 16px 18px; }
+  .badge {
+    display: inline-block; font-size: 11px; padding: 3px 10px; border-radius: 99px;
+    background: rgba(98,214,159,.14); color: #82e3b4; border: 1px solid rgba(98,214,159,.32);
+    margin-bottom: 8px;
+  }
+  .meta h2 { font-size: 17px; color: #f9d896; margin-bottom: 8px; }
+  .quote {
+    font-size: 14px; color: #ffe8ba; font-style: normal;
+    padding: 9px 12px; margin-bottom: 10px;
+    border-left: 3px solid #f0b85c;
+    background: rgba(246,201,120,.08);
+    border-radius: 0 10px 10px 0;
+  }
+  .story { font-size: 13.5px; color: #d8cab6; text-align: justify; }
+  .lightbox {
+    display: none; position: fixed; inset: 0; z-index: 999;
+    background: rgba(10,8,6,.95); backdrop-filter: blur(8px);
+    flex-direction: column; align-items: center; justify-content: center; padding: 16px;
+  }
+  .lightbox.open { display: flex; }
+  .lightbox img { max-width: 100%; max-height: 84dvh; border-radius: 12px; box-shadow: 0 16px 48px rgba(0,0,0,.7); }
+  .lb-cap { margin-top: 12px; color: #f6d598; font-size: 14px; }
+  .lb-close { margin-top: 8px; font-size: 12px; color: #b7a690; }
+  .footer-nav {
+    position: fixed; bottom: 0; left: 0; right: 0;
+    background: rgba(20,16,13,.94); backdrop-filter: blur(10px);
+    border-top: 1px solid rgba(246,201,120,.2);
+    display: flex; justify-content: center; gap: 14px; padding: 10px 14px;
+  }
+  .footer-nav a {
+    color: #e6d4b8; text-decoration: none; font-size: 13px; padding: 6px 12px;
+    border-radius: 10px; background: rgba(246,201,120,.1); border: 1px solid rgba(246,201,120,.22);
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero-header">
+    <h1>《曙光聖殿 2.0》暖心故事畫廊</h1>
+    <div class="slogan">廢墟裡，用思考點亮微光</div>
+    <p class="greeting">外面的風很大。先別想明天的事，呢度冇計時、冇考核、冇催促——打開柔音，慢慢認識這 8 位陪你等天光的同行者。</p>
+  </header>
+
+  <div class="audio-bar">
+    <button id="playBtn" onclick="toggleAudio()">▶ 播柔音</button>
+    <button onclick="nextTrack()">⏭ 換曲</button>
+    <span class="track-name" id="trackName">柔和背景音樂（已靜音待機）</span>
+    <button onclick="adjVol(-0.05)">−</button>
+    <span id="volLabel" style="font-size:12px;color:#f6d598;min-width:34px;text-align:center;">45%</span>
+    <button onclick="adjVol(0.05)">＋</button>
+  </div>
+
+  <nav class="tabs">
+    <button class="tab-btn active" id="tabH" onclick="switchTab('heroes')">🌿 8 位同行者故事</button>
+    <button class="tab-btn" id="tabS" onclick="switchTab('scenes')">🌅 世界重生畫卷 (4)</button>
+  </nav>
+
+  <section id="sec-heroes" class="section active">
+    
+    <article class="card">
+      <div class="img-wrap" onclick="openZoom('assets/art_v2/hero1_dawn_guide.webp', '01・晨曦引路人・林曦')">
+        <img src="assets/art_v2/hero1_dawn_guide.webp" alt="01・晨曦引路人・林曦" loading="lazy">
+        <span class="zoom-hint">🔍 點圖全屏細賞</span>
+      </div>
+      <div class="meta">
+        <div class="badge">重建建築師｜全隊基礎共鳴 +10% · 250.4 KB 高清</div>
+        <h2>01・晨曦引路人・林曦</h2>
+        <blockquote class="quote">「大廈塌了可以重畫藍圖；只要你仲喺度，呢個世界就未算輸晒。」</blockquote>
+        <p class="story">林曦曾經係最前途無量嘅年輕建築師，一場金融風暴令公司清盤、心血一夜歸零。佢試過對住空蕩蕩嘅畫板發呆成個月，直到某個凌晨喺廢墟磚縫見到一束晨光。佢將碎裂嘅量尺重鑄成金色星盤——唔再起冰冷摩天樓，而係幫每一個失去方向嘅人，畫返一座遮風擋雨嘅小避難所。</p>
+      </div>
+    </article>
+    <article class="card">
+      <div class="img-wrap" onclick="openZoom('assets/art_v2/hero2_tide_dreamweaver.webp', '02・潮痕織夢師・瑟芙')">
+        <img src="assets/art_v2/hero2_tide_dreamweaver.webp" alt="02・潮痕織夢師・瑟芙" loading="lazy">
+        <span class="zoom-hint">🔍 點圖全屏細賞</span>
+      </div>
+      <div class="meta">
+        <div class="badge">豎琴療癒師｜專注與情緒減壓 +15% · 292.8 KB 高清</div>
+        <h2>02・潮痕織夢師・瑟芙</h2>
+        <blockquote class="quote">「今晚個腦停唔落嚟唔緊要，閉上眼聽三下弦聲，其他事聽朝先算。」</blockquote>
+        <p class="story">瑟芙經歷過漫長嘅家庭冷戰與失眠，最明白「明明好攰、但個腦仲不斷重播傷痛」嘅煎熬。佢用廢墟拾返嚟嘅舊木同翡翠光絲造咗一把手豎琴。佢從來唔會催你「快啲振作」，只係喺你最崩潰嗰晚坐喺旁邊輕輕彈奏，等你心跳慢慢由急促返到平穩。</p>
+      </div>
+    </article>
+    <article class="card">
+      <div class="img-wrap" onclick="openZoom('assets/art_v2/hero3_balance_keeper.webp', '03・衡金守藏者・羅恩')">
+        <img src="assets/art_v2/hero3_balance_keeper.webp" alt="03・衡金守藏者・羅恩" loading="lazy">
+        <span class="zoom-hint">🔍 點圖全屏細賞</span>
+      </div>
+      <div class="meta">
+        <div class="badge">止損守帳師｜資源保護與反擊 +12% · 228.6 KB 高清</div>
+        <h2>03・衡金守藏者・羅恩</h2>
+        <blockquote class="quote">「借出去收唔返嘅錢、俾人拖嘅糧、被騙走嘅積蓄，唔係你嘅錯。先止血，再慢慢拎返屬於你嘅底氣。」</blockquote>
+        <p class="story">羅恩曾經因為信任錯人而背上巨債，連最基本嘅生活尊嚴都差啲失守。佢深知「睇住銀包歸零」嗰種窒息感，所以立下鐵規：守住每一分餘糧，永遠留半口氣俾自己喘息。佢手中嘅青銅天平從唔量度人嘅身家，只提醒你——你嘅價值，遠遠大過銀行戶口上嗰行數字。</p>
+      </div>
+    </article>
+    <article class="card">
+      <div class="img-wrap" onclick="openZoom('assets/art_v2/hero4_stargazer_elder.webp', '04・靜鐘觀星者・艾妲')">
+        <img src="assets/art_v2/hero4_stargazer_elder.webp" alt="04・靜鐘觀星者・艾妲" loading="lazy">
+        <span class="zoom-hint">🔍 點圖全屏細賞</span>
+      </div>
+      <div class="meta">
+        <div class="badge">從容長者｜思考從容時間 +20% · 234.7 KB 高清</div>
+        <h2>04・靜鐘觀星者・艾妲</h2>
+        <blockquote class="quote">「後生仔女總係嫌自己慢，婆婆同你講呀——花開有快有慢，行得慢一樣會到終點。」</blockquote>
+        <p class="story">艾妲婆婆經歷過半個世紀嘅起起跌跌，佢最心痛呢個時代逼到人人連呼吸都要計時。佢將自己塊黃銅舊懷錶嘅倒數針拆走，換成柔和嘅星光指針。喺佢身邊冇「逾時扣分」、冇催促，無論係銀髮長者定係前額葉透支嘅上班族，都可以按自己最舒服嘅步調，慢慢諗、慢慢行。</p>
+      </div>
+    </article>
+    <article class="card">
+      <div class="img-wrap" onclick="openZoom('assets/art_v2/hero5_light_caretaker.webp', '05・棲光養護者・恩雅')">
+        <img src="assets/art_v2/hero5_light_caretaker.webp" alt="05・棲光養護者・恩雅" loading="lazy">
+        <span class="zoom-hint">🔍 點圖全屏細賞</span>
+      </div>
+      <div class="meta">
+        <div class="badge">溫室草藥看護｜失誤溫柔護盾 +18% · 252.5 KB 高清</div>
+        <h2>05・棲光養護者・恩雅</h2>
+        <blockquote class="quote">「你成日忙住照顧屋企、頂住所有壓力，今晚輪到我幫你捧住盞燈，你放心抖一陣。」</blockquote>
+        <p class="story">恩雅曾經係長年透支嘅照顧者，習慣把所有眼淚吞落肚、對所有人講「我冇事」。直到有一日病倒，佢先明白「連燈油都燒乾嘅人，係照唔亮任何人嘅」。佢親手喺廢墟築起玻璃溫室，用琥珀心火琉璃瓶養住一株永不枯萎嘅翡翠嫩芽——專為每一個默默硬撐太耐嘅靈魂留一份暖意。</p>
+      </div>
+    </article>
+    <article class="card">
+      <div class="img-wrap" onclick="openZoom('assets/art_v2/hero6_zero_navigator.webp', '06・定界破局者・祁洛')">
+        <img src="assets/art_v2/hero6_zero_navigator.webp" alt="06・定界破局者・祁洛" loading="lazy">
+        <span class="zoom-hint">🔍 點圖全屏細賞</span>
+      </div>
+      <div class="meta">
+        <div class="badge">零點領航員｜反應與破局暴擊 +15% · 232.8 KB 高清</div>
+        <h2>06・定界破局者・祁洛</h2>
+        <blockquote class="quote">「霧太大睇唔到成條路唔緊要，我哋先照清腳前嗰三步。」</blockquote>
+        <p class="story">祁洛畢業就撞正經濟寒冬，寄過幾百封求職信石沉大海，覺得成個人生被按咗暫停鍵。後來佢學會將龐大到令人窒息嘅未來，拆成每日一盞細小但清晰嘅微光。佢手中嘅零點稜鏡羅盤，專幫迷惘到唔知聽日點行嘅人，喺混亂雜訊入面切出一條乾淨安靜嘅方向。</p>
+      </div>
+    </article>
+    <article class="card">
+      <div class="img-wrap" onclick="openZoom('assets/art_v2/hero7_scavenger.webp', '07・廢墟拾光者・阿拾')">
+        <img src="assets/art_v2/hero7_scavenger.webp" alt="07・廢墟拾光者・阿拾" loading="lazy">
+        <span class="zoom-hint">🔍 點圖全屏細賞</span>
+      </div>
+      <div class="meta">
+        <div class="badge">逆境拾荒者｜前弱後強・財富後期爆發 · 258.3 KB 高清</div>
+        <h2>07・廢墟拾光者・阿拾</h2>
+        <blockquote class="quote">「你盞燈著咗呀？我喺隔離凍咗成晚，可唔可以借少少光暖下手？……聽講最碎嘅瓦礫底下，往往藏住最靚嘅晶石。」</blockquote>
+        <p class="story">阿拾一無所有咁喺廢墟長大，見盡破產、欠薪、被騙、流離失所嘅人。初期佢攻擊最弱、裝備最舊，但佢有一雙唔會放棄嘅眼——別人當垃圾丟低嘅碎片，佢一塊一塊執起、打磨、積存。時間越長，佢帶嚟嘅回報與希望越驚人，提醒每一個跌到谷底嘅人：低谷唔係終點，係厚積薄發嘅起點。</p>
+      </div>
+    </article>
+    <article class="card">
+      <div class="img-wrap" onclick="openZoom('assets/art_v2/hero8_dawn_walker.webp', '08・重光行者・晏川')">
+        <img src="assets/art_v2/hero8_dawn_walker.webp" alt="08・重光行者・晏川" loading="lazy">
+        <span class="zoom-hint">🔍 點圖全屏細賞</span>
+      </div>
+      <div class="meta">
+        <div class="badge">更生同行者｜逆境蓄勢・破暗光浪 · 207.7 KB 高清</div>
+        <h2>08・重光行者・晏川</h2>
+        <blockquote class="quote">「無論過去背過幾重嘅冤屈、坐過幾凍嘅長夜，行出陰影嘅第一步，天光就已經喺你前面等緊你。」</blockquote>
+        <p class="story">晏川曾經身陷漫長漆黑嘅高牆與誤解之中，被世界遺忘、被標籤、連自己都差啲唔再相信重見天日嘅可能。出嚟嗰朝，佢冇怨毒、冇張揚，只係靜靜拎起一支暖光木燈杖，向住朝霞一步步穩穩咁行。佢存在嘅唯一意義，就係接住每一個受過冤屈、跌過大跤、以為自己再冇資格重新開始嘅人——喺曙光聖殿，你永遠有位坐。</p>
+      </div>
+    </article>
+  </section>
+
+  <section id="sec-scenes" class="section">
+    
+    <article class="card">
+      <div class="img-wrap" onclick="openZoom('assets/art_v2/stage1_ash_ember.webp', '灰燼微光廢墟')">
+        <img src="assets/art_v2/stage1_ash_ember.webp" alt="灰燼微光廢墟" loading="lazy">
+        <span class="zoom-hint">🔍 點圖全屏細賞</span>
+      </div>
+      <div class="meta">
+        <div class="badge">世界階段 I｜開場 0–30 秒 · 147.7 KB 高清</div>
+        <h2>灰燼微光廢墟</h2>
+        <p class="story">凌晨三點半，外面的風很大。廢墟石階上一盞暖琥珀油燈，悄悄照亮石縫間第一株翡翠嫩芽。你輕輕按一下，火苗便會長大一分。</p>
+      </div>
+    </article>
+    <article class="card">
+      <div class="img-wrap" onclick="openZoom('assets/art_v2/stage4_greenhouse.webp', '溫室藤蔓初醒')">
+        <img src="assets/art_v2/stage4_greenhouse.webp" alt="溫室藤蔓初醒" loading="lazy">
+        <span class="zoom-hint">🔍 點圖全屏細賞</span>
+      </div>
+      <div class="meta">
+        <div class="badge">世界階段 IV｜中期復甦 · 237.7 KB 高清</div>
+        <h2>溫室藤蔓初醒</h2>
+        <p class="story">當你一關一關走過、把心事化為星塵，冰冷的斷壁殘垣長出翡翠藤蔓與向日葵，陽光穿透玻璃穹頂，廢墟變成會呼吸的療癒溫室。</p>
+      </div>
+    </article>
+    <article class="card">
+      <div class="img-wrap" onclick="openZoom('assets/art_v2/stage7_dawn_sanctuary.webp', '萬象曙光草原')">
+        <img src="assets/art_v2/stage7_dawn_sanctuary.webp" alt="萬象曙光草原" loading="lazy">
+        <span class="zoom-hint">🔍 點圖全屏細賞</span>
+      </div>
+      <div class="meta">
+        <div class="badge">世界階段 VII｜終階聖殿 · 237.0 KB 高清</div>
+        <h2>萬象曙光草原</h2>
+        <p class="story">曾經滿目瘡痍的巨塔，終被青綠林冠、清澈溪流與金色朝霞擁抱。所有走過的低谷，原來都在替這座聖殿蓄光。</p>
+      </div>
+    </article>
+    <article class="card">
+      <div class="img-wrap" onclick="openZoom('assets/art_v2/scene_observatory_radio.webp', '深夜電台與逐節微光')">
+        <img src="assets/art_v2/scene_observatory_radio.webp" alt="深夜電台與逐節微光" loading="lazy">
+        <span class="zoom-hint">🔍 點圖全屏細賞</span>
+      </div>
+      <div class="meta">
+        <div class="badge">特別場景｜觀星台・深夜電台 · 223.7 KB 高清</div>
+        <h2>深夜電台與逐節微光</h2>
+        <p class="story">搭載未來 3–5 分鐘粵語暖心讀稿的靜心露台。一杯熱茶、一部暖黃真空管電台，陪失眠與疲憊的靈魂靜靜走過長夜。</p>
+      </div>
+    </article>
+  </section>
+</div>
+
+<div class="lightbox" id="lb" onclick="closeZoom()">
+  <img id="lbImg" src="" alt="">
+  <div class="lb-cap" id="lbCap"></div>
+  <div class="lb-close">輕觸畫面任意處返回</div>
+</div>
+
+<footer class="footer-nav">
+  <a href="../dawn/">🏠 原版曙光 V1</a>
+  <a href="../GoodNews.html">🕊 福音微光</a>
+  <a href="../timeline04.html">📜 七災年研讀</a>
+</footer>
+
+<script>
+const TRACKS = [
+  ['微光竹笛', 'audio/drv_02.mp3'], ['晨露豎琴', 'audio/drv_03.mp3'],
+  ['暖燈鋼琴', 'audio/drv_04.mp3'], ['靜夜弦語', 'audio/drv_06.mp3'],
+  ['溫室微風', 'audio/drv_08.mp3'], ['破曉長笛', 'audio/drv_10.mp3'],
+  ['曙光交響 I', 'audio/orch_01.mp3'], ['曙光交響 II', 'audio/orch_02.mp3'],
+  ['曙光交響 III', 'audio/orch_03.mp3'], ['曙光交響 IV', 'audio/orch_04.mp3'],
+  ['曙光交響 V', 'audio/orch_05.mp3'], ['曙光交響 VI', 'audio/orch_06.mp3']
+];
+let idx = 0, vol = 0.45, playing = false;
+const aud = new Audio();
+aud.volume = vol;
+aud.addEventListener('ended', () => nextTrack(true));
+
+function updateAudioUI() {
+  document.getElementById('playBtn').textContent = playing ? '⏸ 暫停' : '▶ 播柔音';
+  document.getElementById('trackName').textContent = playing ? ('♪ ' + TRACKS[idx][0]) : '柔和背景音樂（已暫停）';
+  document.getElementById('volLabel').textContent = Math.round(vol * 100) + '%';
+}
+function toggleAudio() {
+  if (playing) { aud.pause(); playing = false; updateAudioUI(); return; }
+  if (!aud.src) aud.src = TRACKS[idx][1];
+  aud.volume = vol;
+  aud.play().then(() => { playing = true; updateAudioUI(); }).catch(() => {});
+}
+function nextTrack(auto) {
+  idx = (idx + 1) % TRACKS.length;
+  aud.src = TRACKS[idx][1];
+  aud.volume = vol;
+  if (playing || auto) { aud.play().then(() => { playing = true; updateAudioUI(); }).catch(() => {}); }
+  else updateAudioUI();
+}
+function adjVol(d) {
+  vol = Math.max(0, Math.min(1, Math.round((vol + d) * 20) / 20));
+  aud.volume = vol;
+  updateAudioUI();
+}
+function switchTab(which) {
+  document.getElementById('sec-heroes').classList.toggle('active', which === 'heroes');
+  document.getElementById('sec-scenes').classList.toggle('active', which === 'scenes');
+  document.getElementById('tabH').classList.toggle('active', which === 'heroes');
+  document.getElementById('tabS').classList.toggle('active', which === 'scenes');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+function openZoom(src, cap) {
+  document.getElementById('lbImg').src = src;
+  document.getElementById('lbCap').textContent = cap;
+  document.getElementById('lb').classList.add('open');
+}
+function closeZoom() { document.getElementById('lb').classList.remove('open'); }
+</script>
+</body>
+</html>
