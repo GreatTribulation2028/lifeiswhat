@@ -1,5 +1,6 @@
-// 遇溺 | 由 htnl_engine_v2.py 生成 | 共 916 條
+// 遇溺 | 由 htnl_engine_v2.py 生成 | 共 917 條
 var DATA_TRAGEDY = `
+2026-12-25	男子3樓擲下舊愛3月大孖女 巴黎倫常慘劇一死一命危	https://news.mingpao.com/ins/%e5%9c%8b%e9%9a%9b/article/20261225/s00005/1798181965619/%e7%94%b7%e5%ad%903%e6%a8%93%e6%93%b2%e4%b8%8b%e8%88%8a%e6%84%9b3%e6%9c%88%e5%a4%a7%e5%ad%96%e5%a5%b3-%e5%b7%b4%e9%bb%8e%e5%80%ab%e5%b8%b8%e6%85%98%e5%8a%87%e4%b8%80%e6%ad%bb%e4%b8%80%e5%91%bd%e5%8d%b1	tragedy	B
 2026-12-23	華漢2個月前遊塞班遇溺亡 妻子申請簽證遭拒	https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc0hjSE13TWJUdFdINkhzV0MzM2dTeUFQUWhFRWlIeFBwX3UyRjdIVE5CVjJxOHB2RHVmekFzRlF1SW5wanJ4bXd1Y1U4YmZmZjdsOHdHamJ2MlBhQ0E0UHFFdjgwNTVHUXJDay1yeDhMdGdWOWZBQS04ekxQS3ZNWHNZWHNSSGxoMEQw?oc=5	tragedy	A
 2026-12-23	新／千年茄苳王公旁漂浮屍！男肢體扭曲亡	https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mR01LSmxlbXZlVWN3REdyNjdqaHdCbl9TMVhNVDRMSTFHZWhwLUtUMDNndGdDaEM0TzliY21yMkJ6SUVwV1pQU184ZEVnUHhmSUhLWFlMQ1FBMU9X?oc=5	tragedy	A
 2026-12-23	台南四草大橋傳溺水悲劇！約65歲男救起無呼吸心跳 送醫宣告不治	https://www.ettoday.net/news/20261223/3293812.htm	tragedy	A

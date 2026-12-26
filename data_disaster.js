@@ -1,7 +1,10 @@
-// 天災 | 由 htnl_engine_v2.py 生成 | 共 1256 條
+// 天災 | 由 htnl_engine_v2.py 生成 | 共 1259 條
 var DATA_DISASTER = `
+2026-12-26	民主剛果首都金夏沙暴雨成災 至少115人死亡、12人失蹤	https://news.ltn.com.tw/news/world/breakingnews/5684118	disaster	A
+2026-12-25	民主剛果致命洪災！橋梁坍塌、房屋遭沖毀 至少115死12失蹤	https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4MzBkUzBneS1UR3FfM1RudHA2ckhrbEttVUNfdGlqVnlULWlyT1B6MGtoUGlsc0J6VUVqaEszSlR4STF1VVlKQmFBbXlMZWc?oc=5	disaster	A
 2026-12-25	日本神奈川縣早上發生4.3級地震 震源深度約100公里	https://news.rthk.hk/rthk/ch/component/k2/1882793-20261225.htm	disaster	A
-2026-12-25	剛果民主共和國暴雨成災造成過百人遇難	https://news.rthk.hk/rthk/ch/component/k2/1882779-20261225.htm	disaster	A
+2026-12-25	大嶼山嶼北界碑附近現山火現場濃煙密布- 港聞	https://news.google.com/rss/articles/CBMiekFVX3lxTE03U2RoN2pKT29XOHotcDh4WkhFdzIxM0ZzdzVWNEhVd1prTUVDazVOV2hFQTBQTkFsVFpPV0o1ZVhkd0kzMjlvemlFWU5ILWJVLXRfdmhsMU00T0otMkdaYXhvQ0R5cW1wRkdyUG9La0tlWG95S3JfR3lR?oc=5	disaster	A
+2026-12-25	大嶼山嶼北界石附近山火 濃煙密佈一度現雙火線	https://news.google.com/rss/articles/CBMi2gJBVV95cUxNRlpnRk9qVUROWTl0QW9lc3RzVllTMk9iQi13blVmWWZNX3JHRFlaSTh4Y29YVmp2dFBzc2t3Q0JOUVlSdFQyU2ZjNTZCX05hcGlrZjBtUE03dGo5NzRsaVpHU1JMNDlvQl85SEZmVGhiT3dzNFM0TTZ0dThxWUxBc1EyLUZBdzZXV05LM182YnUxeE1MbXhidDE4RHdldXJicWxPRkdJRlgtbWN6TlJtVkJIR2VhR2VPREt3Rm01MWZ0VUVIRjdrd2N1WGUzRmhRWHRlZFRoZDRSaTExZ09jNlg5X1B5MnpLX1pBOWVEa0R2V1EtS18wR0g4d01scTBrdWljeFQxc2VhNVdacXpCa1o2YzY1aUR0WERuOS1vS19WQU96VjFDeFV4V19qdVJmeldVMzRiZzAxNHpaQ3gyRC1CdkpjRnlQSF9iLXhSalMwWml2a21QZmxn?oc=5	disaster	A
 2026-12-24	阿蘇火山直升機墜機近1年！2台人遺體仍困火山口 最新調查結果曝 | 國際要聞 | 全球	https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Hc3ptSm5OQ0xod2pLcnF5eGRBbVpWdnpJZW1Ya2VJNUhuMFc4LTY0SHdqWGZ3OFZtM1dlenVaanN4eGNyc1E1RXVvajM?oc=5	disaster	A
 2026-12-24	直升機墜機近1年！2台人遺體仍困阿蘇火山口 | NOWNEWS今日新聞	https://news.google.com/rss/articles/CBMicEFVX3lxTE40ajRNZ2lVMEJiZHJTN2FJRjhORWR1YjN3Sm55UHZES1AxeUJzNU5MU3lBazU1VHVkREVsWjdBTzNELUM3bkhhb011SGItaDdtbjdoUGg2ZTFSRXZqdXFqcFZQYTBHeG81Z0xzYWJZRFU?oc=5	disaster	A
 2026-12-24	巴西南部暴雨釀洪災2死逾430人撤離 伊泰普水壩大洩洪	https://news.ltn.com.tw/news/world/breakingnews/5682197	disaster	A

@@ -1,5 +1,6 @@
-// 中暑 | 由 htnl_engine_v2.py 生成 | 共 76 條
+// 中暑 | 由 htnl_engine_v2.py 生成 | 共 77 條
 var DATA_HEATSTROKE = `
+2026-12-23	討論牆 | MLB教士隊5比0完封紅人 主審熱衰竭退場比賽一度中斷	https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wUmFyTERZOWVDbWdJb1NIcGFkdG9OcHFGSkJjZkV3TzVUd2lJbmVrMG10c1JkYVoxZWczNDJmcE5mUzhscDlrTG1vcldmZjkyRFVhc1VOM01ScFUtMzk1NV9jWWQ?oc=5	嚴重熱射病	A
 2026-12-19	討論牆 | 天氣溫高炎熱注意防中暑 西半部午後局部陣雨	https://news.google.com/rss/articles/CBMiY0FVX3lxTE83ak00ZXF1WVphWEZzY1FaQVFzejAteHhjRTltT2s2clZyWW9Zc25CX0FqODloM1ZIczVjMFVudGZHSzczcjEzRlNqMXJCOTlaV210aXNvWXUyd3VGZlhNbXhhMA?oc=5	中暑	B
 2026-12-18	討論牆 | 美籍女遊客阿塱壹古道疑似熱衰竭 海巡消防接力救援脫困	https://news.google.com/rss/articles/CBMiZEFVX3lxTE90Um9OY0cxUW93RUtrWWotSDVkc1p0SzBXNmhTRml6Q3lxQnE4am1rVWp6dEQ5VFQ1MENRZDFrM3IxdUtSd3ptM3I5enp4cU9uTTY5VTIxWmdkU2VCUDdxQm9HcmM?oc=5	嚴重熱射病	A
 2026-12-18	夏普搶攻企業健康管理市場 穿戴裝置結合熱中暑預警預計明春上線 - 商傳媒	https://news.google.com/rss/articles/CBMizgJBVV95cUxOTDdCNjFQWWJvRWxhYmVKM3JnVGM4OFNVMzRBRkZlLUR6WTdsVzFuakRxajZfaURfNTJWNEpHT0NKYVZVZlRCQldNSG1DR045OWNpbUVLX09uV2VmMFAtWmMxc1BHNjBTanF6WjJETHhfTFFqLWlTc2RUZnJnVjl5TXJUT21JS3d1dVFYVDhTVlJKVzV6VzFEQmJaa0ZBbDlFRGxTLWlSdHRLY2k0LW12dXFrdnNReWJSSG1nQzdfSVFENV8wd2UyaWxSRDFVNE9aN3Fwa2JVMzl1NG5KRkJMZ3R4d0Q1RlItM2lPMll0ZmhGbjFZTlk5M1BYMVczZGhwOFRBRHF1akN0TGFHV2VKdGxWNlBLeUl3N3A0TjhWbnVISjBNYmJiOEdGRk1fcm9VWTA0QWN5enVZWFkzV3NxTHBMVF90a1l3Q2hsTFR3?oc=5	中暑	B

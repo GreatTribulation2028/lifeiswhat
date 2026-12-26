@@ -1,7 +1,10 @@
-// AI安全 | 由 htnl_engine_v2.py 生成 | 共 464 條
+// AI安全 | 由 htnl_engine_v2.py 生成 | 共 467 條
 var DATA_TECH = `
+2026-12-26	疑AI協助駭入海關網站！ 南韓86萬旅客個資恐外洩	https://tw.news.yahoo.com/%E7%96%91ai%E5%8D%94%E5%8A%A9%E9%A7%AD%E5%85%A5%E6%B5%B7%E9%97%9C%E7%B6%B2%E7%AB%99-%E5%8D%97%E9%9F%9386%E8%90%AC%E6%97%85%E5%AE%A2%E5%80%8B%E8%B3%87%E6%81%90%E5%A4%96%E6%B4%A9-011917031.html	tech	A
+2026-12-25	韓國海關申報網站遭AI網攻 86萬人姓名、生日、護照號碼恐外泄	https://news.mingpao.com/ins/%e5%9c%8b%e9%9a%9b/article/20261225/s00005/1798187333654/%e9%9f%93%e5%9c%8b%e6%b5%b7%e9%97%9c%e7%94%b3%e5%a0%b1%e7%b6%b2%e7%ab%99%e9%81%adai%e7%b6%b2%e6%94%bb-86%e8%90%ac%e4%ba%ba%e5%a7%93%e5%90%8d-%e7%94%9f%e6%97%a5-%e8%ad%b7%e7%85%a7%e8%99%9f%e7%a2%bc%e6%81%90%e5%a4%96%e6%b3%84	tech	A
 2026-12-25	新加坡醫療集團疑遭AI駭客入侵 逾百萬居民個資恐外洩	https://news.ltn.com.tw/news/world/breakingnews/5683274	tech	A
 2026-12-25	新加坡醫療集團疑遭AI駭客入侵 110萬人個資外洩	https://www.ettoday.net/news/20261225/3294519.htm	tech	A
+2026-12-25	南韓海關網站遭AI駭客入侵！86萬旅客個資恐外洩 護照號碼也遭殃	https://www.ettoday.net/news/20261225/3294750.htm	tech	A
 2026-12-24	特斯拉Cybercab首度交車私人客戶 神秘買家曝光	https://www.ettoday.net/news/20261224/3293882.htm	tech	A
 2026-12-24	法國內政部電話系統遭網絡攻擊 AI安全問題再擴大 作者 智通財經 - Investing.com 香港	https://news.google.com/rss/articles/CBMicEFVX3lxTE1PMTdPdGpua0dBbVlsTGRVVG5iY0wxZk1jMDlBd0ZEM3dkdTRSVE9paFlwTUd6VVBGY0d2eld0bno2NUxMNmU0SlhSNENmWWlRNFVNMzBvZEx4RGJHRFIwbTJpZlZ2WFdHUmNBWWVHZWs?oc=5	tech	A
 2026-12-24	新加坡110萬居民資料疑遭AI黑客訪問，全球網絡攻擊潮愈演愈烈	https://news.google.com/rss/articles/CBMiowFBVV95cUxPX2pITkZhWEl5b2RuNVFFVDlncGRzWDRNUVJ0czVpM2xIck1Pa1doM3lTbWNQd3JMenZZeG1WR3FwS21hT3lZeFpURlFTZXk0SVJjWHotbzZFWHBISXYtcENEVDZqZ25rMW5nUGIxQ1JvZ3RtUnNtQ3U1amJjVFBZeTJ1anVzZEYtVWMzX2xqclZLT1QtMUFldDA4Mkh5RzNaUGFR?oc=5	tech	B
