@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>曙光聖殿 2.0｜2027 全新概念試玩稿（A / B / A+B）</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="fullBg"></div>
+  <canvas id="motesCanvas"></canvas>
+  <div id="toast"></div>
+
+  <main class="app">
+    <!-- 3-Concept Instant Switcher -->
+    <div class="concept-bar" role="tablist">
+      <button type="button" class="concept-tab" data-c="A">⚔️ 概念 A<br>橫向遠征</button>
+      <button type="button" class="concept-tab" data-c="B">🌅 概念 B<br>直屏聖殿</button>
+      <button type="button" class="concept-tab on" data-c="AB">✨ 概念 A+B<br>雙態融合</button>
+    </div>
+
+    <!-- Single-Line Luminous HUD (10-Year Balanced Economy) -->
+    <div class="glass hud-bar">
+      <span class="hud-dia" id="hudDia">💎 120</span>
+      <span class="hud-stage" id="hudGreen">🌱 綠化 0 圈</span>
+      <span style="color:#fed7aa;font-weight:800;white-space:nowrap" id="hudBoost">⚡ 腦力戰力 ×1.00</span>
+    </div>
+
+    <!-- Dual-Deck Strict-Mutex Orchestral Audio Bar (0%–150%, ±5%, Default 50%, 16 Tracks!) -->
+    <div class="glass audio-bar">
+      <select id="audSel" aria-label="柔和背景音樂清單"></select>
+      <button type="button" class="abtn" id="audPlay">▶ 播放</button>
+      <button type="button" class="abtn" id="audLoop">⇄ 連播</button>
+      <span class="vol-group">
+        <button type="button" class="abtn" style="min-width:34px;min-height:32px;padding:0;box-shadow:none" id="audVolM">−</button>
+        <b id="audVolTxt">50%</b>
+        <button type="button" class="abtn" style="min-width:34px;min-height:32px;padding:0;box-shadow:none" id="audVolP">＋</button>
+      </span>
+      <button type="button" class="abtn on" id="audRewSfx">🔔 獎音</button>
+    </div>
+
+    <!-- Dynamic Concept Stage Mount -->
+    <section id="mainMount"></section>
+  </main>
+
+  <script src="./playlist_data.js"></script>
+  <script src="./audio.js"></script>
+  <script src="./concept_a_expedition.js"></script>
+  <script src="./concept_b_sanctuary.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
