@@ -519,7 +519,8 @@ window.DawnApp = (function () {
     set('hudPower', getPower().toLocaleString());
     set('hudSync', Math.min(100, 54 + S.lv) + '%');
     set('hudGreen', g.label);
-    set('miniName', `負面雜訊體 Lv.${S.stage}（${S.stageKills}/5 進下關）`);
+    const stageHint = S.stage < S.maxStage ? '已可按 ＋ 進下關' : `${Math.min(5, S.stageKills)}/5 進下關`;
+    set('miniName', `負面雜訊體 Lv.${S.stage}（${stageHint}）`);
     set('miniHp', `${Math.max(0, S.monsterHp).toLocaleString()} / ${S.monsterMaxHp.toLocaleString()}`);
     const pct = Math.max(0, Math.min(100, (S.monsterHp / S.monsterMaxHp) * 100));
     const bar = document.getElementById('miniHpBar');
@@ -602,7 +603,7 @@ window.DawnApp = (function () {
     set('battleStageTxt', `第 ${S.stage} 關`);
     set('battleMaxTxt', `最高解鎖：第 ${S.maxStage} 關｜掉鑽 ${getStageDrop(S.stage)}💎`);
     const autoCost = Math.floor(80 * Math.pow(1.45, S.autoTapLv));
-    set('autoTapBtn', `⚡ 自動連發 Lv.${S.autoTapLv}（${autoCost}💎）`);
+    set('autoTapBtn', `⚡ 自動連發 Lv.${S.autoTapLv} (${autoCost}💎)`);
   }
 
   function renderFarm() {

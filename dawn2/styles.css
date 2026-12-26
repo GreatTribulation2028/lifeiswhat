@@ -48,9 +48,9 @@ html, body {
 }
 #bgCanvas { position: fixed; inset: 0; z-index: 1; pointer-events: none; }
 
-/* Single-line Non-Blocking Toast */
+/* Single-line Non-Blocking Toast (Positioned Above Mini-Bar — Never Overlaps HUD!) */
 #toastWrap {
-  position: fixed; top: 10px; left: 50%; transform: translateX(-50%);
+  position: fixed; bottom: 62px; left: 50%; transform: translateX(-50%);
   z-index: 9999; pointer-events: none; width: 92%; max-width: 480px;
   display: flex; flex-direction: column; align-items: center; gap: 4px;
 }
@@ -95,13 +95,13 @@ header.top-hud {
 }
 .green-pill {
   background: rgba(6,95,70,0.68); border: 1px solid var(--emerald); color: var(--emerald);
-  padding: 3px 8px; border-radius: 999px; font-size: 11.5px; font-weight: 700;
-  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 44%;
+  padding: 3px 7px; border-radius: 999px; font-size: 11px; font-weight: 700;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 47%;
 }
-.aud-row { display: flex; align-items: center; gap: 3px; flex-shrink: 0; }
+.aud-row { display: flex; align-items: center; gap: 2.5px; flex-shrink: 0; }
 .aud-sel {
   background: rgba(20,14,10,0.85); border: 1px solid var(--bd); color: var(--gold-hi);
-  border-radius: 7px; font-size: 11px; padding: 3px 4px; max-width: 86px; outline: none;
+  border-radius: 7px; font-size: 11px; padding: 3px 3px; max-width: 72px; outline: none;
 }
 .mbtn {
   background: rgba(245,158,11,0.20); border: 1px solid var(--bd); color: var(--gold-hi);
@@ -155,7 +155,9 @@ main.stage {
 .row { display: flex; align-items: center; gap: 8px; }
 .grid2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
 .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
-.grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.grid4 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; }
+@media (min-width: 520px) { .grid4 { grid-template-columns: repeat(4, 1fr); } }
+button { user-select: none; -webkit-user-select: none; }
 
 .inp {
   flex: 1; min-width: 0; background: rgba(20,14,10,0.86); border: 1px solid var(--bd);

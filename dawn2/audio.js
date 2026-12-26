@@ -5,7 +5,7 @@
    - Independent toggles for BGM, Reward SFX, and Chest SFX
 */
 window.DawnAudio = (function () {
-  const TRACKS = window.__DAWN2_TRACKS__ || [];
+  const TRACKS = window.__DAWN2_PLAYLIST__ || window.__DAWN2_TRACKS__ || [];
   let ctx = null, gainNode = null, compNode = null;
   let introEl = null, trackEl = null;
   let playing = false, singleLoop = false, idx = 0, vol = 50;
@@ -72,7 +72,7 @@ window.DawnAudio = (function () {
         playTrack(singleLoop ? idx : idx + 1);
       });
     }
-    trackEl.src = TRACKS[idx].url;
+    trackEl.src = TRACKS[idx].src || TRACKS[idx].url;
     wireEl(trackEl);
     playing = true;
     trackEl.play().catch(() => {
@@ -103,7 +103,7 @@ window.DawnAudio = (function () {
       const probe = new Audio();
       probe.crossOrigin = 'anonymous';
       probe.preload = 'auto';
-      probe.src = TRACKS[idx].url;
+      probe.src = TRACKS[idx].src || TRACKS[idx].url;
       probe.addEventListener('canplaythrough', () => {
         if (!playing) return;
         playTrack(idx);
