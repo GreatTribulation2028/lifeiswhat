@@ -2,51 +2,241 @@
 <html lang="zh-HK">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>曙光聖殿 2.0｜2027 全新概念試玩稿（A / B / A+B）</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>曙光聖殿 2.0｜3 年溫柔避風港</title>
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
   <div id="fullBg"></div>
-  <canvas id="motesCanvas"></canvas>
-  <div id="toast"></div>
+  <canvas id="bgCanvas"></canvas>
+  <div id="toastWrap"></div>
 
-  <main class="app">
-    <!-- 3-Concept Instant Switcher -->
-    <div class="concept-bar" role="tablist">
-      <button type="button" class="concept-tab" data-c="A">⚔️ 概念 A<br>橫向遠征</button>
-      <button type="button" class="concept-tab" data-c="B">🌅 概念 B<br>直屏聖殿</button>
-      <button type="button" class="concept-tab on" data-c="AB">✨ 概念 A+B<br>雙態融合</button>
+  <!-- 頂部狀態列：等寬數字零跳動 -->
+  <header class="top-hud">
+    <div class="hud-grid">
+      <div class="hud-cell"><span class="hud-lbl">💎 希望結晶</span><span class="hud-val" id="hudGems">120</span></div>
+      <div class="hud-cell"><span class="hud-lbl">🏛️ 聖殿等級</span><span class="hud-val" id="hudLv">Lv.1</span></div>
+      <div class="hud-cell"><span class="hud-lbl">⚡ 總共鳴力</span><span class="hud-val" id="hudPower">10</span></div>
+      <div class="hud-cell"><span class="hud-lbl">🧠 神經同步</span><span class="hud-val" id="hudSync">55%</span></div>
     </div>
-
-    <!-- Single-Line Luminous HUD (10-Year Balanced Economy) -->
-    <div class="glass hud-bar">
-      <span class="hud-dia" id="hudDia">💎 120</span>
-      <span class="hud-stage" id="hudGreen">🌱 綠化 0 圈</span>
-      <span style="color:#fed7aa;font-weight:800;white-space:nowrap" id="hudBoost">⚡ 腦力戰力 ×1.00</span>
+    <div class="sub-hud">
+      <div class="green-pill" id="hudGreen">🌱 綠化 1-1・微光初現</div>
+      <div class="aud-row">
+        <select id="audSel" class="aud-sel" aria-label="柔和音樂清單"></select>
+        <button type="button" class="mbtn" id="audPlay">▶ 播放</button>
+        <button type="button" class="mbtn" id="audLoop">⇄ 連播</button>
+        <button type="button" class="mbtn" id="audVolM">−</button>
+        <span class="vol-txt" id="audVolTxt">50%</span>
+        <button type="button" class="mbtn" id="audVolP">＋</button>
+        <button type="button" class="mbtn" id="audRewSfx">🔔</button>
+        <button type="button" class="mbtn" id="audChestSfx">🎁</button>
+      </div>
     </div>
+  </header>
 
-    <!-- Dual-Deck Strict-Mutex Orchestral Audio Bar (0%–150%, ±5%, Default 50%, 16 Tracks!) -->
-    <div class="glass audio-bar">
-      <select id="audSel" aria-label="柔和背景音樂清單"></select>
-      <button type="button" class="abtn" id="audPlay">▶ 播放</button>
-      <button type="button" class="abtn" id="audLoop">⇄ 連播</button>
-      <span class="vol-group">
-        <button type="button" class="abtn" style="min-width:34px;min-height:32px;padding:0;box-shadow:none" id="audVolM">−</button>
-        <b id="audVolTxt">50%</b>
-        <button type="button" class="abtn" style="min-width:34px;min-height:32px;padding:0;box-shadow:none" id="audVolP">＋</button>
-      </span>
-      <button type="button" class="abtn on" id="audRewSfx">🔔 獎音</button>
+  <!-- 鎖定 9 大分類順序導覽列 -->
+  <nav class="tab-nav" id="mainNav">
+    <button type="button" class="nav-btn active" data-tab="tab-home">角色</button>
+    <button type="button" class="nav-btn" data-tab="tab-equip">裝備</button>
+    <button type="button" class="nav-btn" data-tab="tab-battle">曙光打怪</button>
+    <button type="button" class="nav-btn" data-tab="tab-farm">草原農場</button>
+    <button type="button" class="nav-btn" data-tab="tab-mono">草原大富翁</button>
+    <button type="button" class="nav-btn" data-tab="tab-brain">腦力訓練</button>
+    <button type="button" class="nav-btn" data-tab="tab-life">生死記錄儀</button>
+    <button type="button" class="nav-btn" data-tab="tab-rank">排行榜</button>
+    <button type="button" class="nav-btn" data-tab="tab-prophecy">七災年</button>
+  </nav>
+
+  <main class="stage">
+    <div class="stage-inner">
+      <!-- 1. 角色主頁（在線離線獎放上、Save 放下） -->
+      <section id="tab-home" class="page active">
+        <div class="card">
+          <div class="card-h"><span>🌅 曙光聖殿・心靈避風港</span><span class="delta-pill">7 日離線保護</span></div>
+          <div class="row" style="margin-bottom:8px">
+            <input id="nameInp" class="inp" maxlength="12" placeholder="指揮官名字（預設曙光）">
+            <button type="button" class="btn-warm" onclick="DawnApp.saveName()">儲存</button>
+          </div>
+          <button type="button" class="btn-gold" onclick="DawnApp.quickLaunch()">▶ 今日啟航</button>
+        </div>
+
+        <div class="card">
+          <div class="card-h"><span>📻 倖存者暖心電台</span><button type="button" class="mbtn" onclick="DawnApp.nextQuote()">換一則 ↻</button></div>
+          <div class="radio-card" id="radioTxt">【第 47 號避難所】今晚風好大，但望住溫室盞暖黃燈，突然覺得自己唔係一個人。</div>
+        </div>
+
+        <div class="card">
+          <div class="card-h"><span>🎁 7 日無壓離線禮遇</span><span class="sub-txt" id="offlineTxt">已累積 0 分鐘</span></div>
+          <button type="button" class="btn-em" style="width:100%" onclick="DawnApp.claimOffline()">✨ 領取守護補給（結晶與經驗）</button>
+        </div>
+
+        <div class="card">
+          <div class="card-h"><span>👥 8 大同行夥伴（能力跨角永久共享）</span></div>
+          <div id="heroList" style="display:flex;flex-direction:column;gap:8px"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-h"><span>💾 跨機安全存檔（免 Cookie）</span></div>
+          <div class="sub-txt" style="margin-bottom:6px">本機已靜默暫存（不怕清 Cookie）；換機前請複製存檔碼備份。</div>
+          <div class="grid3">
+            <button type="button" class="btn-warm" onclick="DawnApp.Save.copyCode()">📋 一鍵存檔</button>
+            <button type="button" class="btn-warm" onclick="DawnApp.Save.shareCode()">📤 分享存檔</button>
+            <button type="button" class="btn-warm" onclick="DawnApp.Save.downloadTxt()">📄 下載 .txt</button>
+          </div>
+          <div class="row" style="margin-top:8px">
+            <input id="restoreInp" class="inp" placeholder="貼上存檔碼或 GM2027">
+            <button type="button" class="btn-em" onclick="DawnApp.Save.restoreCode()">還原</button>
+          </div>
+          <div class="grid2" style="margin-top:6px">
+            <button type="button" class="btn-warm" onclick="DawnApp.Save.applyGM()">🛠️ GM 體驗碼</button>
+            <button type="button" class="btn-warm" onclick="DawnApp.Save.revertGM()">⏪ 復原原檔</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. 裝備庫｜強化 快捷存檔 -->
+      <section id="tab-equip" class="page">
+        <div class="card">
+          <div class="card-h"><span>🛡️ 裝備庫｜強化</span><button type="button" class="mbtn" onclick="DawnApp.Save.copyCode()">📋 快捷存檔</button></div>
+          <div class="row" id="equipHeroCenter" style="margin-bottom:10px"></div>
+          <div id="equipList" style="display:flex;flex-direction:column;gap:7px"></div>
+        </div>
+        <div class="card">
+          <div class="card-h"><span>🎁 3 階減壓寶箱（無冷卻・按住連開）</span></div>
+          <div class="grid3" id="chestGrid"></div>
+          <div class="sub-txt" id="chestFeed" style="margin-top:8px">點擊或按住寶箱即時開啟，85% 期望值健康回收通膨。</div>
+        </div>
+      </section>
+
+      <!-- 3. 曙光打怪（打怪・升級・減壓） -->
+      <section id="tab-battle" class="page">
+        <div class="card">
+          <div class="card-h">
+            <span>⚔️ 打怪・升級・減壓</span>
+            <div class="row">
+              <button type="button" class="mbtn" onclick="DawnApp.changeStage(-1)">−</button>
+              <b id="battleStageTxt" style="font-size:13px">第 1 關</b>
+              <button type="button" class="mbtn" onclick="DawnApp.changeStage(1)">＋</button>
+            </div>
+          </div>
+          <div class="battle-canvas-wrap" onclick="DawnApp.hitManual()">
+            <canvas id="battleCanvas"></canvas>
+          </div>
+          <div class="sub-txt" id="battleMaxTxt" style="margin:6px 0">最高解鎖：第 1 關</div>
+          <div class="grid2">
+            <button type="button" class="btn-gold" onclick="DawnApp.hitManual()">✨ 曙光淨化點擊</button>
+            <button type="button" class="btn-em" id="autoTapBtn" onclick="DawnApp.buyAutoTap()">⚡ 自動連發</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. 草原農場（生態艙 10 時代 + 雜訊淨化器情緒樹洞） -->
+      <section id="tab-farm" class="page">
+        <div class="card">
+          <div class="card-h"><span>🌾 草原農場・10 大生態時代</span><span class="delta-pill">永不枯萎</span></div>
+          <div id="farmEraBox"></div>
+        </div>
+        <div class="card purify-wrap">
+          <canvas id="stardustCanvas"></canvas>
+          <div class="card-h"><span>✨ 雜訊淨化器（情緒樹洞）</span></div>
+          <div class="sub-txt" style="margin-bottom:6px">把委屈、焦慮或孤獨寫在這裡，碎成金色星塵飄散（零儲存私隱），並化作生態艙 +15 分鐘養分。</div>
+          <div class="row">
+            <input id="purifyInput" class="inp" placeholder="寫下今天讓你沉重的事……">
+            <button type="button" class="btn-gold" style="width:auto;padding:8px 14px" onclick="DawnApp.purifyWorry()">化為星塵</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. 草原大富翁（金錢居中＋連購 Combo＋跨局契約） -->
+      <section id="tab-mono" class="page">
+        <div class="card">
+          <div class="card-h"><span>🎲 草原大富翁</span><span class="delta-pill" id="monoLaps">第 0 圈</span></div>
+          <div class="sub-txt" style="margin-bottom:8px">擲骰前進購買綠地，連續買地觸發連購 Combo；全城綠化永久保留跨局「塔城契約」。</div>
+          <div class="grid2" style="margin-bottom:8px;text-align:center">
+            <div class="hud-cell"><span class="hud-lbl">💰 持有金幣</span><span class="hud-val" id="monoCash">500</span></div>
+            <div class="hud-cell"><span class="hud-lbl">🔥 連購加成</span><span class="hud-val" id="monoCombo">×0 連購</span></div>
+          </div>
+          <div class="mono-grid" id="monoGrid"></div>
+          <div class="grid2" style="margin-top:8px">
+            <button type="button" class="btn-gold" onclick="DawnApp.rollMonopoly()">🎲 擲骰前進</button>
+            <button type="button" class="btn-em" onclick="DawnApp.buyMonopolyTile()">🏡 購買此地</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. 腦力訓練（8 款科研實證小遊戲，遊戲放上、依據放最下） -->
+      <section id="tab-brain" class="page">
+        <div class="card">
+          <div class="card-h">
+            <span>🧠 科研實證腦力特訓</span>
+            <div class="row">
+              <button type="button" class="mbtn" onclick="DawnGames.stepLvl(-1)">−</button>
+              <b id="gameLvlTxt" style="font-size:12.5px">第 1 關</b>
+              <button type="button" class="mbtn" onclick="DawnGames.stepLvl(1)">＋</button>
+            </div>
+          </div>
+          <div class="grid4" id="gameMenu" style="margin-bottom:8px"></div>
+          <div class="game-arena" id="gameArena"></div>
+          <div class="sci-box" id="gameSciBox" style="margin-top:8px"></div>
+        </div>
+      </section>
+
+      <!-- 7. 生死記錄儀（首訪 +1000、重訪 +500、15/30/60s 無限停留獎 + 初衷） -->
+      <section id="tab-life" class="page">
+        <div class="card">
+          <div class="card-h"><span>⏳ 生死記錄儀・靜心省思</span><span class="delta-pill" id="lifeStayTxt">停留計時中</span></div>
+          <div class="sub-txt" style="margin-bottom:8px">
+            任何停留與思考都會被記念：首次到訪已送 <b>+1,000💎</b>，隔 1 分鐘重訪 <b>+500💎</b>，每停留 15 / 30 / 60 / 90…秒持續派發守護結晶。
+          </div>
+          <div class="row">
+            <a class="btn-gold" style="text-align:center;text-decoration:none;flex:1" href="../index.html" target="_blank" rel="noopener">⏳ 前往完整《生死記錄儀》</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-h"><span>💛 曙光初衷與腦科學參照</span></div>
+          <div class="sub-txt">
+            在經濟寒冬、失業、欠薪、被騙與孤獨之中，我們不想再用沉重資訊壓垮人心。這座聖殿結合現代認知心理學（工作記憶、倫敦塔執行功能、UFOV、心流理論與瑞文矩陣），讓你零壓力修復前額葉、累積希望。
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. 排行榜（同行者里程碑） -->
+      <section id="tab-rank" class="page">
+        <div class="card">
+          <div class="card-h"><span>🏆 曙光同行者里程碑</span></div>
+          <div id="rankBox"></div>
+        </div>
+      </section>
+
+      <!-- 9. 七災年與福音盼望 -->
+      <section id="tab-prophecy" class="page">
+        <div class="card">
+          <div class="card-h"><span>🕊️ 永恆盼望・福音與《七年大災難》</span></div>
+          <div class="sub-txt" style="margin-bottom:10px">
+            無論現實風浪多大，你都不是孤單一人。如果你願意在動盪時代尋找永恆的錨點與安慰，歡迎慢步閱讀：
+          </div>
+          <div class="grid2">
+            <a class="btn-gold" style="text-align:center;text-decoration:none" href="../index.html" target="_blank" rel="noopener">🕊️ 尋求平安・福音頁</a>
+            <a class="btn-em" style="text-align:center;text-decoration:none" href="../index.html" target="_blank" rel="noopener">📜 基督徒研讀・七災年</a>
+          </div>
+        </div>
+      </section>
     </div>
-
-    <!-- Dynamic Concept Stage Mount -->
-    <section id="mainMount"></section>
   </main>
+
+  <!-- 置底長駐無音效迷你掛機打怪條 -->
+  <footer class="mini-bar" onclick="DawnApp.hitManual()">
+    <div class="mini-hp-wrap">
+      <div class="mini-hp-top"><span id="miniName">負面雜訊體 Lv.1</span><span id="miniHp">44 / 44</span></div>
+      <div class="hp-track"><div class="hp-fill" id="miniHpBar" style="width:100%"></div></div>
+    </div>
+    <div class="mini-tap">✨ 點擊淨化</div>
+  </footer>
 
   <script src="./playlist_data.js"></script>
   <script src="./audio.js"></script>
-  <script src="./concept_a_expedition.js"></script>
-  <script src="./concept_b_sanctuary.js"></script>
-  <script src="./app.js"></script>
+  <script src="./data_3yr.js"></script>
+  <script src="./engine_core.js"></script>
+  <script src="./games_suite.js"></script>
 </body>
 </html>

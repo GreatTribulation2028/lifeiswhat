@@ -1,181 +1,190 @@
-/* ===== DAWN 2.0 DUAL-DECK STRICT-MUTEX ORCHESTRAL AUDIO (0%–150%, ±5%, DEFAULT 50%, ZERO OVERLAP, ZERO SYNTH) ===== */
+/* ===== DAWN SANCTUARY 2.0 — ZERO-OVERLAP STRICT-MUTEX AUDIO ENGINE =====
+   - 12 deduplicated -18 LUFS orchestral/flute MP3 tracks + embedded 17s Bamboo Flute zero-delay intro
+   - Strict singleton mutex: ZERO track overlap, stop pauses ALL
+   - Volume 0%..150% (±5% buttons, default 50%) via WebAudio GainNode + DynamicsCompressor
+   - Independent toggles for BGM, Reward SFX, and Chest SFX
+*/
 window.DawnAudio = (function () {
-  const state = {
-    vol: 50,
-    loopMode: 'seq', // 'seq' | 'single'
-    trackIdx: 0,
-    playing: false,
-    userStopped: false,
-    rewardSfx: true,
-    activeDeck: 'none', // 'none' | 'intro' | 'list'
-    unlocked: false,
-    playlist: []
-  };
-
-  const audIntro = new Audio();
-  audIntro.loop = true;
-  audIntro.preload = 'auto';
-
-  const audList = new Audio();
-  audList.preload = 'auto';
-  audList.crossOrigin = 'anonymous';
-
+  const TRACKS = window.__DAWN2_TRACKS__ || [];
   let ctx = null, gainNode = null, compNode = null;
+  let introEl = null, trackEl = null;
+  let playing = false, singleLoop = false, idx = 0, vol = 50;
+  let rewSfxOn = true, chestSfxOn = true, autoStarted = false;
 
   function ensureCtx() {
-    if (ctx) return;
-    try {
+    if (!ctx) {
       const AC = window.AudioContext || window.webkitAudioContext;
-      ctx = new AC();
-      gainNode = ctx.createGain();
-      gainNode.gain.value = state.vol / 100;
-      compNode = ctx.createDynamicsCompressor();
-      compNode.threshold.value = -1.0;
-      compNode.knee.value = 6;
-      compNode.ratio.value = 18;
-      gainNode.connect(compNode);
-      compNode.connect(ctx.destination);
-      ctx.createMediaElementSource(audIntro).connect(gainNode);
-      ctx.createMediaElementSource(audList).connect(gainNode);
-    } catch (_) {
-      audIntro.volume = Math.min(1, state.vol / 100);
-      audList.volume = Math.min(1, state.vol / 100);
+      if (AC) {
+        ctx = new AC();
+        compNode = ctx.createDynamicsCompressor();
+        compNode.threshold.value = -16; compNode.ratio.value = 4;
+        gainNode = ctx.createGain();
+        gainNode.gain.value = vol / 100;
+        compNode.connect(gainNode);
+        gainNode.connect(ctx.destination);
+      }
     }
-  }
-
-  function applyGain() {
-    const g = Math.max(0, Math.min(1.5, state.vol / 100));
-    if (gainNode && ctx) gainNode.gain.setTargetAtTime(g, ctx.currentTime, 0.02);
-    else { audIntro.volume = Math.min(1, g); audList.volume = Math.min(1, g); }
-    syncUI();
-  }
-
-  function stopAll(byUser) {
-    try { audIntro.pause(); } catch (_) {}
-    try { audList.pause(); } catch (_) {}
-    state.activeDeck = 'none';
-    state.playing = false;
-    if (byUser) state.userStopped = true;
-    syncUI();
-  }
-
-  function startIntro() {
-    if (state.userStopped || state.activeDeck === 'list' || !audIntro.src) return;
-    ensureCtx();
     if (ctx && ctx.state === 'suspended') ctx.resume().catch(() => {});
-    try { audList.pause(); } catch (_) {}
-    state.activeDeck = 'intro';
-    state.playing = true;
-    applyGain();
-    audIntro.play().catch(() => {});
-    syncUI();
   }
 
-  function playTrack(idx) {
-    if (!state.playlist.length) { startIntro(); return; }
-    state.userStopped = false;
-    state.trackIdx = ((idx % state.playlist.length) + state.playlist.length) % state.playlist.length;
+  function wireEl(el) {
     ensureCtx();
-    if (ctx && ctx.state === 'suspended') ctx.resume().catch(() => {});
-    const tr = state.playlist[state.trackIdx];
-    audList.loop = (state.loopMode === 'single');
-    if (audList.dataset.tid !== tr.id) { audList.src = tr.src; audList.dataset.tid = tr.id; }
-    audList.play().then(() => {
-      // STRICT MUTEX: Pause embedded intro the exact millisecond playlist starts!
-      try { audIntro.pause(); audIntro.currentTime = 0; } catch (_) {}
-      state.activeDeck = 'list';
-      state.playing = true;
-      applyGain();
-      syncUI();
-    }).catch(() => startIntro());
-  }
-
-  audList.addEventListener('ended', () => {
-    if (state.userStopped) return;
-    if (state.loopMode === 'single') { audList.currentTime = 0; audList.play().catch(() => {}); }
-    else playTrack(state.trackIdx + 1);
-  });
-
-  document.addEventListener('visibilitychange', () => {
-    if (document.hidden) { try { audIntro.pause(); audList.pause(); } catch (_) {} }
-    else if (!state.userStopped && state.playing) {
-      if (state.activeDeck === 'list') audList.play().catch(() => {});
-      else if (state.activeDeck === 'intro') audIntro.play().catch(() => {});
+    if (ctx && !el.__wired) {
+      try {
+        const src = ctx.createMediaElementSource(el);
+        src.connect(compNode);
+        el.__wired = true;
+      } catch (e) {}
     }
-  });
+    el.volume = ctx ? 1 : Math.min(1, vol / 100);
+  }
 
-  function chime(kind) {
-    if (kind === 'reward' && !state.rewardSfx) return;
-    try {
-      ensureCtx();
-      if (ctx.state === 'suspended') ctx.resume().catch(() => {});
-      const now = ctx.currentTime;
-      const notes = kind === 'win'    ? [523.25, 659.25, 783.99, 1046.5]
-                  : kind === 'impact' ? [150, 300]
-                  : kind === 'tap'    ? [480]
-                  : [523.25, 659.25, 783.99];
-      notes.forEach((f, i) => {
-        const o = ctx.createOscillator(), g = ctx.createGain();
-        o.type = kind === 'impact' ? 'triangle' : 'sine';
-        o.frequency.setValueAtTime(kind === 'impact' ? f * (0.94 + Math.random() * 0.12) : f, now + i * 0.05);
-        const peak = kind === 'tap' ? 0.06 : (kind === 'impact' ? 0.18 : 0.14);
-        g.gain.setValueAtTime(0.0001, now + i * 0.05);
-        g.gain.exponentialRampToValueAtTime(peak, now + i * 0.05 + 0.012);
-        g.gain.exponentialRampToValueAtTime(0.0001, now + i * 0.05 + (kind === 'tap' ? 0.06 : 0.28));
-        o.connect(g); g.connect(ctx.destination);
-        o.start(now + i * 0.05); o.stop(now + i * 0.05 + 0.30);
-      });
-    } catch (_) {}
+  function stopAllDecks() {
+    [introEl, trackEl].forEach(el => {
+      if (el) { try { el.pause(); el.currentTime = 0; } catch (e) {} }
+    });
   }
 
   function syncUI() {
+    const pb = document.getElementById('audPlay');
+    const lb = document.getElementById('audLoop');
+    const vt = document.getElementById('audVolTxt');
+    const rb = document.getElementById('audRewSfx');
+    const cb = document.getElementById('audChestSfx');
     const sel = document.getElementById('audSel');
-    const bp = document.getElementById('audPlay');
-    const bl = document.getElementById('audLoop');
-    const bv = document.getElementById('audVolTxt');
-    const br = document.getElementById('audRewSfx');
-    if (sel) sel.value = String(state.trackIdx);
-    if (bp) { bp.textContent = state.playing ? '⏸ 停播' : '▶ 播放'; bp.classList.toggle('on', state.playing); }
-    if (bl) { bl.textContent = state.loopMode === 'single' ? '↻ 單曲' : '⇄ 連播'; bl.classList.toggle('on', state.loopMode === 'single'); }
-    if (bv) bv.textContent = state.vol + '%';
-    if (br) { br.textContent = state.rewardSfx ? '🔔 獎音' : '🔕 靜音'; br.classList.toggle('on', state.rewardSfx); }
+    if (pb) pb.textContent = playing ? '⏸ 暫停' : '▶ 播放';
+    if (lb) lb.textContent = singleLoop ? '🔂 單曲' : '⇄ 連播';
+    if (vt) vt.textContent = vol + '%';
+    if (rb) rb.classList.toggle('off', !rewSfxOn);
+    if (cb) cb.classList.toggle('off', !chestSfxOn);
+    if (sel && sel.value !== String(idx)) sel.value = String(idx);
   }
 
-  function init(introDataUri, playlistArr) {
-    state.playlist = playlistArr || [];
-    if (introDataUri) audIntro.src = introDataUri;
-    const sel = document.getElementById('audSel');
-    if (sel) {
-      sel.innerHTML = state.playlist.map((t, i) => `<option value="${i}">${t.name}</option>`).join('');
-      sel.onchange = () => playTrack(+sel.value);
+  function playTrack(i) {
+    if (!TRACKS.length) return;
+    idx = (i + TRACKS.length) % TRACKS.length;
+    stopAllDecks(); // STRICT MUTEX: kill intro & any previous track first
+    if (!trackEl) {
+      trackEl = new Audio();
+      trackEl.crossOrigin = 'anonymous';
+      trackEl.addEventListener('ended', () => {
+        if (!playing) return;
+        playTrack(singleLoop ? idx : idx + 1);
+      });
     }
-    const bp = document.getElementById('audPlay');
-    if (bp) bp.onclick = () => { if (state.playing) stopAll(true); else { state.userStopped = false; playTrack(state.trackIdx); } };
-    const bl = document.getElementById('audLoop');
-    if (bl) bl.onclick = () => { state.loopMode = state.loopMode === 'seq' ? 'single' : 'seq'; audList.loop = (state.loopMode === 'single'); syncUI(); };
-    const vm = document.getElementById('audVolM');
-    if (vm) vm.onclick = () => { state.vol = Math.max(0, state.vol - 5); applyGain(); };
-    const vp = document.getElementById('audVolP');
-    if (vp) vp.onclick = () => { state.vol = Math.min(150, state.vol + 5); applyGain(); };
-    const br = document.getElementById('audRewSfx');
-    if (br) br.onclick = () => { state.rewardSfx = !state.rewardSfx; syncUI(); if (state.rewardSfx) chime('reward'); };
-
-    // Instant Zero-Delay Unlock on First Tap Anywhere
-    window.addEventListener('pointerdown', () => {
-      if (state.unlocked || state.userStopped) return;
-      state.unlocked = true;
-      startIntro();
-      if (state.playlist.length) {
-        const tr = state.playlist[state.trackIdx];
-        audList.src = tr.src; audList.dataset.tid = tr.id;
-        audList.addEventListener('canplaythrough', () => {
-          if (!state.userStopped && state.activeDeck === 'intro') playTrack(state.trackIdx);
-        }, { once: true });
-        audList.load();
-      }
-    }, { once: true, passive: true });
+    trackEl.src = TRACKS[idx].url;
+    wireEl(trackEl);
+    playing = true;
+    trackEl.play().catch(() => {
+      // Offline fallback to embedded 17s Bamboo Flute intro
+      playIntroOnly();
+    });
     syncUI();
   }
 
-  return { init, chime, stopAll, playTrack, state };
+  function playIntroOnly() {
+    if (!window.__DAWN2_INTRO__) return;
+    stopAllDecks();
+    if (!introEl) {
+      introEl = new Audio(window.__DAWN2_INTRO__);
+      introEl.loop = true;
+    }
+    wireEl(introEl);
+    playing = true;
+    introEl.play().catch(() => { playing = false; syncUI(); });
+    syncUI();
+  }
+
+  function startSeamless() {
+    if (playing) return;
+    // Play zero-delay embedded intro immediately, then hand off cleanly to track 0 when ready
+    playIntroOnly();
+    if (TRACKS.length) {
+      const probe = new Audio();
+      probe.crossOrigin = 'anonymous';
+      probe.preload = 'auto';
+      probe.src = TRACKS[idx].url;
+      probe.addEventListener('canplaythrough', () => {
+        if (!playing) return;
+        playTrack(idx);
+      }, { once: true });
+    }
+  }
+
+  function togglePlay() {
+    if (playing) {
+      playing = false;
+      stopAllDecks();
+      syncUI();
+    } else {
+      playTrack(idx);
+    }
+  }
+
+  function toggleLoop() { singleLoop = !singleLoop; syncUI(); }
+
+  function changeVol(delta) {
+    vol = Math.max(0, Math.min(150, vol + delta));
+    if (gainNode && ctx) gainNode.gain.setTargetAtTime(vol / 100, ctx.currentTime, 0.04);
+    if (!ctx) {
+      if (introEl) introEl.volume = Math.min(1, vol / 100);
+      if (trackEl) trackEl.volume = Math.min(1, vol / 100);
+    }
+    syncUI();
+  }
+
+  function chime(kind) {
+    if (kind === 'chest' && !chestSfxOn) return;
+    if (kind !== 'chest' && !rewSfxOn) return;
+    if (vol <= 0) return;
+    ensureCtx();
+    if (!ctx) return;
+    const notes = kind === 'win' ? [523.25, 659.25, 783.99]
+                : kind === 'chest' ? [440, 554.37, 659.25]
+                : kind === 'soft' ? [392, 440]
+                : [523.25, 659.25];
+    notes.forEach((f, n) => {
+      try {
+        const o = ctx.createOscillator();
+        const g = ctx.createGain();
+        const lp = ctx.createBiquadFilter();
+        o.type = 'sine'; o.frequency.value = f;
+        lp.type = 'lowpass'; lp.frequency.value = 1100;
+        const t = ctx.currentTime + n * 0.085;
+        const peak = 0.09 * Math.min(1.5, vol / 100);
+        g.gain.setValueAtTime(0.0001, t);
+        g.gain.exponentialRampToValueAtTime(Math.max(0.0001, peak), t + 0.03);
+        g.gain.exponentialRampToValueAtTime(0.0001, t + 0.34);
+        o.connect(lp); lp.connect(g); g.connect(ctx.destination);
+        o.start(t); o.stop(t + 0.38);
+      } catch (e) {}
+    });
+  }
+
+  function init() {
+    const sel = document.getElementById('audSel');
+    if (sel) {
+      sel.innerHTML = TRACKS.map((t, i) => `<option value="${i}">${i + 1}. ${t.name}</option>`).join('');
+      sel.addEventListener('change', () => playTrack(Number(sel.value)));
+    }
+    document.getElementById('audPlay')?.addEventListener('click', togglePlay);
+    document.getElementById('audLoop')?.addEventListener('click', toggleLoop);
+    document.getElementById('audVolM')?.addEventListener('click', () => changeVol(-5));
+    document.getElementById('audVolP')?.addEventListener('click', () => changeVol(5));
+    document.getElementById('audRewSfx')?.addEventListener('click', () => {
+      rewSfxOn = !rewSfxOn; syncUI();
+      window.DawnApp?.toast(rewSfxOn ? '🔔 已開啟柔和獎勵音' : '🔕 已關閉獎勵音');
+    });
+    document.getElementById('audChestSfx')?.addEventListener('click', () => {
+      chestSfxOn = !chestSfxOn; syncUI();
+      window.DawnApp?.toast(chestSfxOn ? '🎁 已開啟寶箱音效' : '🔇 已靜音寶箱');
+    });
+    // Wake music seamlessly on first user gesture (no volume drag required)
+    document.addEventListener('pointerdown', () => {
+      if (!autoStarted) { autoStarted = true; startSeamless(); }
+    }, { once: true });
+    syncUI();
+  }
+
+  return { init, playTrack, togglePlay, toggleLoop, changeVol, chime, stopAllDecks, getTrackCount: () => TRACKS.length };
 })();
