@@ -1,122 +1,246 @@
 <!DOCTYPE html>
-<html lang="zh-Hant" data-theme="day">
+<html lang="zh-Hant" data-theme="light">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>聖經逐節閱讀室・深夜粵語伴讀</title>
-<link rel="stylesheet" href="bible_style.css?v=20261227b">
+<title>靜夜讀經室・粵語深夜伴讀</title>
+<link rel="stylesheet" href="bible_style.css?v=20261227v3">
 </head>
 <body>
-<header class="topbar">
-  <a class="topbar-brand" href="../index.html">← 返回主頁</a>
-  <div class="topbar-tools">
-    <button class="tool-btn" onclick="adjFont(-1)">A−</button>
-    <button class="tool-btn" onclick="adjFont(1)">A＋</button>
-    <button class="tool-btn" id="themeBtn" onclick="toggleTheme()">夜間暖陶</button>
+<svg class="paper-grain" aria-hidden="true">
+  <filter id="paperNoise">
+    <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" stitchTiles="stitch"/>
+  </filter>
+  <rect width="100%" height="100%" filter="url(#paperNoise)"/>
+</svg>
+
+<header class="topbar" id="topbar">
+  <div class="topbar-inner">
+    <a class="topbar-back" href="../index.html">← 返回主站</a>
+    <div class="topbar-actions">
+      <button class="icon-btn" id="aaBtn" aria-label="閱讀設定" aria-expanded="false" onclick="toggleAa()">Aa</button>
+      <div class="aa-popover" id="aaPopover" role="dialog" aria-label="閱讀設定">
+  <div class="aa-row-label">紙張光線</div>
+  <div class="aa-grid">
+    <button class="aa-choice" data-set-theme="light" onclick="setTheme('light')">日間宣紙</button>
+    <button class="aa-choice" data-set-theme="dark" onclick="setTheme('dark')">夜間暖灰</button>
+  </div>
+  <div class="aa-row-label">文字大小</div>
+  <div class="aa-grid-3">
+    <button class="aa-choice" data-set-scale="0.95" onclick="setScale('0.95')">小</button>
+    <button class="aa-choice" data-set-scale="1.05" onclick="setScale('1.05')">適中</button>
+    <button class="aa-choice" data-set-scale="1.20" onclick="setScale('1.20')">偏大</button>
+  </div>
+</div>
+    </div>
   </div>
 </header>
 
-<main class="page">
-  <div class="page-header">
-    <p class="page-kicker">安靜閱讀室・和合本原文核對與粵語深夜伴讀</p>
-    <h1 class="page-title">聖經逐節閱讀與伴讀</h1>
-    <p class="page-lead">這裏沒有催促、沒有計時。無論白天靜讀，還是凌晨未眠，都可以慢慢打開一卷書，安靜讀經。</p>
+<main class="sanctuary">
+  <section class="hero">
+    <p class="hero-whisper">靜夜伴讀・安靜讀經</p>
+    <h1 class="hero-title">靜夜讀經室</h1>
+    <p class="hero-epigraph">「耶和華啊，你忘記我要到幾時呢……<br>但我倚靠你的慈愛，我的心因你的救恩快樂。」</p>
+    <div class="hero-play-wrap">
+      <button class="hero-play-btn" id="heroPlayBtn" aria-label="聆聽今晚伴讀" onclick="toggleCompanionAudio()">
+        <svg id="heroPlayIcon" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M8 5.14v14l11-7-11-7z"/>
+        </svg>
+      </button>
+      <span class="hero-play-caption" id="heroPlayCaption">聆聽今晚伴讀・詩篇第十三篇 1–2 節（3分40秒）</span>
+    </div>
+  </section>
+
+  <div class="edition-wrap">
+    <div class="segmented" role="tablist" aria-label="書卷版本">
+      <button id="tab2027" aria-pressed="true" onclick="switchEdition('new')">2027 精修版</button>
+      <button id="tabMem" aria-pressed="false" onclick="switchEdition('mem')">典藏初稿版</button>
+    </div>
   </div>
 
-  <section class="reader-card">
-    <div class="section-label">2027 全新 66 卷黃金母版（已完成 4 卷・121 節・持續上線中）</div>
-    <div class="book-list">
-      <div class="book-item">
-        <div>
-          <h3>瑪拉基書（第 1–4 章・全卷 55 節）</h3>
-          <p>粵語短句伴讀 ＋ 深度逐節解經（630 處希伯來原文核實）</p>
-        </div>
-        <a class="btn-primary" href="malachi.html">靜心閱讀</a>
+  <section id="editionNew">
+    <p class="section-eyebrow">已上線書卷</p>
+    <ul class="book-index">
+      <li><a class="book-row" href="malachi.html"><span class="book-row-title">瑪拉基書</span><span class="book-row-meta">第 1–4 章・55 節</span></a></li>
+      <li><a class="book-row" href="haggai.html"><span class="book-row-title">哈該書</span><span class="book-row-meta">第 1–2 章・38 節</span></a></li>
+      <li><a class="book-row" href="2john.html"><span class="book-row-title">約翰二書</span><span class="book-row-meta">第 1 章・13 節</span></a></li>
+      <li><a class="book-row" href="3john.html"><span class="book-row-title">約翰三書</span><span class="book-row-meta">第 1 章・15 節</span></a></li>
+    </ul>
+  </section>
+
+  <section id="editionMem" hidden>
+    <p class="section-eyebrow">起步記念存檔</p>
+    <ul class="book-index">
+      <li><a class="book-row" href="../m/mal_01_01.html"><span class="book-row-title">瑪拉基書 1:1（典藏初稿）</span><span class="book-row-meta">早期完全離線語音版</span></a></li>
+    </ul>
+  </section>
+
+  <article class="companion-sample">
+    <p class="verse-num">今晚伴讀・詩篇第十三篇 1–2 節</p>
+    <h2 class="sample-heading">夜深未眠，祈禱像沒有回音的時候</h2>
+    <blockquote class="scripture-quote">「耶和華啊，你忘記我要到幾時呢？要到永遠嗎？你掩面不顧我要到幾時呢？我心裏籌算，終日愁苦，要到幾時呢？我的仇敵升高壓制我，要到幾時呢？」</blockquote>
+    <p class="prose-p">夜深靜落嚟，出面街燈映住窗簾。唔知你而家係咪仲眼光光，望住天花板，瞓極都瞓唔著呢？手機螢幕熄咗又著，著咗又熄。唔係唔攰，係個腦熄唔到機，停唔到咁轉。最難頂嘅，未必係件事本身，係你祈禱咗好耐，好似寄咗封信，地址冇寫錯，寄極都冇人覆，連半點回音都冇。</p>
+    <p class="prose-p">不過，最觸動我嘅唔係大衛有幾慘，係佢一邊喊住話自己被遺忘，一邊仲係直接叫住耶和華。佢冇收埋自己，冇轉身行開。就算覺得　神唔理佢，佢都係捉住　神嚟問，捉住　神嚟懇求同哀求。原來信心唔一定係笑住話冇事，有時係喊到眼腫，把口仲嗌得出，攬住唔放。</p>
+    <p class="prose-p">今晚唔使夾硬搵答案，亦唔使扮堅強。如果你仲未瞓得著，不如合埋眼，深呼吸一下。將心入面果句「到幾時呢」，原原本本交喺　神面前，將個最重嘅袋擺低，先至唞到氣。</p>
+  </article>
+
+  <footer class="colophon">
+    <details>
+      <summary>關於本譯本與校對說明</summary>
+      <div class="colophon-body">
+        本閱讀室採用和合本經文，逐節核對希伯來文與希臘文 Strong's 原文字根，並輔以自然港味粵語伴讀與深度逐節解經。2027 精修版正由六十六卷逐卷上線；早期起步製作的《瑪拉基書 1:1》離線初稿同步保留於「典藏初稿版」以作記念。
       </div>
-      <div class="book-item">
-        <div>
-          <h3>哈該書（第 1–2 章・全卷 38 節）</h3>
-          <p>粵語短句伴讀 ＋ 深度逐節解經（428 處希伯來原文核實）</p>
-        </div>
-        <a class="btn-primary" href="haggai.html">靜心閱讀</a>
-      </div>
-      <div class="book-item">
-        <div>
-          <h3>約翰二書（第 1 章・全卷 13 節）</h3>
-          <p>粵語短句伴讀 ＋ 深度逐節解經（144 處希臘原文核實）</p>
-        </div>
-        <a class="btn-primary" href="2john.html">靜心閱讀</a>
-      </div>
-      <div class="book-item">
-        <div>
-          <h3>約翰三書（第 1 章・全卷 15 節）</h3>
-          <p>粵語短句伴讀 ＋ 深度逐節解經（128 處希臘原文核實）</p>
-        </div>
-        <a class="btn-primary" href="3john.html">靜心閱讀</a>
-      </div>
+    </details>
+    <div class="colophon-links">
+      <a href="../GoodNews.html">福音微光</a>
+      <a href="../dawn2/gallery.html">曙光畫廊</a>
+      <a href="../index.html">返回主站</a>
     </div>
-  </section>
-
-  <section class="reader-card">
-    <div class="section-label">起步存檔・永久保留記念初稿</div>
-    <h2 class="card-title">瑪拉基書 1:1（早期完全離線記念版）</h2>
-    <p class="card-desc">保留最初起步時的完全離線語音初稿作為記念；與上方全新 2027 瑪拉基書全卷雙軌並行，互不取代。</p>
-    <div class="action-row">
-      <a class="btn-quiet" href="../m/mal_01_01.html">開啟瑪拉基書 1:1 記念初稿</a>
-    </div>
-  </section>
-
-  <section class="reader-card">
-    <div class="section-label">深夜伴讀示範・詩篇第十三篇 1–2 節</div>
-    <h2 class="card-title">夜深未眠，祈禱像沒有回音的時候</h2>
-    <blockquote class="verse-quote">「耶和華啊，你忘記我要到幾時呢？要到永遠嗎？你掩面不顧我要到幾時呢？我心裏籌算，終日愁苦，要到幾時呢？我的仇敵升高壓制我，要到幾時呢？」</blockquote>
-    <div class="reading-body">夜深靜落嚟，出面街燈映住窗簾。
-唔知你而家係咪仲未瞓得著呢？
-手機螢幕熄咗又著，著咗又熄。
-明明好攰，但係個腦停唔到咁轉。
-最難頂嘅，未必係件事本身，
-係你祈禱咗好耐，好似石頭跌落海。
-連半點回音都冇。
-心入面果份無力感，真係好重。
-
-不過，成段經文最觸動我嘅，唔係大衛有幾慘。
-係佢一邊喊住話自己被遺忘，一邊都仲係直接叫住「耶和華」。
-就算覺得　神唔理佢，佢都係捉住　神嚟問，捉住　神嚟懇求同哀求。
-今晚唔使夾硬搵答案，亦都唔使扮到自己好堅強。
-將心入面果句「到幾時呢」，原原本本交喺　神面前，已經好夠。</div>
-  </section>
+  </footer>
 </main>
 
-<nav class="bottom-bar">
-  <a href="../index.html">生死記錄儀</a>
-  <a href="../GoodNews.html">福音微光</a>
-  <a href="../timeline04.html">七災年</a>
-  <a href="../dawn2/gallery.html">曙光畫廊</a>
-</nav>
+<!-- Real Hidden Audio + 64px Frosted-Glass Companion Bar -->
+<audio id="companionAudio" preload="metadata" src="audio/ep01_psalm13_hk_f.mp3"></audio>
+<div class="audio-bar" role="region" aria-label="深夜粵語伴讀播放器">
+  <button class="audio-toggle" id="barPlayBtn" aria-label="播放或暫停" onclick="toggleCompanionAudio()">
+    <svg id="barPlayIcon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M8 5.14v14l11-7-11-7z"/>
+    </svg>
+  </button>
+  <div class="audio-meta">
+    <div class="audio-title-row">
+      <span>詩篇 13:1–2・溫柔港女伴讀</span>
+      <span class="audio-time" id="audioTime">0:00 / 3:40</span>
+    </div>
+    <div class="audio-track" id="audioTrack" onclick="seekAudio(event)">
+      <div class="audio-fill" id="audioFill"></div>
+    </div>
+  </div>
+  <button class="sleep-btn" id="sleepBtn" aria-pressed="false" onclick="toggleSleepTimer()">15m 靜音</button>
+</div>
+
+<script>
+function switchEdition(mode) {
+  const isNew = mode === 'new';
+  document.getElementById('tab2027').setAttribute('aria-pressed', String(isNew));
+  document.getElementById('tabMem').setAttribute('aria-pressed', String(!isNew));
+  document.getElementById('editionNew').hidden = !isNew;
+  document.getElementById('editionMem').hidden = isNew;
+}
+
+const audio = document.getElementById('companionAudio');
+const playSvg = '<path d="M8 5.14v14l11-7-11-7z"/>';
+const pauseSvg = '<path d="M6 5h4v14H6zm8 0h4v14h-4z"/>';
+let sleepTimerId = null;
+
+function fmtTime(sec) {
+  if (!isFinite(sec)) return '0:00';
+  const m = Math.floor(sec / 60);
+  const s = Math.floor(sec % 60);
+  return m + ':' + String(s).padStart(2, '0');
+}
+function syncPlayIcons(playing) {
+  document.getElementById('heroPlayIcon').innerHTML = playing ? pauseSvg : playSvg;
+  document.getElementById('barPlayIcon').innerHTML = playing ? pauseSvg : playSvg;
+  document.getElementById('heroPlayBtn').classList.toggle('is-playing', playing);
+  document.getElementById('heroPlayCaption').textContent = playing
+    ? '正在播放・詩篇第十三篇 1–2 節（可隨時暫停）'
+    : '聆聽今晚伴讀・詩篇第十三篇 1–2 節（3分40秒）';
+}
+function toggleCompanionAudio() {
+  if (audio.paused) audio.play().catch(() => {});
+  else audio.pause();
+}
+function seekAudio(e) {
+  const rect = e.currentTarget.getBoundingClientRect();
+  const ratio = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
+  if (isFinite(audio.duration)) audio.currentTime = ratio * audio.duration;
+}
+function toggleSleepTimer() {
+  const btn = document.getElementById('sleepBtn');
+  if (sleepTimerId) {
+    clearTimeout(sleepTimerId);
+    sleepTimerId = null;
+    btn.setAttribute('aria-pressed', 'false');
+    btn.textContent = '15m 靜音';
+  } else {
+    sleepTimerId = setTimeout(() => {
+      audio.pause();
+      sleepTimerId = null;
+      btn.setAttribute('aria-pressed', 'false');
+      btn.textContent = '已靜音';
+    }, 15 * 60 * 1000);
+    btn.setAttribute('aria-pressed', 'true');
+    btn.textContent = '15m 運作中';
+  }
+}
+audio.addEventListener('play', () => syncPlayIcons(true));
+audio.addEventListener('pause', () => syncPlayIcons(false));
+audio.addEventListener('ended', () => syncPlayIcons(false));
+audio.addEventListener('timeupdate', () => {
+  const dur = isFinite(audio.duration) ? audio.duration : 220;
+  document.getElementById('audioFill').style.width = (audio.currentTime / dur * 100).toFixed(2) + '%';
+  document.getElementById('audioTime').textContent = fmtTime(audio.currentTime) + ' / ' + fmtTime(dur);
+});
+</script>
 <script>
 (function(){
-  const saved = localStorage.getItem('bible_theme') || 'day';
-  document.documentElement.setAttribute('data-theme', saved);
-  const sz = parseInt(localStorage.getItem('bible_font') || '18', 10);
-  document.documentElement.style.setProperty('--body-size', sz + 'px');
+  const theme = localStorage.getItem('bible_theme_v3') || 'light';
+  const scale = localStorage.getItem('bible_scale_v3') || '1.05';
+  document.documentElement.setAttribute('data-theme', theme);
+  document.documentElement.style.setProperty('--font-scale', scale);
+
+  let lastY = window.scrollY;
+  const bar = document.getElementById('topbar');
+  window.addEventListener('scroll', () => {
+    if (!bar) return;
+    const y = window.scrollY;
+    const pop = document.getElementById('aaPopover');
+    if (pop && pop.classList.contains('is-open')) return;
+    if (y > 90 && y > lastY + 8) bar.classList.add('is-hidden');
+    else if (y < lastY - 6 || y <= 40) bar.classList.remove('is-hidden');
+    lastY = y;
+  }, { passive: true });
+
+  window.toggleAa = function() {
+    const pop = document.getElementById('aaPopover');
+    const btn = document.getElementById('aaBtn');
+    const open = !pop.classList.contains('is-open');
+    pop.classList.toggle('is-open', open);
+    btn.setAttribute('aria-expanded', String(open));
+    syncAaState();
+  };
+  window.setTheme = function(t) {
+    document.documentElement.setAttribute('data-theme', t);
+    localStorage.setItem('bible_theme_v3', t);
+    syncAaState();
+  };
+  window.setScale = function(s) {
+    document.documentElement.style.setProperty('--font-scale', String(s));
+    localStorage.setItem('bible_scale_v3', String(s));
+    syncAaState();
+  };
+  function syncAaState() {
+    const t = document.documentElement.getAttribute('data-theme') || 'light';
+    const s = document.documentElement.style.getPropertyValue('--font-scale') || '1.05';
+    document.querySelectorAll('[data-set-theme]').forEach(el => {
+      el.setAttribute('aria-pressed', String(el.dataset.setTheme === t));
+    });
+    document.querySelectorAll('[data-set-scale]').forEach(el => {
+      el.setAttribute('aria-pressed', String(el.dataset.setScale === s));
+    });
+  }
+  document.addEventListener('click', (e) => {
+    const pop = document.getElementById('aaPopover');
+    const btn = document.getElementById('aaBtn');
+    if (!pop || !btn) return;
+    if (pop.classList.contains('is-open') && !pop.contains(e.target) && !btn.contains(e.target)) {
+      pop.classList.remove('is-open');
+      btn.setAttribute('aria-expanded', 'false');
+    }
+  });
+  window.addEventListener('DOMContentLoaded', syncAaState);
 })();
-function toggleTheme(){
-  const cur = document.documentElement.getAttribute('data-theme') === 'night' ? 'day' : 'night';
-  document.documentElement.setAttribute('data-theme', cur);
-  localStorage.setItem('bible_theme', cur);
-  const b = document.getElementById('themeBtn');
-  if(b) b.textContent = cur === 'night' ? '日間宣紙' : '夜間暖陶';
-}
-function adjFont(d){
-  const cur = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--body-size')) || 18;
-  const nxt = Math.max(15, Math.min(26, cur + d));
-  document.documentElement.style.setProperty('--body-size', nxt + 'px');
-  localStorage.setItem('bible_font', String(nxt));
-}
-window.addEventListener('DOMContentLoaded', () => {
-  const b = document.getElementById('themeBtn');
-  if(b) b.textContent = document.documentElement.getAttribute('data-theme') === 'night' ? '日間宣紙' : '夜間暖陶';
-});
 </script>
 </body>
 </html>
