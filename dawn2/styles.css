@@ -142,10 +142,11 @@ main.stage { position: relative; z-index: 5; flex: 1; overflow-y: auto; overflow
 .land-banner-title { font-size: 13.5px; font-weight: 900; color: var(--gold-hi); }
 .land-banner-sub { font-size: 11px; color: var(--sub); }
 
-/* 100% Real-Art RPG Battle Stage */
+/* 100% Real-Art RPG Battle Stage (Full-Head Framing, Zero Head Cropping) */
 .rpg-stage {
-  position: relative; width: 100%; height: 220px; border-radius: 12px; overflow: hidden;
+  position: relative; width: 100%; height: 252px; border-radius: 12px; overflow: hidden;
   border: 1.5px solid var(--gold); background: #140e0a; cursor: pointer;
+  touch-action: none;
 }
 .rpg-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: brightness(0.82); }
 .rpg-top-bar {
@@ -157,11 +158,12 @@ main.stage { position: relative; z-index: 5; flex: 1; overflow-y: auto; overflow
 .rpg-hp-fill { height: 100%; background: linear-gradient(90deg, #ef4444, #f59e0b); transition: width 0.12s linear; }
 .rpg-fighters {
   position: relative; z-index: 3; display: flex; align-items: flex-end; justify-content: space-between;
-  padding: 6px 14px 10px; height: calc(100% - 34px);
+  padding: 6px 12px 8px; height: calc(100% - 34px);
 }
-.fighter-slot { display: flex; flex-direction: column; align-items: center; gap: 3px; width: 42%; }
+.fighter-slot { display: flex; flex-direction: column; align-items: center; gap: 3px; width: 45%; }
 .fighter-img {
-  width: 118px; height: 136px; object-fit: cover; border-radius: 12px;
+  width: 132px; height: 170px; object-fit: contain; object-position: center bottom;
+  background: rgba(16,10,6,0.42); border-radius: 12px;
   border: 2px solid var(--gold-hi); box-shadow: 0 6px 18px rgba(0,0,0,0.65);
   transition: transform 0.08s ease, filter 0.08s ease;
 }
@@ -198,8 +200,8 @@ main.stage { position: relative; z-index: 5; flex: 1; overflow-y: auto; overflow
 .hero-card { background: rgba(20,14,10,0.78); border: 1px solid rgba(245,158,11,0.24); border-radius: 11px; padding: 7px; display: flex; flex-direction: column; gap: 5px; }
 .hero-card.active-hero { border-color: var(--emerald); box-shadow: 0 0 10px rgba(52,211,153,0.28); }
 .hero-ava-img {
-  width: 56px; height: 68px; border-radius: 10px; object-fit: cover;
-  border: 1.5px solid var(--gold); flex-shrink: 0; cursor: pointer;
+  width: 62px; height: 78px; border-radius: 10px; object-fit: cover; object-position: 50% 8%;
+  border: 1.5px solid var(--gold); flex-shrink: 0; cursor: pointer; background: rgba(16,10,6,0.5);
 }
 .equip-ico { width: 42px; height: 42px; border-radius: 9px; object-fit: cover; border: 1px solid var(--gold); flex-shrink: 0; }
 .armory-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 5px; }
@@ -229,7 +231,9 @@ main.stage { position: relative; z-index: 5; flex: 1; overflow-y: auto; overflow
   max-width: 390px; width: 100%; box-shadow: 0 10px 30px rgba(0,0,0,0.7);
   display: flex; flex-direction: column; gap: 9px;
 }
-.comfort-portrait { width: 100%; max-height: 220px; object-fit: cover; object-position: center top; border-radius: 12px; border: 1.5px solid var(--gold-hi); }
+.comfort-portrait { width: 100%; max-height: 260px; object-fit: contain; object-position: center top; background: rgba(16,10,6,0.62); border-radius: 12px; border: 1.5px solid var(--gold-hi); }
+.hold-target { touch-action: none !important; }
+.auto-on-btn { background: linear-gradient(135deg, #059669, #10b981) !important; border-color: #fde68a !important; color: #fffbeb !important; box-shadow: 0 0 10px rgba(52,211,153,0.55); }
 .radio-card { background: rgba(6,95,70,0.28); border: 1px solid rgba(52,211,153,0.45); border-radius: 9px; padding: 8px 10px; font-size: 12.5px; line-height: 1.5; color: #ecfdf5; }
 
 /* Mini-Games */

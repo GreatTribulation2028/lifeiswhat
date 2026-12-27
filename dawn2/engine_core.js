@@ -19,6 +19,7 @@ window.DawnApp = (function () {
     monsterHp: 44,
     monsterMaxHp: 44,
     autoTapLv: 0,
+    autoFireOn: true,
     activeHero: 0,
     heroLvs: [1, 0, 0, 0, 0, 0, 0, 0],
     equipLvs: { head: 1, eye: 1, core: 1, charm: 1 },
@@ -53,7 +54,7 @@ window.DawnApp = (function () {
 
   let S = defaultState();
   let currentTab = 'tab-home';
-  let chestHoldTimer = null, attackHoldTimer = null;
+  let chestHoldTimer = null, attackHoldTimer = null, autoFireTimer = null;
   let globalTickTimer = null, saveTickTimer = null;
   let heroSkillCd = 0, myrrhTickSec = 0;
 
@@ -459,6 +460,22 @@ window.DawnApp = (function () {
   function stopHoldAttack() { if (attackHoldTimer) { clearInterval(attackHoldTimer); attackHoldTimer = null; } }
   function hitManual() { dealDamage(Math.max(2, Math.floor(getPower() * 0.6)), true); }
 
+  function restartAutoFireLoop() {
+    if (autoFireTimer) { clearInterval(autoFireTimer); autoFireTimer = null; }
+    if (!S.autoFireOn) return;
+    const ms = Math.max(160, 420 - S.autoTapLv * 45);
+    autoFireTimer = setInterval(() => {
+      const showFx = (currentTab === 'tab-battle');
+      dealDamage(Math.max(2, Math.floor(getPower() * (0.45 + S.autoTapLv * 0.12))), showFx);
+    }, ms);
+  }
+  function toggleAutoFire() {
+    S.autoFireOn = !S.autoFireOn;
+    restartAutoFireLoop();
+    renderBattlePanel();
+    toast(S.autoFireOn ? '⚡ 自動連發已開啟（持續淨化攻擊中）' : '⏸ 自動連發已暫停（可隨時按住手動連發）');
+  }
+
   function checkLevelUp() {
     let need = Math.floor(100 * Math.pow(S.lv, 1.45));
     while (S.exp >= need) {
@@ -483,9 +500,10 @@ window.DawnApp = (function () {
     const cost = Math.floor(80 * Math.pow(1.45, S.autoTapLv));
     if (S.gems < cost) return toast(`還差 ${cost - S.gems}💎 解鎖自動連發`);
     if (S.autoTapLv > 0 && cost > S.gems * 0.5) return toast('半血緩衝保護：保留一半結晶更安心');
-    S.gems -= cost; S.autoTapLv++;
+    S.gems -= cost; S.autoTapLv++; S.autoFireOn = true;
+    restartAutoFireLoop();
     window.DawnAudio?.chime('win');
-    toast(`自動連發升至 Lv.${S.autoTapLv}`);
+    toast(`自動連發提速至 Lv.${S.autoTapLv}（已自動開啟）`);
     updateHUD(); renderBattlePanel();
   }
 
@@ -891,7 +909,12 @@ window.DawnApp = (function () {
     setSrc('battleBossImg', b.mob.img);
 
     const autoCost = Math.floor(80 * Math.pow(1.45, S.autoTapLv));
-    set('autoTapBtn', `自動連發 Lv.${S.autoTapLv} (${autoCost}💎)`);
+    set('autoTapBtn', `提速 Lv.${S.autoTapLv} (${autoCost}💎)`);
+    const afBtn = document.getElementById('autoFireToggleBtn');
+    if (afBtn) {
+      afBtn.textContent = S.autoFireOn ? '⚡ 自動連發：開' : '⏸ 自動連發：關';
+      afBtn.classList.toggle('auto-on-btn', !!S.autoFireOn);
+    }
     const skBtn = document.getElementById('heroSkillBtn');
     if (skBtn) {
       skBtn.disabled = heroSkillCd > 0;
@@ -1003,14 +1026,18 @@ window.DawnApp = (function () {
     document.addEventListener('contextmenu', (e) => {
       if (!e.target || (e.target.tagName !== 'INPUT' && e.target.tagName !== 'TEXTAREA')) e.preventDefault();
     });
+    window.addEventListener('pointerup', stopHoldAttack);
+    window.addEventListener('touchend', stopHoldAttack);
+    window.addEventListener('blur', stopHoldAttack);
     document.querySelectorAll('.nav-btn').forEach(b => b.addEventListener('click', () => switchTab(b.dataset.tab)));
     startBgParticles();
     refreshAll();
     window.DawnGames?.init();
+    restartAutoFireLoop();
 
     if (globalTickTimer) clearInterval(globalTickTimer);
     globalTickTimer = setInterval(() => {
-      dealDamage(Math.floor(getPower() * 0.45 * (1 + S.autoTapLv)), false);
+      if (!S.autoFireOn) dealDamage(Math.floor(getPower() * 0.25), false);
       if (heroSkillCd > 0) { heroSkillCd--; if (currentTab === 'tab-battle') renderBattlePanel(); }
       myrrhTickSec++;
       if (myrrhTickSec >= 30) {
@@ -1040,7 +1067,7 @@ window.DawnApp = (function () {
     getState: () => S,
     followJourney, touchPurifyLand,
     saveName: () => { const v = (document.getElementById('nameInp')?.value || '').trim(); if (v) { S.name = v; Save.saveLocal(); toast(`歡迎回來，${S.name} 指揮官`); } },
-    hitManual, startHoldAttack, stopHoldAttack, castHeroSkill,
+    hitManual, startHoldAttack, stopHoldAttack, toggleAutoFire, castHeroSkill,
     changeStage, buyAutoTap, selectHero, upgradeHero, upgradeEquip, selectGearSet,
     startChestHold, stopChestHold, purifyWorry, harvestFarm, upgradeFarmEra,
     rollMonopoly, buyMonopolyTile, claimOffline, openComfortModal, closeComfortModal, closeLootModal, Save,

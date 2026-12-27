@@ -150,14 +150,18 @@
 
           <div class="sub-txt" id="battleMaxTxt" style="margin:5px 0">最高解鎖：第 1 關</div>
           <div class="grid2" style="margin-bottom:6px">
-            <button type="button" class="btn-gold" id="battleAttackBtn" style="padding:9px"
+            <button type="button" class="btn-gold hold-target" id="battleAttackBtn" style="padding:9px"
+                    oncontextmenu="return false"
                     onpointerdown="DawnApp.startHoldAttack(event)"
                     onpointerup="DawnApp.stopHoldAttack()"
                     onpointerleave="DawnApp.stopHoldAttack()"
                     onpointercancel="DawnApp.stopHoldAttack()">按住連發淨化</button>
-            <button type="button" class="btn-em" id="heroSkillBtn" onclick="DawnApp.castHeroSkill()">專屬主動技</button>
+            <button type="button" class="btn-em" id="autoFireToggleBtn" onclick="DawnApp.toggleAutoFire()">⚡ 自動連發：開</button>
           </div>
-          <button type="button" class="btn-warm" style="width:100%" id="autoTapBtn" onclick="DawnApp.buyAutoTap()">自動連發</button>
+          <div class="grid2">
+            <button type="button" class="btn-em" id="heroSkillBtn" onclick="DawnApp.castHeroSkill()">專屬主動技</button>
+            <button type="button" class="btn-warm" id="autoTapBtn" onclick="DawnApp.buyAutoTap()">升級自動速度</button>
+          </div>
         </div>
       </section>
 
@@ -279,7 +283,8 @@
   </main>
 
   <!-- 置底長駐迷你自動淨化條（按住連發） -->
-  <footer class="mini-bar"
+  <footer class="mini-bar hold-target"
+          oncontextmenu="return false"
           onpointerdown="DawnApp.startHoldAttack(event)"
           onpointerup="DawnApp.stopHoldAttack()"
           onpointerleave="DawnApp.stopHoldAttack()"
