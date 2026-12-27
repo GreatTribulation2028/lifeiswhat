@@ -354,7 +354,7 @@ window.DawnApp = (function () {
     { name: "🌅 曙光起點", price: 0, rent: 0 }, { name: "🌿 苔蘚苗圃", price: 80, rent: 24 },
     { name: "💧 清泉蓄站", price: 110, rent: 32 }, { name: "☀️ 晨光風車", price: 140, rent: 42 },
     { name: "🎁 補給驛站", price: 0, rent: 0 }, { name: "🏡 暖心木屋", price: 180, rent: 54 },
-    { name: "🌸 花海溫室", price: 220, rent: 68 }, { name: "🔭 觀星燈塔", price: 260, rent: 82 },
+    { name: "🌸 花海溫室", price: 220, rent: 68 }, { name: "🕯️ 微光燈塔", price: 260, rent: 82 },
     { name: "💎 水晶泉眼", price: 0, rent: 0 }, { name: "🌾 豐收穀倉", price: 300, rent: 95 },
     { name: "🕊️ 平安廣場", price: 360, rent: 115 }, { name: "🏛️ 曙光聖殿", price: 420, rent: 140 }
   ];
