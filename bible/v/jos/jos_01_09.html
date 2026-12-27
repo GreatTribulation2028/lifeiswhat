@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/>
+<title>約書亞記 1:9 原文逐節查經（離線備用樣本）</title>
+<style>
+:root{--bg:#efe9dd;--ink:#3a352d;--fs:15px;--lh:1.9;}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-size:var(--fs);line-height:var(--lh);}
+body{font-family:"Noto Sans HK","Microsoft JhengHei","PingFang HK","Heiti TC",sans-serif;
+     transition:background .18s ease,color .18s ease;}
+#bar{position:sticky;top:0;z-index:9;padding:8px 12px;border-bottom:1px solid rgba(128,128,128,.28);
+     background:var(--bg);}
+#bar .row{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin:3px 0;}
+button{font:inherit;cursor:pointer;border:1px solid rgba(128,128,128,.45);border-radius:7px;
+       padding:5px 11px;background:transparent;color:inherit;}
+button:hover{border-color:rgba(128,128,128,.85);}
+.pri{border-width:2px;font-weight:700;}
+.alt{opacity:.85;}
+.tg.on{border-width:2px;font-weight:700;}
+.mini{font-size:.86em;opacity:.9;}
+.sw{padding:3px 9px;font-size:.84em;}
+.sw.on{border-width:2px;font-weight:700;}
+.vb{padding:3px 8px;font-size:.82em;}
+.vb.on{border-width:2px;font-weight:700;}
+.lbl{font-size:.82em;opacity:.72;margin-left:4px;}
+b{font-variant-numeric:tabular-nums;font-size:.86em;min-width:2.4em;display:inline-block;}
+#meta{font-size:.88em;opacity:.8;min-width:7.5em;font-variant-numeric:tabular-nums;}
+.hint{font-size:.78em;opacity:.6;margin-left:6px;}
+input[type=range]{width:110px;accent-color:currentColor;}
+#wrap{max-width:46em;margin:0 auto;padding:16px 18px 120px;font-size:var(--fs);line-height:var(--lh);}
+#wrap,#doc,article{font-size:var(--fs);line-height:var(--lh);}
+#doc{font-size:var(--fs);line-height:var(--lh);}
+#doc p{margin:0 0 .55em;padding:2px 6px;border-radius:6px;cursor:pointer;transition:background .15s ease;}
+#doc p:hover{background:rgba(128,128,128,.14);}
+#doc p.on{background:rgba(128,128,128,.26);}
+.foot{margin-top:26px;padding-top:12px;border-top:1px solid rgba(128,128,128,.28);font-size:.82em;opacity:.75;}
+.foot a{color:inherit;}
+
+/* ===== 2026-10-25 UI 增強 ===== */
+/* 🔴 「預設：活潑男聲（撳掣切換，會記住）」提示要開新一行，唔好擠爆控制列
+   （Ollie 2026-10-25 20:37 實測）*/
+.hint2{display:block;margin-left:0;margin-top:3px;white-space:normal;line-height:1.4;}
+/* 🔴 #bar 唔做 sticky：模板原樣係 position:sticky，而 bar 內有 4 行掣，
+   手機版約佔半個屏；bar 隨頁面捲走，靠右邊浮球做隨時控制 + 右下「回頂部」浮標。*/
+#bar{position:relative;}
+.vgroup{display:inline-block;white-space:nowrap;vertical-align:middle;}
+.vgroup .mini{margin-left:4px;padding:2px 8px;font-size:13px;line-height:1.5;}
+.vgroup .mini.on{outline:2px solid var(--ac);font-weight:700;}
+#doc p{margin:0 0 .95em;padding-bottom:.85em;border-bottom:1px solid rgba(128,128,128,.22);}
+#doc p:last-child{border-bottom:none;}
+.hint2{font-size:12px;opacity:.72;margin-left:8px;white-space:nowrap;}
+/* 載入遮罩 */
+#loadbox{position:fixed;left:0;right:0;top:0;z-index:999;pointer-events:none;
+  background:rgba(20,18,16,.92);color:#fff;padding:9px 12px;
+  display:flex;flex-direction:column;align-items:center;gap:6px;}
+#loadbox .lbar{width:min(78vw,420px);height:10px;border-radius:999px;background:rgba(255,255,255,.18);overflow:hidden;}
+#loadbar{height:100%;width:0;background:linear-gradient(90deg,#c9a227,#e8d9a0);transition:width .12s linear;}
+#loadtxt{font-size:16px;letter-spacing:.02em;}
+#loadbox .lhint{font-size:13px;opacity:.75;}
+/* 右邊虛浮控制球 */
+#fab{position:fixed;right:10px;top:42%;z-index:98;width:44px;height:44px;border-radius:50%;
+  border:1px solid rgba(128,128,128,.45);background:rgba(60,58,55,.42);color:#fff;font-size:19px;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;backdrop-filter:blur(6px);
+  box-shadow:0 2px 8px rgba(0,0,0,.16);opacity:.62;transition:opacity .18s, transform .18s;}
+/* 🔴 2026-10-25（Ollie：「浮標和回頂部不見了」）—— 實測（Chromium 實機）：
+   浮標用 transform/opacity/backdrop-filter 會變「合成層」→ 一撳開面板就令成頁淨畫得晒頭一段、
+   浮標亦消失（繪製崩潰）。⇒ 改成最樸素寫法：
+     · 唔用 transform / opacity / backdrop-filter（全部會提升成合成層）
+     · 用實色背景（唔用 rgba 透明）＋ 唔用 transition
+     · 用 bottom 定位（唔用 top:%，避免網址欄改變 viewport 高度）
+     · 「滾動淡少少」改用換背景色（唔用 opacity 淡出） */
+#fab{position:fixed;right:12px;bottom:86px;top:auto;z-index:98;width:48px;height:48px;border-radius:50%;
+  border:2px solid #d8d2c6;background:#3a3530;color:#fff;font-size:21px;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;
+  box-shadow:0 2px 8px rgba(0,0,0,.45);
+  /* 🔴 必須顯式清走模板殘留嘅 backdrop-filter／opacity／transition：
+     模板 #fab 規則有 backdrop-filter:blur(6px) → Android Chrome 遇到 fixed + backdrop-filter
+     會成粒唔畫（Ollie 2026-10-25 手機實測：浮標同回頂部同時消失） */
+  backdrop-filter:none;-webkit-backdrop-filter:none;opacity:1;transition:none;}
+#fab.mini{background:#7b746b;}
+#fab.open{background:#1f1c19;}
+#fabpanel{position:fixed;right:70px;bottom:86px;top:auto;z-index:97;display:none;
+  flex-direction:column;gap:7px;padding:12px;border-radius:14px;
+  background:#1c1b19;color:#fff;border:1px solid #55504a;
+  backdrop-filter:none;-webkit-backdrop-filter:none;}
+#fabpanel.open{display:flex;}
+#fabpanel .frow{display:flex;gap:6px;align-items:center;justify-content:center;}
+#fabpanel button{background:#33302c;border:1px solid #5c5751;color:#fff;
+  border-radius:9px;padding:7px 11px;font-size:14px;cursor:pointer;min-width:38px;}
+#fabpanel button:active{background:#4a453f;}
+#fabpanel .fv{font-size:12px;opacity:.8;min-width:44px;text-align:center;}
+/* 男女聲上方嘅聲線標題（字大少少）*/
+#fabpanel .ftitle{font-size:16px;font-weight:700;letter-spacing:.02em;text-align:center;
+  opacity:.95;margin:2px 0 0;padding:0 4px;}
+/* 男女聲下方嘅頁面變色選擇 */
+#fabpanel .frow.theme{flex-wrap:wrap;max-width:200px;gap:5px;}
+#fabpanel .ftsw{min-width:0;padding:5px 8px;font-size:12px;border-radius:7px;border:1px solid #5c5751;}
+#fabpanel .ftsw.on{outline:2px solid #fff;outline-offset:1px;font-weight:700;}
+/* 右下角回頂部浮標 */
+#topFab{position:fixed;right:12px;bottom:24px;z-index:98;width:48px;height:48px;border-radius:50%;
+  border:2px solid #d8d2c6;background:#3a3530;color:#fff;font-size:21px;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;
+  box-shadow:0 2px 8px rgba(0,0,0,.45);
+  backdrop-filter:none;-webkit-backdrop-filter:none;opacity:1;transition:none;}
+#topFab:active{background:#1f1c19;}
+/* 底部逐節查經區 */
+.sepBig{margin:2.6em auto 1.2em;max-width:1000px;border:0;border-top:2px solid rgba(128,128,128,.4);}
+.refhead{max-width:1000px;margin:0 auto .6em;font-size:1.15em;font-weight:700;}
+.refbox{max-width:1000px;margin:0 auto 1em;border:1px solid rgba(128,128,128,.35);border-radius:10px;
+  background:rgba(128,128,128,.06);}
+.refbox>summary{cursor:pointer;padding:.85em 1em;font-size:1.05em;list-style:none;}
+.refbox>summary::-webkit-details-marker{display:none;}
+.refbox>summary::before{content:"▸ ";opacity:.6;}
+.refbox[open]>summary::before{content:"▾ ";}
+.refbody{padding:.2em 1.4em 1.4em;font-size:inherit;line-height:inherit;}
+/* ===== Notion 原色資料層（.ntx）→ 完全唔影響上方讀稿 =====
+   🔴 2026-10-25（Ollie：「逐節查經裡能否同樣轉頁色？太白，我眼痛」）
+   → .ntx 改用**頁面主題變數**（--bg/--ink），6 款主題全部跟；色塊用半透明灰，深色主題都睇得清 */
+.ntx{background:var(--bg);color:var(--ink);border-radius:12px;padding:1.1em 1.25em;
+  border:1px solid rgba(128,128,128,.35);font-size:inherit;line-height:inherit;}
+.ntx h1{font-size:1.7em;color:var(--ink);margin:.9em 0 .45em;font-weight:700;line-height:1.3;}
+.ntx h2{font-size:1.4em;color:var(--ink);margin:1.15em 0 .5em;font-weight:700;line-height:1.35;}
+.ntx h3{font-size:1.16em;color:var(--ink);margin:.9em 0 .4em;font-weight:600;line-height:1.4;}
+.ntx h4{font-size:1.02em;color:var(--ink);margin:.8em 0 .3em;font-weight:600;}
+.ntx p{margin:.25em 0 .6em;color:var(--ink);}
+.ntx a{color:var(--ink);text-decoration:underline;text-underline-offset:2px;}
+.ntx strong{font-weight:700;}
+.ntx em{font-style:italic;}
+.ntx ul,.ntx ol{margin:.3em 0 .7em;padding-left:1.45em;}
+.ntx li{margin:.22em 0;}
+.ntx blockquote{margin:.55em 0;padding:.1em 0 .1em .9em;border-left:3px solid var(--ink);color:var(--ink);}
+.ntx code{background:rgba(128,128,128,.16);color:var(--ink);border-radius:3px;padding:.12em .35em;
+  font-family:Consolas,Menlo,monospace;font-size:.9em;}
+.ntx pre.ntcode{background:rgba(128,128,128,.16);color:var(--ink);border-radius:4px;padding:.9em 1em;
+  overflow-x:auto;font-size:.9em;line-height:1.6;white-space:pre-wrap;}
+.ntx hr{border:0;border-top:1px solid rgba(128,128,128,.3);margin:1.25em 0;}
+.ntx .ntcallout{display:flex;gap:.6em;background:rgba(128,128,128,.16);border-radius:4px;
+  padding:.85em 1em;margin:.75em 0;}
+.ntx .nticon{font-size:1.15em;line-height:1.55;flex:0 0 auto;}
+.ntx .ntbody{flex:1 1 auto;min-width:0;}
+.ntx .ntbody p{margin:.22em 0;}
+.ntx .ntbody>ul{margin:.25em 0 .5em;}
+.ntx details.ntfold{margin:.55em 0;border:0;padding:0;}
+.ntx details.ntfold>summary{cursor:pointer;font-weight:600;padding:.42em .25em;color:var(--ink);list-style:none;}
+.ntx details.ntfold>summary::-webkit-details-marker{display:none;}
+.ntx details.ntfold>summary::before{content:"▸ ";opacity:.55;}
+.ntx details.ntfold[open]>summary::before{content:"▾ ";}
+.ntx details.ntfold>summary:hover{background:rgba(128,128,128,.12);}
+/* 摺起嘅分節（fold）*/
+.ntx details.fold{margin:.7em 0;border:1px solid rgba(128,128,128,.3);border-radius:8px;
+  background:rgba(128,128,128,.07);padding:0;}
+.ntx details.fold>summary{cursor:pointer;font-weight:700;font-size:1.06em;padding:.7em .9em;
+  list-style:none;color:var(--ink);}
+.ntx details.fold>summary::-webkit-details-marker{display:none;}
+.ntx details.fold>summary::before{content:"▸ ";opacity:.55;}
+.ntx details.fold[open]>summary::before{content:"▾ ";}
+.ntx .foldbody{padding:.1em .95em .95em;border-top:1px solid rgba(128,128,128,.2);}
+/* Gematria：大小標題 ＋ 點列（唔用表格）*/
+.gcards{display:flex;flex-direction:column;gap:.75em;}
+.gcard{border:1px solid rgba(128,128,128,.3);border-radius:9px;padding:.75em .95em;background:rgba(128,128,128,.07);}
+.gcard-h{display:flex;align-items:baseline;gap:.55em;flex-wrap:wrap;margin-bottom:.4em;}
+.gcard-h .gw{font-size:1.3em;font-weight:700;color:var(--ink);line-height:1.3;}
+.gcard-h .gid{font-size:.8em;background:rgba(128,128,128,.2);border-radius:999px;padding:.16em .65em;color:var(--ink);}
+.gcard ul{margin:.15em 0 0;padding-left:1.25em;}
+.gcard li{margin:.24em 0;}
+.gcard li b{color:var(--ink);}
+.gcard .gsub{margin:.25em 0 .15em;font-weight:600;opacity:.8;}
+.ntx .subpage{opacity:.75;font-size:.92em;}
+.sn{color:#c62828;font-weight:600;}
+.gcard-h .gid{color:#c62828;font-weight:600;background:rgba(198,40,40,.12);}
+.ntx details.ntfold .dict-sec{margin:.45em 0 .55em;}
+.ntx details.ntfold .dict-sec>strong{display:block;margin-bottom:.25em;color:var(--ink);}
+.ntx details.ntfold ol.dict-ol{margin:.2em 0 .4em;padding-left:1.35em;}
+.ntx details.ntfold ol.dict-ol ol{margin:.15em 0;padding-left:1.2em;list-style-type:lower-alpha;}
+.ntx details.ntfold ol.dict-ol ol ol{list-style-type:lower-roman;}
+.ntx details.ntfold ul.dict-meta{margin:.2em 0 .5em;padding-left:1.2em;}
+.ntx details.ntfold .dict-blob{white-space:pre-wrap;font-size:.92em;line-height:1.65;margin:.3em 0;}
+.ntx details.ntfold>summary .heb{font-size:1.12em;}
+.ntx details.ntfold ul.dict-meta{margin:.25em 0 .4em;padding-left:1.2em;}
+.ntx details.ntfold ul.dict-meta li{margin:.18em 0;}
+
+/* 逐節查經區嘅頁面變色掣 */
+.refthemewrap{margin-left:12px;font-size:13px;font-weight:400;opacity:.85;
+  display:inline-flex;align-items:center;gap:5px;vertical-align:middle;white-space:nowrap;}
+.rtsw{padding:3px 8px;font-size:12px;border-radius:6px;border:1px solid rgba(128,128,128,.45);
+  cursor:pointer;line-height:1.5;}
+.rtsw.on{outline:2px solid currentColor;font-weight:700;}
+/* 底部導航 ＋「完成，只是草稿」*/
+.footbar{max-width:1000px;margin:1.2em auto 1em;display:flex;flex-wrap:wrap;gap:8px;align-items:center;}
+.footbar .mini{padding:6px 12px;font-size:14px;}
+.donebar{max-width:1000px;margin:.4em auto 3.2em;padding:1em 1.2em;border-radius:12px;
+  border:2px dashed rgba(128,128,128,.45);background:rgba(128,128,128,.07);text-align:center;}
+.donebar .dt{font-size:1.25em;font-weight:700;letter-spacing:.04em;margin-bottom:.35em;}
+.donebar .ds{font-size:.95em;opacity:.78;line-height:inherit;}
+
+button:disabled,.btn-dis{opacity:.45;cursor:not-allowed;}
+.audio-later{font-size:.84em;opacity:.72;margin-left:6px;}
+#loadbox{display:none!important;}
+
+
+/* ntfold：打開後 summary 黏頂，長字典唔使搵返三角形先摺得 */
+.ntx details.ntfold[open]>summary{
+  position:sticky;top:0;z-index:3;
+  background:var(--bg,#efe9dd);
+  border-bottom:1px solid rgba(128,128,128,.28);
+}
+.ntx details.ntfold>summary::after{
+  content:"";
+}
+.ntx details.ntfold[open]>summary::after{
+  content:" · 點內容可摺回";
+  font-weight:400;font-size:.82em;opacity:.55;
+}
+.ntx details.ntfold .dict-line{display:block;margin:.18em 0;line-height:1.65;}
+.ntx details.ntfold ul.dict-plain{margin:.2em 0 .5em;padding-left:1.2em;}
+.ntx details.ntfold ul.dict-plain>li{margin:.2em 0;}
+
+
+.orig-lit{margin:.4em 0 1em;}
+.orig-lit .orig-ref{margin:0 0 .55em;font-weight:700;}
+.orig-lit .orig-he{direction:rtl;text-align:right;font-size:1.25em;line-height:1.8;margin:.1em 0 .05em;unicode-bidi:isolate;}
+.orig-lit .orig-el{direction:ltr;text-align:left;font-size:1.15em;line-height:1.8;margin:.1em 0 .05em;}
+.orig-lit .orig-zh{margin:0 0 .7em;line-height:1.7;}
+.orig-lit .orig-note{margin:.15em 0 .7em;font-size:.92em;opacity:.8;}
+
+
+.gmean{margin-top:.65em;padding-top:.55em;border-top:1px solid rgba(128,128,128,.25);}
+.gmean p{margin:.4em 0;line-height:1.85;}
+.gmean .gl{font-weight:700;}
+.gkey{margin:.2em 0 .9em;}
+
+/* 年歲線表 */
+p.yr-method {margin:0.3em 0 0.7em;}
+
+.verse-nav{display:flex;flex-wrap:wrap;gap:.4em .8em;align-items:center;margin:8px 0 10px;font-size:.92em;}
+.verse-nav span,.verse-nav a{color:inherit;text-decoration:none;border:1px solid rgba(128,128,128,.35);border-radius:6px;padding:3px 10px;}
+.verse-nav.nav-bottom{margin-top:1.2em;margin-bottom:.2em;}
+.orig-gr{font-size:1.15em;line-height:1.8;margin:.2em 0 .6em;font-family:"Noto Serif","Times New Roman","Noto Sans HK",serif;}
+.orig-zh{margin:0 0 .7em;line-height:1.7;}
+.wlist{margin:.3em 0 .8em;padding-left:1.25em;}
+.wlist li{margin:.18em 0;}
+.wlist a{color:inherit;}
+.sem-blank{opacity:.8;}
+.sn a, a.snlink{color:inherit;text-decoration:underline;}
+
+.dict-restore{margin:.45em 0 .6em;padding:.4em .6em .5em;border-left:3px solid var(--ink);background:rgba(127,127,127,.06);}.dict-restore>p{margin:.25em 0;}
+
+.il-wrap{margin:.3em 0 1em;}
+.il{display:flex;flex-wrap:wrap;gap:.35em .45em;margin:.2em 0 .7em;align-items:stretch;}
+.ilw{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;min-width:3.4em;max-width:8.5em;text-align:center;padding:.2em .28em .25em;border:1px solid rgba(127,127,127,.28);border-radius:4px;}
+.il-g{font-size:1.12em;line-height:1.35;font-family:"Noto Serif","Times New Roman","Noto Sans HK",serif;text-decoration:none;color:inherit;}
+.il-t{font-size:.82em;opacity:.8;line-height:1.25;margin-top:.08em;}
+.il-z{font-size:.95em;line-height:1.3;margin-top:.12em;}
+.il-e{font-size:.78em;opacity:.75;line-height:1.25;margin-top:.08em;}
+.il-run{margin:.15em 0 .7em;line-height:1.95;}
+.dict-restore .en-src{display:block;font-size:.92em;opacity:.82;margin:.1em 0 .15em;padding-left:.2em;}
+
+/* ===== 2026-12-27 Post 10-Point Gold Master CSS ===== */
+#stickyTopNav{position:sticky;top:0;z-index:120;background:var(--bg);color:var(--ink);border-bottom:1px solid rgba(128,128,128,.32);padding:7px 10px;}
+#stickyTopNav .srow{max-width:1000px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;}
+#stickyTopNav .sgrp{display:flex;flex-wrap:wrap;align-items:center;gap:6px;}
+#stickyTopNav a,#stickyTopNav button{font:inherit;font-size:13px;padding:4px 10px;border-radius:7px;border:1px solid rgba(128,128,128,.45);background:transparent;color:inherit;text-decoration:none;cursor:pointer;line-height:1.4;}
+#stickyTopNav .stitle{font-weight:700;font-size:14px;padding:0 4px;}
+.ntx details.ntfold[open]>summary,.ntx details.fold[open]>summary{position:sticky;top:44px;z-index:20;background:var(--bg,#efe9dd);border-bottom:1px solid rgba(128,128,128,.28);}
+.ntx details.ntfold[open]>summary::after{content:"";}
+.mini-cp,.mini-fold{font:inherit;font-size:12px;line-height:1.3;padding:2px 8px;border-radius:6px;margin-left:8px;border:1px solid rgba(128,128,128,.45);background:rgba(128,128,128,.12);color:var(--ink);cursor:pointer;vertical-align:middle;}
+.mini-cp:hover,.mini-fold:hover{background:rgba(128,128,128,.24);}
+.toggle-foot{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;margin-top:12px;padding-top:10px;border-top:1px dashed rgba(128,128,128,.32);}
+.gcard-h{justify-content:space-between;}
+.gcard-hl{display:flex;align-items:baseline;gap:.55em;flex-wrap:wrap;}
+.orig-zh-list{margin:.4em 0 .8em;padding-left:1.35em;line-height:1.75;}
+.orig-zh-list li{margin:.2em 0;}
+.dict-h{margin:.75em 0 .25em;font-weight:700;color:var(--ink);}
+.dict-b{margin:.22em 0 .22em .6em;line-height:1.75;}
+.ntx .dict-line{margin:.2em 0;line-height:1.75;}
+.sem-ul{margin:.35em 0 .75em;padding-left:1.35em;}
+.sem-ul li{margin:.35em 0;line-height:1.85;}
+.sem-h{font-weight:700;margin:.9em 0 .3em;color:var(--ink);font-size:1.03em;}
+.sem-h:first-child{margin-top:.1em;}
+#dlAll{display:inline-block;font-size:16px !important;font-weight:700 !important;padding:12px 22px !important;border-radius:10px !important;background:#f2f2f0 !important;color:#1f1f1f !important;border:1.5px solid #bcbcb8 !important;text-decoration:none !important;box-shadow:0 2px 6px rgba(0,0,0,.08);}
+#dlAll:hover{background:#e7e7e4 !important;}
+#fabpanel{width:min(82vw,268px);max-height:76vh;overflow-y:auto;right:66px;bottom:24px;gap:8px;padding:12px 13px;}
+#fabpanel .fsec{font-size:11.5px;opacity:.72;margin-top:3px;border-top:1px solid #3c3833;padding-top:6px;text-align:left;}
+#fabpanel .fsec:first-child{border-top:none;padding-top:0;margin-top:0;}
+#fabpanel .frow{justify-content:space-between;flex-wrap:wrap;}
+#fabpanel .fbtn{flex:1 1 auto;padding:6px 8px;font-size:13px;}
+#fabpanel .fbtn.on{outline:2px solid #e8d9a0;font-weight:700;}
+
+</style>
+<style>
+details.fold:has(details.ntfold),details.ntfold{position:relative}details.fold:has(details.ntfold)>summary,details.ntfold>summary{padding-right:70px!important}.copy-toggle{position:absolute;right:6px;top:6px;z-index:4;border:1px solid #7776;border-radius:6px;background:var(--bg);color:var(--ink);font:11px/1.2 sans-serif;padding:5px 7px;cursor:pointer}.copied{background:#385b42!important;color:#fff!important}.mini-copy{float:right;margin-left:7px;padding:2px 5px;font:11px/1.4 sans-serif;border:1px solid #7776;border-radius:5px;background:var(--bg);color:var(--ink);cursor:pointer}
+</style>
+</head>
+<body>
+<nav id="stickyTopNav" aria-label="置頂導覽列">
+  <div class="srow">
+    <div class="sgrp">
+      <a href="../../index.html">🏠 首頁目錄</a>
+      <a href="jos_01_07.html">‹ 上一節</a>
+      <span class="stitle">JOS 01 09</span>
+      <a href="jos_01_10.html">下一節 ›</a>
+    </div>
+    <div class="sgrp">
+      <button type="button" onclick="setAllToggles(true)">▾ 全展</button>
+      <button type="button" onclick="setAllToggles(false)">▸ 全摺</button>
+    </div>
+  </div>
+</nav>
+<div id="bar">
+<div class="row">
+<span id="sw"></span>
+<span class="lbl">字</span><input id="fr" max="32" min="15" step="1" type="range" value="15"/><b id="fsv">15px</b>
+<span class="lbl">行距</span><input id="lr" max="2.6" min="1.4" step="0.1" type="range" value="1.9"/><b id="lhv">1.9</b>
+</div>
+<div class="row">
+<a class="mini" download="06_約書亞記_Joshua jos_01_09_無聲_臨標.html" href="#" id="dlAllBar">⬇ 下載離線html</a>
+<button class="mini" id="mb">⬇ 下載 .md</button>
+<button class="mini" id="cb">⧉ 複製全文</button>
+<span class="hint">主題／字號可用 ｜ 無聲讀稿版（語音已剝） ｜ 點 ▸ 展開查經</span>
+</div>
+</div>
+<div id="wrap">
+<article id="doc">
+<p>約書亞記 第1章9節<br/>我豈沒有吩咐你嗎？你當剛強壯膽！不要懼怕，也不要驚惶；因為你無論往哪裏去，耶和華－你的　神必與你同在。」</p>
+</article>
+<hr class="sepBig"/>
+<div class="refhead">逐節查經<span class="refthemewrap">頁面變色 <span id="reftheme"></span></span></div>
+<details class="refbox" id="refbox" open="">
+<summary>▸ 撳一下展開／收起</summary>
+<div class="refbody">
+<div class="ntx">
+<h2 class="ntitle">約書亞記 第1章9節</h2>
+<nav class="verse-nav"><a href="../../index.html">總目錄</a><a href="06_%E7%B4%84%E6%9B%B8%E4%BA%9E%E8%A8%98_Joshua%20jos_01_08_%E7%84%A1%E8%81%B2_%E8%87%A8%E6%A8%99.html">上一節</a><span>約書亞記 第1章9節</span><a href="06_%E7%B4%84%E6%9B%B8%E4%BA%9E%E8%A8%98_Joshua%20jos_01_10_%E7%84%A1%E8%81%B2_%E8%87%A8%E6%A8%99.html">下一節</a></nav>
+<h2>一、經文。原文對照</h2>
+<p><strong>和合本（新標點）</strong></p>
+<p>我豈沒有吩咐你嗎？你當剛強壯膽！不要懼怕，也不要驚惶；因為你無論往哪裏去，耶和華－你的　神必與你同在。」</p>
+<p><strong>WEB</strong></p>
+<p>Haven’t I commanded you? Be strong and courageous. Don’t be afraid. Don’t be dismayed, for Yahweh your God is with you wherever you go.”</p>
+<p class="orig-ref">&lt; 約書亞記 第1章9節 &gt;</p>
+<p><strong>原文直譯</strong></p>
+<p class="orig-gr">הֲ/ל֤וֹא צִוִּיתִ֙י/ךָ֙ חֲזַ֣ק וֶ/אֱמָ֔ץ אַֽל ־ תַּעֲרֹ֖ץ וְ/אַל ־ תֵּחָ֑ת כִּ֤י עִמְּ/ךָ֙ יְהוָ֣ה אֱלֹהֶ֔י/ךָ בְּ/כֹ֖ל אֲשֶׁ֥ר תֵּלֵֽךְ ׃ פ</p>
+<blockquote>הֲלוֹא צִוִּיתִיךָ חֲזַק וֶאֱמָץ אַל־ תַּעֲרֹץ וְאַל־ תֵּחָת
+我不是吩咐了你嗎？你要加強，並且你要堅立；你不可畏懼，並且不可驚惶，（...處填入下一行）
+כִּי עִמְּךָ יְהוָה אֱלֹהֶיךָ בְּכֹל אֲשֶׁר תֵּלֵךְ
+因為雅威你的神與你同在，在一切你要行走的裏面。」</blockquote>
+<details class="fold" open><summary>詞表（含形態標記）</summary><div class="foldbody">
+<p class="orig-gr">הֲ/ל֤וֹא צִוִּיתִ֙י/ךָ֙ חֲזַ֣ק וֶ/אֱמָ֔ץ אַֽל ־ תַּעֲרֹ֖ץ וְ/אַל ־ תֵּחָ֑ת כִּ֤י עִמְּ/ךָ֙ יְהוָ֣ה אֱלֹהֶ֔י/ךָ בְּ/כֹ֖ל אֲשֶׁ֥ר תֵּלֵֽךְ ׃ פ</p>
+<ul class="orig-zh-list"><li>不</li><li>Pi‘el 命令、吩咐</li><li>加強、支持、抓住、繫緊、強壯、勇敢</li><li>Qal 是強壯的、勇敢的，Pi‘el 堅立、確立</li><li>不</li><li>畏懼、顫抖、敬畏</li><li>不</li><li>驚惶、驚慌、沮喪、心煩意亂</li><li>因為、當、如果、即使、不必翻譯</li><li>跟、與、和、靠近</li><li>雅威，尊稱「上主」</li><li>上帝、神、神明</li><li>全部、整個、各</li><li>不必翻譯</li><li>走、去、往來、漫遊、行進、逐漸</li></ul>
+<div class="il-wrap">
+<div class="il">
+<span class="ilw"><a class="il-g snlink" href="#H03808">הֲ/ל֤וֹא</a><span class="il-t">ha./Lo'</span><span class="il-z">不</span><span class="il-e">¿/ not</span></span>
+<span class="ilw"><a class="il-g snlink" href="#H06680">צִוִּיתִ֙י/ךָ֙</a><span class="il-t">tzi.vi.Ti./kha</span><span class="il-z">Pi‘el 命令、吩咐</span><span class="il-e">have I commanded/ you</span></span>
+<span class="ilw"><a class="il-g snlink" href="#H02388">חֲזַ֣ק</a><span class="il-t">cha.Zak</span><span class="il-z">加強、支持、抓住、繫緊、強壯、勇敢</span><span class="il-e">be strong</span></span>
+<span class="ilw"><a class="il-g snlink" href="#H00553">וֶ/אֱמָ֔ץ</a><span class="il-t">ve./'e.Matz</span><span class="il-z">Qal 是強壯的、勇敢的，Pi‘el 堅立、確立</span><span class="il-e">and/ be bold</span></span>
+<span class="ilw"><a class="il-g snlink" href="#H00408">אַֽל ־</a><span class="il-t">'al-</span><span class="il-z">不</span><span class="il-e">may not</span></span>
+<span class="ilw"><a class="il-g snlink" href="#H06206">תַּעֲרֹ֖ץ</a><span class="il-t">ta.'a.Rotz</span><span class="il-z">畏懼、顫抖、敬畏</span><span class="il-e">you be terrified</span></span>
+<span class="ilw"><a class="il-g snlink" href="#H00408">וְ/אַל ־</a><span class="il-t">ve./'al-</span><span class="il-z">不</span><span class="il-e">and/ may not</span></span>
+<span class="ilw"><a class="il-g snlink" href="#H02865">תֵּחָ֑ת</a><span class="il-t">te.Chat</span><span class="il-z">驚惶、驚慌、沮喪、心煩意亂</span><span class="il-e">you be dismayed</span></span>
+<span class="ilw"><a class="il-g snlink" href="#H03588">כִּ֤י</a><span class="il-t"></span><span class="il-z">因為、當、如果、即使、不必翻譯</span><span class="il-e">ki</span></span>
+<span class="ilw"><a class="il-g snlink" href="#H05973">עִמְּ/ךָ֙</a><span class="il-t">'i.me./Kha</span><span class="il-z">跟、與、和、靠近</span><span class="il-e">[is] with/ you</span></span>
+<span class="ilw"><a class="il-g snlink" href="#H03068">יְהוָ֣ה</a><span class="il-t">Yah.weh</span><span class="il-z">雅威，尊稱「上主」</span><span class="il-e">Yahweh</span></span>
+<span class="ilw"><a class="il-g snlink" href="#H00430">אֱלֹהֶ֔י/ךָ</a><span class="il-t">'e.lo.Hei./kha</span><span class="il-z">上帝、神、神明</span><span class="il-e">God/ your</span></span>
+<span class="ilw"><a class="il-g snlink" href="#H03605">בְּ/כֹ֖ל</a><span class="il-t">be./Khol</span><span class="il-z">全部、整個、各</span><span class="il-e">in/ every</span></span>
+<span class="ilw"><a class="il-g snlink" href="#H00834">אֲשֶׁ֥ר</a><span class="il-t">'a.Sher</span><span class="il-z">不必翻譯</span><span class="il-e">where</span></span>
+<span class="ilw"><a class="il-g snlink" href="#H01980">תֵּלֵֽךְ ׃ פ</a><span class="il-t">te.Lekh</span><span class="il-z">走、去、往來、漫遊、行進、逐漸</span><span class="il-e">you will go</span></span>
+</div>
+</div>
+<ul class="wlist"><li><a class="snlink" href="#H03808">הֲ/ל֤וֹא</a> (ha./Lo')　¿/ not　不　<code>HTi/Tn</code></li><li><a class="snlink" href="#H06680">צִוִּיתִ֙י/ךָ֙</a> (tzi.vi.Ti./kha)　have I commanded/ you　Pi‘el 命令、吩咐　<code>HVpp1cs/Sp2ms</code></li><li><a class="snlink" href="#H02388">חֲזַ֣ק</a> (cha.Zak)　be strong　加強、支持、抓住、繫緊、強壯、勇敢　<code>HVqv2ms</code></li><li><a class="snlink" href="#H00553">וֶ/אֱמָ֔ץ</a> (ve./'e.Matz)　and/ be bold　Qal 是強壯的、勇敢的，Pi‘el 堅立、確立　<code>HC/Vqv2ms</code></li><li><a class="snlink" href="#H00408">אַֽל ־</a> ('al-)　may not　不　<code>HTn</code></li><li><a class="snlink" href="#H06206">תַּעֲרֹ֖ץ</a> (ta.'a.Rotz)　you be terrified　畏懼、顫抖、敬畏　<code>HVqj2ms</code></li><li><a class="snlink" href="#H00408">וְ/אַל ־</a> (ve./'al-)　and/ may not　不　<code>HC/Tn</code></li><li><a class="snlink" href="#H02865">תֵּחָ֑ת</a> (te.Chat)　you be dismayed　驚惶、驚慌、沮喪、心煩意亂　<code>HVNj2ms</code></li><li><a class="snlink" href="#H03588">כִּ֤י</a> ()　ki　因為、當、如果、即使、不必翻譯　<code>HTc</code></li><li><a class="snlink" href="#H05973">עִמְּ/ךָ֙</a> ('i.me./Kha)　[is] with/ you　跟、與、和、靠近　<code>HRd/Sp2ms</code></li><li><a class="snlink" href="#H03068">יְהוָ֣ה</a> (Yah.weh)　Yahweh　雅威，尊稱「上主」　<code>HNpt</code></li><li><a class="snlink" href="#H00430">אֱלֹהֶ֔י/ךָ</a> ('e.lo.Hei./kha)　God/ your　上帝、神、神明　<code>HNcmpc/Sp2ms</code></li><li><a class="snlink" href="#H03605">בְּ/כֹ֖ל</a> (be./Khol)　in/ every　全部、整個、各　<code>HR/Ncmsa</code></li><li><a class="snlink" href="#H00834">אֲשֶׁ֥ר</a> ('a.Sher)　where　不必翻譯　<code>HTr</code></li><li><a class="snlink" href="#H01980">תֵּלֵֽךְ ׃ פ</a> (te.Lekh)　you will go　走、去、往來、漫遊、行進、逐漸　<code>HVqi2ms</code></li></ul></div></details>
+<h2>二、逐句剖析</h2>
+<div class="sem-h">1. <code>הֲ/ל֤וֹא צִוִּיתִ֙י/ךָ֙</code></div>
+<p><strong>我豈沒有吩咐你嗎</strong></p>
+<ul class="sem-ul"><li>לֹא（<a class="snlink" href="#H03808"><code class="sn">H03808</code></a>）在本節數據包 gem 欄無條目，數值留空；數據包字典題解作沒有、無、不。</li><li>本節 הֲלוֹא 是疑問詞 הֲ 加否定詞 לֹא，作「豈沒有」，全句是一個反問。</li><li>צָוָה（<a class="snlink" href="#H06680"><code class="sn">H06680</code></a>）的主值是 101、序數 29，此值歸 צָוָה 本身；數據包字典題解作命令、吩咐。</li><li>本節 צִוִּיתִיךָ 是 Piel 完成式第一人稱單數加第二人稱單數詞尾，作「我已經吩咐了你」，和合本作「吩咐」。</li><li>本節完成式指已成的事，後面的命令不是新話，是重提。</li></ul>
+<div class="sem-h">2. <code>חֲזַ֣ק וֶ/אֱמָ֔ץ אַֽל ־ תַּעֲרֹ֖ץ וְ/אַל ־ תֵּחָ֑ת</code></div>
+<p><strong>你當剛強壯膽！不要懼怕，也不要驚惶</strong></p>
+<ul class="sem-ul"><li>חָזַק（<a class="snlink" href="#H02388"><code class="sn">H02388</code></a>）的主值是 115、序數 34，此值歸 חָזַק 本身；數據包字典題解作抓住、健壯、使堅固、治癒、幫助、頑強的、征服。</li><li>本節 חֲזַק 是命令式，是這段話裏第二次的剛強命令（按連寫計）。</li><li>אָמַץ（<a class="snlink" href="#H00553"><code class="sn">H00553</code></a>）的主值是 131、序數 32，此值歸 אָמַץ 本身；數據包字典題解作勇敢、堅固、強壯。</li><li>本節 וֶאֱמָץ 是命令式，作「壯膽」，同剛強並排。</li><li>אַל（<a class="snlink" href="#H00408"><code class="sn">H00408</code></a>）在本節數據包 gem 欄無條目，數值留空；數據包字典題解作不、不可、也不、絕不。</li><li>本節 אַל 出現兩個詞形單位，一個管懼怕，一個管驚惶，作「不要」、「也不要」。</li><li>עָרַץ（<a class="snlink" href="#H06206"><code class="sn">H06206</code></a>）的主值是 360、序數 54，此值歸 עָרַץ 本身；數據包字典題解作使顫抖。</li><li>本節 תַּעֲרֹץ 是 Qal 第二人稱單數，作「你懼怕」，和合本作「懼怕」。</li><li>חָתַת（<a class="snlink" href="#H02865"><code class="sn">H02865</code></a>）的主值是 808、序數 52，此值歸 חָתַת 本身；數據包字典題解作使沮喪、崩潰、打破、使驚慌。</li><li>本節 תֵּחָת 是 Niphal 第二人稱單數，作「你驚惶」，和合本作「驚惶」。</li></ul>
+<div class="sem-h">3. <code>כִּ֤י עִמְּ/ךָ֙ יְהוָ֣ה אֱלֹהֶ֔י/ךָ בְּ/כֹ֖ל אֲשֶׁ֥ר תֵּלֵֽךְ ׃</code></div>
+<p><strong>因為你無論往哪裏去，耶和華－你的　神必與你同在</strong></p>
+<ul class="sem-ul"><li>כִּי（<a class="snlink" href="#H03588"><code class="sn">H03588</code></a>）在本節數據包 gem 欄無條目，數值留空；數據包字典題解作因為、為了、當、如此、但是、既然、只是。</li><li>本節 כִּי 作「因為」，把不懼怕的原因帶出來。</li><li>עִם（<a class="snlink" href="#H05973"><code class="sn">H05973</code></a>）在本節數據包 gem 欄無條目，數值留空；數據包字典題解作與、同著。</li><li>本節 עִמְּךָ 帶第二人稱單數詞尾，作「與你同在」，排在句首位置，先講同在才講名字。</li><li>יְהֹוָה（<a class="snlink" href="#H03068"><code class="sn">H03068</code></a>）的主值是 26、序數 26，此值歸 יְהֹוָה 本身；數據包字典題解作自有永有的。</li><li>本節 יְהוָה 是同在的主語，排在介詞片語之後。</li><li>אֱלֹהִים（<a class="snlink" href="#H00430"><code class="sn">H00430</code></a>）的主值是 86、序數 41，此值歸 אֱלֹהִים 本身；數據包字典題解作　神、諸神。</li><li>本節 אֱלֹהֶיךָ 帶第二人稱單數詞尾，作「你的　神」，同前面的名字合成「耶和華－你的　神」。</li><li>כֹּל（<a class="snlink" href="#H03605"><code class="sn">H03605</code></a>）在本節數據包 gem 欄無條目，數值留空；數據包字典題解作整個的、全部的、任何一個、每一個。</li><li>本節 בְּכֹל 是介詞 בְּ 加 כֹּל，作「無論…都」，範圍是約書亞去的每一處。</li><li>אֲשֶׁר（<a class="snlink" href="#H00834"><code class="sn">H00834</code></a>）在本節數據包 gem 欄無條目，數值留空；數據包字典題解作就是、的、為要、何處、如何、因為、每一個。</li><li>本節 אֲשֶׁר 是關係詞，作「…的（地方）」，把去處接到範圍上。</li><li>本節 תֵּלֵךְ 的數值，數據包 gem 欄歸 יָלַךְ（<a class="snlink" href="#H03212"><code class="sn">H03212</code></a>），主值是 60、序數 33，此值歸 יָלַךְ 本身。</li><li>數據包字典另列 הָלַךְ（<a class="snlink" href="#H01980"><code class="sn">H01980</code></a>），題解作走、去、往來、漫遊、行進、逐漸；兩個詞目並陳，數值跟 gem 欄，釋義跟字典，同第 7 節的呈現相同。</li><li>本節 תֵּלֵךְ 是 Qal 未完成式第二人稱單數，作「你去」，全節在這裏收尾，整段話的收引號隨即落下。</li></ul>
+<div class="sem-h">淺白總結</div>
+<p>一句話可以這樣記住：</p>
+<p>耶和華已經吩咐過約書亞：當剛強壯膽，不要懼怕，也不要驚惶；因為他無論往哪裏去，耶和華－他的　神必與他同在。</p>
+<hr/>
+<details class="fold"><summary>三、數值備考</summary><div class="foldbody"><div class="gcards"><div class="gcard"><div class="gcard-h"><span class="gw">צָוָה</span><span class="gid">H06680</span></div><ul><li><b>主數值</b> 101</li><li><b>H小數</b> 20</li><li><b>H標準</b> 101</li><li><b>H序數</b> 29</li><li><b>H_Atbash</b> 175</li><li><b>H_Sofit擴展</b> 101</li><li>語言：希伯來文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">חָזַק</span><span class="gid">H02388</span></div><ul><li><b>主數值</b> 115</li><li><b>H小數</b> 16</li><li><b>H標準</b> 115</li><li><b>H序數</b> 34</li><li><b>H_Atbash</b> 134</li><li><b>H_Sofit擴展</b> 115</li><li>語言：希伯來文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">אָמַץ</span><span class="gid">H00553</span></div><ul><li><b>主數值</b> 131</li><li><b>H小數</b> 14</li><li><b>H標準</b> 131</li><li><b>H序數</b> 32</li><li><b>H_Atbash</b> 415</li><li><b>H_Sofit擴展</b> 941</li><li>語言：希伯來文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">עָרַץ</span><span class="gid">H06206</span></div><ul><li><b>主數值</b> 360</li><li><b>H小數</b> 18</li><li><b>H標準</b> 360</li><li><b>H序數</b> 54</li><li><b>H_Atbash</b> 15</li><li><b>H_Sofit擴展</b> 1170</li><li>語言：希伯來文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">חָתַת</span><span class="gid">H02865</span></div><ul><li><b>主數值</b> 808</li><li><b>H小數</b> 16</li><li><b>H標準</b> 808</li><li><b>H序數</b> 52</li><li><b>H_Atbash</b> 62</li><li><b>H_Sofit擴展</b> 808</li><li>語言：希伯來文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">יְהֹוָה</span><span class="gid">H03068</span></div><ul><li><b>主數值</b> 26</li><li><b>H小數</b> 17</li><li><b>H標準</b> 26</li><li><b>H序數</b> 26</li><li><b>H_Atbash</b> 300</li><li><b>H_Sofit擴展</b> 26</li><li>語言：希伯來文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">אֱלֹהִים</span><span class="gid">H00430</span></div><ul><li><b>主數值</b> 86</li><li><b>H小數</b> 14</li><li><b>H標準</b> 86</li><li><b>H序數</b> 41</li><li><b>H_Atbash</b> 560</li><li><b>H_Sofit擴展</b> 646</li><li>語言：希伯來文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">יָלַךְ</span><span class="gid">H03212</span></div><ul><li><b>主數值</b> 60</li><li><b>H小數</b> 6</li><li><b>H標準</b> 60</li><li><b>H序數</b> 33</li><li><b>H_Atbash</b> 90</li><li><b>H_Sofit擴展</b> 540</li><li>語言：希伯來文（lemma.value_status=ok）</li></ul></div></div></div></details>
+<h2>四、對照經文</h2>
+<div class="ntcallout"><div class="nticon">📖</div><div class="ntbody">
+<div class="sem-h">1. 對百姓講的同一句：申命記 31章6節</div>
+<ul class="sem-ul"><li>你們當剛強壯膽，不要害怕，也不要畏懼他們，因為耶和華－你的　神和你同去。他必不撇下你，也不丟棄你。」</li><li>那邊受命的是百姓全體，用的是複數，講的是不要畏懼敵人。</li><li>這邊受命的是約書亞一人，用的是單數，講的是不要懼怕、不要驚惶。</li><li>兩處的原因相同：耶和華－你的　神同去、同在。</li></ul>
+<div class="sem-h">2. 以賽亞書的同式應許：以賽亞書 41章10節</div>
+<ul class="sem-ul"><li>你不要害怕，因為我與你同在； 不要驚惶，因為我是你的　神。 我必堅固你，我必幫助你； 我必用我公義的右手扶持你。</li><li>那邊的次序是不要害怕、不要驚惶，原因是我與你同在、我是你的　神。</li><li>這邊的次序相同，兩個不要之後，原因同樣是同在同「你的　神」。</li><li>兩處講話的都是耶和華，受話的人都站在大工夫的起點。</li></ul>
+</div></div>
+<h2>五、語意</h2>
+<div class="ntcallout"><div class="nticon">💧</div><div class="ntbody">
+<div class="sem-h">1. Peshat（原文字典實義：和合本字面以外的本義）</div>
+<ul class="sem-ul"><li><strong>懼怕是顫抖，驚惶是崩潰</strong></li></ul>
+<ul class="sem-ul"><li>עָרַץ 的本義是顫抖、畏懼，講身體的震；חָתַת 的本義有崩潰、打破，講裏面的碎。</li><li>和合本作「懼怕」、「驚惶」，兩個不要，一個管外面的震，一個管裏面的碎。</li><li>本節「驚惶」的完整詞頻與原典釋義，見數據包原文字典詳解。</li></ul>
+<ul class="sem-ul"><li><strong>吩咐是已經吩咐了</strong></li></ul>
+<ul class="sem-ul"><li>צָוָה 的 Piel 完成式講一個已完成的吩咐動作。</li><li>和合本作「我豈沒有吩咐你嗎」，反問的底氣是吩咐在先，命令在後。</li></ul>
+<div class="sem-h">2. Remez（語法與詞形鑰匙：中譯難以直出的張力）</div>
+<ul class="sem-ul"><li><strong>反問開頭，收引號結尾</strong></li></ul>
+<ul class="sem-ul"><li>הֲלוֹא 是疑問形，整節以一個反問開始，以全段話的收引號結束。</li><li>和合本把反問譯足，問號在節首那句，收尾的原因句反而是全段最實的一句。</li><li>本節「豈沒有」的完整詞頻與原典釋義，見數據包原文字典詳解。</li></ul>
+<div class="sem-h">3. Derash（詞典跨經索引：同詞打開的暗門）</div>
+<ul class="sem-ul"><li><strong>「你的　神」這個稱呼在本章出現兩次</strong></li></ul>
+<ul class="sem-ul"><li>全章「耶和華」出現十次，帶詞尾的「你的　神」在本章出現兩次：本節是耶和華自己講，第 17 節是百姓回答時講。</li><li>同在的原因句裏，名字同關係一齊講明：耶和華，而且是你的　神。</li><li>頁面只指出出處，不替稱呼定關係。</li></ul>
+<div class="sem-h">4. Sod（隱藏的深意：同席的祭）</div>
+<p>這一節先承認人會懼怕、會驚惶，才講不要懼怕、不要驚惶。</p>
+<p>不懼怕的原因是同在的這一位強，而且關係寫明是「你的」。</p>
+<p>整段話以同在開始中段，也以同在收尾，命令夾在同在中間。</p>
+<div class="sem-h">5. Spirit（深意默想）</div>
+<p>對聽的一邊來說，這句話他已聽過，說話的這一位特意重提：我豈沒有吩咐你嗎。</p>
+<p>他要去的地方還未知道，同在的範圍先講明：無論往哪裏去。</p>
+<p>懼怕同驚惶都被點名，感受之上還有一個同在的事實。</p>
+<div class="sem-h">常見問難回應</div>
+<ul class="sem-ul"><li>問：耶和華在第六、第七節已兩次勉勵約書亞剛強壯膽，為何在第九節收尾前又以反問「我豈沒有吩咐你嗎」再說一次？</li><li>[定論] 原文 הֲלוֹא צִוִּיתִיךָ 採用完成式反問，強調吩咐早已定案並具最高權威，藉此把整段神諭（二至九節）推向高潮，為即將展開的過河行動畫下堅定的句點。</li><li>[定論] 本節同時把前兩節未點破的內在情緒直白說出：外在的顫抖懼怕（עָרַץ）與內在的崩潰驚惶（חָתַת），並以「耶和華－你的　神必與你同在」作終極回應，讓命令徹底安放在關係與應許之上。</li></ul>
+</div></div>
+<h2>六、總意</h2>
+<p>作為第二至第九節這段神諭的收結，本節以反問句 הֲלוֹא צִוִּיתִיךָ（我豈沒有吩咐你嗎）強勢喚醒記憶，再度重申「剛強壯膽」，並首次正面觸碰人性的脆弱，連下兩道溫柔而堅決的禁令：「不要懼怕」（עָרַץ，原意顫抖畏懼）與「也不要驚惶」（חָתַת，原意碎裂崩潰）。緊接其後的因果詞 כִּי 立刻把「與你同在」（עִמְּךָ）推到句首，隨後宣告同在者的全名與親密關係：「耶和華－你的　神」，涵蓋範圍則是「你無論往哪裏去」。</p>
+<p>細讀整段神諭的架構，會發現命令始終被同在緊緊包裹。第五節先立下同在的應許，中間展開承受土地與謹守律法的吩咐，第九節再次以同在封底，並特意加上「你的　神」這份個人化的稱謂。耶和華沒有假裝恐懼不存在，反而精準點出外在發抖與內在瓦解兩種真實反應，再以自身的臨在去承接人的軟弱。對即將踏入未知之境的約書亞而言，底氣不在於前途一覽無遺，而在於發號施令的主宰親自與他同行每一步。</p>
+<p>縱使心裏早已明白當盡的責任，面對龐大未知時，身體的緊繃與內心的動搖仍會不請自來。這節經文沒有苛責人的膽怯，而是像一位可信的同行者，輕聲提醒我們最初是誰發出呼召，又將應許緊扣在「你的　神」這份真實關係之上。前方的地形或許仍籠罩在霧氣裏，但同在的邊界早已涵蓋所有未知的角落。把顫抖的心交託在信實的　神手中，恐懼便不再擁有最後的話語權。</p>
+<details class="fold"><summary>附錄：原文字典與出處</summary><div class="foldbody">
+<p class="subpage">本機中文原條保留；只有判定需補譯的條目，才按已審主庫加入中文補譯及英文原句。英文原文完整保留；已知來源缺項不猜填。</p>
+<details class="ntfold" id="H03808"><summary>H03808 — לֹא「沒有、無、不」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>H03808｜לֹא｜lo'｜副詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 不, 無</li><li>1a) 不 (與動詞合用 - 絕對禁止)</li><li>1b) 不 (與修飾字合用 - 否定)</li><li>1c) 無物 (質詞/作名詞用)</li><li>1d) 沒有 (與語助詞合用)</li><li>1e) 之前 (關於時間)</li></ul><p><strong>英文分類</strong></p><ul class="dict-plain"><li>short) [字源] or לוֹא ; or לֹה ; (Deuteronomy 3:11), a primitive particle;
+not (the simple or abs. negation); by implication, no ; often used with other particles</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【3808】לֹא</li>
+<li>＜音譯＞ lo'</li>
+<li>＜詞性＞ 副詞</li>
+<li>＜字源＞ 一原形質詞</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>（本機此欄無文）</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] or לוֹא ; or לֹה ; (Deuteronomy 3:11), a primitive particle;
+not (the simple or abs. negation); by implication, no ; often used with other particles</li><li>short) [字源] or לוֹא ; or לֹה ; (Deuteronomy 3:11), a primitive particle;
+not (the simple or abs. negation); by implication, no ; often used with other particles</li></ul></div>
+</div></details> <details class="ntfold" id="H06680"><summary>H06680 — צָוָה「命令、吩咐」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>H06680｜צָוָה｜tsavah｜動詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 命令, 吩咐, 下令, 出令, 指示</li><li>1a) (Piel)</li><li>1a1) 出令</li><li>1a2) 下令, 出令</li><li>1a3) 下令</li><li>1a4) 下令, 任命</li><li>1a5) 下命令, 命令</li><li>1a6) 吩咐, 命令</li><li>1a7) 吩咐, 委託</li><li>1a8) 命令, 任命, 被賦予神權(用於指神聖的行為)</li><li>1b) (Pual) 被命令</li></ul><div class="dict-restore"><p><strong>按英文補譯（完整沒刪，不是本機中文原條）</strong></p><ul class="dict-plain"><li>1) 命令、吩咐、下令、交付命令、指示。<span class="en-src">to command, charge, give orders, lay charge, give charge to, order</span></li><li>1a) Piel。<span class="en-src">(Piel)</span></li><li>1a1) 交付命令。<span class="en-src">to lay charge upon</span></li><li>1a2) 吩咐、命令。<span class="en-src">to give charge to, give command to</span></li><li>1a3) 下令。<span class="en-src">to give charge unto</span></li><li>1a4) 交付管理、任命。<span class="en-src">to give charge over, appoint</span></li><li>1a5) 下令、命令。<span class="en-src">to give charge, command</span></li><li>1a6) 吩咐、命令。<span class="en-src">to charge, command</span></li><li>1a7) 吩咐、委任。<span class="en-src">to charge, commission</span></li><li>1a8) 命令、任命、設立，指神的作為。<span class="en-src">to command, appoint, ordain (of divine act)</span></li><li>1b) Pual：被命令。<span class="en-src">(Pual) to be commanded</span></li></ul></div><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) to command, charge, give orders, lay charge, give charge to, order</li><li>1a) (Piel)</li><li>1a1) to lay charge upon</li><li>1a2) to give charge to, give command to</li><li>1a3) to give charge unto</li><li>1a4) to give charge over, appoint</li><li>1a5) to give charge, command</li><li>1a6) to charge, command</li><li>1a7) to charge, commission</li><li>1a8) to command, appoint, ordain (of divine act)</li><li>1b) (Pual) to be commanded</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【6680】צָוָה</li>
+<li>＜音譯＞ tsavah</li>
+<li>＜詞性＞ 動詞</li>
+<li>＜字源＞ 一原形字根</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p></div><div class="dict-h"><strong>一、</strong>Piel 完成式－3單陽צִוָּה 創6:22 。</div><div class="dict-line">3單陽3單陽詞尾צִוָּהוּ 創7:5 。</div><div class="dict-line">3單陰3單陰詞尾צִוַּתָּה 得3:6 。</div><div class="dict-line">3單陽3複陽詞尾צִוָּם 創50:12 。</div><div class="dict-line">3單陽2單陽詞尾צִוְּךָ 申4:23 。</div><div class="dict-line">3單陽1單詞尾צִוַּנִי 申4:5 。</div><div class="dict-line">3單陽1複詞尾צִוָּנוּ 申1:41 。</div><div class="dict-line">2單陽1單詞尾צִוִּיתָנִי 申26:13 。</div><div class="dict-line">2單陽1複詞尾צִוִּיתָנוּ 書1:16 。</div><div class="dict-line">2複陽צִוִּיתֶם 摩2:12 。</div><div class="dict-line">1單3單陽詞尾אֲצַוֶּנּוּ 申18:18 。</div><div class="dict-line">1單3單陰צִוִּיתִיהָ 士13:14 。</div><div class="dict-line">1單3複陽詞尾צִוִּיתִם 出32:8 。</div><div class="dict-line">1單2單陽詞尾צִוִּיתִיךָ 創3:11 。</div><div class="dict-line">1單צִוִּיתִי 出29:35 ；</div><div class="dict-line">צִוֵּיתִי 利8:31 。</div><div class="dict-line">連續式3單陽וְצִוָּה 利13:54 。</div><div class="dict-line">連續式3單陽2單陽詞尾וְצִוְּךָ 出18:23 。</div><div class="dict-line">連續式2單陽וְצִוִּיתָה 民27:19 。</div><div class="dict-line">連續式1單וְצִוִּיתִי 利25:21 。</div><div class="dict-line">未完成式－3單陽יְצַוֶּה 創18:19 ；</div><div class="dict-line">יְצַו 申28:8 。</div><div class="dict-line">3單陽2單陽詞尾יִצַוְּךָ 代上22:12 。</div><div class="dict-line">3單陽3複陽詞尾יְצַוֵּם 伯37:12 。</div><div class="dict-line">2單陽תְּצַוֶּה 出27:20 。</div><div class="dict-line">2單陽3單陽詞尾תְּצַוֶּנּוּ 書1:18 。</div><div class="dict-line">2單陽3複陽詞尾תְּצַוֻּם 申32:46 。</div><div class="dict-line">2複陽1單詞尾תְּצַוֻּנִי 賽45:11 。</div><div class="dict-line">1單אֲצַוֶּה 出25:22 。</div><div class="dict-line">1單2單陽詞尾אֲצַוֶּךָּ 出7:2 。</div><div class="dict-line">1單3單陽詞尾אֲצַוֶּנּוּ 申18:18 。</div><div class="dict-line">敘述式3單陽וַיְצַו 創2:16 。</div><div class="dict-line">敘述式3單陽3單陽詞尾וַיְצַוֵּהוּ 創28:1 。</div><div class="dict-line">敘述式3單陰3單陽詞尾וַתְּצַוֵּהוּ 斯4:10 。</div><div class="dict-line">敘述式3單陽3複陽詞尾וַיְצַוֵּם 出6:13 。</div><div class="dict-line">敘述式3單陽1複詞尾וַיְצַוֵּנוּ 申6:24 。</div><div class="dict-line">敘述式3複陽וַיְצַוּוּ 創50:16 。</div><div class="dict-line">敘述式1單＋詞尾וָאֲוַצֶאה , ָה 拉8:17 。</div><div class="dict-line">祈願式3單陽יְצַוֶּה 詩42:8 。</div><div class="dict-line">不定詞－附屬形צַוֹּת 撒下18:5 。</div><div class="dict-line">附屬形3單陽詞尾צַוֹּתוֹ 結10:6 。</div><div class="dict-line">祈使式－單陽צַוֵּה 書4:16 利6:9 。</div><div class="dict-line">複陽צַוּוּ 書4:3 。</div><div class="dict-line">2複陽צַוּוּ 書1:11 。</div><div class="dict-line">分詞－單陽מְצַוֶּה 民32:25 。</div><div class="dict-line">單陰מְצַוֵּה 賽55:4 ；</div><div class="dict-line">מְצַוָּה 創27:8 。</div><div class="dict-line">單陽2單陽詞尾מְצַוְּךָ 出34:11 。</div><div class="dict-b">• 1. 出令 、 吩咐 。</div><div class="dict-line">A. 吩咐、命令 עַל對人： 創2:16 28:6 王上2:43 11:11 摩2:12 耶35:6 。</div><div class="dict-line">עַל對物：עַל הֶעָבִים אֲצַוֶּה מֵהַמְטִיר我也必 吩咐 烏雲， 賽5:6 ；</div><div class="dict-line">閃電， 伯36:32 ；</div><div class="dict-line">אֲצַוֶּה עַל-חָגָב לֶאֱכוֹל 命令 蝗蟲吃， 代下7:13 。</div><div class="dict-line">B. 囑咐、傳給 לְ某人： 出1:22 撒上20:29 代上22:17 賽13:3 耶32:23 詩105:8 。</div><div class="dict-line">תּוֹרָה צִוָּה-לָנוּ מֹשֶׁה摩西將律法 傳給 我們， 申33:4 尼9:14 ；</div><div class="dict-line">צַו לְבֵיתֶךָ你當 吩咐 你的家， 王下20:1 ＝ 留遺命 ， 賽38:1 （為死亡做準備）。</div><div class="dict-line">C. 吩咐、留遺命 אֶל對某人： 出16:34 王上11:10,10 ；</div><div class="dict-line">וַיְצַו אֶל-בֵּיתוֹ他 吩咐 他的家室（ 留下遺言 ）， 撒下17:23 。</div><div class="dict-line">D. 指定 某人+עַל事物， 尼7:2 代上22:12 ；</div><div class="dict-line">指派 一位統治者，לְצַוֹּת אֹתִי נָגִיד 立 我作耶和華民以色列的君， 撒下6:21 王上1:35 ；</div><div class="dict-line">וַיְצַוֵּהוּ יְהוָה לְנָגִיד עַל-עַמּוֹ耶和華要 立 他作百姓的君， 撒上13:14 25:30 ；</div><div class="dict-line">צִוִּיתִי שֹׁפְטִים עַל-עַמִּי我 命 士師治理我民， 撒下7:11 ＝ 代上17:10 ；</div><div class="dict-line">帶不定詞（無על）：לִרְעוֹת אֶת-עַמִּי牧養我民， 撒下7:7 ＝ 代上17:6 ；</div><div class="dict-line">וְצִוִּיתָה אֹתוֹ לְעֵינֵיהֶם在他們眼前 囑咐 他， 民27:19,23 。</div><div class="dict-b">• 2. 命令 、 吩咐 。</div><div class="dict-line">依法律的，אֲשֶׁר אָנֹכִי מְצַוְּךָ我今天所 吩咐 你的， 出34:11 申4:40 6:2,6 15:15 ；</div><div class="dict-line">אֲשֶׁר אָנֹכִי מְצַוֶּה אֶתְכֶם我所 吩咐 你們的話， 申4:2,2 ；</div><div class="dict-line">הַדֶּרֶךְ אֲשֶׁר צִוְּךָ 吩咐 的道， 申13:5 出32:8 申5:33 9:12,16 11:28 31:29 。</div><div class="dict-b">• 3. 命令 、 吩咐 。</div><div class="dict-line">片語：כַּאֲשֶׁר צִוִּיתִךָ照我所 吩咐 你的． 出23:15 創7:9 ；</div><div class="dict-line">כְּכֹל אֲשֶׁר-צִוָּהוּ照著一切所 吩咐 的， 創7:5 出29:35 ；</div><div class="dict-line">כַּאֲשֶׁר צִוָּה יְהוָה מֹשֶׁה照耶和華所 吩咐 摩西的， 出12:28,50 39:1,5 （約有37次）；</div><div class="dict-line">כְּכֹל אֲשֶׁר צִוָּה יְהוָה אֶת-מֹשֶׁה凡耶和華所 吩咐 摩西的， 出39:32,42 ；</div><div class="dict-line">לְכֹל אֲשֶׁר-תְּצַוֶּנּוּ你所 吩咐 他的一切話， 書1:18 22:2 耶35:8 ；</div><div class="dict-line">כְּכֹל אֲשֶׁר-צִוָּה一切所 吩咐 的，王下11:9；</div><div class="dict-line">代下23:8；</div><div class="dict-line">出36:1。</div><div class="dict-b">• 4. 吩咐 、 委託 。</div><div class="dict-line">吩咐 人去傳某人或做某事， 出6:13 25:22 利27:34 申1:3 耶27:4 斯4:10 。</div><div class="dict-line">透過中間人傳達， 民15:23 36:13 利8:36 拉9:11 尼8:14 。</div><div class="dict-b">• 5. 命令 、 任命 。</div><div class="dict-line">被賦予 神權，用於指神聖的行為：創造， 賽45:12 詩33:9 148:5 ；</div><div class="dict-line">神的旨意， 撒下17:14 摩6:11 9:9 伯37:12 詩78:23 賽34:16 ；</div><div class="dict-line">審判， 詩7:6 ；</div><div class="dict-line">救恩， 詩44:4 ；</div><div class="dict-line">能力， 詩68:28 ；</div><div class="dict-line">拯救， 詩71:3 ；</div><div class="dict-line">偶像， 賽48:5 。</div><div class="dict-h"><strong>二、</strong>Pual 完成式－3單陽צֻוָּה 民3:16 36:2 。</div><div class="dict-line">2單陽צֻוֵּיתָה 創45:19 。</div><div class="dict-line">1單צֻוֵּיתִי 利8:35 。</div><div class="dict-line">未完成式－3單陽יְצֻוֶּה 出34:34 。</div><div class="dict-line">被命令 。</div><div class="dict-line">接收命令，主詞是人，我 吩咐 你們要這樣行， 創45:19 ；</div><div class="dict-line">耶和華曾 吩咐 我主， 民36:2 ；</div><div class="dict-line">אֲשֶׁר יְצֻוֶּה所 吩咐 的， 出34:34 ；</div><div class="dict-line">כִּי-כֵן צֻוֵּיתִי因為所 吩咐 我的， 利8:35 10:13 ；</div><div class="dict-line">כַּאֲשֶׁר צֻוָּה所 吩咐 的， 民3:16 結12:7 ；</div><div class="dict-line">遵命 ， 結24:18 37:7 。</div><div class="dict-line">參考底本：《尋根版聖經.原文字典》／Chinese Bible With Strong's Concordance Numbers/Biblical Greek And Hebrew-Chinese Dictionary（浸宣出版社）、梁望惠博士的舊約 parsing，以及希伯來文字典 BDB。</div><div class="dict-line">意見請聯繫twcbhdic「@」fhl.net 註：</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] a primitive root;
+(intensively) to constitute , enjoin</li><li>1) to command, charge, give orders, lay charge, give charge to, order</li><li>1a) (Piel)</li><li>1a1) to lay charge upon</li><li>1a2) to give charge to, give command to</li><li>1a3) to give charge unto</li><li>1a4) to give charge over, appoint</li><li>1a5) to give charge, command</li><li>1a6) to charge, command</li><li>1a7) to charge, commission</li><li>1a8) to command, appoint, ordain (of divine act)</li><li>1b) (Pual) to be commanded</li></ul></div>
+</div></details> <details class="ntfold" id="H02388"><summary>H02388 — חָזַק「抓住、健壯、使堅固、治癒、幫助、頑強的、征服」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>H02388｜חָזַק｜chazaq｜動詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 堅定, 強壯, 加強</li><li>1a) (Qal)</li><li>1a1) 變強壯 1a1a) 身體的能力 1a1b) 人民,軍隊 1a1c) 皇室的權力 1a1d) 勝過 1a1e) 連繫 ( 賽28:22 ) 1a1f) 號角的聲音 ( 出19:19 見[ 02390 ])</li><li>1a2) 堅固, 牢靠 1a2a) 牢靠 ( 撒下18:9 ) 1a2b) 穩固 (王國) 1a2c) 堅定勇敢 1a2d) 緊握, 獻身於 ( 代下31:4 )</li><li>1a3) 緊迫</li><li>1a4) (負面的意思) 頑固, 剛硬, 死板</li><li>1b) (Piel)</li><li>1b1) 使強壯 (身體上的)</li><li>1b2) 加強, 鼓勵, 支持</li><li>1b3) 使勇敢, 鼓舞</li><li>1b4) 使堅定, 堅固</li><li>1b5) 使剛硬, 死板</li><li>1c) (Hiphil)</li><li>1c1) 使強盛, 使加強</li><li>1c2) 使之嚴重 ( 撒下11:25 )</li><li>1c3) 支持 ( 結16:49 )</li><li>1c4) 修理 (耶路撒冷城牆)</li><li>1c5) 勝過</li><li>1c6) 掌握, 保持, 抓住, 保有</li><li>1d) (Hithpael)</li><li>1d1) 奮勇自強</li><li>1d2) 使出力量, 用力量</li><li>1d3) 禁得起 ( 代下13:7,8 )</li><li>1d4) 堅守</li></ul><div class="dict-restore"><p><strong>按英文補譯（完整沒刪，不是本機中文原條）</strong></p><ul class="dict-plain"><li>1) 加強、得勝、變硬、強壯、勇敢、堅定、堅決、嚴重。<span class="en-src">to strengthen, prevail, harden, be strong, become strong, be courageous, be firm, grow firm, be resolute, be sore</span></li><li>1a) Qal。<span class="en-src">(Qal)</span></li><li>1a1) 強壯、變強；得勝、堅定、穩固、緊迫、變硬、嚴重。<span class="en-src">to be strong, grow strong 1a1a) to prevail, prevail upon 1a1b) to be firm, be caught fast, be secure 1a1c) to press, be urgent 1a1d) to grow stout, grow rigid, grow hard (bad sense) 1a1e) to be severe, be grievous</span></li><li>1a2) 加強。<span class="en-src">to strengthen</span></li><li>1b) Piel。<span class="en-src">(Piel)</span></li><li>1b1) 使強壯。<span class="en-src">to make strong</span></li><li>1b2) 恢復力量、賜力量。<span class="en-src">to restore to strength, give strength</span></li><li>1b3) 加強、支持、鼓勵。<span class="en-src">to strengthen, sustain, encourage</span></li><li>1b4) 使強壯、使勇敢、鼓勵。<span class="en-src">to make strong, make bold, encourage</span></li><li>1b5) 使堅定。<span class="en-src">to make firm</span></li><li>1b6) 使僵硬、使變硬。<span class="en-src">to make rigid, make hard</span></li><li>1c) Hiphil。<span class="en-src">(Hiphil)</span></li><li>1c1) 使強壯、加強。<span class="en-src">to make strong, strengthen</span></li><li>1c2) 使堅定。<span class="en-src">to make firm</span></li><li>1c3) 顯出力量。<span class="en-src">to display strength</span></li><li>1c4) 使嚴重。<span class="en-src">to make severe</span></li><li>1c5) 支持。<span class="en-src">to support</span></li><li>1c6) 修理。<span class="en-src">to repair</span></li><li>1c7) 得勝、說服。<span class="en-src">to prevail, prevail upon</span></li><li>1c8) 抓住、取得、保持、保留、扶住、維持、支持。<span class="en-src">to have or take or keep hold of, retain, hold up, sustain, support</span></li><li>1c9) 握住、容納。<span class="en-src">to hold, contain</span></li><li>1d) Hithpael。<span class="en-src">(Hithpael)</span></li><li>1d1) 自強。<span class="en-src">to strengthen oneself</span></li><li>1d2) 出力、用力。<span class="en-src">to put forth strength, use one's strength</span></li><li>1d3) 抵擋。<span class="en-src">to withstand</span></li><li>1d4) 堅守。<span class="en-src">to hold strongly with</span></li></ul></div><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) to strengthen, prevail, harden, be strong, become strong, be courageous, be firm, grow firm, be resolute, be sore</li><li>1a) (Qal)</li><li>1a1) to be strong, grow strong 1a1a) to prevail, prevail upon 1a1b) to be firm, be caught fast, be secure 1a1c) to press, be urgent 1a1d) to grow stout, grow rigid, grow hard (bad sense) 1a1e) to be severe, be grievous</li><li>1a2) to strengthen</li><li>1b) (Piel)</li><li>1b1) to make strong</li><li>1b2) to restore to strength, give strength</li><li>1b3) to strengthen, sustain, encourage</li><li>1b4) to make strong, make bold, encourage</li><li>1b5) to make firm</li><li>1b6) to make rigid, make hard</li><li>1c) (Hiphil)</li><li>1c1) to make strong, strengthen</li><li>1c2) to make firm</li><li>1c3) to display strength</li><li>1c4) to make severe</li><li>1c5) to support</li><li>1c6) to repair</li><li>1c7) to prevail, prevail upon</li><li>1c8) to have or take or keep hold of, retain, hold up, sustain, support</li><li>1c9) to hold, contain</li><li>1d) (Hithpael)</li><li>1d1) to strengthen oneself</li><li>1d2) to put forth strength, use one's strength</li><li>1d3) to withstand</li><li>1d4) to hold strongly with</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【2388】חָזַק</li>
+<li>＜音譯＞ chazaq</li>
+<li>＜詞性＞ 動詞</li>
+<li>＜字源＞ 一原形字根，意為固定在上面</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p></div><div class="dict-h"><strong>一、</strong>Qal 完成式－3單陽חָזַק 創41:57 ；</div><div class="dict-line">חָזָק 代下26:15 。</div><div class="dict-line">3單陰חָזְקָה 王下14:5 。</div><div class="dict-line">3單陽3單陽詞尾חֲזָקוֹ 代下28:20 。</div><div class="dict-line">3複חָזְקוּ 書17:13 。</div><div class="dict-line">2單陽1單詞尾חֲזַקְתַּנִי 耶20:7 。</div><div class="dict-line">連續式3複וְחָזְקוּ 撒下16:21 。</div><div class="dict-line">連續式2單陽וְחָזַקְתָּ 王上2:2 。</div><div class="dict-line">連續式2複陽וַחֲזַקְתֶּם 書23:6 。</div><div class="dict-line">未完成式－3單陽יֶחֱזַק 代上28:7 。</div><div class="dict-line">3單陰תֶּחֱזַק 撒下10:11 。</div><div class="dict-line">3複陽יֶחֱזְקוּ 賽28:22 。</div><div class="dict-line">3複陰תֶּחֱזַקְנָה 撒下2:7 。</div><div class="dict-line">2複陽תֶּחֶזְקוּ 申11:8 。</div><div class="dict-line">1複נֶחֱזַק 王上20:23 。</div><div class="dict-line">敘述式3單陽וַיֶּחֱזַק 創41:56 。</div><div class="dict-line">敘述式3單陰וַתֶּחֱזַק 出12:33 。</div><div class="dict-line">敘述式3複陽יֶחֶזְקוּ 代下31:4 。</div><div class="dict-line">祈願式3複陰תֶּחֱזַקְנָה 亞8:9 。</div><div class="dict-line">祈使式－單陽חֲזַק 申12:23 。</div><div class="dict-line">複陽חִזְקוּ 申31:6 。</div><div class="dict-line">不定詞－介לְ+附屬形3單陰詞尾לְחָזְקָהּ 結30:21 。</div><div class="dict-b">• 1. 變強壯 。</div><div class="dict-line">A. 身體的能力。</div><div class="dict-line">手， 士7:11 撒下2:7 16:21 結22:14 亞8:9,13 。</div><div class="dict-line">膀臂， 結30:21 。</div><div class="dict-line">從病中恢復， 賽39:1 。</div><div class="dict-line">帶介系詞מִן有 較強 的意思，大衛מִן-הַפְּלִשְׁתִּי 勝了 那非利士人， 撒上17:50 撒下13:14 。</div><div class="dict-line">B. 人民、軍隊， 申11:8 書17:13 = 士1:28 拉9:12 。</div><div class="dict-line">帶介系詞מִן有 強於 、 勝過 之意：亞蘭人若 強 過我， 撒下10:11,11 ＝ 代上19:12,12 王上20:23,25 ；</div><div class="dict-line">跟著直接受詞， 王上16:22 耶20:7 ；</div><div class="dict-line">帶介系詞עַל 攻取 了， 代下8:3 ；</div><div class="dict-line">勝了 他們， 代下27:5 。</div><div class="dict-line">C. 皇室的權力， 代下26:15 但11:5 。</div><div class="dict-line">D. 勝過 。</div><div class="dict-line">王的命令， 撒下24:4 = 代上21:4 。</div><div class="dict-line">E. 連繫 。</div><div class="dict-line">פֶּן-יֶחְזְקוּ מוֹסְרֵיכֶם免得捆綁你們的繩索更 結實 ， 賽28:22 。</div><div class="dict-b">• 2. 堅固 、 牢靠 。</div><div class="dict-line">A. 牢靠 。</div><div class="dict-line">押沙龍的וַיֶּחֱזַק רֹאשׁוֹ בָאֵלָה頭髮被樹枝 繞住 ， 撒下18:9 。</div><div class="dict-line">B. 穩固 、 鞏固 。</div><div class="dict-line">國一 堅定 ， 王下14:5 = 代下25:3 。</div><div class="dict-line">C. 堅定 ＝勇敢，自信。</div><div class="dict-line">常用祈使式，平行詞אָמַץ（勇敢），你們當 剛強 壯膽， 申31:6,7,23 書1:6,7,9,18 10:25 23:6 撒下10:12 13:28 王上2:2 代上19:13 22:13 28:10,20 代下15:7 19:11 32:7 拉10:4 詩27:14 31:24 賽35:4 41:6 該2:4,4,4 但10:19 。</div><div class="dict-line">D. 緊握 、 獻身於 。</div><div class="dict-line">專心遵守 耶和華的律法， 代下31:4 。</div><div class="dict-line">E. 後面跟著不定詞， 堅定 心意不吃血， 申12:23 ；</div><div class="dict-line">恆久 遵行， 代上28:7 。</div><div class="dict-b">• 3. 緊迫 。</div><div class="dict-line">埃及人וַתֶּחֱזַק מִצְרַיִם עַל-הָעָם 催促 百姓， 出12:33 。</div><div class="dict-b">• 4. 負面字義： 頑固 、 剛硬 、 死板 。</div><div class="dict-line">A. 法老心裡 剛硬 ， 出7:13,22 8:19 9:35 ；</div><div class="dict-line">מַה-נִּדְבַּרְנוּ עָלֶיךָ你們用話 頂撞 我， 瑪3:13 。</div><div class="dict-line">B. 激烈、嚴重的 。</div><div class="dict-line">戰爭的陣勢 甚大 ， 王下3:26 ；</div><div class="dict-line">饑荒 甚大 ， 創41:56,57 47:20 ；</div><div class="dict-line">וַיֶּחֱזַק הָרָעָב בָּעִיר城裡有 大 饑荒， 王下25:3 ＝ 耶52:6 。</div><div class="dict-h"><strong>二、</strong>Piel 完成式－3單陽חִזַּק 詩147:13 。</div><div class="dict-line">3複חִזְּקוּ 士9:24 。</div><div class="dict-line">2複陽חִזַּקְתֶּם 結34:4 。</div><div class="dict-line">2單陽1單詞尾חִזַּקְתָּנִי 但10:19 。</div><div class="dict-line">1單חִזַּקְתִּי 何7:15 。</div><div class="dict-line">連續式3複וְחִזְּקוּ 耶23:14 。</div><div class="dict-line">連續式1單וְחִזַּקְתִּי 出14:4 。</div><div class="dict-line">未完成式－3單陽3單陽詞尾וַיְחַזְּקֵהוּ 賽41:7 。</div><div class="dict-line">3複陽יְחַזְּקוּ 王下12:5 。</div><div class="dict-line">3複陽3複陽詞尾יְחַזְּקוּם 耶10:4 。</div><div class="dict-line">2單陽תְּחַזֵּק 伯4:3 。</div><div class="dict-line">1單אֲחַזֵּק 出4:21 。</div><div class="dict-line">1單3單陽詞尾אֲחַזְּקֶנּוּ 賽22:21 。</div><div class="dict-line">敘述式3單陽וַיְחַזֵּק 出9:12 。</div><div class="dict-line">敘述式3單陽1單詞尾וַיְחַזְּקֵנִי 但10:18 。</div><div class="dict-line">敘述式3單陽3複陽詞尾וַיְחַזְּקֵם 代下11:12 。</div><div class="dict-line">敘述式3複陽וַיְחַזְּקוּ 代下11:17 。</div><div class="dict-line">敘述式3複陽+3複陽詞尾וַיְּחַזְּקוּם 代下29:34 。</div><div class="dict-line">祈使式－單陽חַזֵּק 尼6:9 。</div><div class="dict-line">單陰חַזְּקִי 鴻3:14 ；</div><div class="dict-line">חַזֵּקִי 賽54:2 。</div><div class="dict-line">單陽3單陽詞尾חַזְּקֵהוּ 申3:28 。</div><div class="dict-line">單陽1單詞尾חַזְּקֵנִי 士16:28 。</div><div class="dict-line">複陽חַזְּקוּ 賽35:3 。</div><div class="dict-line">不定詞－附屬形חַזֵּק 王下12:8 。</div><div class="dict-line">分詞－單陽מְחַזֵּק 出14:17 。</div><div class="dict-line">複陽מְחַזְּקִים 王下12:7 。</div><div class="dict-b">• 1. 使 （身體） 強壯 。</div><div class="dict-line">A. 帶人稱受格， 士16:28 3:12 ；</div><div class="dict-line">חַזֵּק מָתְנַיִם使腰 強壯 ， 鴻2:1 ；</div><div class="dict-line">＝使力量復原， 但10:18,19 結34:4,16 ；</div><div class="dict-line">帶לְ，使人尊大וּלְחַזֵּק 強盛 ， 代上29:12 ；</div><div class="dict-line">חִזַּקְתִּי זְרוֹעֹתָם 堅固 他們的膀臂， 何7:15 結30:24 。</div><div class="dict-line">B. 帶事物受格，וַיְחַזְּקֵהוּ בְמַסְמְרִים用釘子 釘穩 ， 賽41:7 耶10:4 ；</div><div class="dict-line">比喻用法：וִיתֵדֹתַיִךְ חַזֵּקִי 堅固 妳的橛子， 賽54:2 ；</div><div class="dict-line">參 賽33:23 ；</div><div class="dict-line">門閂， 詩147:13 ；</div><div class="dict-line">常指加強防禦、堅固城鎮等， 鴻3:14 代下11:11,12 26:9 32:5 ＝ 修造 （城牆、房屋等）， 尼3:19 。</div><div class="dict-line">直接受詞是神的殿， 王下12:5,6,14 22:6 代下24:5,12 29:3 34:8 ；</div><div class="dict-line">לְחַזֵּק לְבֵית יְהוָה 修造 耶和華的殿， 代上26:27 ；</div><div class="dict-line">修理 殿的破壞之處， 王下12:7,8,12 22:5 。</div><div class="dict-line">C. 建立王國。</div><div class="dict-line">וַיְחַזְּקוּ אֶת-מַלְכוּת יְהוּדָה就 堅固 猶大國， 代下11:17 。</div><div class="dict-b">• 2. 加強 、 鼓勵 、 支持 。</div><div class="dict-line">אֲשֶׁר-חִזְּקוּ אֶת-יָדָיו 強化 他的手， 士9:24 耶23:14 結13:22 賽35:3 伯4:3 拉6:22 尼2:18 6:9 代下29:34 ；</div><div class="dict-line">וַיְחַזֵּק אֶת-יָדוֹ בֵּאלֹהִים使他倚靠神得以 堅固 ， 撒上23:16 拉1:6 。</div><div class="dict-b">• 3. 使勇敢 、 鼓舞 ， 申1:38 3:28 撒下11:25 賽41:7 。</div><div class="dict-b">• 4. 使堅定 、 堅固 。</div><div class="dict-line">וְאַבְנֵטְךָ אֲחַזְּקֶנּוּ將你的腰帶給他 繫緊 ， 賽22:21 ；</div><div class="dict-line">יְחַזְּקוּ-לָמוֹ他們彼此 勉勵 ， 詩64:5 。</div><div class="dict-b">• 5. 使剛硬 、 死板 。</div><div class="dict-line">וַאֲנִי אֲחַזֵּק אֶת-לִבּוֹ我要使他的心 剛硬 ， 出4:21 10:20,27 9:12 11:10 14:4,8,17 書11:20 。</div><div class="dict-h"><strong>三、</strong>Hifil 完成式－3單陽הֶחֱזִיק 士7:8 。</div><div class="dict-line">3單陽2單陰詞尾הֶחֱזִיקֵךְ 彌4:9 。</div><div class="dict-line">3單陰הֶחֱזִיקָה 耶49:24 。</div><div class="dict-line">3單陰3單陽詞尾הֶחֱזִיקַתְהוּ 耶50:43 。</div><div class="dict-line">3單陰1單詞尾הֶחֱזִקָתְנִי 耶8:21 。</div><div class="dict-line">3單陰1複詞尾הֶחֱזִיקַתְנוּ 耶6:24 。</div><div class="dict-line">3複הֶחֱזִיקוּ 尼3:5 。</div><div class="dict-line">1單הֶחֱזַקְתִּי 尼5:16 。</div><div class="dict-line">1單2單陽詞尾הֶחֱזַקְתִּיךָ 賽41:9 。</div><div class="dict-line">連續式3單陽וְהֶחֱזִיק 申22:25 。</div><div class="dict-line">連續式3單陰וְהֶחֱזִיקָה 申25:11 。</div><div class="dict-line">連續式3複וְהֶחֱזִיקוּ 亞8:23 。</div><div class="dict-line">連續式2單陽וְהֶחֱזַקְתָּ 利25:35 。</div><div class="dict-line">連續式1單וְהַחֲזַקְתִּי 結30:25 。</div><div class="dict-line">未完成式－3單陽יַחֲזִיק 伯8:15 。</div><div class="dict-line">3複陽יַחֲזִיקוּ 耶6:23 ；</div><div class="dict-line">יַחֲזִקוּ 但11:32 。</div><div class="dict-line">1單אַחְזֵק 賽42:6 。</div><div class="dict-line">敘述式3單陽וַיַּחֲזֶק 出4:4 。</div><div class="dict-line">敘述式3單陰וַתַּחֲזֶק 王下4:8 。</div><div class="dict-line">敘述式3複陽וַיַּחֲזִקוּ 創19:16 。</div><div class="dict-line">祈願式3單陽יַחֲזֵק 伯18:9 。</div><div class="dict-line">祈使式－單陽הַחֲזֵק 撒下11:25 。</div><div class="dict-line">單陰הַחֲזִיקִי 創21:18 。</div><div class="dict-line">複陽הַחֲזִיקוּ 耶51:12 。</div><div class="dict-line">不定詞－附屬形הַחֲזִיק 王下15:19 賽64:7 。</div><div class="dict-line">附屬形1單詞尾הֶחֱזִיקִי 耶31:32 。</div><div class="dict-line">祈願式單陽יַחֲזֵק 伯18:9 。</div><div class="dict-line">分詞－單陽מַחֲזִיק 出9:2 。</div><div class="dict-line">單陰מַחֲזֶקֶת 尼4:17 。</div><div class="dict-line">連וְ+單陽3單陰詞尾וּמַחֲזִקָהּ 但11:6 。</div><div class="dict-line">複陽מַחֲזִיקִים 尼4:16 。</div><div class="dict-line">複陽附屬形מַחֲזִיקֵי 結27:9,27 。</div><div class="dict-b">• 1. 使強盛 、 使加強 。</div><div class="dict-line">要 堅固 瞭望臺， 耶51:12 ；</div><div class="dict-line">幫助他 堅定 國位， 王下15:19 ；</div><div class="dict-line">因他甚是 強盛 ， 代下26:8 ；</div><div class="dict-line">神的子民必 剛強 行事， 但11:32 。</div><div class="dict-b">• 2. 使之嚴重 。</div><div class="dict-line">指戰事， 竭力 攻城， 撒下11:25 。</div><div class="dict-b">• 3. 支持 。</div><div class="dict-line">後接יָד（手）， 扶助 困苦和窮乏人的手， 結16:49 ；</div><div class="dict-line">後接זְרוֹעַ（手臂），我必 扶持 巴比倫王的膀臂， 結30:25 。</div><div class="dict-b">• 4. ＝ 修理 ，耶路撒冷城牆， 尼3:4,4,4 ；</div><div class="dict-line">מַחֲזִיקֵי בִּדְקֵךְ在你中間作 補 縫的， 結27:9,27 。</div><div class="dict-b">• 5. 勝過 ， 但11:7 ；</div><div class="dict-line">יַחֲזֵק עָלָיו צַמִּים網羅必 擒獲 他， 伯18:9 ；</div><div class="dict-line">וַתַּחֲזֶק-בּוֹ לֶאֱכָל-לָחֶם婦人 強留 他吃飯， 王下4:8 。</div><div class="dict-b">• 6. 掌握 、 保持 、 抓住 、 保有 。</div><div class="dict-line">A. 支持 、 抓住 。</div><div class="dict-line">後跟בְּ， 創21:18 出4:4 士7:20 ；</div><div class="dict-line">扯住 他外袍， 撒上15:27 ；</div><div class="dict-line">撕裂 衣服， 撒下1:11 ；</div><div class="dict-line">抓住 祭壇的角， 王上1:50 王上2:28 王下4:27 賽4:1 箴7:13 26:17 亞8:23,23 ；</div><div class="dict-line">參 士19:25,29 代下28:15 ；</div><div class="dict-line">用暴力， 申22:25 25:11 撒上17:35 撒下2:16 13:11 ；</div><div class="dict-line">後跟לְ， 撒下15:5 。</div><div class="dict-line">比喻用法；</div><div class="dict-line">抓住 某人當領袖，主詞耶和華，後跟בְּ， 耶31:32 賽41:9,13 ；</div><div class="dict-line">參 賽51:18 ；</div><div class="dict-line">後有受格，要 堅固 你的保障， 鴻3:14 ；</div><div class="dict-line">他們 拿 弓和槍， 耶6:23 ＝ 耶50:42 亞14:13 詩35:2 尼4:16,17 ；</div><div class="dict-line">得 國， 但11:21 ；</div><div class="dict-line">比喻用法：הֶחֱזִיקֵךְ חִיל疼痛 抓住 你， 彌4:9 耶6:24 8:21 49:24 50:43 ；</div><div class="dict-line">奮力 抓住 耶和華， 賽64:7 ；</div><div class="dict-line">參 賽27:5 56:2,4,6 ；</div><div class="dict-line">去 親近 別神， 王上9:9 代下7:22 ；</div><div class="dict-line">持守 智慧， 箴3:18 4:13 伯2:3,9 27:6 耶8:5 。</div><div class="dict-line">B. 扶持 。</div><div class="dict-line">אֶל-הַנַּעַר הַמַּחֲזִיק בְּיָדוֹ向 拉 他手的童子說， 士16:26 ；</div><div class="dict-line">架 枴而行的， 撒下3:29 耶50:33 尼4:16 。</div><div class="dict-line">C. 維持 ， 支持 。</div><div class="dict-line">וְהֶחֱזַקְתָּ בּוֹ你就要 扶持 他， 利25:35 ；</div><div class="dict-line">耶和華必 堅固 你的手， 賽42:6 45:1 伯8:20 ；</div><div class="dict-line">分詞作實名詞： 但11:1 11:6 ；</div><div class="dict-line">尼希米堅持他的工作， 恆心 修造城牆， 尼5:16 ；</div><div class="dict-line">不虔敬者，他要 抓住 房屋， 伯8:15 ；</div><div class="dict-line">支持 עַל־אֲחֵיהֶם他們的弟兄， 尼10:29 。</div><div class="dict-line">D. 保持 、 保留 ，後接בְּ， 出9:2 士7:8 ；</div><div class="dict-line">後跟אַפּוֹ憤怒（受格）， 懷 怒， 彌7:18 。</div><div class="dict-line">E. 持有 、 包含 ，後有受格， 代下4:5 。</div><div class="dict-h"><strong>四、</strong>Hitpael 完成式－3單陽הִתְחַזַּק 代下13:7 。</div><div class="dict-line">1單הִתְחַזַּקְתִּי 拉7:28 。</div><div class="dict-line">未完成式－3單陽יִתְחַזָּקוּ 結7:13 。</div><div class="dict-line">1複נִתְחַזַּק 撒下10:12 。</div><div class="dict-line">敘述式3單陽וַיִּתְחַזֵּק 創48:2 ；</div><div class="dict-line">וַיִּתְחַזַּק 代下21:4 代下32:5 。</div><div class="dict-line">鼓勵式1複נִתְחַזְּקָה 代上19:13 。</div><div class="dict-line">祈使式－單陽הִתְחַזַּק 王上20:22 。</div><div class="dict-line">複陽הִתְחַזְּקוּ 撒上4:9 。</div><div class="dict-line">不定詞－附屬形הִתְחַזֵּק 代下13:8 代下16:9 。</div><div class="dict-line">分詞－單陽מִתְחַזֵּק 撒下3:6 但10:21 。</div><div class="dict-line">複陽הַמִּתְחַזְּקִים 代上11:10 。</div><div class="dict-b">• 1. 奮勇自強 。</div><div class="dict-line">大有 權勢 ， 撒下3:6 ；</div><div class="dict-line">你當 自強 ， 王上20:22 ；</div><div class="dict-line">所羅門國位 堅固 ， 代下1:1 12:13 13:21 21:4 23:1 25:11 27:6 ；</div><div class="dict-line">וַיִּתְחַזֵּק עַל-יִשְׂרָאֵל 奮勇自強 ，防備以色列， 代下17:1 拉7:28 但10:19 ；</div><div class="dict-line">וַיִּתְחַזֵּק דָּוִד בַּיהוָה אֱלֹהָיו大衛卻 倚靠 耶和華他的神， 撒上30:6 ；</div><div class="dict-line">比喻 壯起膽來 ， 代下15:8 。</div><div class="dict-b">• 2. 使出力量 、 用力量 。</div><div class="dict-line">勉強 在床上坐起來， 創48:2 ；</div><div class="dict-line">你們要 放開膽量 ， 民13:20 ；</div><div class="dict-line">以色列人彼此 奮勇 ， 士20:22 ；</div><div class="dict-line">你們要 剛強 ， 撒上4:9 撒下10:12 代上19:13 代下32:5 。</div><div class="dict-b">• 3. 禁得起 。</div><div class="dict-line">不能 抵擋 他們， 代下13:7 ；</div><div class="dict-line">有意 抗拒 大衛子孫， 代下13:8 。</div><div class="dict-b">• 4. 堅守 。</div><div class="dict-line">奮勇 幫助他得國， 代上11:10 ；</div><div class="dict-line">沒有 幫助 我抵擋， 但10:21 ；</div><div class="dict-line">耶和華，לְהִתְחַזֵּק עִם־לְבָבָם שָׁלֵם אֵלָיו要顯大能 幫助 向他心存誠實的人， 代下16:9 ；</div><div class="dict-line">在他的罪孽中 堅立 自己， 結7:13 。</div><div class="dict-line">參考底本：《尋根版聖經.原文字典》／Chinese Bible With Strong's Concordance Numbers/Biblical Greek And Hebrew-Chinese Dictionary（浸宣出版社）、梁望惠博士的舊約 parsing，以及希伯來文字典 BDB。</div><div class="dict-line">意見請聯繫twcbhdic「@」fhl.net 註：</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] a primitive root;
+to fasten upon; hence, to seize , be strong (figuratively, courageous , causatively strengthen , cure , help , repair , fortify ), obstinate ; to bind , restrain , conquer</li><li>1) to strengthen, prevail, harden, be strong, become strong, be courageous, be firm, grow firm, be resolute, be sore</li><li>1a) (Qal)</li><li>1a1) to be strong, grow strong 1a1a) to prevail, prevail upon 1a1b) to be firm, be caught fast, be secure 1a1c) to press, be urgent 1a1d) to grow stout, grow rigid, grow hard (bad sense) 1a1e) to be severe, be grievous</li><li>1a2) to strengthen</li><li>1b) (Piel)</li><li>1b1) to make strong</li><li>1b2) to restore to strength, give strength</li><li>1b3) to strengthen, sustain, encourage</li><li>1b4) to make strong, make bold, encourage</li><li>1b5) to make firm</li><li>1b6) to make rigid, make hard</li><li>1c) (Hiphil)</li><li>1c1) to make strong, strengthen</li><li>1c2) to make firm</li><li>1c3) to display strength</li><li>1c4) to make severe</li><li>1c5) to support</li><li>1c6) to repair</li><li>1c7) to prevail, prevail upon</li><li>1c8) to have or take or keep hold of, retain, hold up, sustain, support</li><li>1c9) to hold, contain</li><li>1d) (Hithpael)</li><li>1d1) to strengthen oneself</li><li>1d2) to put forth strength, use one's strength</li><li>1d3) to withstand</li><li>1d4) to hold strongly with</li></ul></div>
+</div></details> <details class="ntfold" id="H00553"><summary>H00553 — אָמַץ「勇敢、堅固、強壯」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>H00553｜אָמַץ｜'amats｜動詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 堅強, 警戒, 勇敢, 無懼, 堅固, 大膽, 結實, 穩重</li><li>1a) (Qal) 堅強, 勇敢, 無懼</li><li>1a1) (人) 強壯</li><li>1a2) 無懼</li><li>1b) (Piel)</li><li>1b1) 使堅固, 加強</li><li>1b2) 為自己穩固堅定</li><li>1b3) 使不動搖, 使頑固, 使安心</li><li>1c) (Hithpael)</li><li>1c1) 自我強壯 ( 代下 13:7 )</li><li>1c2) 自我確定目標, 下定決心 ( 得 1:18 )</li><li>1c3) 自我警戒 ( 王上 12:18 代下 10:18 )</li><li>1d) (Hiphil) 呈現能力, 強壯 ( 詩 27:14 )</li></ul><div class="dict-restore"><p><strong>按英文補譯（完整沒刪，不是本機中文原條）</strong></p><ul class="dict-plain"><li>1) 強壯、警醒、勇敢、大膽、堅固、堅硬。<span class="en-src">to be strong, alert, courageous, brave, stout, bold, solid, hard</span></li><li>1a) Qal：強壯、勇敢、大膽。<span class="en-src">(Qal) to be strong, brave, bold</span></li><li>1b) Piel：加強、為自己確保、使心剛硬、堅定、使頑梗、保證。<span class="en-src">(Piel) to strengthen, secure (for oneself), harden (heart), make firm, make obstinate, assure</span></li><li>1c) Hithpael：決意、使自己警醒、自我堅固、自我確認、堅持、顯出優勢。<span class="en-src">(Hithpael) to be determined, to make oneself alert, strengthen oneself, confirm oneself, persist in, prove superior to</span></li><li>1d) Hiphil：顯出力量、強壯、自覺有力。<span class="en-src">(Hiphil) to exhibit strength, be strong, feel strong</span></li></ul></div><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) to be strong, alert, courageous, brave, stout, bold, solid, hard</li><li>1a) (Qal) to be strong, brave, bold</li><li>1b) (Piel) to strengthen, secure (for oneself), harden (heart), make firm, make obstinate, assure</li><li>1c) (Hithpael) to be determined, to make oneself alert, strengthen oneself, confirm oneself, persist in, prove superior to</li><li>1d) (Hiphil) to exhibit strength, be strong, feel strong</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【553】אָמַץ</li>
+<li>＜音譯＞ 'amats</li>
+<li>＜詞性＞ 動詞</li>
+<li>＜字源＞ 一原形字根</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p></div><div class="dict-h"><strong>一、</strong>Qal 完成式－3複אָמְצוּ 撒下22:18 。</div><div class="dict-line">未完成式－3單陽יֶאֱמָץ 創25:23 。</div><div class="dict-line">敘述式3複陽וַיֶּאֶמְצוּ 代下13:18 。</div><div class="dict-line">祈使式－單陽וֶאֱמַץ 書1:7 申31:7 ；</div><div class="dict-line">אֱמָץ 書1:6 。</div><div class="dict-line">複陽וְאִמְצוּ 申31:6 。</div><div class="dict-b">• 1. 強壯 。</div><div class="dict-line">人民， 創25:23 ；</div><div class="dict-line">個人的敵人， 撒下22:18 ＝ 詩18:17 142:6 ；</div><div class="dict-line">得勝 ， 代下13:18 。</div><div class="dict-b">• 2. 無懼 。</div><div class="dict-line">你當剛強 壯膽 ， 申31:6,7,23 書1:6,7,9,18 10:25 代上22:13 28:20 代下32:7 。</div><div class="dict-h"><strong>二、</strong>Piel 完成式－2單陽אִמַּצְתָּה 詩80:15 。</div><div class="dict-line">1單2單陽詞尾אִמַּצְתִּיךָ 賽41:10 。</div><div class="dict-line">連續式3單陽וְאִמֵּץ 申2:30 。</div><div class="dict-line">未完成式－3單陽יְאַמֵּץ 摩2:14 。</div><div class="dict-line">3單陰3單陽詞尾תְאַמְּצֶנּוּ 詩89:21 。</div><div class="dict-line">2單陽תְאַמֵּץ 申15:7 。</div><div class="dict-line">1單2複陽詞尾אֲאַמִּצְכֶם 伯16:5 。</div><div class="dict-line">敘述式3單陽וַיְאַמֶּץ 賽44:14 。</div><div class="dict-line">敘述式3單陰וַתְּאַמֵּץ 箴31:17 。</div><div class="dict-line">敘述式3複陽וַיְאַמְּצוּ 代下11:17 。</div><div class="dict-line">鼓勵式1單2複陽詞尾אֲאַמִּצְכֶם 伯16:5 。</div><div class="dict-line">祈使式－單陽אַמֵּץ 鴻2:1 。</div><div class="dict-line">單陽3單陽詞尾אַמְּצֵהוּ 申3:28 。</div><div class="dict-line">複陽אַמֵּצוּ 賽35:3 。</div><div class="dict-line">不定詞－附屬形3單陽詞尾אַמְּצוֹ 箴8:28 。</div><div class="dict-line">分詞－單陽מְאַמֶּץ 箴24:5 。</div><div class="dict-b">• 1. 使堅固 、 加強 。</div><div class="dict-line">主詞是神，使穹蒼 堅硬 ， 箴8:28 ；</div><div class="dict-line">聖殿的修理，甚是 堅固 ， 代下24:13 ；</div><div class="dict-line">身體的，וַתְּאַמֵּץ זְרֹעוֹתֶיהָ 使 膀臂 有力 ， 箴31:17 ；</div><div class="dict-line">戰爭的力量，אַמֵּץ כֹּחַ מְאֹד大大 勉 力， 鴻2:1 摩2:14 ；</div><div class="dict-line">參 箴24:5 ；</div><div class="dict-line">王權的， 代下11:17 ；</div><div class="dict-line">וּבִרְכַּיִם כֹּשְׁלוֹת אַמֵּצוּ無力的膝 穩固 ， 賽35:3 ；</div><div class="dict-line">בִרְכַּיִם כֹּרְעוֹת תְּאַמֵּץ使軟弱的膝 穩固 ， 伯4:4 。</div><div class="dict-line">鼓勵的， 申3:28 伯16:5 詩89:21 ；</div><div class="dict-line">支持的， 賽41:10 。</div><div class="dict-b">• 2. 為自己穩固堅定 。</div><div class="dict-line">選定 了一棵， 賽44:14 ；</div><div class="dict-line">所 堅固 的， 詩80:15,17 。</div><div class="dict-b">• 3. 使頑固 、 心硬 。</div><div class="dict-line">性情 頑梗 ， 申2:30 15:7 （不仁慈的人）；</div><div class="dict-line">代下36:13 （西底家王）。</div><div class="dict-h"><strong>三、</strong>Hitpael 完成式－3單陽הִתְאַמֵּץ 王上12:18 代下10:18 。</div><div class="dict-line">未完成式－敘述式3複陽וַיִּתְאַמְּצוּ 代下13:7 。</div><div class="dict-line">分詞－單陰מִתְאַמֶּצֶת 得1:18 。</div><div class="dict-b">• 1. 自我強壯 。</div><div class="dict-line">逞強 攻擊所羅門的兒子， 代下13:7 。</div><div class="dict-b">• 2. 自我確定目標 、 下定決心 。</div><div class="dict-line">路得 定意 要跟隨自己， 得1:18 。</div><div class="dict-b">• 3. 自我提高警覺 。</div><div class="dict-line">抓緊時間，羅波安王 急忙 上車， 王上12:18 代下10:18 。</div><div class="dict-h"><strong>四、</strong>Hifil 未完成式－祈願式3單陽וְיַאֲמֵץ לִבֶּךָ 堅固 你的心， 詩27:14 31:24 。</div><div class="dict-line">* 參考底本：《尋根版聖經.原文字典》／Chinese Bible With Strong's Concordance Numbers/Biblical Greek And Hebrew-Chinese Dictionary（浸宣出版社）、梁望惠博士的舊約 parsing，以及希伯來文字典 BDB。</div><div class="dict-line">意見請聯繫twcbhdic「@」fhl.net 註：</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] a primitive root;
+to be alert , physically (on foot) or mentally (in courage)</li><li>1) to be strong, alert, courageous, brave, stout, bold, solid, hard</li><li>1a) (Qal) to be strong, brave, bold</li><li>1b) (Piel) to strengthen, secure (for oneself), harden (heart), make firm, make obstinate, assure</li><li>1c) (Hithpael) to be determined, to make oneself alert, strengthen oneself, confirm oneself, persist in, prove superior to</li><li>1d) (Hiphil) to exhibit strength, be strong, feel strong</li></ul></div>
+</div></details> <details class="ntfold" id="H00408"><summary>H00408 — אַל「不、不可、也不、絕不」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>H00408｜אַל｜'al｜副詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 不, 無, 也不, 或是, 無物 (表示願望或偏好)</li><li>1a) 不, 不容 (與動詞合用)</li><li>1b) 不要... (與動詞合用, 動詞可省略)</li><li>1c) 不, 無 (用於詩體)</li><li>1d) 不 (與實名詞合用)</li><li>1d) 無物 (用作實名詞)</li></ul><div class="dict-restore"><p><strong>按英文補譯（完整沒刪，不是本機中文原條）</strong></p><ul class="dict-plain"><li>1) 不、無、也不、沒有，表示願望或選擇。<span class="en-src">not, no, nor, neither, nothing (as wish or preference)</span></li><li>1a) 不要、不可，與動詞連用。<span class="en-src">do not, let not (with a verb)</span></li><li>1b) 不要有，動詞可省略。<span class="en-src">let there not be (with a verb understood)</span></li><li>1c) 與名詞連用：不、無。<span class="en-src">not, no (with substantive)</span></li><li>1d) 作名詞：無物。<span class="en-src">nothing (as substantive)</span></li></ul></div><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) not, no, nor, neither, nothing (as wish or preference)</li><li>1a) do not, let not (with a verb)</li><li>1b) let there not be (with a verb understood)</li><li>1c) not, no (with substantive)</li><li>1d) nothing (as substantive)</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【408】אַל</li>
+<li>＜音譯＞ 'al</li>
+<li>＜詞性＞ 副詞</li>
+<li>＜字源＞ 一否定質詞，類似 SH3808</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p></div><div class="dict-h"><strong>一、</strong> 不 、 不容 （與動詞合用）。</div><div class="dict-line">與未完成式動詞連用，表達一個否定的祈使：אַל־תִּירָא你 不要 懼怕， 創15:1 ；</div><div class="dict-line">אַל־תִּשְׁלַח יָדְךָ你 不可 在這童子身上下手， 創22:12 ；</div><div class="dict-line">וְיָדֵנוּ אַל־תְּהִי־בוֹ我們的手 不可 害他， 創37:27 ；</div><div class="dict-line">אַל־אֶרְאֶה我 不 忍見孩子死， 創21:16 ；</div><div class="dict-line">אַל־אֵבוֹשָׁה求你 不要 叫我羞愧， 詩25:2 ；</div><div class="dict-line">偶爾與第一稱複數使用，אַל־נָא נֵלֵךְ כֻּלָּנוּ我們 不 必都去， 撒下13:25 耶18:18 拿1:14 。</div><div class="dict-line">用於詛咒：אַל־תּוֹתַר必 不得 居首位， 創49:4 詩109:12 伯3:4,6 。</div><div class="dict-line">有時用נָא加強語氣：אַל-נָא 創13:8 18:3 。</div><div class="dict-line">無動詞：願你那裡 沒有 雨露， 撒下1:21 賽62:6 詩83:1 。</div><div class="dict-line">單獨使用： 創19:17 撒下13:16 王下3:13 4:16 6:27 ；</div><div class="dict-line">אַל בְּנֹתַי我的女兒們哪， 不要 這樣， 得1:13 士19:23 。</div><div class="dict-line">在祈使式之後：דִּרְשׁוּ-טוֹב וְאַל-רָע你們要求善， 不要 求惡， 摩5:14 珥2:13 箴8:10 ；</div><div class="dict-line">祈願式： 箴27:2 ；</div><div class="dict-line">在詩體中 אַל 有時生動地表達了詩人的情感，וְאַל-תִּשָּׂא לָהֶם你 不可 饒恕他們， 賽2:9 詩41:2 箴3:25 伯5:22 詩34:5 ；</div><div class="dict-line">וְאַל-יֶחֱרַשׁ我們的上帝要來， 絕不 閉口， 詩50:3 121:3 耶46:6 。</div><div class="dict-h"><strong>二、</strong> 不 （與實名詞合用）。</div><div class="dict-line">其路之中並 無 死亡， 箴12:28 。</div><div class="dict-h"><strong>三、</strong> 無物 （用作實名詞）。</div><div class="dict-line">將我的言語駁為 虛空 ， 伯24:25 。</div><div class="dict-line">參考底本：《尋根版聖經.原文字典》／Chinese Bible With Strong's Concordance Numbers/Biblical Greek And Hebrew-Chinese Dictionary（浸宣出版社）、梁望惠博士的舊約 parsing，以及希伯來文字典 BDB。</div><div class="dict-line">意見請聯繫twcbhdic「@」fhl.net 註：</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] a negative particle (akin to 3808 );
+not (the qualified negation, used as a deprecative); once (Job 24:25) as a noun, nothing</li><li>1) not, no, nor, neither, nothing (as wish or preference)</li><li>1a) do not, let not (with a verb)</li><li>1b) let there not be (with a verb understood)</li><li>1c) not, no (with substantive)</li><li>1d) nothing (as substantive)</li></ul></div>
+</div></details> <details class="ntfold" id="H06206"><summary>H06206 — עָרַץ「使顫抖」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>H06206｜עָרַץ｜動詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 使顫抖, 顫抖</li><li>1a) (Qal)</li><li>1a1) 使顫抖, 引發敬畏</li><li>1b2) (不及物) 顫抖, 覺得害怕</li><li>1b) (Niphal) 可畏 （ 詩 89:7 ）</li><li>1c) (Hiphil)</li><li>1c1) 滿懷敬畏, 或以敬畏待之</li><li>1c2) (分詞) 引發敬畏的 （ 賽 8:13 ）</li></ul><div class="dict-restore"><p><strong>按英文補譯（完整沒刪，不是本機中文原條）</strong></p><ul class="dict-plain"><li>1) 顫抖、懼怕、害怕、壓迫、勝過、破壞、驚恐、使顫抖。<span class="en-src">to tremble, dread, fear, oppress, prevail, break, be terrified, cause to tremble</span></li><li>1a) Qal。<span class="en-src">(Qal)</span></li><li>1a1) 使顫抖、使驚恐。<span class="en-src">to cause to tremble, terrify</span></li><li>1b) Niphal：可畏、可怕。<span class="en-src">(Niphal) to be awesome, be terrible</span></li><li>1b2) 顫抖、感到懼怕。<span class="en-src">to tremble, feel dread</span></li><li>1c) Hiphil。<span class="en-src">(Hiphil)</span></li><li>1c1) 以敬畏看待或對待、視為可畏。<span class="en-src">to regard or treat with awe, regard or treat as awful</span></li><li>1c2) 使人敬畏、使驚恐。<span class="en-src">to inspire with awe, terrify</span></li></ul></div><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) to tremble, dread, fear, oppress, prevail, break, be terrified, cause to tremble</li><li>1a) (Qal)</li><li>1a1) to cause to tremble, terrify</li><li>1b2) to tremble, feel dread</li><li>1b) (Niphal) to be awesome, be terrible</li><li>1c) (Hiphil)</li><li>1c1) to regard or treat with awe, regard or treat as awful</li><li>1c2) to inspire with awe, terrify</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【6206】עָרַץ</li>
+<li>＜詞性＞ 動詞</li>
+<li>＜字源＞ [字源] a primitive root; to awe or (intransitive) to dread ; hence, to harass</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>（本機此欄無文）</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] a primitive root;
+to awe or (intransitive) to dread ; hence, to harass</li><li>1) to tremble, dread, fear, oppress, prevail, break, be terrified, cause to tremble</li><li>1a) (Qal)</li><li>1a1) to cause to tremble, terrify</li><li>1b2) to tremble, feel dread</li><li>1b) (Niphal) to be awesome, be terrible</li><li>1c) (Hiphil)</li><li>1c1) to regard or treat with awe, regard or treat as awful</li><li>1c2) to inspire with awe, terrify</li></ul></div>
+</div></details> <details class="ntfold" id="H02865"><summary>H02865 — חָתַת「使沮喪、崩潰、打破、使驚慌」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>H02865｜חָתַת｜chathath｜動詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 被打破, 被驚嚇</li><li>1a) (Qal)</li><li>1a1) 被打破, 被粉碎 (喻意)</li><li>1a2) 被驚嚇</li><li>1b) (Niphal) 被打破, 被驚嚇</li><li>1c) (Piel) 驚嚇, 害怕</li><li>1d) (Hiphil)</li><li>1d1) 使被驚嚇</li><li>1d2) 粉碎 ( 賽9:4 )</li></ul><div class="dict-restore"><p><strong>按英文補譯（完整沒刪，不是本機中文原條）</strong></p><ul class="dict-plain"><li>1) 粉碎、驚惶、折斷、廢除、懼怕。<span class="en-src">to be shattered, be dismayed, be broken, be abolished, be afraid</span></li><li>1a) Qal。<span class="en-src">(Qal)</span></li><li>1a1) 粉碎、折斷。<span class="en-src">to be shattered, be broken</span></li><li>1a2) 驚惶。<span class="en-src">to be dismayed</span></li><li>1b) Niphal：折斷、驚惶。<span class="en-src">(Niphal) to be broken, be dismayed</span></li><li>1c) Piel：粉碎、驚惶、害怕。<span class="en-src">(Piel) to be shattered, be dismayed, be scared</span></li><li>1d) Hiphil。<span class="en-src">(Hiphil)</span></li><li>1d1) 使驚惶。<span class="en-src">to cause to be dismayed</span></li><li>1d2) 使驚惶、使恐懼。<span class="en-src">to dismay, terrify</span></li><li>1d3) 粉碎。<span class="en-src">to shatter</span></li></ul></div><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) to be shattered, be dismayed, be broken, be abolished, be afraid</li><li>1a) (Qal)</li><li>1a1) to be shattered, be broken</li><li>1a2) to be dismayed</li><li>1b) (Niphal) to be broken, be dismayed</li><li>1c) (Piel) to be shattered, be dismayed, be scared</li><li>1d) (Hiphil)</li><li>1d1) to cause to be dismayed</li><li>1d2) to dismay, terrify</li><li>1d3) to shatter</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【2865】חָתַת</li>
+<li>＜音譯＞ chathath</li>
+<li>＜詞性＞ 動詞</li>
+<li>＜字源＞ 一原形字根</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p></div><div class="dict-h"><strong>一、</strong>Qal 完成式－3單陽חַת 耶50:2 。</div><div class="dict-line">3單陰חַתָּה 耶14:4 。</div><div class="dict-line">3複חַתּוּ 賽37:27 。</div><div class="dict-line">連續式3單陰וָחָתָּה 耶48:1 。</div><div class="dict-line">連續式3複וְחַתּוּ 賽20:5 ；</div><div class="dict-line">וָחָתּוּ 耶50:36 。</div><div class="dict-line">未完成式－3單陽יֵחַת 賽7:8 30:31 ；</div><div class="dict-line">יֵחָת 伯39:22 賽31:4 。</div><div class="dict-line">3複陽יֵחַתּוּ 耶17:18 。</div><div class="dict-line">2複陽תֵּחָתּוּ 書10:25 。</div><div class="dict-line">祈使式－連וְ+複陽וָחֹתּוּ 賽8:9,9,9 。</div><div class="dict-b">• 1. 被打破 、 被粉碎 。</div><div class="dict-line">喻意：列國在神聖的審判下，以法蓮必然 破壞 ， 賽7:8 30:31 ；</div><div class="dict-line">列國， 賽8:9,9,9 ；</div><div class="dict-line">亞述， 賽30:31 ；</div><div class="dict-line">與耶和華爭競的， 撒上2:10 。</div><div class="dict-line">比喻：耶和華的公義，也不 廢掉 ， 賽51:6 。</div><div class="dict-b">• 2. 感到沮喪 。</div><div class="dict-line">A. 平行詞יָרֵא懼怕： 申1:21 31:8 書8:1 10:25 撒上17:11 耶23:4 30:10 46:27 結2:6 3:9 代上22:13 28:20 代下20:15,17 32:7 。</div><div class="dict-line">平行詞בּוֹשׁ羞愧： 賽20:5 37:27 ＝ 王下19:26 耶8:9 17:18,18 48:1,20,39 50:2,2 。</div><div class="dict-line">比喻הָאֲדָמָה土地乾裂，百姓因缺乏雨水而 沮喪 ， 耶14:4 。</div><div class="dict-line">B. 因某事而 沮喪 ，後接מִן， 賽31:4,9 51:7 （平行詞יָרֵא害怕）；</div><div class="dict-line">耶1:17 10:2,2 。</div><div class="dict-h"><strong>二、</strong>Nifal 完成式－3單陽וּמִפְּנֵי שְׁמִי נִחַת 懼怕 我的名， 瑪2:5 。</div><div class="dict-line">未完成式－3複陽יְהוָה יֵחַתּוּ מְרִיבָו與耶和華爭競的 必被打碎 ， 撒上2:10 。</div><div class="dict-line">敘述式3複陽וַיֵּחַתּוּ וַיִּרְאוּ מְאֹד就 驚惶 ，極其害怕， 撒上17:11 （非利士人）。</div><div class="dict-line">鼓勵式1單וְאַל־אֵחַתָּה אָנִי不要使我 驚惶 ， 耶17:18 。</div><div class="dict-h"><strong>三、</strong>Piel 完成式－連續式2單陽1單詞尾וְחִתַּתַּנִי בַחֲלֹמוֹת你就用夢 驚駭 我， 伯7:14 。</div><div class="dict-line">3單陰חִתְּתָה קַשְּׁתוֹתָם他們的弓 折斷 了， 耶51:56 。</div><div class="dict-h"><strong>四、</strong>Hifil 完成式－2單陽הַחִתֹּתָ 賽9:4 。</div><div class="dict-line">連續式1單וְהַחְתַּתִּי 耶49:37 。</div><div class="dict-line">未完成式－3單陽1單詞尾יְחִתֵּנִי 伯31:34 。</div><div class="dict-line">3單陽3複陰詞尾יְחִיתַן 哈2:17 。</div><div class="dict-line">1單2單陽詞尾אֲחִתְּךָ 耶1:17 。</div><div class="dict-b">• 1. 毀壞 。</div><div class="dict-line">你都已經 折斷 ， 賽9:4 。</div><div class="dict-b">• 2. 使（某人）感到 沮喪 ， 耶49:37 ，後面跟著לִפְנֵי(在...面前)。</div><div class="dict-line">使人感到 驚恐 ，隨後加上字尾，וּבוּז־מִשְׁפָּחוֹת יְחִתֵּנִי因宗族的藐視我使我 驚恐 ， 伯31:34 ；</div><div class="dict-line">וְשֹׁד בְּהֵמוֹת יְחִיתַן野獸所遭遇的毀滅使你 驚嚇 ， 哈2:17 。</div><div class="dict-line">參考底本：《尋根版聖經.原文字典》／Chinese Bible With Strong's Concordance Numbers/Biblical Greek And Hebrew-Chinese Dictionary（浸宣出版社）、梁望惠博士的舊約 parsing，以及希伯來文字典 BDB。</div><div class="dict-line">意見請聯繫twcbhdic「@」fhl.net 註：</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] a primitive root;
+properly, to prostrate ; hence, to break down, either (literally) by violence, or (figuratively) by confusion and fear</li><li>1) to be shattered, be dismayed, be broken, be abolished, be afraid</li><li>1a) (Qal)</li><li>1a1) to be shattered, be broken</li><li>1a2) to be dismayed</li><li>1b) (Niphal) to be broken, be dismayed</li><li>1c) (Piel) to be shattered, be dismayed, be scared</li><li>1d) (Hiphil)</li><li>1d1) to cause to be dismayed</li><li>1d2) to dismay, terrify</li><li>1d3) to shatter</li></ul></div>
+</div></details> <details class="ntfold" id="H03588"><summary>H03588 — כִּי「因為、為了、當、如此、但是、既然、只是」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>H03588｜כִּי｜kiy｜連接詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 那 ..., 因, 因為, 那時, 既然, 當, 因此, 但, 然後, 當然, 此外, 確實地, 而</li><li>1a) 那 ...</li><li>1a1) 是, 實在</li><li>1b) 那時</li><li>1b1) 當, 若, 但 (有讓步的意味)</li><li>1c) 因為, 既然 (起因的關連)</li><li>1d) 但 (在否定之後)</li><li>1e) 若然, 若果, 既已, 因為如此, 但若</li><li>1f) 但寧可, 但</li><li>1g) 除此以外</li><li>1h) 只有, 然而</li><li>1i) 確實地</li><li>1j) 就是</li><li>1k) 但如果</li><li>1l) 雖然如此</li><li>1m) 既然如此, 因為如此</li></ul><div class="dict-restore"><p><strong>按英文補譯（完整沒刪，不是本機中文原條）</strong></p><ul class="dict-plain"><li>1) 那、因為、當、好像、如同、由於、但、於是、確實、除了、必定、既然。<span class="en-src">that, for, because, when, as though, as, because that, but, then, certainly, except, surely, since</span></li><li>1a) 那。<span class="en-src">that</span></li><li>1a1) 是、確實。<span class="en-src">yea, indeed</span></li><li>1b) 當……時，指時間。<span class="en-src">when (of time)</span></li><li>1b1) 當、若、雖然，帶讓步語氣。<span class="en-src">when, if, though (with a concessive force)</span></li><li>1c) 因為、既然，表示因果。<span class="en-src">because, since (causal connection)</span></li><li>1d) 但，用於否定之後。<span class="en-src">but (after negative)</span></li><li>1e) 如果、若然、確若、雖然、但若。<span class="en-src">that if, for if, indeed if, for though, but if</span></li><li>1f) 反而、但。<span class="en-src">but rather, but</span></li><li>1g) 除了。<span class="en-src">except that</span></li><li>1h) 只是、然而。<span class="en-src">only, nevertheless</span></li><li>1i) 確實。<span class="en-src">surely</span></li><li>1j) 就是。<span class="en-src">that is</span></li><li>1k) 但若。<span class="en-src">but if</span></li><li>1l) 雖然如此。<span class="en-src">for though</span></li><li>1m) 既然如此、因此。<span class="en-src">forasmuch as, for therefore</span></li></ul></div><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) that, for, because, when, as though, as, because that, but, then, certainly, except, surely, since</li><li>1a) that</li><li>1a1) yea, indeed</li><li>1b) when (of time)</li><li>1b1) when, if, though (with a concessive force)</li><li>1c) because, since (causal connection)</li><li>1d) but (after negative)</li><li>1e) that if, for if, indeed if, for though, but if</li><li>1f) but rather, but</li><li>1g) except that</li><li>1h) only, nevertheless</li><li>1i) surely</li><li>1j) that is</li><li>1k) but if</li><li>1l) for though</li><li>1m) forasmuch as, for therefore</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【3588】כִּי</li>
+<li>＜音譯＞ kiy</li>
+<li>＜詞性＞ 連接詞</li>
+<li>＜字源＞ 一原形質詞、前置詞的完整形式表示各種原因的敘述、前因或後果、極廣泛地用於關係連接詞或副詞</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>（此字在經文中大多數不翻譯出來）</div><div class="dict-h"><strong>一、</strong> 那 ...。</div><div class="dict-b">• 1. 前置於句子中，取決於主動動詞，並在句子中佔據受格的位置；</div><div class="dict-line">在動詞「看」之後：וַיַּרְא אֱלֹהִים כִּי-טוֹב神看著（那）是好的， 創1:10 3:6 6:2,5 12:14 ；</div><div class="dict-line">「聽」之後： 創29:33 22:12 ；</div><div class="dict-line">「知道」之後： 創24:14 ；</div><div class="dict-line">「告訴」之後： 創3:11 12:18 ；</div><div class="dict-line">「反悔、遺憾」之後： 創6:6,7 ；</div><div class="dict-line">「起誓」之後： 創22:16 耶22:5 ；</div><div class="dict-line">「相信、確信」之後： 出4:5 哀4:12 ；</div><div class="dict-line">「紀念」之後： 詩78:35 ；</div><div class="dict-line">「忘記」之後： 伯39:15 。</div><div class="dict-b">• 2. כִּי經常引入直接敘述：וַיֹּאמֶר כִּי他說：...， 創21:30 29:33 ；</div><div class="dict-line">וַיֹּאמֶר כִּי-אֶהְיֶה עִמָּךְ他說：我與你同在， 出3:12 ＝ 士6:16 書2:24 ；</div><div class="dict-line">你們對祂說：כִּי-מֶלֶךְ תָּשִׂים עָלֵינוּ求你立一個王治理我們， 撒10:19 撒下11:23 王上1:13 20:5 得1:10 2:21 ＝引出句子來解釋專有名稱的意思： 創26:22 29:32 出 2:10 。</div><div class="dict-line">כִּי מֶה引出一個告誡： 撒上29:8 王下8:13 。</div><div class="dict-b">• 3. 在起誓後，引出誓言的事實：指著法老的命起誓，כִּי מְרַגְּלִים אַתֶּם你們一定是奸細， 創42:16 。</div><div class="dict-line">指著永生的耶和華，又指著你的生命起誓，כִּי כְפֶשַׂע בֵּינִי וּבֵין הַמָּוֶת我離死不過一步， 撒上20:3 26:16 29:6 賽49:18 。</div><div class="dict-line">כִּי-מוֹת תָּמוּת יוֹנָתָן約拿單哪，你定要死，（不然）願神重重地降罰與我， 撒上14:44 撒下3:35 王上2:23 得1:17 。</div><div class="dict-b">• 4. כִּי有時與副詞和感嘆詞一起使用，增加句子的肯定或明確性：הֲכִי是那個嗎？ 撒下9:1 。</div><div class="dict-line">הֲכִי 難道因為 你是我的親戚，（因此）應該服事我嗎？ 創29:15 。</div><div class="dict-line">הֲכִי-אָמַרְתִּי 豈 是我說：請你們供給我，表示驚訝， 伯6:22 。</div><div class="dict-line">הֲכִי是不是 因為 他名叫雅各，就欺騙了我這兩次呢？ 創27:36 。</div><div class="dict-line">אִם-לֹא כִּי 若 不是， 申32:30 。</div><div class="dict-line">אָמְנָם כִּי你們果真是子民哪， 伯12:2 。</div><div class="dict-line">אַךְ כִּי只是 當 警戒他們， 撒上8:9 。</div><div class="dict-line">אֶפֶס כִּי 民13:28 。</div><div class="dict-line">גַּם כִּי 得2:21 。</div><div class="dict-line">הֲלוֹא כִּי 豈 不是， 撒上10:1 撒下13:28 。</div><div class="dict-line">הִנֵּה כִי 詩128:4 。</div><div class="dict-b">• 5. כִּי 可以單獨使用來增強語氣，使後續的陳述更加有力，引導帶有強烈語氣的陳述，如： 是的 、 確實 、 肯定 。</div><div class="dict-line">כִּי לֹא־נַחַשׁ בְּיַעֲקֹב 斷 沒有法術可以害雅各， 民23:23 ；</div><div class="dict-line">כִּי לְחָרֵף אֶת־יִשְׂרָאֵל עֹלֶה他上來 是要 向以列罵陣， 撒上17:25 20:26 王下23:22 賽32:13 60:9 耶22:22 31:19 何6:9 8:6 9:12 10:3 摩3:7 ...等等。</div><div class="dict-b">• 6. 那 ...，表示連續性，特別是在帶有驚訝或貶低意味的疑問句之後，並且後面接著完成式動詞：我在甚麼事上得罪了你，כִּי־הֵבֵאתָ你竟使我...陷在大罪裡？ 創20:9 撒上22:8 ；</div><div class="dict-line">甚麼事使妳這滿城的人都上到房頂呢？ 賽22:1,16 36:5 ...等；</div><div class="dict-line">後跟著分詞， 士14:3 撒上20:1 ...等；</div><div class="dict-line">接未完成式， 出3:11 16:7 士8:6 9:28 ；</div><div class="dict-line">כִּי־תִזְכְּרֶנּוּ人算甚麼， 詩8:4 ；</div><div class="dict-line">在否定的副詞後面，我在這裡也沒有做過甚麼事，כִּי־שָׂמוּ叫他們把我下在監裡， 創40:15 ；</div><div class="dict-line">我們的心沒有退後，כִּי דִכִּיתָנוּ你...壓傷我們， 詩44:18 。</div><div class="dict-h"><strong>二、</strong> 那時 ：וַיְהִי כִּי 創6:1 26:8 27:1 撒下6:13 7:1 19:25 。</div><div class="dict-line">וְהָיָה כִּי 撒上1:12 17:48 。</div><div class="dict-line">כִּי-הֶחֱרַשְׁתִּי 當 我閉口不認罪的時候， 詩32:3 伯31:21,26,29 。</div><div class="dict-line">כִּי-יִהְיֶה לָהֶם דָּבָר 當 他們有事的時候， 出18:16 撒上24:19 賽1:12 30:21 耶14:12 亞7:5,6 ；</div><div class="dict-line">כִּי-תֵיטִיב לָךְ你 若 豐足，人必誇獎你， 詩49:18 102:1 127:5 。</div><div class="dict-line">＋動詞完成式： 結3:19-21 33:9 箴11:15 23:22 。</div><div class="dict-line">指未來：כִּי תַעֲבֹד אֶת-הָאֲדָמָה你種地，地不再給你效力， 創4:12 24:41 30:33 31:49 32:17 ；</div><div class="dict-line">法老 若 對你們說， 出7:9 申4:25 6:20 。</div><div class="dict-h"><strong>三、</strong> 因為 、 既然 ，起因的關連：你 既 做了這事，就必受詛咒， 創3:14 3:17 18:20 賽28:15 。</div><div class="dict-line">答覆問題： 創27:20 出1:19 18:15 。</div><div class="dict-line">說明未來可能發生的狀況： 利22:9 ；</div><div class="dict-line">כִּי תִדְרְשֶׁנּוּ 申4:29 12:20,25,28 13:18 14:24 16:15 19:6,9 王上8:35 。</div><div class="dict-h"><strong>四、</strong> 但 。</div><div class="dict-line">在否定之後：你不可再叫她的名字為撒萊， 但 （要叫）她的名字為撒拉， 創17:15 45:8 出1:19 ；</div><div class="dict-line">你們的怨言不是向我們發的，כִּי עַל-יְהוָה 而是 向耶和華發的， 出16:8 申21:17 撒上6:3 賽10:7 28:27 29:23 30:5 詩44:7 118:17 。</div><div class="dict-line">לֹא כִּי צָחָקְתְּ不，你實在笑了， 創18:15 19:2 42:12 書5:14 撒上2:16 12:12 撒下16:18 24:24 王上2:30 3:22 11:22 ；</div><div class="dict-line">不， 但 我們要騎馬奔逃， 賽30:16 。</div><div class="dict-line">參考底本：《尋根版聖經.原文字典》／Chinese Bible With Strong's Concordance Numbers/Biblical Greek And Hebrew-Chinese Dictionary（浸宣出版社）、梁望惠博士的舊約 parsing，以及希伯來文字典 BDB。</div><div class="dict-line">意見請聯繫twcbhdic「@」fhl.net 註：</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] a primitive particle (the full form of the prepositional prefix) indicating causal relations of all kinds, antecedent or consequent;
+(by implication) very widely used as a relative conjunction or adverb (as below); often largely modified by other particles annexed</li><li>1) that, for, because, when, as though, as, because that, but, then, certainly, except, surely, since</li><li>1a) that</li><li>1a1) yea, indeed</li><li>1b) when (of time)</li><li>1b1) when, if, though (with a concessive force)</li><li>1c) because, since (causal connection)</li><li>1d) but (after negative)</li><li>1e) that if, for if, indeed if, for though, but if</li><li>1f) but rather, but</li><li>1g) except that</li><li>1h) only, nevertheless</li><li>1i) surely</li><li>1j) that is</li><li>1k) but if</li><li>1l) for though</li><li>1m) forasmuch as, for therefore</li></ul></div>
+</div></details> <details class="ntfold" id="H05973"><summary>H05973 — עִם「與、同著」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>H05973｜עִם｜`im｜介詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 與</li><li>1a) 與</li><li>1b) 在 ... 旁邊</li><li>1c) 向, 對</li><li>1d) 只要</li><li>1e) 此外, 除外</li><li>1f) 儘管</li></ul><div class="dict-restore"><p><strong>按英文補譯（完整沒刪，不是本機中文原條）</strong></p><ul class="dict-plain"><li>1) 與。<span class="en-src">with</span></li><li>1a) 與。<span class="en-src">with</span></li><li>1b) 反對、對抗。<span class="en-src">against</span></li><li>1c) 向、對。<span class="en-src">toward</span></li><li>1d) 只要、直到。<span class="en-src">as long as</span></li><li>1e) 在旁邊、除外。<span class="en-src">beside, except</span></li><li>1f) 儘管。<span class="en-src">in spite of</span></li></ul></div><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) with</li><li>1a) with</li><li>1b) against</li><li>1c) toward</li><li>1d) as long as</li><li>1e) beside, except</li><li>1f) in spite of</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【5973】עִם</li>
+<li>＜音譯＞ `im</li>
+<li>＜詞性＞ 介詞</li>
+<li>＜字源＞ 來自 SH6004</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>3單陽詞尾מֵעִמּוֹ 創13:14 。</div><div class="dict-line">3單陰詞尾עִמָּהּ 創3:6 。</div><div class="dict-line">3複陽詞尾עִמָּם 創18:16 。</div><div class="dict-line">2單陽詞尾עִמְּךָ 王上2:8 。</div><div class="dict-line">2單陰詞尾עִמָּךְ 書2:14 。</div><div class="dict-line">2複陽詞尾עִמָּכֶם 王上1:33 。</div><div class="dict-line">1單詞尾עִמִּי 詩42:8 。</div><div class="dict-line">1複詞尾עִמָּנוּ 詩54:1 。</div><div class="dict-h"><strong>一、</strong>夥伴、友誼關係： 與 ：וְלוֹט עִמּוֹ 與 他在一起的羅得， 創13:1 18:16 19:30 ；</div><div class="dict-line">הוּא וְהָאֲנָשִׁים אֲשֶׁר-עִמּוֹ他 和跟隨他的 人， 創24:54 。</div><div class="dict-line">結合名詞， 和...一起 ：וְלֹא-תֹאכַל הַנֶּפֶשׁ עִם-הַבָּשָׂר不可將生命 與 肉同吃， 申12:23 書11:21 士16:3 傳7:11 ；</div><div class="dict-line">עִם-חֵלֶב כָּרִים 和 羊羔的脂油， 申32:14,24,25 摩4:10 賽25:11 34:7 耶6:11 51:40 鴻3:12 。</div><div class="dict-b">• 1. 幫助 、 有助於 ：和驢主 一同 抬開重馱， 出23:5 申22:4 代上12:19 ；</div><div class="dict-line">來自於神的：אֱלֹהִים עִמְּךָ神的 保佑 ， 創21:22 ；</div><div class="dict-line">וְאֶהְיֶה עִמְּךָ我必 與 你同在， 創26:3 31:3 出3:12 書1:5 ；</div><div class="dict-line">עִמָּנוּ אֵל神 與 我們 同在 ， 賽8:10 詩46:7,11 ；</div><div class="dict-line">הַמִּתְחַזְּקִים עִמּוֹ בְמַלְכוּתוֹ奮勇 幫助 他得到他王權， 代上11:10 但10:21 。</div><div class="dict-b">• 2. 與他人 一起 採取的行動：עִם-בְּנִי עִם-יִצְחָק 與 我的兒子以撒 一同 承受產業， 創21:10,10 ；</div><div class="dict-line">וְנִכְרְתָה בְרִית עִמָּךְ容許我們 與 你立約， 創26:28 ；</div><div class="dict-line">עִם-אֲחֵיהֶם跟他們弟兄 一起 ， 書22:8 。</div><div class="dict-h"><strong>二、</strong>指地點， 靠近 、 在 ... 旁邊 ：עִם-בְּאֵר לַחַי רֹאִי 靠近 庇耳拉海萊， 創25:11 35:4 撒上10:2 撒下6:7 19:37 24:16 王上1:9 代上13:14 21:15 ；</div><div class="dict-line">תַּחַת הָאֵלָה אֲשֶׁר עִם-שְׁכֶם 在 示劍 那裡 的橡樹底下， 創35:4 書7:2 ；</div><div class="dict-line">הֵמָּה עִם-בֵּית מִיכָה他們 臨近 米迦的住宅， 士18:3 ；</div><div class="dict-line">וַיָּמָת שָׁם עִם אֲרוֹן הָאֱלֹהִים 在 神的約櫃 旁 ， 撒下6:7 。</div><div class="dict-h"><strong>三、</strong> 向 、 對 ：גֵּר-וְתוֹשָׁב אָנֹכִי עִמָּכֶםגֵּר-וְתוֹשָׁב אָנֹכִי עִמָּכֶם我 在 你們 中間 是寄居者，是外人， 創23:4 27:44 ；</div><div class="dict-line">וַיֵּשֶׁב עִמּוֹ חֹדֶשׁ יָמִים雅各就 和 他 同 住了一個月， 創29:14,25,30 31:38 利25:6,40,50,53 申22:2 23:16 伯12:13,16 25:2 詩130:7 。</div><div class="dict-h"><strong>四、</strong>慣用語：思想、目的。</div><div class="dict-line">只要 ：עִם-לְבָבֶךָ你 當 心裡思想， 申8:5 ；</div><div class="dict-line">פֶּן-יִהְיֶה דָבָר עִם-לְבָבְךָ בְלִיַּעַל免得你的心 裡 起惡念， 申15:9 ；</div><div class="dict-line">וָאָשֵׁב אֹתוֹ דָּבָר כַּאֲשֶׁר עִם-לְבָבִי我 按著 我的心意回覆他一個報告， 書14:7 ；</div><div class="dict-line">וַיְהִי עִם-לְבַב דָּוִד אָבִי‚我父大衛曾 立 意， 王上8:17,18 10:2 代上22:7 28:2 代下1:11 24:4 29:10 。</div><div class="dict-h"><strong>五、</strong>比喻： 儘管 。</div><div class="dict-line">עִם-זֶה 雖然 如此， 尼5:18 ；</div><div class="dict-line">אַדְמוֹנִי עִם-יְפֵה עֵינַיִם他紅潤，雙目清秀， 撒上16:12 。</div><div class="dict-line">參考底本：《尋根版聖經.原文字典》／Chinese Bible With Strong's Concordance Numbers/Biblical Greek And Hebrew-Chinese Dictionary（浸宣出版社）、梁望惠博士的舊約 parsing，以及希伯來文字典 BDB。</div><div class="dict-line">意見請聯繫twcbhdic「@」fhl.net 註：</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] from 6004 ;
+adverb or preposition, with (i.e. in conjunction with), in varied applications; specifically, equally with ; often with prepositional prefix (and then usually unrepresented in English)</li><li>1) with</li><li>1a) with</li><li>1b) against</li><li>1c) toward</li><li>1d) as long as</li><li>1e) beside, except</li><li>1f) in spite of</li></ul></div>
+</div></details> <details class="ntfold" id="H03068"><summary>H03068 — יְהֹוָה「自有永有的」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>H03068｜יְהֹוָה｜Yehovah｜專有名詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 獨一真神的專有名詞</li><li>1a) 不發音, 除非加上 136 的母音</li></ul><div class="dict-restore"><p><strong>按英文補譯（完整沒刪，不是本機中文原條）</strong></p><ul class="dict-plain"><li>1) 獨一真神的專有名稱。<span class="en-src">the proper name of the one true God</span></li><li>1a) 不讀出原名，除非採用 0136 的元音標記。<span class="en-src">unpronounced except with the vowel pointings of 0136</span></li></ul></div><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) the proper name of the one true God</li><li>1a) unpronounced except with the vowel pointings of 0136</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【3068】יְהֹוָה</li>
+<li>＜音譯＞ Yehovah</li>
+<li>＜詞性＞ 專有名詞</li>
+<li>＜字源＞ 來自 SH1961</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>〔耶和華〕神名</div><div class="dict-h"><strong>一、</strong> 耶和華 （Yahweh雅威），以色列之神的專有名稱。</div><div class="dict-line">在以下組合中：אדני יהוה（主耶和華）和יהוה אדני（耶和華主），以及與介詞連用的形式 בַּיהוָֺה（在耶和華中）、לַיהוָֺה（向耶和華）和מֵיהוָֺה（從耶和華），未能顯示其原始形式。</div><div class="dict-line">根據 出20:7 與 利24:11 ，耶和華被視為一個不可言說的聖名，猶太人稱之為 הַשֵּׁם（哈-舍姆，意為「那名」），而撒馬利亞人則稱之為 שׁימא（希瑪）。</div><div class="dict-h"><strong>二、</strong>יהוה和אֱלֹהִים一起合用：</div><div class="dict-b">• 1. 與אֱלֹהֶיךָ合用：יְהוָה אֱלֹהֶיךָ 耶和華 你的神， 出20:2 ＝ 申5:6 出34:24,26 書1:9,17 9:9,24 士6:26 代上11:2 22:11,12 代下9:8,8 16:7 賽7:11 37:4,4 41:13 43:3 51:15 55:5 耶40:2 何12:9 13:4 14:2 摩9:15 詩81:10 。</div><div class="dict-b">• 2. 與אֱלֹהֵיכֶם合用：יְהוָה אֱלֹהֵיכֶם 耶和華 你們的神， 出23:25 8:28 10:8,16,17 士6:10 撒上12:12,14 王下17:39 23:21 代上22:18 詩76:11 耶13:16 結20:5 ,7,19,20 珥2:13 亞6:15 。</div><div class="dict-b">• 3. 與אֱלֹהֵינוּ合用：יהוָה אֱלֹהֵינוּ 耶和華 我們的神， 出3:18 5:3 8:10 10:25,26 士11:24 撒上7:8 王上8:57,59,61,65 王下18:22 賽36:7 37:20 代上13:2 耶3:22 但9:10,13,14 。</div><div class="dict-b">• 4. 與אֱלֹהֵיהֶם合用：יְהוָה אֱלֹהֵיהֶם 耶和華 他們的神， 出10:7 29:46,46 利26:44 士3:7 8:34 撒上12:9 王上9:9 王下17:7,9,14,16,19 18:12 代下31:6 33:17 34:33 尼9:3,3,4 耶3:21 22:9 30:9 43:1,1 50:4 結28:26 34:30 39:22,28 何1:7 3:5 7:10 番2:7 該1:12,12 亞 9:16 10:6 。</div><div class="dict-b">• 5. 與אֱלֹהָיו合用：יְהוָה אֱלֹהָיו 耶和華 他的神， 民23:21 出32:11 利4:22 申17:19 18:7 撒上30:6 王上5:3 11:4 15:3,4 王下5:11 16:2 代下1:1 彌5:4 耶7:28 詩33:12 144:15 146:5 拿2:1 。</div><div class="dict-b">• 6. 與אֱלֹהָי合用：יְהוָה אֱלֹהָי 耶和華 我的神， 民22:18 申4:5 18:16 26:14 書14:8,9 撒下24:24 王上3:7 5:4,5 8:28 17:20,21 代上21:17 22:6 代下2:4 6:19 拉7:28 9:5 詩7:3 13:3 18:28 30:12 35:24 40:5 104:1 109:26 賽25:1 耶31:18 但9:4,20 拿2:6 哈1:12 亞11:4 13:9 14:5 。</div><div class="dict-b">• 7. 與אֱלֹהַיִךְ合用：יְהוָה אֱלֹהַיִךְ 耶和華 妳的神， 賽60:9 耶2:17,19 3:13 彌7:10 番3:17 。</div><div class="dict-b">• 8. 與אֱלֹהִים合用：יְהוָה אֱלֹהִים 耶和華 神， 創2:4 3:23 出9:30 撒下7:25 代上17:16,17 28:20 29:1 代下1:9 6:41,41 詩72:18 84:11 拿4:6 。</div><div class="dict-h"><strong>三、</strong>אֲנִי יהוה （我是 耶和華 ）值得注意：</div><div class="dict-b">• 1. 在אָמַר（說）之後單獨出現， 出6:2,29 ；</div><div class="dict-line">或在關係子句及其他子句之前出現， 創28:13 15:7 出6:6 ；</div><div class="dict-line">與אֱלֹהֵיכֶם（你們的神）連用， 士6:10 結20:5 。</div><div class="dict-b">• 2. 出現在יָדַע כִּי（你必知道）之後， 出7:17 10:2 14:4,18 王上20:13,28 耶24:7 結6:7 （在以西結書有48次）。</div><div class="dict-line">與אֱלֹהֵיכֶם（你們的神）連用， 出6:7 16:12 申29:6 結20:20 珥3:17 。</div><div class="dict-line">與אֱלֹהֵיהֶם（他們的神）連用， 出29:46 結28:26 34:30 39:22,28 。</div><div class="dict-line">出現在關係子句及其他子句之前， 賽45:3 49:23,26 60:16 結7:9 17:24 22:22 35:12 36:36 。</div><div class="dict-line">與קָדַשׁ（聖潔）連用， 出31:13 結20:12 37:28 39:7 。</div><div class="dict-line">與דִּבַּרְתִּי（我說）連用， 結5:13 17:21 。</div><div class="dict-b">• 3. 在כִּי之後的各種組合： 利11:44,45 民35:34 利20:7,26 21:8,15,23 22:16 24:22 25:17 26:1,44 出15:26 賽41:13 43:3 61:8 耶9:23 結12:25 20:48 亞10:6 瑪3:6 。</div><div class="dict-b">• 4. 加強語氣， 出6:8 12:12 利26:2,45 民3:13,41,45 利18:5,6,21 19:12,14,16,18,28,30,32,37 21:12 22:2,3,8,30,31,33 賽43:15 ；</div><div class="dict-line">與אֱלֹהֵיהֶם（他們的神）連用， 出29:46 ；</div><div class="dict-line">與אֱלֹהֶיךָ（你的神）連用， 賽48:17 ；</div><div class="dict-line">與אֱלֹהֵיכֶם（你們的神）連用， 利23:43 25:38,55 民10:10 15:41,41 結20:7,19 珥2:27 ；</div><div class="dict-line">與（מְקַדֵּשׁ分別為聖）連用， 利20:8 22:9,32 ；</div><div class="dict-line">與（דִּבַּרְתִּי我說）連用， 民14:35 結5:15 ＋（有11次在以西結書）；</div><div class="dict-line">與子句， 賽27:3 41:4,17 42:6,8 45:5,6,7,8,18,19,21 60:22 耶17:10 32:27 結14:4,7,9 34:24 。</div><div class="dict-h"><strong>四、</strong>神的名字יְהוָה 耶和華 一詞語常與其它語詞合用，組成另一個專有名詞，例如：ְיְהוָה יִרְאֶה耶和華以勒（ SH3070 ），意為耶和華必有預備， 創22:14 ；</div><div class="dict-line">יְהוָה נִסִּי耶和華尼西（ SH3071 ），意為耶和華是我的旌旗， 出17:15 ；</div><div class="dict-line">יְהוָה שָׁלוֹם耶和華沙龍（ SH3073 ），意為耶和華是平安， 士6:24 ；</div><div class="dict-line">יְהוָה צִדְקֵנוּ耶和華我們的義（ SH3072 ）， 耶23:6 ；</div><div class="dict-line">יְהוָה שָׁמָּה耶和華沙瑪（ SH3074 ），意為耶和華在那裡， 結48:35 ，等等。</div><div class="dict-line">參考底本：《尋根版聖經.原文字典》／Chinese Bible With Strong's Concordance Numbers/Biblical Greek And Hebrew-Chinese Dictionary（浸宣出版社）、梁望惠博士的舊約 parsing，以及希伯來文字典 BDB。</div><div class="dict-line">意見請聯繫twcbhdic「@」fhl.net 註：</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] from 1961 ;
+(the) self- Existent or Eternal; Jeho-vah , Jewish national name of God</li><li>1) the proper name of the one true God</li><li>1a) unpronounced except with the vowel pointings of 0136</li></ul></div>
+</div></details> <details class="ntfold" id="H00430"><summary>H00430 — אֱלֹהִים「神、諸神」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>H00430｜אֱלֹהִים｜'elohiym｜名、陽</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) (複數)</li><li>1a) 統治者, 審判官</li><li>1b) 有神性的</li><li>1c) 天使</li><li>1d) 眾神</li><li>2) (加強語氣複數 - 單數意思)</li><li>2a) 男神, 女神</li><li>2b) 像神的</li><li>2c) 神的工作, 或是特別屬於神的東西</li><li>2d) 獨一的 (真) 神</li><li>2e) 大寫的神 (God)</li></ul><div class="dict-restore"><p><strong>按英文補譯（完整沒刪，不是本機中文原條）</strong></p><ul class="dict-plain"><li>1) 複數。<span class="en-src">(plural)</span></li><li>1a) 統治者、審判官。<span class="en-src">rulers, judges</span></li><li>1b) 神性者。<span class="en-src">divine ones</span></li><li>1c) 天使。<span class="en-src">angels</span></li><li>1d) 眾神。<span class="en-src">gods</span></li><li>2) 加強複數，作單數意思。<span class="en-src">(plural intensive - singular meaning)</span></li><li>2a) 男神、女神。<span class="en-src">god, goddess</span></li><li>2b) 如神者。<span class="en-src">godlike one</span></li><li>2c) 神的作為或特有之物。<span class="en-src">works or special possessions of God</span></li><li>2d) 真神。<span class="en-src">the (true) God</span></li><li>2e) 神。<span class="en-src">God</span></li></ul></div><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) (plural)</li><li>1a) rulers, judges</li><li>1b) divine ones</li><li>1c) angels</li><li>1d) gods</li><li>2) (plural intensive - singular meaning)</li><li>2a) god, goddess</li><li>2b) godlike one</li><li>2c) works or special possessions of God</li><li>2d) the (true) God</li><li>2e) God</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【430】אֱלֹהִים</li>
+<li>＜音譯＞ 'elohiym</li>
+<li>＜詞性＞ 名、陽</li>
+<li>＜字源＞ SH433 之複數</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>複陽אֱלֹהִים 創22:8 。</div><div class="dict-line">複陽附屬形אֱלֹהֵי 創24:3 。</div><div class="dict-line">複陽3單陽詞尾אֱלֹהָיו 出32:11 。</div><div class="dict-line">複陽3複陽詞尾אֱלֹהֵיהֶם 出10:7 。</div><div class="dict-line">複陽2單陽詞尾אֱלֹהֶיךָ 出15:26 。</div><div class="dict-line">複陽2複陽詞尾אֱלֹהֵיכֶם 出6:7 。</div><div class="dict-line">複陽1單詞尾אֱלֹהַי 詩3:7 。</div><div class="dict-line">複陽1複詞尾אֱלֹהֵינוּ 出3:18 。</div><div class="dict-h"><strong>一、</strong>複數：</div><div class="dict-b">• 1. 統治者 、 審判官 、 士師 ， 出21:6 22:8,9,9 撒上2:25 詩82:1,6 138:1 。</div><div class="dict-b">• 2. 神聖 、 尊貴 或 權力 的代表。</div><div class="dict-line">你叫他比 天使 微小一點， 詩8:5 創1:27 。</div><div class="dict-b">• 3. 天使 。</div><div class="dict-line">萬 神 哪， 詩97:7 。</div><div class="dict-line">בְּנֵי הָאֱלֹהִים神的眾子＝天使， 神 的眾子來侍立在耶和華面前， 伯1:6 2:1 38:7 創6:2,4 。</div><div class="dict-b">• 4. הָאֱלֹהִים 眾神 。</div><div class="dict-line">耶和華比萬 神 都大， 出18:11 22:20 撒上4:8 詩86:8 。</div><div class="dict-line">אֱלֹהֵי הָאֱלֹהִים 萬神 之 神 ， 申10:17 詩136:2 。</div><div class="dict-line">אֱלֹהִים 神像 ， 出32:1,23 ；</div><div class="dict-line">神明 ， 士9:13 。</div><div class="dict-line">אֱלֹהִים אֲחֵרִים別的 神 ， 出20:3 23:13 書24:2,16 申31:18,20 5:7 士2:12,17,19 10:13 撒上8:8 26:19 王上9:6,9 11:4,10 14:9 王下5:17 17:35,37,38 22:17 代下28:25 耶1:16 何3:1 。</div><div class="dict-line">אֱלֹהֵי הַנֵּכָר外邦 神 ， 創35:2,4 書24:20,23 申31:16 士10:16 撒上7:3 代下33:15 耶5:19 。</div><div class="dict-line">וֵאלֹהֵי נָחוֹר拿鶴的 神 ， 創31:53 。</div><div class="dict-line">אֱלֹהֵי מִצְרַיִם埃及一切的 神 ， 出12:12 耶43:12,13 。</div><div class="dict-line">אֱלֹהֵי הָאֱמֹרִי亞摩利人的 神 ， 書24:15 士6:10 。</div><div class="dict-line">אֱלֹהִים מַעֲשֵׂה יְדֵי人手所造的 神 ， 申4:28 ；</div><div class="dict-line">אֱלֹהֵי הַגּוֹיִם列國的 神 ， 王下18:33 19:12 申29:18 代下32:17,19 賽36:18 37:12 ；</div><div class="dict-line">מֵאֱלֹהֵי הָעַמִּים國民的 神 ， 申6:14 13:7 士2:12 詩96:5 代上5:25 16:26 代下32:13,14 ；</div><div class="dict-line">אֱלֹהֵי כֶסֶף銀的 神 ， 出20:23 ；</div><div class="dict-line">אלֹהֵי זָהָב金的 神 ， 出20:23 32:31 ；</div><div class="dict-line">אֱלֹהֵי מַסֵּכָה鑄造 神像 ， 出34:17 利19:4 。</div><div class="dict-h"><strong>二、</strong>複數加強語氣</div><div class="dict-b">• 1. 男神 、 女神 。</div><div class="dict-line">大袞， 撒上5:7 。</div><div class="dict-line">基抹， 士11:24 。</div><div class="dict-line">巴力， 王上18:24 士9:27 。</div><div class="dict-line">他 神 的廟裡，可能指馬度， 但1:2,2 ；</div><div class="dict-line">亞斯他錄，基抹，米勒公， 王上11:33,33,33 ；</div><div class="dict-line">那地之 神 ， 王下17:26,27 ；</div><div class="dict-line">亞蘭人既說耶和華是山 神 ，祂不是平原的 神 ， 王上20:28 。</div><div class="dict-b">• 2. 像神的 。</div><div class="dict-line">以你當作 神 ， 出4:16 。</div><div class="dict-line">在法老面前代替 神 ， 出7:1 。</div><div class="dict-line">有 神 從地裡上來， 撒上28:13 。</div><div class="dict-b">• 3. 神的作為或特別屬神的：הַר־אֱלֹהִים是 神 的山， 詩68:15 結28:14,16 ；</div><div class="dict-line">אֵשׁ אֱלֹהִים 神 從天上降下火來（神火）， 伯1:16 ；</div><div class="dict-line">גַּן-אֱלֹהִים 神 的園中， 結28:13 31:8,9 。</div><div class="dict-h"><strong>三、</strong> 真神 。</div><div class="dict-line">הוּא הָאֱלֹהִים耶和華他是 神 ， 申4:35,39 7:9 王上8:60 18:39 代下33:13 ；</div><div class="dict-line">הוּא הָאֱלֹהִים他是 神 ， 賽45:18 ；</div><div class="dict-line">יְהוָה הָאֱלֹהִים耶和華是 神 ， 書22:34 王上18:21,24 代下32:16 ；</div><div class="dict-line">אַתָּה־הוּא הָאֱלֹהִים惟有你是 神 ， 撒下7:28 王上18:37 王下19:15 代上17:26 賽37:16 尼9:7 ；</div><div class="dict-line">יְהוָה הָאֱלֹהִים הַקָּדוֹשׁ耶和華這聖潔的 神 ， 撒上6:20 ；</div><div class="dict-line">יְהוָה הָאֱלֹהִים הַגָּדוֹל耶和華至大的 神 ， 尼8:6 ；</div><div class="dict-line">בִּירוּשָׁלָםִ在耶路撒冷的 神 ， 拉1:3 ；</div><div class="dict-line">אֲדֹנָי הָאֱלֹהִים主 神 ， 但9:3 。</div><div class="dict-line">在許多片語中，如：אִישׁ הָאֱלֹהִים 神 人＝天使， 士13:6,8 ；</div><div class="dict-line">מֹשֶׁה אִישׁ הָאֱלֹהִים 神 人摩西， 申33:1 書14:6 代上23:14 代下30:16 拉3:2 詩90:1 撒上9:6-10 ；</div><div class="dict-line">大衛， 代下8:14 尼12:24,36 ；</div><div class="dict-line">示瑪雅， 王上12:22 ；</div><div class="dict-line">以利亞、以利沙和他們那個時代的其他神人， 王上13:1-31 17:18-24 20:28 王下1:9-13 4:7-42 5:8-20 6:6-15 7:2-9 8:2-11 13:19 23:16-17 代下25:7,9 ；</div><div class="dict-line">無名先知， 撒上2:27 ；</div><div class="dict-line">哈難， 耶35:4 ；</div><div class="dict-line">又稱為עֶבֶד הָאֱלֹהִים 神 的僕人， 代上6:49 代下24:9 尼10:29 但9:11 。</div><div class="dict-line">יְהוָה הָאֱלֹהִים耶和華是 神 ， 書22:34 王上18:21,24 代下32:16 。</div><div class="dict-line">אַתָּה-הוּא הָאֱלֹהִים你是神， 撒下7:28 王上18:37 王下19:15 代上17:26 賽37:16 尼9:7 ；</div><div class="dict-line">יְהוָה הָאֱלֹהִים הַקָּדוֹשׁ耶和華這聖潔的 神 ， 撒上6:20 ；</div><div class="dict-line">יְהוָה הָאֱלֹהִים הַגָּדוֹל耶和華至大的 神 ， 尼8:6 ；</div><div class="dict-line">בֵּית-הָאֱלֹהִים 神 的殿， 士18:31 但1:2 ；</div><div class="dict-line">בֵּית יְהוָה הָאֱלֹהִים耶和華神的 殿 ， 代上22:1 ；</div><div class="dict-line">אֲרוֹן בְּרִית הָאֱלֹהִים 神 的約櫃， 士20:27 撒上14:18,18 代上13:2-14 15:1-26 16:1-6 代下1:4 ；</div><div class="dict-line">מַטֵּה הָאֱלֹהִים 神 的杖， 出4:20 17:9 ；</div><div class="dict-line">神 的山， 出3:1 4:27 18:5 24:13 王上19:8 ；</div><div class="dict-line">מַלְאַךְ הָאֱלֹהִים 神 的使者， 創31:11 出14:19 士6:20 13:6,9 撒下14:17,20 19:27 。</div><div class="dict-line">其他組合詞： 出18:16 民23:27 士20:2 撒上4:8 5:11 10:5 撒下16:23 王上12:22 代上21:7 詩87:3 傳9:1 。</div><div class="dict-h"><strong>四、</strong>獨一的 真神 。</div><div class="dict-line">וַיהוָה אֱלֹהִים אֱמֶת耶和華是真 神 ， 耶10:10 。</div><div class="dict-b">• 1. אֱלֹהִים 神 。</div><div class="dict-line">天地萬物的起源， 創1:1-2:3 ；</div><div class="dict-line">主要來自詩體， 創3:1,3,5,5 9:27 39:9 申32:17,39 ... 詩3:2 5:10 7:10,11 9:17 10:4,13 14:1,2,5 25:22 36:1,7 77:13 100:3 108:1,5,7,11,11,13 144:9 伯5:8 20:29 28:23 32:2 34:9 箴2:5 3:4 25:2 ；</div><div class="dict-line">...等等。</div><div class="dict-line">片語：יְהוָה לִי לֵאלֹהִים以耶和華為我的 神 ， 創28:21 出6:7 29:45 利11:45 22:33 25:38 26:12,45 民15:41 申26:17 29:13 撒下7:24 亞8:8 ；</div><div class="dict-line">אֱלֹהִים צַדִּיק公義的 神 ， 詩7:9 ；</div><div class="dict-line">אֱלֹהִים קְדֹשִׁים聖潔的 神 ， 書24:19 ；</div><div class="dict-line">אֱלֹהִים חַיִּים永生 神 ， 申5:26 撒上17:26,36 耶10:10 23:36 王下19:4,16 。</div><div class="dict-b">• 2. אֱלֹהֵי附屬形，個人的神：אֱלֹהֵי אַבְרָהָם亞伯拉罕的 神 ， 創26:24 28:13 31:53 王上18:36 代上29:18 詩47:9 。</div><div class="dict-line">וֵאלֹהֵי אָבִי父親的 神 ， 創31:5 46:3 50:17 出3:6 18:4 ；</div><div class="dict-line">列祖的 神 ， 出3:13,15,16 書18:3 。</div><div class="dict-line">אֱלֹהֵי יִשְׂרָאֵל以色列的 神 ， 出5:1 24:10 32:27 書8:30 14:14 22:16 24:2 。</div><div class="dict-line">אֱלֹהֵי מַעַרְכוֹת יִשְׂרָאֵל以色列軍隊的 神 ， 撒上17:45 。</div><div class="dict-line">אֱלֹהֵי הָעִבְרִיִּים希伯來人的 神 ， 出3:18 5:3 7:16 9:1,13 。</div><div class="dict-line">אֱלֹהֵי אֲדֹנִי הַמֶּלֶךְ我主我王的 神 ， 王上1:36 。</div><div class="dict-line">אֱלֹהֵי קֶדֶם亙古的 神 ， 申33:27 。</div><div class="dict-line">אֱלֹהֵי עוֹלָם永在的 神 ， 賽40:28 。</div><div class="dict-line">אֱלֹהֵי אֱמֶת真 神 ， 代下15:3 。</div><div class="dict-line">אֱלֹהֵי מִשְׁפָּט公平的 神 ， 賽30:18 。</div><div class="dict-line">לֵאלֹהֵי מָרוֹם至高 神 ， 彌6:6 。</div><div class="dict-line">אֱלֹהֵי כָּל-בָּשָׂר凡有血氣者的 神 ， 耶32:27 。</div><div class="dict-line">אֱלֹהֵי הַשָּׁמַיִם天上的 神 ， 代下36:23 拉1:2 尼1:4,5 2:4,20 。</div><div class="dict-line">אֱלוֹהֵי יִשְׁעִי救我的 神 ， 詩18:46 24:5 25:5 27:9 65:5 79:9 85:4 賽17:10 彌7:7 哈3:18 。</div><div class="dict-line">אֱלֹהֵי צִדְקִי義的 神 ， 詩4:1 。</div><div class="dict-line">אֱלֹהֵי מָעוּזִּי做我保障的 神 ， 詩43:2 。</div><div class="dict-b">• 3. 帶詞尾， 利19:14,32 25:17,36,43 出8:25 書 24:27 申32:37 士10:10 16:23,24 撒上10:19 撒下10:12 22:32 王上12:28 20:23 王下19:10 箴2:17 30:9 。</div><div class="dict-line">參考底本：《尋根版聖經.原文字典》／Chinese Bible With Strong's Concordance Numbers/Biblical Greek And Hebrew-Chinese Dictionary（浸宣出版社）、梁望惠博士的舊約 parsing，以及希伯來文字典 BDB。</div><div class="dict-line">意見請聯繫twcbhdic「@」fhl.net 註：</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] plural of 433 ;
+gods in the ordinary sense; but specifically used (in the plural thus, especially with the article) of the supreme God ; occasionally applied by way of deference to magistrates ; and sometimes as a superlative</li><li>1) (plural)</li><li>1a) rulers, judges</li><li>1b) divine ones</li><li>1c) angels</li><li>1d) gods</li><li>2) (plural intensive - singular meaning)</li><li>2a) god, goddess</li><li>2b) godlike one</li><li>2c) works or special possessions of God</li><li>2d) the (true) God</li><li>2e) God</li></ul></div>
+</div></details> <details class="ntfold" id="H03605"><summary>H03605 — כֹּל「整個的、全部的、任何一個、每一個」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>H03605｜כֹּל｜kol｜名詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 全, 所有的</li><li>1a) 全, 所有的</li><li>1b) 任何, 每一, 各個, 任何事物</li><li>1c) 全部, 每一件</li></ul><p><strong>英文分類</strong></p><ul class="dict-plain"><li>short) [字源] or (Jeremiah 33:8) כּוֹל ; from 3634 ;
+properly, the whole ; hence, all , any or every (in the singular only, but often in a plural sense)</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【3605】כֹּל</li>
+<li>＜音譯＞ kol</li>
+<li>＜詞性＞ 名詞</li>
+<li>＜字源＞ 來自 SH3634</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>單陽כֹּל 創7:5 。</div><div class="dict-line">單陽附屬形כָּל 創2:5 。</div><div class="dict-line">單陽3單陽詞尾כֻּלֹּה 撒下2:9 ；</div><div class="dict-line">כֻּלּוֹ 創25:25 。</div><div class="dict-line">單陽3單陰詞尾כֻלָּהּ 創13:10 結36:5 。</div><div class="dict-line">單陽3複陽詞尾כוּלָּם 耶31:34 ；</div><div class="dict-line">כֻּלָּהַם 撒下23:6 。</div><div class="dict-line">單陽3複陰詞尾כֻלָּנָה 創42:36 ；</div><div class="dict-line">כֻּלָּנָה 箴31:29 ；</div><div class="dict-line">כֻלָּהְנָה 王上7:37 。</div><div class="dict-line">單陽2單陰詞尾כֻּלָּךְ 彌2:12 ；</div><div class="dict-line">כֻּלֵּךְ 賽14:29 。</div><div class="dict-line">單陽2複陽詞尾כֻּלְּכֶם 申1:22 。</div><div class="dict-line">單陽1複詞尾כֻּלָּנוּ 創42:11 。</div><div class="dict-h"><strong>一、</strong>通常與所有格一起使用，表示 整個 的意思；</div><div class="dict-line">但有時在習慣用語中，為了避免生硬，也常譯為 所有 或 每個 ：</div><div class="dict-b">• 1. וְכָל־צְבָאָם萬物 都 造齊了， 創2:1 ；</div><div class="dict-line">כָּל-אֶרֶץ כּוּשׁ古實 全 地， 創2:13 ；</div><div class="dict-line">בְּכָל-לְבָבְךָ 盡 心， 申4:29 ；</div><div class="dict-line">與複數名詞一起使用，כָּל-יְמֵי אָדָם亞當 一生 ， 創5:5 ，表示亞當的所有日子（即全部）；</div><div class="dict-line">כָל־בָּנָיו他的兒子們， 創37:35 ；</div><div class="dict-line">כָּל-הַגּוֹיִם 萬 民， 賽2:2 ；</div><div class="dict-line">כָּל-הַיָּמִים 永遠 ， 創43:9 ＝不斷地；</div><div class="dict-line">כָּל-יָדַיִם 所有的 手＝ 每 隻手， 賽13:7 耶48:37 結21:12 ；</div><div class="dict-line">כָּל-פָּנִים即 每 張臉， 賽25:8 珥2:6 ；</div><div class="dict-line">כָּל-שֻׁלְחָנוֹת 各 席， 賽28:8 ；</div><div class="dict-line">כָּל-חוּצוֹת 各 市口， 賽51:20 哀2:19 。</div><div class="dict-line">置於不定詞前面， 創30:41 申4:7 王上8:52 代上23:31 。</div><div class="dict-line">常帶詞尾使用，如：כֻּלּוֹ 創25:25 伯21:23 歌5:16 ；</div><div class="dict-line">כֻּלָּהּ 創13:10 出25:36 摩8:8 ；</div><div class="dict-line">כֻּלָּךְ 歌4:7 ；</div><div class="dict-line">כֻּלָּנוּ 創42:11 申5:3 ；</div><div class="dict-line">כֻּלְּכֶם 申1:22 4:4 撒上22:7 ；</div><div class="dict-line">כֻּלָּם 創11:6 43:34 ；</div><div class="dict-line">וַיִּפְּלוּ כֻלָּם他們 全都 倒， 書8:24 ；</div><div class="dict-line">有兩次較強烈的語氣：各人最穩妥的時候，כָּל־הֶבֶל 全然 虛幻， 詩39:5 ；</div><div class="dict-line">כָּל־כְּבוּדָּה王的女兒在宮裡 極其 榮華， 詩45:14 。</div><div class="dict-b">• 2. 後接單數形式，不論有沒有冠詞，都表集體的：אֵת כָּל-נֶפֶשׁ הַחַיָּה 各樣 有生命的動物， 創1:21 ；</div><div class="dict-line">כָּל-עֵץ נֶחְמָד לְמַרְאֶה 各樣 的樹外觀令人喜愛， 創2:9 ；</div><div class="dict-line">כָּל-בָּשָׂר 凡 有肉身的， 創6:12 ；</div><div class="dict-line">כֹּל צִפּוֹר כָּל-כָּנָף 各種 禽鳥， 有 翅膀的， 創7:14 ；</div><div class="dict-line">כֹל הָאָדָם 所有的 人， 創7:21 。</div><div class="dict-line">在詩歌中：כָּל-אָדָם 各 人， 詩39:5 64:10 ；</div><div class="dict-line">כָּל-אִישׁ גִּבּוֹר וְכָל-בֶּן-חַיִל 任何 有能力的人或 任何 勇士， 撒上14:52 ；</div><div class="dict-line">כָל-אִישׁ יִשְׂרָאֵל以色列 眾 人， 撒上17:19,24 ；</div><div class="dict-line">כָל-פֶּה 各人的 口， 賽9:17 15:2 ；</div><div class="dict-line">כָּל-בַּיִת 各 家， 賽24:10 ；</div><div class="dict-line">בְּכָל־יוֹם 天天 ， 詩7:11 ；</div><div class="dict-line">בְּכָל־עֵת 時常 ， 詩10:5 ；</div><div class="dict-line">כָּל־הָעֵץ 一切 的樹木， 創1:29 ；</div><div class="dict-line">כָּל־הַבֵּן 每一個 男孩， 出1:22 ；</div><div class="dict-line">כָל־הַמָּקוֹם 各 地方， 出20:24 申11:24 ；</div><div class="dict-line">כָל־הַמֶּרְכָּב所騎的 任何 鞍子， 利15:9,26 ；</div><div class="dict-line">כָל־הָאִישׁ אֲשֶׁר 所有 ...的人， 申4:3 ；</div><div class="dict-line">כָּל־הַבְּכוֹר 一切 頭生的， 申15:19 ；</div><div class="dict-line">כָּל־הָעִיר עֲזוּבָה 全 城都被撇下， 耶4:29 。</div><div class="dict-line">片語：בְּכָל-דֹּר וָדֹר 萬 代， 詩45:17 145:13 斯9:28 ；</div><div class="dict-line">וּבְכָל-עִיר וָעִיר 各 城， 代下11:12 28:25 31:19 斯8:11,17 9:28 ；</div><div class="dict-line">כָל-בְּהֵמָה וּבְהֵמָה 各類 牲畜， 代下32:28 ；</div><div class="dict-line">בְּכָל-מְדִינָה וּמְדִינָה 各 省， 斯3:14 4:3 8:13,17 ；</div><div class="dict-line">בְּכָל-שָׁנָה וְשָׁנָה 每 年， 斯9:21,27,28 。</div><div class="dict-b">• 3. 在כֹּל後面的所有格通常是一個關係句子，由אֲשֶׁר引入：אֶת-כָּל-אֲשֶׁר עָשָׂה 一切 所造的， 創1:31 7:22 13:1 。</div><div class="dict-line">כֹל אֲשֶׁר 無論何處 ， 無論何地 ，בְּכֹל אֲשֶׁר תֵּלֵךְ你 無論 往那裡去， 書1:7 ；</div><div class="dict-line">無論去往何處 וְאֶל-כָּל-אֲשֶׁר， 書1:16 ；</div><div class="dict-line">וְכָל-יֶשׁ-לוֹ נָתַן בְּיָדוֹ把他 一切 所擁有的都交在他手裡， 創39:4 ；</div><div class="dict-line">מִכָּל-לִבְנֵי יִשְׂרָאֵל 凡 屬以色列人的， 出9:4 ；</div><div class="dict-line">וּלְכָל-בָּהֶן חַיֵּי רוּחִי我靈存活也 全 在此， 賽38:16 ；</div><div class="dict-line">לְכָל-יָבוֹא給 所有 將來的人， 詩71:18 。</div><div class="dict-b">• 4. כּל帶有詞尾時，兩種特殊的用法需要注意： A. 常置於要修飾的名詞後面，使其更獨立和強調「 所有 」這概念。</div><div class="dict-line">如：יִשְׂרָאֵל כֻּלֹּה 所有 的以色列人， 撒下2:9 耶13:19 48:31 賽9:9 ；</div><div class="dict-line">פְלֶשֶׁת כֻּלֵּךְ非利士你的 全境 啊， 賽14:29,31 彌2:12 哈2:6 伯34:13 詩67:3,5 ；</div><div class="dict-line">מִצְרַיִם כֻּלָּהּ埃及 全地 ， 結29:2 32:12,30 ；</div><div class="dict-line">וְכָל־בֵּית יִשְׂרָאֵל כֻּלֹּה以色列 全 家， 全部 (的人)， 結11:15 。</div><div class="dict-line">B. 帶有第三人稱陽性單數詞尾（כֻּלֹּה 或 כֻּלּוֺ）時，它表示 全部 或 所有 的人事物，＝ 每一個 或 所有 的他們，例如：עַל־כֻּלּוֹ 每 輛都有車兵長， 出14:7 ＝ 全部 ；</div><div class="dict-line">כֻּלּוֹ אֹהֵב שֹׁחַד 全 都喜愛賄賂， 賽1:23 9:17 15:3 耶6:13 8:6,10 20:7 哈1:9,15 ；</div><div class="dict-line">כֻּלּוֹ אֹמֵר כָּבוֹד 大家 都稱說(祂的)榮耀， 詩29:9 53:3 。</div><div class="dict-b">• 5. כֹּל有時用來表示整個類別，而不是單一個體。</div><div class="dict-line">在比較或假設句中，כּל的意思是「 任何 」；</div><div class="dict-line">在否定句中，כֹּל的意思是「 無 」或「 完全沒有 」。</div><div class="dict-line">A. 惟有那蛇מִכֹּל חַיַּת הַשָּׂדֶה比野地 一切 的走獸更狡猾， 創3:1 （在我們的習慣用法中：比田野中的 任何 野獸更狡猾）；</div><div class="dict-line">申7:7 撒上9:2 。</div><div class="dict-line">B. 若有人誤犯了罪，מִכֹּל מִצְוֹת יְהוָה違背耶和華的 一切 誡命， 利4:2 （＝ 任何 誡命等）；</div><div class="dict-line">כָּל־עֵץ מַאֲכָל栽種 各樣 可作食物的樹木， 利19:23 ，強調 任何 的概念，而不是特定的一棵樹；</div><div class="dict-line">或是沒有埋伏כָּל־כְּלִי把 任何 物扔在他身上， 民35:22 。</div><div class="dict-line">C. 在否定句中，田野中的 所有 植物טֶרֶם יִהְיֶה尚未存在， 創2:5 ＝田野中沒有 任何 植物（強調在特定時間內，地上尚未長出植物）；</div><div class="dict-line">לְבִלְתִּי הַכּוֹת־אֹתוֹ כָּל־מֹצְאוֹ為了不讓 所有 找到他的人擊殺他， 創4:15 ＝使 任何 找到他的人都不會擊殺他。</div><div class="dict-h"><strong>二、</strong>獨立使用：</div><div class="dict-b">• 1. 在沒有冠詞的情況下，表示 所有事物 或 全部 （通常為中性，但有時為陽性），其 全部 的含義需根據上下文來理解。</div><div class="dict-line">נָתַתִּי לָכֶם אֶת-כֹּל這 一切 我都賜給你們， 創9:3 ；</div><div class="dict-line">וְאֵת כֹּל וְנֹכָחַת在 眾人 面前沒有不是了， 創20:16 ；</div><div class="dict-line">יֶשׁ-לִי-כֹל使我 充足 ， 創33:11 ；</div><div class="dict-line">בְּכוֹר כֹּל מִבְּנֵי יִשְׂרָאֵל以色列人中 一切 頭生的， 民8:16 ；</div><div class="dict-line">אֵין כֹּל沒有 別的東西 ， 民11:6 ＝別無 所有 ， 撒下12:3 ；</div><div class="dict-line">一無 所有 ， 箴13:7 。</div><div class="dict-b">• 2. 帶有冠詞 הַכֹּל 的用法： A. 當其含義受上下文限制，僅指剛剛提到的事物或人物；</div><div class="dict-line">וְשַׂמְתָּ הַכֹּל עַל כַּפֵּי אַהֲרֹן把這 一切 都放在亞倫的手掌上， 出29:24 ；</div><div class="dict-line">וְהִקְטִיר הַכֹּהֵן אֶת־הַכֹּל祭司就要把一切全燒在這壇上， 利1:9,13 8:27 。</div><div class="dict-line">B. 廣意來說， 所有 可以指所有人類、生物、宇宙，或生活的環境；</div><div class="dict-line">כִּי־יוֹצֵר הַכֹּל הוּא因祂是那造作 萬有 的， 耶10:16 ＝ 耶51:19 ；</div><div class="dict-line">統管 萬有 ， 詩103:19 ；</div><div class="dict-line">טוֹב־יְהוָה לַכֹּל耶和華善待 萬有 ， 詩145:9 代上29:12,14,16 。</div><div class="dict-line">參考底本：《尋根版聖經.原文字典》／Chinese Bible With Strong's Concordance Numbers/Biblical Greek And Hebrew-Chinese Dictionary（浸宣出版社）、梁望惠博士的舊約 parsing，以及希伯來文字典 BDB。</div><div class="dict-line">意見請聯繫twcbhdic「@」fhl.net 註：</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] or (Jeremiah 33:8) כּוֹל ; from 3634 ;
+properly, the whole ; hence, all , any or every (in the singular only, but often in a plural sense)</li><li>short) [字源] or (Jeremiah 33:8) כּוֹל ; from 3634 ;
+properly, the whole ; hence, all , any or every (in the singular only, but often in a plural sense)</li></ul></div>
+</div></details> <details class="ntfold" id="H00834"><summary>H00834 — אֲשֶׁר「就是、的、為要、何處、如何、因為、每一個」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>H00834｜אֲשֶׁר｜'asher｜質詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) (關係質詞)</li><li>1a) ...那個, ...那人</li><li>1b) 就是...的那個</li><li>2) (連接詞)</li><li>2a) that (用於受詞子句; 中文未譯)</li><li>2b) 當...時</li><li>2c) 既然</li><li>2d) 一如</li><li>2e) 有條件的如果</li></ul><div class="dict-restore"><p><strong>按英文補譯（完整沒刪，不是本機中文原條）</strong></p><ul class="dict-plain"><li>1) 關係質詞。<span class="en-src">(relative part.)</span></li><li>1a) 哪個、誰。<span class="en-src">which, who</span></li><li>1b) 那事物、就是……的那個。<span class="en-src">that which</span></li><li>2) 連接詞。<span class="en-src">(conj)</span></li><li>2a) 用於受詞子句的 that。<span class="en-src">that (in obj clause)</span></li><li>2b) 當……時。<span class="en-src">when</span></li><li>2c) 既然、因為。<span class="en-src">since</span></li><li>2d) 如同。<span class="en-src">as</span></li><li>2e) 表示條件的「如果」。<span class="en-src">conditional if</span></li></ul></div><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) (relative part.)</li><li>1a) which, who</li><li>1b) that which</li><li>2) (conj)</li><li>2a) that (in obj clause)</li><li>2b) when</li><li>2c) since</li><li>2d) as</li><li>2e) conditional if</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【834】אֲשֶׁר</li>
+<li>＜音譯＞ 'asher</li>
+<li>＜詞性＞ 質詞</li>
+<li>＜字源＞ [字源] a primitive relative pronoun (of every gender and number); who , which , what , that ; also (as an adverb and a conjunction) when , where , how , because , in order that , etc.</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>此字在舊約出現約5500次，因不需翻譯，故譯詞大多省略。</div><div class="dict-h"><strong>一、</strong>關係質詞：</div><div class="dict-b">• 1. אֵת אֲשֶׁר（根據上下文）他是誰...、那些人...、那個...；</div><div class="dict-line">לַאֲשֶׁר給誰...， 創43:16 ；</div><div class="dict-line">給那些...， 創47:24 ；</div><div class="dict-line">מֵאֲשֶׁר比那些人， 士16:30 ；</div><div class="dict-line">לַאֲשֶׁר קָנָהוּ מֵאִתּוֹ那從他那裡買它的， 利27:24 民5:7 ；</div><div class="dict-line">כַּאֲשֶׁר נֹשֶׁא בוֹ欠債的也怎樣， 賽24:2 。</div><div class="dict-b">• 2. 在形容詞或分詞之前：אֲשֶׁר הוּא-חַי凡活著的， 創9:3 ；</div><div class="dict-line">אֲשֶׁר הִוא מַפְרֶסֶת凡分蹄的， 利11:26 民9:13 14:8,27 35:31 申20:20 撒上10:19 王下25:19 ；</div><div class="dict-line">אֲשֶׁר-הֵם אֹמְרִים 耶27:9 結43:19 該1:9 。</div><div class="dict-line">在動詞前：אֲשֶׁר-הִיא נִצְּתָה 王下22:13 。</div><div class="dict-line">在否定句中，結尾：אֲשֶׁר לֹא טְהֹרָה הִוא 創7:2 ；</div><div class="dict-line">אֲשֶׁר לֹא מִזַּרְעֲךָ הוּא 創17:12 民17:5 ；</div><div class="dict-line">אֲשֶׁר לֹא-אָחִיךָ הוּא不是你弟兄的， 申17:15 20:15 士19:12 王上8:41 。</div><div class="dict-b">• 3. 在表示時間、地點或方式的詞之後，因此אֲשֶׁר就等於 何時 、 何地 、 為什麼 ： A. 表時間：אַחֲרֵי-כֵן אֲשֶׁר之後， 當... 等， 創6:4 ；</div><div class="dict-line">還有 五年אֲשֶׁר אֵין-חָרִישׁ不可耕種， 創45:6 書14:10 王上22:25 ；</div><div class="dict-line">在יוֹם日子之後， 申4:10 士4:14 撒上24:4 撒下19:24 。</div><div class="dict-line">B. 表地點：בַּמָּקוֹם אֲשֶׁר-דִּבֶּר אִתּוֹ在祂和他說話的地方， 創35:13,14 39:20 民13:27 22:26 ；</div><div class="dict-line">申1:31 在你所見的曠野那裡；</div><div class="dict-line">申8:15 王上8:9 賽55:11 64:11 。</div><div class="dict-line">אֶל אֲשֶׁר往我所告訴你的地方去， 出32:34 得1:16 ；</div><div class="dict-line">אֶל-כָּל-אֲשֶׁר往每個（地方）去， 書1:16 箴17:8 ；</div><div class="dict-line">בַּאֲשֶׁר在（地方）， 士5:27 17:8,9 撒上23:13 王下8:1 得1:16,17 伯39:30 只有一次與שָׁם：בַּאֲשֶׁר הוּא-שָׁם 創21:17 ；</div><div class="dict-line">בְּכֹל אֲשֶׁר無論往那裡， 書1:7,9 士2:15 撒上14:47 18:5 撒下7:7 王下18:7 ；</div><div class="dict-line">מֵאֲשֶׁר從（地方） 那裡 ＝ 隨處可見 ， 出5:11 得2:9 ；</div><div class="dict-line">עַל אֲשֶׁר去（地方）那裡， 撒下15:20 王上18:12 ；</div><div class="dict-line">עַל-כָּל-אֲשֶׁר 耶1:7 。</div><div class="dict-line">C. זֶה הַדָּבָר אֲשֶׁר表方式， 那個 或 為什麼 的原因： 書5:4 王上11:27 。</div><div class="dict-b">• 4. אֲשֶׁר在詩體中表： 任何人 、 一個 （人）、 某個 ， 詩24:4 55:19 95:4,5 伯4:19 5:5 9:5 。</div><div class="dict-h"><strong>二、</strong>連接詞</div><div class="dict-b">• 1. 用於受詞子句： 那個 ， 亞8:20,23 出11:7 結20:26 伯9:5 傳8:12 申1:31 撒上18:15 。</div><div class="dict-b">• 2. 與介系詞併用：בַּאֲשֶׁר 那個 ...， 賽56:4 65:12 66:4 ；</div><div class="dict-line">在其中 ， 傳3:9 賽47:12 ；</div><div class="dict-line">既然 、 因為 ， 創39:9,23 傳7:2 8:4 ；</div><div class="dict-line">בַּאֲשֶׁר לְמִי是為了誰？ 拿1:8 。</div><div class="dict-line">מֵאֲשֶׁר 從（或比）那個 ， 出29:27 民6:11 書10:11 士16:30 賽47:13 ；</div><div class="dict-line">比那… ， 傳3:22 ；</div><div class="dict-line">לְבַד מֵאֲשֶׁר 斯4:11 。</div><div class="dict-line">כַּאֲשֶׁר 像 、 當…的時候 ， 創34:22 41:21 書8:5,6 撒下7:10 ；</div><div class="dict-line">כַּאֲשֶׁר בִּהְיוֹת הַתֶּבֶן與先前有草的時候一樣， 出5:13 ；</div><div class="dict-line">כַּאֲשֶׁר צִוָּה אֱלֹהִים אֶת-נֹחַ 正如 神所吩咐挪亞的， 創7:9,16 8:21 12:4 17:23 21:1 出16:24 39:1,5,7 民3:16,42 等。</div><div class="dict-line">參考底本：《尋根版聖經.原文字典》／Chinese Bible With Strong's Concordance Numbers/Biblical Greek And Hebrew-Chinese Dictionary（浸宣出版社）、梁望惠博士的舊約 parsing，以及希伯來文字典 BDB。</div><div class="dict-line">意見請聯繫twcbhdic「@」fhl.net 註：</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] a primitive relative pronoun (of every gender and number);
+who , which , what , that ; also (as an adverb and a conjunction) when , where , how , because , in order that , etc.</li><li>1) (relative part.)</li><li>1a) which, who</li><li>1b) that which</li><li>2) (conj)</li><li>2a) that (in obj clause)</li><li>2b) when</li><li>2c) since</li><li>2d) as</li><li>2e) conditional if</li></ul></div>
+</div></details> <details class="ntfold" id="H01980"><summary>H01980 — הָלַךְ「走、去、往來、漫遊、行進、逐漸」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>H01980｜הָלַךְ｜halak｜動詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 行, 走, 來</li><li>1a) (Qal)</li><li>1a1) 行,走, 來, 分開,進行 ,移動, 離開</li><li>1a2) 結束, 生命的狀態 (比喻用法，如雨、露、風、憂愁、人的生命)</li><li>1b) (Piel)</li><li>1b1) 走</li><li>1b2) 走 (比喻用法)</li><li>1c) (Hithpael)</li><li>1c1) 來來去去</li><li>1c2) 散步</li><li>1d) (Hiphil)引導, 帶來, 引開 , 帶來, 使之走開</li></ul><div class="dict-restore"><p><strong>按英文補譯（完整沒刪，不是本機中文原條）</strong></p><ul class="dict-plain"><li>1) 行、走、來。<span class="en-src">to go, walk, come</span></li><li>1a) Qal。<span class="en-src">(Qal)</span></li><li>1a1) 去、行走、來、離開、前行、移動、走開。<span class="en-src">to go, walk, come, depart, proceed, move, go away</span></li><li>1a2) 比喻死去、生活、生活方式。<span class="en-src">to die, live, manner of life (fig.)</span></li><li>1b) Piel。<span class="en-src">(Piel)</span></li><li>1b1) 行走。<span class="en-src">to walk</span></li><li>1b2) 比喻行走。<span class="en-src">to walk (fig.)</span></li><li>1c) Hithpael。<span class="en-src">(Hithpael)</span></li><li>1c1) 走遍、來來去去。<span class="en-src">to traverse</span></li><li>1c2) 四處行走、散步。<span class="en-src">to walk about</span></li><li>1d) 英文原條標 Niphal：引導、帶來、帶走、攜帶、使行走；中文原條標 Hiphil，詞幹差異保留。<span class="en-src">(Niphal) to lead, bring, lead away, carry, cause to walk</span></li></ul></div><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) to go, walk, come</li><li>1a) (Qal)</li><li>1a1) to go, walk, come, depart, proceed, move, go away</li><li>1a2) to die, live, manner of life (fig.)</li><li>1b) (Piel)</li><li>1b1) to walk</li><li>1b2) to walk (fig.)</li><li>1c) (Hithpael)</li><li>1c1) to traverse</li><li>1c2) to walk about</li><li>1d) (Niphal) to lead, bring, lead away, carry, cause to walk</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【1980】הָלַךְ</li>
+<li>＜音譯＞ halak</li>
+<li>＜詞性＞ 動詞</li>
+<li>＜字源＞ 近似 SH3212 、一原形字根</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p></div><div class="dict-h"><strong>一、</strong>Qal 完成式－3單陽הָלַךְ 創26:26 ；</div><div class="dict-line">הָלָךְ 王下13:6 。</div><div class="dict-line">3單陰הָלְכָה 瑪3:14 。</div><div class="dict-line">3單陽3複陽詞尾הוֹלִיכָם 賽48:21 。</div><div class="dict-line">3複הָלְכוּ 創14:24 ；</div><div class="dict-line">הָלָכוּ 何7:11 。</div><div class="dict-line">2單陽הָלַכְתָּ 民22:37 。</div><div class="dict-line">2單陰הָלַכְתְּ 結16:47 。</div><div class="dict-line">2複陽הֲלַכְתֶּם 申1:31 。</div><div class="dict-line">1複הָלַכְנוּ 申2:14 。</div><div class="dict-line">1單הָלַכְתִּי 得1:21 。</div><div class="dict-line">連續式3單陽וְהָלַךְ 撒上7:16 。</div><div class="dict-line">連續式3單陰וְהָלְכָה 撒下17:17 。</div><div class="dict-line">連續式3複וְהָלְכוּ 撒上2:20 。</div><div class="dict-line">連續式2單陽וְהָלַכְתָּ 申8:19 。</div><div class="dict-line">連續式2複陽וַהְלַכְתֶּם 創19:2 。</div><div class="dict-line">連續式1單וְהָלַכְתִּי 利26:24 。</div><div class="dict-line">未完成式－3單陽יֵלֵךְ 出10:24 。</div><div class="dict-line">3單陰תִּהֲלַךְ 詩73:9 。</div><div class="dict-line">3複陽יֵלְכוּ 出18:20 ；</div><div class="dict-line">יֵלֵכוּ 出33:14 。</div><div class="dict-line">3複陽+古代的詞尾יֵלֵכוּן , ן 珥2:7 。</div><div class="dict-line">2單陽תֵלֵךְ 創3:14 。</div><div class="dict-line">2單陰תֵלֵכִי 創16:8 。</div><div class="dict-line">2複陽תֵלְכוּ 創42:38 。</div><div class="dict-line">2複陽+古代的詞尾תֵלֵכוּן,ן 出3:21 。</div><div class="dict-line">1單אֵלֵךְ 創24:58 。</div><div class="dict-line">1複נֵלֵךְ 出10:9 。</div><div class="dict-line">敘述式3單陽וַיֵּלֶךְ 創12:4 。</div><div class="dict-line">敘述式3單陰וַתֵּלֶךְ 創7:18 。</div><div class="dict-line">敘述式3複陽וַיֵּלְכוּ 創9:23 。</div><div class="dict-line">敘述式3複陰וַתֵּלַכְנָה 創24:61 。</div><div class="dict-line">敘述式2複陽וַתֵּלְכוּ 彌6:16 。</div><div class="dict-line">鼓勵式1單אֵלְכָה 創30:25 。</div><div class="dict-line">鼓勵式1複נֵלְכָה 創22:5 。</div><div class="dict-line">祈願式3單陽יֵלֵךְ 申20:5 。</div><div class="dict-line">祈願式3複陽יֵלְכוּ 士7:7 。</div><div class="dict-line">祈願式1單אֵלֵךְ 王上11:21 。</div><div class="dict-line">祈願式1複וְנֵלֵךְ 耶51:9 。</div><div class="dict-line">祈使式－單陽לֶךְ 創12:1 ；</div><div class="dict-line">לְכָה 創31:44 。</div><div class="dict-line">單陰לֵכִי 出2:8 。</div><div class="dict-line">複陽לְכוּ 創29:7 。</div><div class="dict-line">複陰לֵכְנָה 得1:8 。</div><div class="dict-line">不定詞－獨立形הָלוֹךְ 創8:3 。</div><div class="dict-line">附屬形לָלֶכֶת 創12:5 。</div><div class="dict-line">附屬形1單詞尾לֶכְתִּי 王上2:8 。</div><div class="dict-line">附屬形2單陽詞尾לֶכְתְּךָ 出4:21 。</div><div class="dict-line">附屬形2單陰詞尾לֶכְתֵּךְ 耶2:2 。</div><div class="dict-line">附屬形3單陽詞尾לֶכְתּוֹ 撒上9:9 。</div><div class="dict-line">附屬形3複陽詞尾לֶכְתָּם 撒下17:21 。</div><div class="dict-line">附屬形3複陰詞尾לֶכְתָּן 結1:9 。</div><div class="dict-line">主動分詞－單陽הֹלֵךְ 創18:16 ；</div><div class="dict-line">הוֹלֵךְ 創15:2 。</div><div class="dict-line">單陰הֹלְכָה 耶3:6 ；</div><div class="dict-line">הֹלֶכֶת 創32:20 。</div><div class="dict-line">複陽הֹלְכִים 創32:19 。</div><div class="dict-line">複陰הֹלְכֹת 出2:5 ；</div><div class="dict-line">הֹלְכוֹת 撒上25:42 。</div><div class="dict-line">複陽附屬形הֹלְכֵי 士5:6 。</div><div class="dict-b">• 1. 字面意思： A. 人： a. 走 、 進行 、 移動 、 步行 ： 創22:6,8 出17:5 摩3:3 番1:17 ；</div><div class="dict-line">基路伯， 結10:16 ＝四活物， 結1:9,12,19,20,21,24 ；</div><div class="dict-line">反義詞יָשַׁב坐， 申6:7 11:19 ；</div><div class="dict-line">平行詞רוּץ奔跑， 箴4:12 賽40:31 。</div><div class="dict-line">b. 離開 、 走開 ：耶和華…就 走了 ， 創18:33 ；</div><div class="dict-line">我們就帶著妹子 走了 ， 創34:17 撒上14:3 15:27 出3:19 12:28 王下5:25 。</div><div class="dict-line">去 、 出去 （去履行特定的職責等）：撒母耳，他每年巡 行 ， 撒上7:16 ；</div><div class="dict-line">巴拉， 士4:8,8 ；</div><div class="dict-line">去 （與שׁוּב來相反）， 得1:21 。</div><div class="dict-line">＝ 被擄 （無修飾語）， 代上6:15 ；</div><div class="dict-line">進一步參מִבֵּין הַגּוֹיִם אֲשֶׁר הָלְכוּ־שָׁם從他們所 到 的各國收取， 結37:21 。</div><div class="dict-line">c. 接近 、 到達 ，帶介系詞表起點：לְכָה אֵלַי到我這裡 來 吧， 撒上17:44 ；</div><div class="dict-line">向耶和華祈求時，וּלְכָה לִישֻׁעָתָה לָּנוּ 來 救我們， 詩80:2 ；</div><div class="dict-line">神邀請以色列，都當就近水 來 ， 賽55:1,3 ；</div><div class="dict-line">來到 、 到達 一個地方（＋指示方向的詞尾 ָה）， 創29:1 ；</div><div class="dict-line">來到 （אֶל）民中， 得2:11 。</div><div class="dict-line">d. 帶修飾語： (1)穿越的空間： 經過 、 走過 ：וַנֵּלֶךְ אֵת כָּל־הַמִּדְבָּר 經過 ...曠野， 申1:19 ；</div><div class="dict-line">וַיֵּלְכוּ כָּל־הַבִּתְרוֹן 走過 畢倫， 撒下2:29 ；</div><div class="dict-line">與直接受詞דֶּרֶךְ（道路）連用， 創35:3 民20:17 申1:31 撒下4:7 王上13:12,12 耶52:7 ；</div><div class="dict-line">תָשׁוּב בַּדֶּרֶךְ אֲשֶׁר הָלָכְתָּ從你 去 的原路回來， 王上13:9 。</div><div class="dict-line">הֹלֵךְ דֶּרֶךְ＝ 行走者 ， 賽35:8 士5:6 ；</div><div class="dict-line">分詞附屬形וְהֹלְכֵי נְתִיבוֹת旅客， 士5:6 。</div><div class="dict-line">與受詞דֶּרֶךְ道路＝ 旅途 ， 箴7:19 。</div><div class="dict-line">(2)後接著בְּ：在...空間（領土、國家等）。</div><div class="dict-line">בַּמִּדְבָּר曠野， 士11:16,18 ；</div><div class="dict-line">וַיֵּלֶךְ בַּבַּיִת אַחַת הֵנָּה וְאַחַת הֵנָּה在屋裡來往 走 了一趟， 王下4:35 ；</div><div class="dict-line">＋時間或距離的受格，在曠野 行走 ， 書5:6 14:10 王上19:4 ；</div><div class="dict-line">הָלְכוּ בָּעֲרָבָה 經過 亞拉巴， 撒下2:29 ；</div><div class="dict-line">בַיַּבָּשָׁה 走 乾地， 出14:29 ＝ 出15:19 ；</div><div class="dict-line">בְּתוֹךְ הָעֵמֶק 進入 山谷， 書8:13 ；</div><div class="dict-line">הָלַךְ בְּדֶרֶךְ獨 走 一路， 王上18:6,6 ；</div><div class="dict-line">走 大道， 民21:22 書24:17 ；</div><div class="dict-line">當 行 的路， 申1:33 2:27 士18:6 撒上28:22 。</div><div class="dict-line">לֹא־תָשׁוּב לָלֶכֶת בַּדֶּרֶךְ אֲשֶׁר־הָלַכְתָּ בָּהּ也不可從你 去 的原路回來， 王上13:17 （הָלַךְ 去與來）；</div><div class="dict-line">經常用於比喻，בִּרְחֹבֹתֵינוּ 走 在自己的街上， 哀4:18 ；</div><div class="dict-line">בַדֶּרֶךְ 走 在路上， 申6:7 11:19 。</div><div class="dict-line">後面跟著עַל， 行走 或 經過 ：עַל־יַד הַיְאֹר在河邊 行走 ， 出2:5 。</div><div class="dict-line">(3) 去 、 到 ：בְּכֹל אֲשֶׁר-תֵּלֵךְ你無論 往 哪裡去， 創28:15 書1:7,9 撒下7:9 8:6,14 ＝ 代上17:8 18:6,13 。</div><div class="dict-line">到一個城市， 撒上11:14,15 23:5 王上2:8 11:24 12:1 14:2,4 王下9:1 代上11:4 代下8:3 拉8:31 ；</div><div class="dict-line">בַּיִת屋裡， 撒下13:7,8 ；</div><div class="dict-line">耶和華的殿， 詩122:1 ；</div><div class="dict-line">田野， 創27:5 ；</div><div class="dict-line">鹽谷， 代下25:11 。</div><div class="dict-line">＋指示方向的 ָה表位置，לָלֶכֶת אַרְצָה כְּנַעַן要 往 迦南地去， 創11:31 12:5 28:2,5,7 民32:39 撒下14:23 ；</div><div class="dict-line">城市， 創18:22 28:10 士9:1 撒上15:34 16:13 19:22 撒下15:9 王上3:4 18:45 代下10:1 ；</div><div class="dict-line">幼發拉底河， 耶13:4,6,7 ；</div><div class="dict-line">樹林裡， 撒上23:16 ；</div><div class="dict-line">山上， 書2:16 。</div><div class="dict-line">(4) 從…處出發 、 離開 。</div><div class="dict-line">後接著מִן，例如： 王上2:41 等；</div><div class="dict-line">מִשָּׁם離開那裡， 創42:26 王上19:19 ；</div><div class="dict-line">比較אָנָה אֵלֵךְ מֵרוּחֶךָ我 往 哪裡去躲避你的靈， 詩139:7 ；</div><div class="dict-line">特別注意וּמַלְאַךְ יְהוָה הָלַךְ מֵעֵינָיו耶和華的使者就從他的眼中 走了 ， 士6:21 ，比較 撒上14:17 （מֵעִמָּנוּ從我們這裡）；</div><div class="dict-line">הָלְכוּ מִשֹּׁד 逃避 災難， 何9:6 ；</div><div class="dict-line">וְהָלְכָה מֵאִתּוֹ妻 離 他而 去 ， 耶3:1 ；</div><div class="dict-line">比較 創26:31 書22:9 。</div><div class="dict-line">(5)用介詞表示其他關係：與אֵת表陪伴，הָלְכוּ אִתִּי與我同 行 ， 創14:24 撒下15:11 書10:24 士1:3 7:4,4 撒上23:23 撒下16:17 。</div><div class="dict-line">與介系詞עִם，同 去 ， 士4:8,8,9,9 7:4 11:8 撒上30:22,22 撒下19:26 民22:13,14 。</div><div class="dict-line">與介系詞בְּ，同 去 ， 出10:9 ；</div><div class="dict-line">בְּצֹאנָם וּבִבְקָרָם יֵלְכוּ לְבַקֵּשׁ אֶת־יְהוָה他們必牽著牛羊 去 尋求耶和華， 何5:6 ；</div><div class="dict-line">王命 傳 遍， 代下30:6 。</div><div class="dict-line">בְּקֶרֶב在中間同， 出34:9 。</div><div class="dict-line">介系詞 לִפְנֵי在...前面， 賽45:2 ；</div><div class="dict-line">耶和華走在以色列前面， 出13:21 民14:14 ；</div><div class="dict-line">我的使者要在你前面， 出23:23 32:34 33:14,15 賽52:12 ；</div><div class="dict-line">וְהָלַךְ לְפָנֶיךָ צִדְקֶךָ你的公義必在你前面 行 ， 賽58:8 ；</div><div class="dict-line">其他神像， 出32:1,23 。</div><div class="dict-line">與介系詞אַחַר 後面、跟著 ， 創37:17 王下7:15 ；</div><div class="dict-line">אַחֲרַי 創24:5,8,39,61 書3:3 。</div><div class="dict-line">與介系詞 לְ，他就 往 本地去了（讓他去）， 出18:27 ；</div><div class="dict-line">אֵלֶךְ לִי אֶל我要 往 （我會讓我到）， 歌4:6 ；</div><div class="dict-line">וְנֵלֲכָה לָּנוּ我們就 走 ， 撒上26:11,12 ；</div><div class="dict-line">雨水止住 過去 了， 歌2:11 。</div><div class="dict-line">帶介詞的片語：וַיֵּלְכוּ מֵאִתּוֹ בְּשָׁלוֹם平平安安的 離開 ， 創26:31 撒上29:7 撒下3:21,22,23 15:9 ；</div><div class="dict-line">וַיֵּלֶךְ בְּכֹחַ הָאֲכִילָה הַהִיא仗著這飲食的力， 走了 ， 王上19:8 ；</div><div class="dict-line">וַיִּפֶן וַיֵּלֶךְ בְּחֵמָה氣忿忿地轉身 走 了， 王下5:12 撒上17:39 賽52:12 ；</div><div class="dict-line">וְהָלַךְ בְּסַעֲרוֹת תֵּימָן乘南方的旋風而 行 ， 亞9:14 ；</div><div class="dict-line">הַהֹלְכִים בְּנַפְשׁוֹתָם冒死 去 打水， 撒下23:17 ；</div><div class="dict-line">וַיֵּלֶךְ אֶל־נַפְשׁוֹ起來 逃 命， 王上19:3 ；</div><div class="dict-line">הַהֹלְכוֹת לְרַגְלָהּ 跟隨 她腳蹤， 撒上25:42 ，即跟隨她，服侍她；</div><div class="dict-line">לֵךְ לְשָׁלוֹם平平安安的 去 ， 出4:18 士18:6 撒上1:17 20:13,42 王下5:19 ；</div><div class="dict-line">וְהֹלְכִים לְתֻמָּם誠誠實實 去的 ， 撒下15:11 。</div><div class="dict-line">B. 也指動物，具有類似的含義和組合： 四處走動 、 徘徊 （獅子，比喻亞述的統治者）， 鴻2:11 箴30:29 ；</div><div class="dict-line">行走 ， 移動 ：בִּמְסִלָּה אַחַת הָלְכוּ הָלֹךְ וְגָעוֹ牠們在一條大道上，一面 走 ，一面叫， 撒上6:12 ；</div><div class="dict-line">在撒迦利亞先知的異象中，וַיְבַקְשׁוּ לָלֶכֶת לְהִתְהַלֵּך בָּאָרֶץ在遍地 走來 走去， 亞6:7 ；</div><div class="dict-line">空中的飛鳥和地上的野獸， 耶9:10 ；</div><div class="dict-line">連人帶牲畜， 耶50:3 ；</div><div class="dict-line">יֵלֵךְ עִמָּנוּ我們的牲畜也要 帶去 ， 出10:26 ；</div><div class="dict-line">מֵהַר אֶל־גִּבְעָה הָלָכוּ他們從大山 走 到小山（比喻以色列如走迷的羊）， 耶50:6 ；</div><div class="dict-line">四足 爬行 的物， 利11:20,21 ；</div><div class="dict-line">用掌 行走 的， 利11:27 ；</div><div class="dict-line">用肚子 行走 的， 利11:42 ；</div><div class="dict-line">蛇，只能用肚子 行走 ， 創3:14 ；</div><div class="dict-line">聲音好像蛇 行 一樣， 耶46:22 ；</div><div class="dict-line">蝗蟲，וְאִישׁ בִּדְרָכָיו יֵלֵכוּן各自 行 進於自己的道上， 珥2:7 ；</div><div class="dict-line">גֶּבֶר בִּמְסִלָּתוֹ יֵלֵכוּן各 行 其路， 珥2:8 。</div><div class="dict-line">C. 以無生命之物的方式，如：方舟，在水面上 漂來漂去 ， 創7:18 ；</div><div class="dict-line">船， 王上22:49 ＝ 代下20:36 ；</div><div class="dict-line">אֳנִי־שַׁיִט盪槳搖櫓的船， 賽33:21 ；</div><div class="dict-line">輪子（以西結的異象）， 結1:17,17,19,21 10:11 （4次）；</div><div class="dict-line">月亮， 伯31:26 ；</div><div class="dict-line">風， 詩78:39 傳1:6,6 ；</div><div class="dict-line">江河， 傳1:7,7 ；</div><div class="dict-line">溪河， 珥3:18 ；</div><div class="dict-line">比喻：וְכָל־בִּרְכַּיִם תֵּלַכְנָה מָּיִם膝 弱 如水， 結7:17 21:7 ；</div><div class="dict-line">江河圍 流 ， 結31:4 ；</div><div class="dict-line">וְעָלָה עַל־כָּל־אֲפִיקָיו 漲 過兩岸， 賽8:7 即溢出；</div><div class="dict-line">水也是如此， 賽8:6 王上18:35 詩105:41 創8:3,5 。</div><div class="dict-line">海浪הַיָּם הוֹלֵךְ וְסֹעֵר 越發 翻騰， 拿1:11,13 ；</div><div class="dict-line">酒，為我的良人 下 咽舒暢， 歌7:9 ；</div><div class="dict-line">閃電， 伯38:35 ；</div><div class="dict-line">וַתִּהֲלַךְ אֵשׁ אָרְצָה有火 閃 到地上， 出9:23 ；</div><div class="dict-line">他們的舌 毀謗 全地， 詩73:9 ；</div><div class="dict-line">אֵשׁ לְפָנָיו תֵּלֵךְ有烈火在他前頭 行 ， 詩97:3 ；</div><div class="dict-line">比喻鱷魚猛烈呼吸，מִפִּיו לַפִּידִים יַהֲלֹכוּ從牠口中 發出 燒著的火把， 伯41:19 ；</div><div class="dict-line">אַחֲרַיִךְ תֵּלֶךְ חָרֶב刀劍必 追趕 你， 耶48:2 ；</div><div class="dict-line">箭頭從他膽中 出來 ， 伯20:25 ；</div><div class="dict-line">黑夜 行 的瘟疫， 詩91:6 （擬人化）；</div><div class="dict-line">有瘟疫 流 行， 哈3:5 ；</div><div class="dict-line">וְשָׁמְעוֹ הוֹלֵךְ בְּכָל־הַמְּדִינוֹת名聲 傳 遍各省， 斯9:4 ；</div><div class="dict-line">角聲， 出19:19 ；</div><div class="dict-line">信， 尼6:17 ；</div><div class="dict-line">速散 的甘露， 何6:4 13:3 ；</div><div class="dict-line">雲彩消散而 過 ， 伯7:9 ；</div><div class="dict-line">הַגֶּשֶׁם חָלַף הָלַךְ לוֹ雨水止住 過去 ， 歌2:11 ；</div><div class="dict-line">日影 向前進 十度， 王下20:9 ；</div><div class="dict-line">長大 而且結果（比喻惡人亨通）， 耶12:2 。</div><div class="dict-b">• 2. 比喻用法： A. 去世 、 死亡 。</div><div class="dict-line">暗示死亡的片語：וְהִנֵּה אָנֹכִי הוֹלֵךְ הַיּוֹם בְּדֶרֶךְ כָּל־הָאָרֶץ看哪，我現在要 走 世人必走的路， 書23:14 王上2:2 ；</div><div class="dict-line">我必 往 他那裡去， 撒下12:23 ；</div><div class="dict-line">דּוֹר הֹלֵךְ וְדוֹר בָּא一代 過去 ，一代又來， 傳1:4 ；</div><div class="dict-line">הַכֹּל הוֹלֵךְ אֶל都 歸 一處， 傳3:20 6:6 ；</div><div class="dict-line">בִּשְׁאוֹל אֲשֶׁר אַתָּה הֹלֵךְ שָׁמָּה在你所必 去 的陰間， 傳9:10 ；</div><div class="dict-line">הֹלֵךְ הָאָדָם אֶל־בֵּית עוֹלָמוֹ人 歸 他永遠的家， 傳12:5 ；</div><div class="dict-line">בְּטֶרֶם אֵלֵךְ וְאֵינֶנִּי在 去 而不返之先， 詩39:13 ；</div><div class="dict-line">他 去世 無人思慕， 代下21:20 ；</div><div class="dict-line">後跟不定詞，אָנֹכִי הוֹלֵךְ לָמוּת 我 將要 死， 創25:32 。</div><div class="dict-line">B. 過生活（行）、經歷 ：גַּם כִּי־אֵלֵךְ בְּגֵיא צַלְמָוֶת我雖然 行過 死蔭的幽谷， 詩23:4 ；</div><div class="dict-line">比較 詩138:7 與אֵלֶךְ חֹשֶׁךְ 行過 黑暗， 伯29:3 ；</div><div class="dict-line">קֹדֵר אֵלֵךְ哀痛而 行 ， 詩42:9 ；</div><div class="dict-line">הָלַךְ חֲשֵׁכִים 行 在暗中， 賽50:10 結3:14 ；</div><div class="dict-line">יֵלְכוּ מֵחַיִל אֶל־חָיִל他們 行走 ，力上加力， 詩84:7 ；</div><div class="dict-line">הוֹלֵךְ בַּתֹּם יֵלֶךְ בֶּטַח 行 為完全 的 ， 走路 安穩， 箴10:9,9 。</div><div class="dict-line">C. 道德和宗教生活：按正直而 行 ， 箴15:21 。</div><div class="dict-line">a. 按規矩 行 。</div><div class="dict-line">正面意思：הֹלֵךְ בְּדֶרֶךְ תָּמִים 行 在完全道上的， 詩101:6 賽30:21 耶6:16 王上8:36 代下6:27 ；</div><div class="dict-line">神的道， 申8:6 10:12 11:22 28:9 詩119:3 128:1 ；</div><div class="dict-line">בְּאֹרְחֹתָיו祂的路， 賽2:3 ＝ 彌4:2 ；</div><div class="dict-line">耶和華的誡命， 代下17:4 ；</div><div class="dict-line">神的法度， 出16:4 ；</div><div class="dict-line">神的律法， 王下10:31 耶44:23 代下6:16 但9:10 尼10:29 ；</div><div class="dict-line">神的律例， 利26:3 王上6:12 耶44:10,23 結5:6,7 11:20 18:9,17 20:13,16,19,21 ；</div><div class="dict-line">בְּחֻקּוֹת הַחַיִּים生命的律例， 結33:15 ；</div><div class="dict-line">還有בְּחֻקָּיו祂的律例， 王上8:61 結11:12 36:27 ；</div><div class="dict-line">神的典章， 詩89:30 結37:24 ；</div><div class="dict-line">大衛的律例， 王上3:3 。</div><div class="dict-line">負面意思： 行 耶和華眼中看為惡的事，拜偶像， 王下21:21 結16:47 結23:31 代下22:3 ；</div><div class="dict-line">用乖僻的口， 箴6:12 ；</div><div class="dict-line">隨從 不好的風俗， 利18:3 20:23 王下17:8,19 結20:18 。</div><div class="dict-line">b. 與...同行 （אֵת，עִם），即同伴，熟悉：בְּשָׁלוֹם וּבְמִישׁוֹר הָלַךְ אִתִּי他以平安和正直與我同 行 ， 瑪2:6 ；</div><div class="dict-line">הַצְנֵעַ לֶכֶת עִם־אֱלֹהֶיךָ存謙卑的心與你的神同 行 ， 彌6:8 ；</div><div class="dict-line">וַהֲלַכְתֶּם עִמִּי קֶרִי 行事 與我反對， 利26:23,27,40 ；</div><div class="dict-line">與神不合， 利26:24,28 ；</div><div class="dict-line">אֶת־חֲכָמִים與智慧人， 箴13:20 ；</div><div class="dict-line">עִם־אַנְשֵׁי־רֶשַׁע和惡人， 伯34:8 ；</div><div class="dict-line">עִם־שָׁוְא與虛謊， 伯31:5 。</div><div class="dict-line">c. 行 在神面前： 王上2:4 3:6 8:23,25 9:4 代下6:16 7:17 ；</div><div class="dict-line">הָלַכְנוּ קְדֹרַנִּית מִפְּנֵי יְהוָה在耶和華面前悲哀地 行走 ， 瑪3:14 ；</div><div class="dict-line">לַהֲלֹךְ נֶגֶד הַחַיִּים 走 在活人的前面（即走在他們前面）， 傳6:8 。</div><div class="dict-line">d. 跟隨 在後(אַחֲרֵי)：耶和華神， 申13:4 王上14:8 耶2:2 何11:10 。</div><div class="dict-line">隨 從別的神， 士2:12 申4:3 6:14 8:19 13:2 28:14 耶2:23 7:6 8:2 11:10 16:11 25:6 。</div><div class="dict-line">事奉別神， 書23:16 申13:6,13 29:18 。</div><div class="dict-line">無益的神， 耶2:8 。</div><div class="dict-line">人的命令， 何5:11 。</div><div class="dict-line">虛假的偶像， 摩2:4 。</div><div class="dict-line">e. 行事 。</div><div class="dict-line">בְּתֻמִּי純全， 詩26:11 84:11 箴10:9 ；</div><div class="dict-line">הוֹלֵךְ תָּמִים 行為 正直， 詩15:2 ；</div><div class="dict-line">לְהֹלְכֵי תֹם給 行為 純正的人， 箴2:7 。</div><div class="dict-line">負面字義：行惡， 王上15:3,26,34 16:2,26 王下13:6,11 ＋（尤指邪惡的王）；</div><div class="dict-line">（邪惡的）計謀， 代下22:5 詩1:1 。</div><div class="dict-line">f. 主詞：לֵב(心)＝思想，לֹא־לִבִּי הָלַךְ我的心豈沒有 去 呢， 王下5:26 。</div><div class="dict-line">邪惡傾向，וְאַחַר עֵינַי הָלַךְ לִבִּי我的心隨著我的眼目 行 ， 伯31:7 。</div><div class="dict-line">主詞：נֶפֶשׁ(心靈、性命)＝慾望，טוֹב מַרְאֵה עֵינַיִם מֵהֲלָךְ־נָפֶשׁ眼睛所看的比心裡 妄想 的倒好， 傳6:9 。</div><div class="dict-h"><strong>二、</strong>Nifal 完成式－1單כְּצֵל־כִּנְטוֹתוֹ נֶהֱלָכְתִּי我如日影漸漸偏斜而 去 ， 詩109:23 。</div><div class="dict-h"><strong>三、</strong>Piel 完成式－3複הִלְּכוּ 伯24:10 哀5:18 。</div><div class="dict-line">1單הִלַּכְתִּי 伯30:28 詩131:1 ；</div><div class="dict-line">הִלָּכְתִּי 詩38:6 。</div><div class="dict-line">未完成式－3單陽יְהַלֵּךְ 結18:9 。</div><div class="dict-line">3複陽יְהַלֵּכוּ 哈3:11 。</div><div class="dict-line">3複陽+古代的詞尾יְהַלֵּכוּן , ן 詩89:15 。</div><div class="dict-line">1單אֲהַלֵּךְ 詩86:11 。</div><div class="dict-line">1複נְהַלֵּךְ 詩55:14 賽59:9 。</div><div class="dict-line">敘述式3單陽וַיְהַלֵּךְ 王上21:27 。</div><div class="dict-line">祈願式3複陽יְהַלֵּכוּ 詩81:13 。</div><div class="dict-line">祈使式－單陽הַלֵּךְ 傳11:9 。</div><div class="dict-line">分詞－單陽מְהַלֵּךְ 箴6:11 詩104:3 。</div><div class="dict-line">複陽מְהַלְּכִים 傳4:15 。</div><div class="dict-b">• 1. 走 。</div><div class="dict-line">帶介系詞：בְּבֵית אֱלֹהִים נְהַלֵּךְ בְּרָגֶשׁ在神的殿中同 行 ， 詩55:14 ；</div><div class="dict-line">עַל-הַגֶּחָלִים在火炭上， 箴6:28 。</div><div class="dict-line">指偶像，有腳卻不能 走 ， 詩115:7 。</div><div class="dict-line">貧窮的比喻，וּבָא־כִמְהַלֵּךְ רֵאשֶׁךָ你的貧窮就必如 強盜 速來， 箴6:11 。</div><div class="dict-line">耶和華行走（威嚴地），הַמְהַלֵּךְ עַל־כַּנְפֵי־רוּחַ藉著風的翅膀而 行 ， 詩104:3 。</div><div class="dict-line">擬人化：צֶדֶק לְפָנָיו יְהַלֵּךְ公義要 行 在他面前， 詩85:13 ；</div><div class="dict-line">智慧，בְּאֹרַח־צְדָקָה אֲהַלֵּך在公義的道上 走 （堅定不移）， 箴8:20 。</div><div class="dict-line">動物 四處走動 、 徘徊 ，עַל הַר־צִיּוֹן שֶׁשָּׁמֵם וּמַחְסֹרְךָ כְּאִישׁ מָגֵן在荒涼的錫安山上有狐狸在其上 行 ， 哀5:18 ；</div><div class="dict-line">船， 詩104:26 ；</div><div class="dict-line">泉源湧在山谷，בֵּין הָרִים יְהַלֵּכוּן 流 在山間， 詩104:10 ；</div><div class="dict-line">你的箭 射出 發光， 哈3:11 。</div><div class="dict-b">• 2. 四處走動 ＝ 活著 ，הַמְהַלְּכִים תַּחַת הַשָּׁמֶשׁ日光之下一切 行動的 活人， 傳4:15 ；</div><div class="dict-line">עָרוֹם הִלְּכוּ בְּלִי לְבוּשׁ他們(指困苦人)赤身無衣 行走 ， 伯24:10 ；</div><div class="dict-line">因此，像哀悼者一樣，קֹדֵר הִלַּכְתִּי哀哭 行去 ， 伯30:28 詩38:6 ；</div><div class="dict-line">בָּאֲפֵלוֹת נְהַלֵּךְ 行走 在幽暗中， 賽59:9 ；</div><div class="dict-line">另外，בְּאוֹר־פָּנֶיךָ יְהַלֵּכוּן他們要 行走 在你臉上的光中， 詩89:15 （蒙受神的恩典和福樂）。</div><div class="dict-b">• 3. 比喻用法：如生活方式、動作等等。</div><div class="dict-line">特定的人生道路，בְּאֹרַח־זוּ אֲהַלֵּךְ在我 行 的路上， 詩142:3 ；</div><div class="dict-line">亞哈וַיְהַלֵּךְ אַט緩緩而 行 ， 王上21:27 表示哀痛或懺悔；</div><div class="dict-line">以色列בִּדְרָכַי יְהַלֵּכוּ肯 行 我的道， 詩81:13 ；</div><div class="dict-line">我要照你的真理 行 ， 詩86:11 結18:9 ；</div><div class="dict-line">וְהַלֵּךְ בְּדַרְכֵי לִבְּךָ וּבְמַרְאֵי עֵינֶיךָ 行 你心所願行的，(看)你眼所愛看的， 傳11:9 ；</div><div class="dict-line">וְלֹא־הִלַּכְתִּי我也不敢 行 ， 詩131:1 。</div><div class="dict-h"><strong>四、</strong>Hitpael 完成式－3單陽הִתְהַלֶּךְ 創6:9 撒上30:31 。</div><div class="dict-line">3複הִתְהַלְּכוּ 創48:15 。</div><div class="dict-line">2單陽הִתְהַלָּכְתָּ 結28:14 伯38:16 。</div><div class="dict-line">1單הִתְהַלַּכְתִּי 創24:40 。</div><div class="dict-line">1複הִתְהַלַּכְנוּ 撒上25:15 。</div><div class="dict-line">連續式3單陽וְהִתְהַלֵּךְ 出21:19 撒上2:35 。</div><div class="dict-line">連續式1單וְהִתְהַלַּכְתִּי 利26:12 。</div><div class="dict-line">未完成式－3單陽יִתְהַלֵּךְ 箴23:31 伯18:8 22:14 。</div><div class="dict-line">3複陽יִתְהַלְּכוּ 撒上2:30 。</div><div class="dict-line">3複陽+古代的詞尾יִתְהַלָּכוּן , ן 詩12:8 。</div><div class="dict-line">1單אֶתְהַלֵּךְ 詩43:2 。</div><div class="dict-line">敘述式3單陽וַיִּתְהַלֵּךְ 創5:22 。</div><div class="dict-line">敘述式3複陽וַיִּתְהַלְּכוּ 士21:24 撒上23:13 。</div><div class="dict-line">鼓勵式1單אֶתְהַלְּכָה 詩119:45 。</div><div class="dict-line">祈使式－單陽הִתְהַלֵּךְ 創13:17 17:1 。</div><div class="dict-line">複陽הִתְהַלְּכוּ 書18:8 亞6:7 。</div><div class="dict-line">不定詞－附屬形הִתְהַלֵּךְ 詩56:13 。</div><div class="dict-line">分詞－單陽מִתְהַלֵּךְ 創3:8 。</div><div class="dict-line">單陰מִתְהַלֶּכֶת 結1:13 。</div><div class="dict-line">複陽מִתְהַלְּכִים 撒上25:27 。</div><div class="dict-b">• 1. 走動、走來走去 ，字面意思： A. 穿越過、遍歷 。</div><div class="dict-line">走遍 這地， 創13:17 書18:4,8 ；</div><div class="dict-line">往返 ， 伯1:7 ＝ 伯2:2 ；</div><div class="dict-line">走來走去 ， 亞1:10,11 代上21:4 ；</div><div class="dict-line">在以西結先知的異象中的火，מִתְהַלֶּכֶת בֵּין הַחַיּוֹת在四活物 上去下來 ， 結1:13 ；</div><div class="dict-line">在撒迦利亞先知的異象中的馬，לָלֶכֶת לְהִתְהַלֵּך 走來走去 ， 亞6:7,7 ；</div><div class="dict-line">לְכוּ הִתְהַלְּכוּ 走來走去 ， 亞6:7,7 ；</div><div class="dict-line">以色列人 離開 那裡， 士21:24 ；</div><div class="dict-line">你的箭也 飛行 四方， 詩77:17 ；</div><div class="dict-line">如急 流 的水一般， 詩58:7 (比喻惡人消失)。</div><div class="dict-line">B. 行走、走動 。</div><div class="dict-line">וְהִתְהַלֵּךְ בַּחוּץ עַל־מִשְׁעַנְתּוֹ扶著杖在外面 走來走去 ， 出21:19 即倚靠他的杖；</div><div class="dict-line">箴6:22 ；</div><div class="dict-line">עַל־גַּג בֵּית־הַמֶּלֶךְ在王宮的平頂上， 撒下11:2 ；</div><div class="dict-line">וּבְחֵקֶר תְּהוֹם הִתְהַלָּכְתָּ在深淵的隱密處 行走 ， 伯38:16 ；</div><div class="dict-line">בְּתוֹךְ אַבְנֵי־אֵשׁ הִתְהַלָּכְתָּ在發光如火的寶石中間 往來 ， 結28:14 ；</div><div class="dict-line">在擬人化的概念中，耶和華在地上行走也是如此，קוֹל יְהוָה אֱלֹהִים מִתְהַלֵּךְ בַּגָּן耶和華神在園子裡 行走 的聲音， 創3:8 ；</div><div class="dict-line">神，וְחוּג שָׁמַיִם יִתְהַלָּךְ他 周遊 穹蒼， 伯22:14 ；</div><div class="dict-line">末底改，在女院前邊 行走 ， 斯2:11 ；</div><div class="dict-line">参加、跟隨 ：הַמִּתְהַלְּכִים בְּרַגְלֵי אֲדֹנִי 跟隨 我主腳蹤的僕人， 撒上25:27 ；</div><div class="dict-line">遊蕩 ，以色列וַיִּתְהַלְּכוּ מִגּוֹי אֶל־גּוֹי從這邦 遊 到那邦， 詩105:13 ＝ 代上16:20 ；</div><div class="dict-line">大衛和跟隨他的人，אֲשֶׁר־הִתְהַלֶּךְ־שָׁם在那裡 巡行 ， 撒上30:31 ；</div><div class="dict-line">וַיִּתְהַלְּכוּ בַּאֲשֶׁר יִתְהַלָּכוּ 往 他們所能 往 的地方去， 撒上23:13 （即到處流蕩）；</div><div class="dict-line">用獅子比喻約雅斤王，וַיִּתְהַלֵּךְ בְּתוֹךְ־אֲרָיוֹת牠在眾獅子中 走來走去 ， 結19:6 ；</div><div class="dict-line">比較וּבָא־כִמְהַלֵּךְ רֵאשֶׁךָ你的貧窮就必如 強盜 速來， 箴24:34 。</div><div class="dict-line">滑行、流動 ，酒יִתְהַלֵּךְ בְּמֵישָׁרִים 下 咽舒暢， 箴23:31 。</div><div class="dict-b">• 2. 比喻用法：指人的 生活 方式。</div><div class="dict-line">這王在你們前面 行 ， 撒上12:2,2 ；</div><div class="dict-line">祭司， 撒上2:35 。</div><div class="dict-line">與人友好， 撒上25:15 ；</div><div class="dict-line">כְּרֵעַ־כְּאָח לִי הִתְהַלָּכְתִּי我這樣 行 ，好像他是我的朋友，我的弟兄， 詩35:14 。</div><div class="dict-line">人與神的關係：הִתְהַלֵּךְ לְפָנַי וֶהְיֵה תָמִים 行事 為人在神面前要完全， 創17:1 24:40 48:15 ；</div><div class="dict-line">הִתְהַלַּכְתִּי לְפָנֶיךָ בֶּאֱמֶת וּבְלֵבָב שָׁלֵם按誠實及完全的心 行 在你面前， 王下20:3 ＝ 賽38:3 ；</div><div class="dict-line">作為神聖恩惠的象徵，יִתְהַלְּכוּ לְפָנַי 永遠 行 在我面前， 撒上2:30 ；</div><div class="dict-line">אֶתְהַלֵּךְ לִפְנֵי יְהוָה בְּאַרְצוֹת הַחַיִּים我要在耶和華面前 行 活人之路， 詩116:9 ；</div><div class="dict-line">使我在生命光中 行 在神面前， 詩56:13 ；</div><div class="dict-line">וּבִשְׁמוֹ יִתְהַלָּכוּ 一舉一動 必奉我的名， 亞10:12 ；</div><div class="dict-line">以諾和挪亞，אֶת-הָאֱלֹהִים與神同 行 ， 創5:22,24 6:9 ；</div><div class="dict-line">וְהִתְהַלַּכְתִּי בַּאֲמִתֶּךָ我也按你的真理而 行 ， 詩26:3 ；</div><div class="dict-line">מִתְהַלֵּךְ בְּתֻמּוֹ צַדִּיק 行為 純正的義人， 箴20:7 ；</div><div class="dict-line">אֶתְהַלֵּךְ בְּתָם־לְבָבִי בְּקֶרֶב בֵּיתִי存完全的心 行 在我家中， 詩101:2 ；</div><div class="dict-line">我要自由而 行 ， 詩119:45 （不受拘束，不驚惶）；</div><div class="dict-line">惡人，מִתְהַלֵּךְ בַּאֲשָׁמָיו 行 在罪中的人， 詩68:21 ；</div><div class="dict-line">בַּחֲשֵׁכָה יִתְהַלָּכוּ在黑暗中 走來走去 ， 詩82:5 ；</div><div class="dict-line">וְעַל־שְׂבָכָה יִתְהַלָּךְ 走 在纏人的網羅上， 伯18:8 。</div><div class="dict-h"><strong>五、</strong>Hifil 完成式－3單陽הוֹלִיךְ 王下24:15 。</div><div class="dict-line">3單陽2單陽詞尾הֹלִיכֲךָ 申8:2 。</div><div class="dict-line">連續式3單陽3單陽詞尾וְהוֹלִיכוֹ 箴16:29 。</div><div class="dict-line">連續式1單וָאוֹלֵךְ 利26:13 ；</div><div class="dict-line">וְהוֹלַכְתִּי 結36:12 。</div><div class="dict-line">連續式1單3單陰詞尾וְהֹלַכְתִּיהָ 何2:14 。</div><div class="dict-line">未完成式－3單陽יוֹלִיךְ 傳10:20 ；</div><div class="dict-line">יֹּלֵךְ 傳5:15 ；</div><div class="dict-line">יוֹלִךְ 耶32:5 。</div><div class="dict-line">3單陽3複陽詞尾יוֹלִיכֵם 詩125:5 。</div><div class="dict-line">1單אוֹלִיךְ 撒下13:13 結32:14 ；</div><div class="dict-line">הֶעֱלֵיתִי 摩2:10 。</div><div class="dict-line">1單3複陽詞尾אוֹלִיכֵם 耶31:9 。</div><div class="dict-line">敘述式3單陽וַיּוֹלֶךְ 出14:21 ；</div><div class="dict-line">וַיֹּלֶךְ 王下6:19 ；</div><div class="dict-line">וַיֹּלַךְ 哀3:2 。</div><div class="dict-line">敘述式3單陽1單詞尾וַיּוֹלִכֵנִי 結40:24 43:1 47:6 。</div><div class="dict-line">敘述式3單陽3單陽詞尾וַיּוֹלִיכֻהוּ 代下33:11 。</div><div class="dict-line">敘述式3單陽3複陽詞尾וַיּוֹלִיכֵם 詩106:9 。</div><div class="dict-line">敘述式3複陽וַיַּרְכִּבוּ 王上1:38 。</div><div class="dict-line">祈願式3單陽יוֹלֵךְ 申28:36 。</div><div class="dict-line">鼓勵式1單אוֹלִיכָה 王下6:19 。</div><div class="dict-line">祈使式－單陽הוֹלֵךְ 民16:46 。</div><div class="dict-line">單陰הֵילִיכִי 出2:9 。</div><div class="dict-line">複陽הֹלִיכוּ 王下17:27 。</div><div class="dict-line">不定詞－附屬形3單陽詞尾הֹלִיכוֹ 代下36:6 。</div><div class="dict-line">分詞－單陽מוֹלִיךְ 耶2:6 。</div><div class="dict-line">單陽2單陽詞尾מוֹלִיכֲךָ 申8:15 。</div><div class="dict-line">單陽2單陰詞尾מוֹלִיכֵךְ 耶2:17 。</div><div class="dict-line">單陽3複陽詞尾מוֹלִיכָם 賽63:13 。</div><div class="dict-line">複陰מוֹלִכוֹת 亞5:10 。</div><div class="dict-b">• 1. 引導 、 帶來 ，後面通常是人稱受格： 引 你經過那大而可怕的曠野， 申8:15 耶2:6 詩136:16 賽48:21 ；</div><div class="dict-line">בַּדָּרֶךְ 引 你行路， 耶2:17 ；</div><div class="dict-line">領 他走遍迦南， 書24:3 賽63:13 詩106:9 。</div><div class="dict-line">比喻用法：וְהוֹלַכְתִּי עִוְרִים בְּדֶרֶךְ לֹא יָדָעוּ我要 引 瞎子行不認識的道， 賽42:16 。</div><div class="dict-line">וָאוֹלֵךְ אֶתְכֶם אַרְבָּעִים שָׁנָה בַּמִּדְבָּר我 領 你們在曠野四十年， 申29:5 。</div><div class="dict-b">• 2. 引開 。</div><div class="dict-line">מוֹלִיךְ יוֹעֲצִים שׁוֹלָל他把謀士剝衣 擄去 ， 伯12:17,19 ；</div><div class="dict-line">耶和華必使他和作惡的人一同 出去 受刑， 詩125:5 。</div><div class="dict-b">• 3. 帶來 。</div><div class="dict-line">送 他到耶路撒冷， 代下35:24 ；</div><div class="dict-line">將量器 抬 到哪裡去， 亞5:10 ；</div><div class="dict-line">וַאֲנִי אָנָה אוֹלִיךְ אֶת־חֶרְפָּתִי我何以 掩蓋 我的羞恥， 撒下13:13 ；</div><div class="dict-line">הֵילִיכִי אֶת־הַיֶּלֶד妳把這孩子 帶走 ， 出2:9 ；</div><div class="dict-line">。</div><div class="dict-line">手中分毫不能帶 去 ， 傳5:15 ；</div><div class="dict-line">空中的鳥必 傳揚 這聲音， 傳10:20 。</div><div class="dict-b">• 4. 比喻的，對性格的影響：וְהוֹלִיכוֹ בְּדֶרֶךְ לֹא־טוֹב 領 他走不善之道， 箴16:29 （即有罪的）。</div><div class="dict-b">• 5. 使走開 。</div><div class="dict-line">我必使人，就是我的民以色列， 行 在你上面， 結36:12 ；</div><div class="dict-line">וָאוֹלֵךְ אֶתְכֶם קוֹמְמִיּוּת叫你們挺身而 走 ， 利26:13 ；</div><div class="dict-line">使他榮耀的膀臂在摩西的右手邊 行動 ， 賽63:12 。</div><div class="dict-line">使流動 ：我必使...江河像油緩 流 ， 結32:14 。</div><div class="dict-line">使離開 、 回去 ：使海水一夜退 去 ， 出14:21 。</div><div class="dict-line">參考底本：《尋根版聖經.原文字典》／Chinese Bible With Strong's Concordance Numbers/Biblical Greek And Hebrew-Chinese Dictionary（浸宣出版社）、梁望惠博士的舊約 parsing，以及希伯來文字典 BDB。</div><div class="dict-line">意見請聯繫twcbhdic「@」fhl.net 註：</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] akin to 3212 ; a primitive root;
+to walk (in a great variety of applications, literally and figuratively)</li><li>1) to go, walk, come</li><li>1a) (Qal)</li><li>1a1) to go, walk, come, depart, proceed, move, go away</li><li>1a2) to die, live, manner of life (fig.)</li><li>1b) (Piel)</li><li>1b1) to walk</li><li>1b2) to walk (fig.)</li><li>1c) (Hithpael)</li><li>1c1) to traverse</li><li>1c2) to walk about</li><li>1d) (Niphal) to lead, bring, lead away, carry, cause to walk</li></ul></div>
+</div></details>
+</div></details>
+<nav class="verse-nav nav-bottom"><a href="../../index.html">總目錄</a><a href="06_%E7%B4%84%E6%9B%B8%E4%BA%9E%E8%A8%98_Joshua%20jos_01_08_%E7%84%A1%E8%81%B2_%E8%87%A8%E6%A8%99.html">上一節</a><span>約書亞記 第1章9節</span><a href="06_%E7%B4%84%E6%9B%B8%E4%BA%9E%E8%A8%98_Joshua%20jos_01_10_%E7%84%A1%E8%81%B2_%E8%87%A8%E6%A8%99.html">下一節</a></nav>
+<hr/>
+
+</div>
+</div>
+</details>
+<nav class="footbar">
+<button class="mini" id="toTop">↑ 回頂部</button>
+<a class="mini" download="06_約書亞記_Joshua jos_01_09_無聲_臨標.html" href="#" id="dlAll">⬇ 下載本節全部（文字，單一檔）</a>
+</nav>
+
+</div>
+<div id="fabpanel" aria-label="快捷全功能面板">
+  <div class="fsec">字級・行距</div>
+  <div class="frow">
+    <button type="button" id="fpFsM">A−</button><span class="fv" id="fpFsV">15px</span><button type="button" id="fpFsP">A＋</button>
+  </div>
+  <div class="frow">
+    <button type="button" id="fpLhM">行−</button><span class="fv" id="fpLhV">1.9</span><button type="button" id="fpLhP">行＋</button>
+  </div>
+  <div class="fsec">摺層控制（Toggle）</div>
+  <div class="frow">
+    <button type="button" class="fbtn" onclick="setAllToggles(true)">▾ 全展開</button>
+    <button type="button" class="fbtn" onclick="setAllToggles(false)">▸ 全摺起</button>
+  </div>
+  <div class="fsec">頁面變色</div>
+  <div class="frow theme" id="ftheme"></div>
+</div>
+<button id="fab" title="頁面變色">✎</button>
+<button id="topFab" title="回頂部">↑</button>
+<script>
+
+'use strict';
+function el(id){ return document.getElementById(id); }
+var THEME = [
+  ['宣紙', '#efe9dd', '#3a352d'],
+  ['夜書', '#1c1b1f', '#cfcabd'],
+  ['青瓷', '#e4ece7', '#2f3a35'],
+  ['茶褐', '#efe7de', '#4a3f36'],
+  ['藍箋', '#e6ebf1', '#2b3542'],
+  ['暮灰', '#e9e9e9', '#3c3c3c']
+];
+var ti = 0, fs = 15, lh = 1.9;
+function Sv(k, v){ try { localStorage.setItem(k, v); } catch (e) {} }
+function Gv(k, d){ try { var v = localStorage.getItem(k); return (v === null) ? d : v; } catch (e) { return d; } }
+function apply(){
+  var T = THEME[ti];
+  var r = document.documentElement.style;
+  r.setProperty('--bg', T[1]);
+  r.setProperty('--ink', T[2]);
+  r.setProperty('--fs', fs + 'px');
+  r.setProperty('--lh', lh);
+  var fsv = el('fsv'), lhv = el('lhv');
+  if (fsv) fsv.textContent = fs + 'px';
+  if (lhv) lhv.textContent = Number(lh).toFixed(1);
+  // sync theme buttons
+  document.querySelectorAll('#sw .sw, #ftheme .ftsw, #reftheme .rtsw').forEach(function(b){
+    var idx = parseInt(b.getAttribute('data-ti'), 10);
+    var on = (idx === ti);
+    if (b.classList.contains('sw')) b.className = 'sw' + (on ? ' on' : '');
+    if (b.classList.contains('ftsw')) { b.className = 'ftsw' + (on ? ' on' : ''); }
+    if (b.classList.contains('rtsw')) { b.className = 'rtsw' + (on ? ' on' : ''); }
+  });
+}
+function buildThemeButtons(host, cls){
+  if (!host) return;
+  host.innerHTML = '';
+  THEME.forEach(function(T, idx){
+    var b = document.createElement('button');
+    b.className = cls + (idx === ti ? ' on' : '');
+    b.setAttribute('data-ti', String(idx));
+    b.textContent = T[0];
+    b.style.background = T[1];
+    b.style.color = T[2];
+    b.onclick = function(){ ti = idx; Sv('ti', String(idx)); apply(); };
+    host.appendChild(b);
+  });
+}
+function studyPlain(){
+  var box = document.querySelector('.refbody');
+  return box ? box.innerText.trim() + '\n' : '';
+}
+function saveMD(){
+  var blob = new Blob(['\ufeff' + studyPlain()], {type: 'text/markdown;charset=utf-8'});
+  var a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = decodeURIComponent(location.pathname.split('/').pop() || '逐節查經.html').replace(/\.html?$/i,'')+'.md';
+  document.body.appendChild(a); a.click();
+  setTimeout(function(){ if (a.parentNode) a.parentNode.removeChild(a); }, 800);
+}
+function copyAll(){
+  var t = studyPlain();
+  writeCopyText(t);
+}
+function toastLater(){
+  alert('讀稿／語音後補（本版先做靜態查經殼）');
+}
+
+ti = parseInt(Gv('ti', '0'), 10);
+if (!(ti >= 0 && ti < THEME.length)) ti = 0;
+fs = parseFloat(Gv('sscos_fs_v2', '15')) || 15;
+lh = parseFloat(Gv('sscos_lh_v2', '1.9')) || 1.9;
+if (fs < 15) fs = 15; if (fs > 32) fs = 32;
+if (lh < 1.4) lh = 1.4; if (lh > 2.6) lh = 2.6;
+
+buildThemeButtons(el('sw'), 'sw');
+buildThemeButtons(el('ftheme'), 'ftsw');
+buildThemeButtons(el('reftheme'), 'rtsw');
+apply();
+
+var fr = el('fr'), lr = el('lr');
+if (fr) {
+  fr.value = fs;
+  fr.oninput = function(){ fs = parseInt(fr.value, 10); Sv('sscos_fs_v2', String(fs)); apply(); };
+}
+if (lr) {
+  lr.value = lh;
+  lr.oninput = function(){ lh = parseFloat(lr.value); Sv('sscos_lh_v2', String(lh)); apply(); };
+}
+
+['pb','sb','fb','vs0','vs1','rm','rp','rr'].forEach(function(id){
+  var n = el(id);
+  if (!n) return;
+  n.disabled = true;
+  n.classList.add('btn-dis');
+  n.onclick = toastLater;
+});
+document.querySelectorAll('#vbx .vb, #fabpanel button').forEach(function(b){
+  if (b.id === 'topFab') return;
+  if (b.closest && b.closest('#ftheme')) return;
+  if (b.classList.contains('ftsw') || b.classList.contains('rtsw')) return;
+  if (['fplay','fstop','fminus','fplus','fvolm','fvolp','fv1','fv2'].indexOf(b.id) >= 0) {
+    b.disabled = true;
+    b.onclick = toastLater;
+  }
+});
+
+var mb = el('mb'); if (mb) mb.onclick = saveMD;
+var cb = el('cb'); if (cb) cb.onclick = copyAll;
+
+var fab = el('fab'), fabpanel = el('fabpanel');
+if (fab && fabpanel) {
+  fab.title = '頁面變色';
+  fab.textContent = '✎';
+  fab.onclick = function(){
+    fabpanel.classList.toggle('open');
+    fab.classList.toggle('open');
+  };
+}
+var topFab = el('topFab');
+if (topFab) topFab.onclick = function(){ window.scrollTo({top:0, behavior:'auto'}); };
+var tt = el('toTop');
+if (tt) tt.onclick = function(){ window.scrollTo({top:0, behavior:'auto'}); };
+
+// download current page html
+function wireDl(a){
+  if (!a) return;
+  a.onclick = function(ev){
+    ev.preventDefault();
+    var html = '<!doctype html>\n' + document.documentElement.outerHTML;
+    var blob = new Blob([html], {type: 'text/html;charset=utf-8'});
+    var url = URL.createObjectURL(blob);
+    var x = document.createElement('a');
+    x.href = url;
+    x.download = decodeURIComponent(location.pathname.split('/').pop() || '逐節查經.html');
+    document.body.appendChild(x); x.click();
+    setTimeout(function(){ URL.revokeObjectURL(url); if (x.parentNode) x.parentNode.removeChild(x); }, 800);
+  };
+}
+wireDl(el('dlAllBar'));
+wireDl(el('dlAll'));
+
+// open study by default on mobile-friendly: keep closed like gold (user expands)
+
+</script>
+
+</div><script>
+function writeCopyText(t){
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).catch(function(){legacyCopyText(t);});}
+  else{legacyCopyText(t);}
+}
+function legacyCopyText(t){
+  var x=document.createElement('textarea');x.value=t;x.style.position='fixed';x.style.opacity='0';document.body.appendChild(x);x.focus();x.select();document.execCommand('copy');x.remove();
+}
+async function copyText(text,button,original){text=text.replace(/\n{3,}/g,'\n\n').trim();try{await navigator.clipboard.writeText(text)}catch(e){const a=document.createElement('textarea');a.value=text;a.style.position='fixed';a.style.left='-9999px';document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}button.textContent='已複製';button.classList.add('copied');setTimeout(()=>{button.textContent=original;button.classList.remove('copied')},1400)}
+function miniButton(host,number,getText){const strong=host.querySelector('strong');if(!strong)return;const b=document.createElement('button');b.type='button';b.className='mini-copy';b.textContent='小複製'+number;strong.appendChild(b);b.addEventListener('click',async e=>{e.preventDefault();e.stopPropagation();await copyText(getText(),b,'小複製'+number)})}
+function bindDetails(){const root=(function(){let a=null;document.querySelectorAll('details.fold').forEach(d=>{const s=d.querySelector(':scope>summary');if(s&&s.textContent.includes('附錄：原文字典與出處'))a=d});return a})();if(!root)return;[root,...root.querySelectorAll('details')].forEach(details=>{const summary=details.querySelector(':scope>summary');if(!summary)return;details.addEventListener('click',e=>{if(!details.open||e.target.closest('summary,button,a,input,select,textarea')||e.target.closest('details')!==details)return;const body=details.querySelector(':scope>.foldbody,:scope>.ntbody');if(body&&body.contains(e.target))details.open=false});const original=details.classList.contains('ntfold')?'全複製':'複製',b=document.createElement('button');b.type='button';b.className='copy-toggle';b.textContent=original;details.appendChild(b);b.addEventListener('click',async e=>{e.preventDefault();e.stopPropagation();const c=details.cloneNode(true);c.querySelectorAll('.copy-toggle,.mini-copy').forEach(x=>x.remove());await copyText(c.innerText,b,original)})});root.querySelectorAll('details.ntfold').forEach(details=>{const body=details.querySelector(':scope>.ntbody');if(!body)return;const s=[...body.querySelectorAll(':scope>.dict-sec')];if(s.length<5)return;const basic=s[0],cbol=s[1],restore=cbol.querySelector('.dict-restore'),englishP=[...cbol.querySelectorAll(':scope>p')].find(p=>p.textContent.includes('英文分類'));miniButton(basic,1,()=>{const b=basic.cloneNode(true),c=cbol.cloneNode(true);b.querySelectorAll('.mini-copy').forEach(x=>x.remove());c.querySelectorAll('.dict-restore,.mini-copy').forEach(x=>x.remove());c.querySelectorAll(':scope>p').forEach(p=>{if(p.textContent.includes('英文分類')){if(p.nextElementSibling)p.nextElementSibling.remove();p.remove()}});return details.querySelector(':scope>summary').textContent+'\n'+b.innerText+'\n'+c.innerText});if(restore)miniButton(restore,2,()=>{const c=restore.cloneNode(true);c.querySelectorAll('.mini-copy').forEach(x=>x.remove());return c.innerText});if(englishP)miniButton(englishP,3,()=>{const c=englishP.cloneNode(true);c.querySelectorAll('.mini-copy').forEach(x=>x.remove());return c.innerText+'\n'+(englishP.nextElementSibling?englishP.nextElementSibling.innerText:'')});[3,4,5].forEach((n,i)=>{const section=s[i+2];miniButton(section,n+1,()=>{const c=section.cloneNode(true);c.querySelectorAll('.mini-copy').forEach(x=>x.remove());return c.innerText})})})}
+bindDetails();
+</script>
+<script>
+(function(){
+  function copyTextBtn(btn, txt){
+    if(!txt) return;
+    var orig = btn.textContent;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(function(){
+        btn.textContent = '✓ 已複製';
+        setTimeout(function(){ btn.textContent = orig; }, 1200);
+      }).catch(function(){});
+    }
+  }
+  window.cpSec = function(btn, ev){
+    if(ev){ ev.stopPropagation(); ev.preventDefault(); }
+    var sec = btn.closest('.dict-sec');
+    if(!sec) return;
+    var clone = sec.cloneNode(true);
+    clone.querySelectorAll('button').forEach(function(b){ b.remove(); });
+    copyTextBtn(btn, clone.innerText.trim());
+  };
+  document.querySelectorAll('details').forEach(function(d){
+    var sum = d.querySelector(':scope > summary');
+    if(sum && !sum.querySelector('.mini-cp')){
+      var cp = document.createElement('button');
+      cp.type = 'button'; cp.className = 'mini-cp'; cp.textContent = '⧉ 複製';
+      cp.onclick = function(ev){
+        ev.stopPropagation(); ev.preventDefault();
+        var clone = d.cloneNode(true);
+        clone.querySelectorAll('.toggle-foot, .mini-cp, .mini-fold').forEach(function(x){ x.remove(); });
+        copyTextBtn(cp, clone.innerText.trim());
+      };
+      sum.appendChild(cp);
+    }
+    var body = d.querySelector(':scope > .foldbody, :scope > .ntbody, :scope > .refbody');
+    if(body && !body.querySelector(':scope > .toggle-foot')){
+      var tf = document.createElement('div'); tf.className = 'toggle-foot';
+      var cp2 = document.createElement('button'); cp2.type = 'button'; cp2.className = 'mini-cp'; cp2.textContent = '⧉ 複製本欄';
+      cp2.onclick = function(ev){
+        ev.stopPropagation();
+        var clone = body.cloneNode(true);
+        clone.querySelectorAll('.toggle-foot, .mini-cp, .mini-fold').forEach(function(x){ x.remove(); });
+        copyTextBtn(cp2, clone.innerText.trim());
+      };
+      var cl = document.createElement('button'); cl.type = 'button'; cl.className = 'mini-fold'; cl.textContent = '▲ 收起此欄';
+      cl.onclick = function(ev){ ev.stopPropagation(); d.open = false; d.scrollIntoView({behavior:'smooth', block:'nearest'}); };
+      tf.appendChild(cp2); tf.appendChild(cl); body.appendChild(tf);
+    }
+  });
+  document.querySelectorAll('.gcard').forEach(function(card){
+    var h = card.querySelector('.gcard-h');
+    if(!h || h.querySelector('.mini-cp')) return;
+    var left = document.createElement('span'); left.className = 'gcard-hl';
+    while(h.firstChild) left.appendChild(h.firstChild);
+    h.appendChild(left);
+    var cp = document.createElement('button'); cp.type = 'button'; cp.className = 'mini-cp'; cp.textContent = '⧉ 複製';
+    cp.onclick = function(ev){
+      ev.stopPropagation();
+      var clone = card.cloneNode(true);
+      clone.querySelectorAll('button').forEach(function(b){ b.remove(); });
+      copyTextBtn(cp, clone.innerText.trim());
+    };
+    h.appendChild(cp);
+  });
+  window.setAllToggles = function(openState){
+    document.querySelectorAll('details').forEach(function(d){ d.open = !!openState; });
+  };
+  function syncTypoPanel(){
+    var fr = document.getElementById('fr'), lr = document.getElementById('lr');
+    var fpFsV = document.getElementById('fpFsV'), fpLhV = document.getElementById('fpLhV');
+    if(fr && fpFsV) fpFsV.textContent = fr.value + 'px';
+    if(lr && fpLhV) fpLhV.textContent = Number(lr.value).toFixed(1);
+  }
+  function stepSlider(id, delta, minV, maxV, fixed){
+    var inp = document.getElementById(id);
+    if(!inp) return;
+    var nxt = Math.max(minV, Math.min(maxV, parseFloat(inp.value) + delta));
+    inp.value = fixed ? nxt.toFixed(1) : String(Math.round(nxt));
+    inp.dispatchEvent(new Event('input'));
+    syncTypoPanel();
+  }
+  var bFsM = document.getElementById('fpFsM'), bFsP = document.getElementById('fpFsP');
+  var bLhM = document.getElementById('fpLhM'), bLhP = document.getElementById('fpLhP');
+  if(bFsM) bFsM.onclick = function(){ stepSlider('fr', -1, 15, 32, false); };
+  if(bFsP) bFsP.onclick = function(){ stepSlider('fr', +1, 15, 32, false); };
+  if(bLhM) bLhM.onclick = function(){ stepSlider('lr', -0.1, 1.4, 2.6, true); };
+  if(bLhP) bLhP.onclick = function(){ stepSlider('lr', +0.1, 1.4, 2.6, true); };
+  var frEl = document.getElementById('fr'), lrEl = document.getElementById('lr');
+  if(frEl) frEl.addEventListener('input', syncTypoPanel);
+  if(lrEl) lrEl.addEventListener('input', syncTypoPanel);
+  var fab = document.getElementById('fab');
+  if(fab){ fab.textContent = '⚙'; fab.title = '全功能控制面板'; }
+  syncTypoPanel();
+})();
+</script>
+</body>
+</html>

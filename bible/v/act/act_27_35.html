@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/>
+<title>使徒行傳 27:35 原文逐節查經（離線備用樣本）</title>
+<style>
+:root{--bg:#efe9dd;--ink:#3a352d;--fs:15px;--lh:1.9;}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-size:var(--fs);line-height:var(--lh);}
+body{font-family:"Noto Sans HK","Microsoft JhengHei","PingFang HK","Heiti TC",sans-serif;
+     transition:background .18s ease,color .18s ease;}
+#bar{position:sticky;top:0;z-index:9;padding:8px 12px;border-bottom:1px solid rgba(128,128,128,.28);
+     background:var(--bg);}
+#bar .row{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin:3px 0;}
+button{font:inherit;cursor:pointer;border:1px solid rgba(128,128,128,.45);border-radius:7px;
+       padding:5px 11px;background:transparent;color:inherit;}
+button:hover{border-color:rgba(128,128,128,.85);}
+.pri{border-width:2px;font-weight:700;}
+.alt{opacity:.85;}
+.tg.on{border-width:2px;font-weight:700;}
+.mini{font-size:.86em;opacity:.9;}
+.sw{padding:3px 9px;font-size:.84em;}
+.sw.on{border-width:2px;font-weight:700;}
+.vb{padding:3px 8px;font-size:.82em;}
+.vb.on{border-width:2px;font-weight:700;}
+.lbl{font-size:.82em;opacity:.72;margin-left:4px;}
+b{font-variant-numeric:tabular-nums;font-size:.86em;min-width:2.4em;display:inline-block;}
+#meta{font-size:.88em;opacity:.8;min-width:7.5em;font-variant-numeric:tabular-nums;}
+.hint{font-size:.78em;opacity:.6;margin-left:6px;}
+input[type=range]{width:110px;accent-color:currentColor;}
+#wrap{max-width:46em;margin:0 auto;padding:16px 18px 120px;font-size:var(--fs);line-height:var(--lh);}
+#wrap,#doc,article{font-size:var(--fs);line-height:var(--lh);}
+#doc{font-size:var(--fs);line-height:var(--lh);}
+#doc p{margin:0 0 .55em;padding:2px 6px;border-radius:6px;cursor:pointer;transition:background .15s ease;}
+#doc p:hover{background:rgba(128,128,128,.14);}
+#doc p.on{background:rgba(128,128,128,.26);}
+.foot{margin-top:26px;padding-top:12px;border-top:1px solid rgba(128,128,128,.28);font-size:.82em;opacity:.75;}
+.foot a{color:inherit;}
+
+/* ===== 2026-10-25 UI 增強 ===== */
+/* 🔴 「預設：活潑男聲（撳掣切換，會記住）」提示要開新一行，唔好擠爆控制列
+   （Ollie 2026-10-25 20:37 實測）*/
+.hint2{display:block;margin-left:0;margin-top:3px;white-space:normal;line-height:1.4;}
+/* 🔴 #bar 唔做 sticky：模板原樣係 position:sticky，而 bar 內有 4 行掣，
+   手機版約佔半個屏；bar 隨頁面捲走，靠右邊浮球做隨時控制 + 右下「回頂部」浮標。*/
+#bar{position:relative;}
+.vgroup{display:inline-block;white-space:nowrap;vertical-align:middle;}
+.vgroup .mini{margin-left:4px;padding:2px 8px;font-size:13px;line-height:1.5;}
+.vgroup .mini.on{outline:2px solid var(--ac);font-weight:700;}
+#doc p{margin:0 0 .95em;padding-bottom:.85em;border-bottom:1px solid rgba(128,128,128,.22);}
+#doc p:last-child{border-bottom:none;}
+.hint2{font-size:12px;opacity:.72;margin-left:8px;white-space:nowrap;}
+/* 載入遮罩 */
+#loadbox{position:fixed;left:0;right:0;top:0;z-index:999;pointer-events:none;
+  background:rgba(20,18,16,.92);color:#fff;padding:9px 12px;
+  display:flex;flex-direction:column;align-items:center;gap:6px;}
+#loadbox .lbar{width:min(78vw,420px);height:10px;border-radius:999px;background:rgba(255,255,255,.18);overflow:hidden;}
+#loadbar{height:100%;width:0;background:linear-gradient(90deg,#c9a227,#e8d9a0);transition:width .12s linear;}
+#loadtxt{font-size:16px;letter-spacing:.02em;}
+#loadbox .lhint{font-size:13px;opacity:.75;}
+/* 右邊虛浮控制球 */
+#fab{position:fixed;right:10px;top:42%;z-index:98;width:44px;height:44px;border-radius:50%;
+  border:1px solid rgba(128,128,128,.45);background:rgba(60,58,55,.42);color:#fff;font-size:19px;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;backdrop-filter:blur(6px);
+  box-shadow:0 2px 8px rgba(0,0,0,.16);opacity:.62;transition:opacity .18s, transform .18s;}
+/* 🔴 2026-10-25（Ollie：「浮標和回頂部不見了」）—— 實測（Chromium 實機）：
+   浮標用 transform/opacity/backdrop-filter 會變「合成層」→ 一撳開面板就令成頁淨畫得晒頭一段、
+   浮標亦消失（繪製崩潰）。⇒ 改成最樸素寫法：
+     · 唔用 transform / opacity / backdrop-filter（全部會提升成合成層）
+     · 用實色背景（唔用 rgba 透明）＋ 唔用 transition
+     · 用 bottom 定位（唔用 top:%，避免網址欄改變 viewport 高度）
+     · 「滾動淡少少」改用換背景色（唔用 opacity 淡出） */
+#fab{position:fixed;right:12px;bottom:86px;top:auto;z-index:98;width:48px;height:48px;border-radius:50%;
+  border:2px solid #d8d2c6;background:#3a3530;color:#fff;font-size:21px;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;
+  box-shadow:0 2px 8px rgba(0,0,0,.45);
+  /* 🔴 必須顯式清走模板殘留嘅 backdrop-filter／opacity／transition：
+     模板 #fab 規則有 backdrop-filter:blur(6px) → Android Chrome 遇到 fixed + backdrop-filter
+     會成粒唔畫（Ollie 2026-10-25 手機實測：浮標同回頂部同時消失） */
+  backdrop-filter:none;-webkit-backdrop-filter:none;opacity:1;transition:none;}
+#fab.mini{background:#7b746b;}
+#fab.open{background:#1f1c19;}
+#fabpanel{position:fixed;right:70px;bottom:86px;top:auto;z-index:97;display:none;
+  flex-direction:column;gap:7px;padding:12px;border-radius:14px;
+  background:#1c1b19;color:#fff;border:1px solid #55504a;
+  backdrop-filter:none;-webkit-backdrop-filter:none;}
+#fabpanel.open{display:flex;}
+#fabpanel .frow{display:flex;gap:6px;align-items:center;justify-content:center;}
+#fabpanel button{background:#33302c;border:1px solid #5c5751;color:#fff;
+  border-radius:9px;padding:7px 11px;font-size:14px;cursor:pointer;min-width:38px;}
+#fabpanel button:active{background:#4a453f;}
+#fabpanel .fv{font-size:12px;opacity:.8;min-width:44px;text-align:center;}
+/* 男女聲上方嘅聲線標題（字大少少）*/
+#fabpanel .ftitle{font-size:16px;font-weight:700;letter-spacing:.02em;text-align:center;
+  opacity:.95;margin:2px 0 0;padding:0 4px;}
+/* 男女聲下方嘅頁面變色選擇 */
+#fabpanel .frow.theme{flex-wrap:wrap;max-width:200px;gap:5px;}
+#fabpanel .ftsw{min-width:0;padding:5px 8px;font-size:12px;border-radius:7px;border:1px solid #5c5751;}
+#fabpanel .ftsw.on{outline:2px solid #fff;outline-offset:1px;font-weight:700;}
+/* 右下角回頂部浮標 */
+#topFab{position:fixed;right:12px;bottom:24px;z-index:98;width:48px;height:48px;border-radius:50%;
+  border:2px solid #d8d2c6;background:#3a3530;color:#fff;font-size:21px;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;
+  box-shadow:0 2px 8px rgba(0,0,0,.45);
+  backdrop-filter:none;-webkit-backdrop-filter:none;opacity:1;transition:none;}
+#topFab:active{background:#1f1c19;}
+/* 底部逐節查經區 */
+.sepBig{margin:2.6em auto 1.2em;max-width:1000px;border:0;border-top:2px solid rgba(128,128,128,.4);}
+.refhead{max-width:1000px;margin:0 auto .6em;font-size:1.15em;font-weight:700;}
+.refbox{max-width:1000px;margin:0 auto 1em;border:1px solid rgba(128,128,128,.35);border-radius:10px;
+  background:rgba(128,128,128,.06);}
+.refbox>summary{cursor:pointer;padding:.85em 1em;font-size:1.05em;list-style:none;}
+.refbox>summary::-webkit-details-marker{display:none;}
+.refbox>summary::before{content:"▸ ";opacity:.6;}
+.refbox[open]>summary::before{content:"▾ ";}
+.refbody{padding:.2em 1.4em 1.4em;font-size:inherit;line-height:inherit;}
+/* ===== Notion 原色資料層（.ntx）→ 完全唔影響上方讀稿 =====
+   🔴 2026-10-25（Ollie：「逐節查經裡能否同樣轉頁色？太白，我眼痛」）
+   → .ntx 改用**頁面主題變數**（--bg/--ink），6 款主題全部跟；色塊用半透明灰，深色主題都睇得清 */
+.ntx{background:var(--bg);color:var(--ink);border-radius:12px;padding:1.1em 1.25em;
+  border:1px solid rgba(128,128,128,.35);font-size:inherit;line-height:inherit;}
+.ntx h1{font-size:1.7em;color:var(--ink);margin:.9em 0 .45em;font-weight:700;line-height:1.3;}
+.ntx h2{font-size:1.4em;color:var(--ink);margin:1.15em 0 .5em;font-weight:700;line-height:1.35;}
+.ntx h3{font-size:1.16em;color:var(--ink);margin:.9em 0 .4em;font-weight:600;line-height:1.4;}
+.ntx h4{font-size:1.02em;color:var(--ink);margin:.8em 0 .3em;font-weight:600;}
+.ntx p{margin:.25em 0 .6em;color:var(--ink);}
+.ntx a{color:var(--ink);text-decoration:underline;text-underline-offset:2px;}
+.ntx strong{font-weight:700;}
+.ntx em{font-style:italic;}
+.ntx ul,.ntx ol{margin:.3em 0 .7em;padding-left:1.45em;}
+.ntx li{margin:.22em 0;}
+.ntx blockquote{margin:.55em 0;padding:.1em 0 .1em .9em;border-left:3px solid var(--ink);color:var(--ink);}
+.ntx code{background:rgba(128,128,128,.16);color:var(--ink);border-radius:3px;padding:.12em .35em;
+  font-family:Consolas,Menlo,monospace;font-size:.9em;}
+.ntx pre.ntcode{background:rgba(128,128,128,.16);color:var(--ink);border-radius:4px;padding:.9em 1em;
+  overflow-x:auto;font-size:.9em;line-height:1.6;white-space:pre-wrap;}
+.ntx hr{border:0;border-top:1px solid rgba(128,128,128,.3);margin:1.25em 0;}
+.ntx .ntcallout{display:flex;gap:.6em;background:rgba(128,128,128,.16);border-radius:4px;
+  padding:.85em 1em;margin:.75em 0;}
+.ntx .nticon{font-size:1.15em;line-height:1.55;flex:0 0 auto;}
+.ntx .ntbody{flex:1 1 auto;min-width:0;}
+.ntx .ntbody p{margin:.22em 0;}
+.ntx .ntbody>ul{margin:.25em 0 .5em;}
+.ntx details.ntfold{margin:.55em 0;border:0;padding:0;}
+.ntx details.ntfold>summary{cursor:pointer;font-weight:600;padding:.42em .25em;color:var(--ink);list-style:none;}
+.ntx details.ntfold>summary::-webkit-details-marker{display:none;}
+.ntx details.ntfold>summary::before{content:"▸ ";opacity:.55;}
+.ntx details.ntfold[open]>summary::before{content:"▾ ";}
+.ntx details.ntfold>summary:hover{background:rgba(128,128,128,.12);}
+/* 摺起嘅分節（fold）*/
+.ntx details.fold{margin:.7em 0;border:1px solid rgba(128,128,128,.3);border-radius:8px;
+  background:rgba(128,128,128,.07);padding:0;}
+.ntx details.fold>summary{cursor:pointer;font-weight:700;font-size:1.06em;padding:.7em .9em;
+  list-style:none;color:var(--ink);}
+.ntx details.fold>summary::-webkit-details-marker{display:none;}
+.ntx details.fold>summary::before{content:"▸ ";opacity:.55;}
+.ntx details.fold[open]>summary::before{content:"▾ ";}
+.ntx .foldbody{padding:.1em .95em .95em;border-top:1px solid rgba(128,128,128,.2);}
+/* Gematria：大小標題 ＋ 點列（唔用表格）*/
+.gcards{display:flex;flex-direction:column;gap:.75em;}
+.gcard{border:1px solid rgba(128,128,128,.3);border-radius:9px;padding:.75em .95em;background:rgba(128,128,128,.07);}
+.gcard-h{display:flex;align-items:baseline;gap:.55em;flex-wrap:wrap;margin-bottom:.4em;}
+.gcard-h .gw{font-size:1.3em;font-weight:700;color:var(--ink);line-height:1.3;}
+.gcard-h .gid{font-size:.8em;background:rgba(128,128,128,.2);border-radius:999px;padding:.16em .65em;color:var(--ink);}
+.gcard ul{margin:.15em 0 0;padding-left:1.25em;}
+.gcard li{margin:.24em 0;}
+.gcard li b{color:var(--ink);}
+.gcard .gsub{margin:.25em 0 .15em;font-weight:600;opacity:.8;}
+.ntx .subpage{opacity:.75;font-size:.92em;}
+.sn{color:#c62828;font-weight:600;}
+.gcard-h .gid{color:#c62828;font-weight:600;background:rgba(198,40,40,.12);}
+.ntx details.ntfold .dict-sec{margin:.45em 0 .55em;}
+.ntx details.ntfold .dict-sec>strong{display:block;margin-bottom:.25em;color:var(--ink);}
+.ntx details.ntfold ol.dict-ol{margin:.2em 0 .4em;padding-left:1.35em;}
+.ntx details.ntfold ol.dict-ol ol{margin:.15em 0;padding-left:1.2em;list-style-type:lower-alpha;}
+.ntx details.ntfold ol.dict-ol ol ol{list-style-type:lower-roman;}
+.ntx details.ntfold ul.dict-meta{margin:.2em 0 .5em;padding-left:1.2em;}
+.ntx details.ntfold .dict-blob{white-space:pre-wrap;font-size:.92em;line-height:1.65;margin:.3em 0;}
+.ntx details.ntfold>summary .heb{font-size:1.12em;}
+.ntx details.ntfold ul.dict-meta{margin:.25em 0 .4em;padding-left:1.2em;}
+.ntx details.ntfold ul.dict-meta li{margin:.18em 0;}
+
+/* 逐節查經區嘅頁面變色掣 */
+.refthemewrap{margin-left:12px;font-size:13px;font-weight:400;opacity:.85;
+  display:inline-flex;align-items:center;gap:5px;vertical-align:middle;white-space:nowrap;}
+.rtsw{padding:3px 8px;font-size:12px;border-radius:6px;border:1px solid rgba(128,128,128,.45);
+  cursor:pointer;line-height:1.5;}
+.rtsw.on{outline:2px solid currentColor;font-weight:700;}
+/* 底部導航 ＋「完成，只是草稿」*/
+.footbar{max-width:1000px;margin:1.2em auto 1em;display:flex;flex-wrap:wrap;gap:8px;align-items:center;}
+.footbar .mini{padding:6px 12px;font-size:14px;}
+.donebar{max-width:1000px;margin:.4em auto 3.2em;padding:1em 1.2em;border-radius:12px;
+  border:2px dashed rgba(128,128,128,.45);background:rgba(128,128,128,.07);text-align:center;}
+.donebar .dt{font-size:1.25em;font-weight:700;letter-spacing:.04em;margin-bottom:.35em;}
+.donebar .ds{font-size:.95em;opacity:.78;line-height:inherit;}
+
+button:disabled,.btn-dis{opacity:.45;cursor:not-allowed;}
+.audio-later{font-size:.84em;opacity:.72;margin-left:6px;}
+#loadbox{display:none!important;}
+
+
+/* ntfold：打開後 summary 黏頂，長字典唔使搵返三角形先摺得 */
+.ntx details.ntfold[open]>summary{
+  position:sticky;top:0;z-index:3;
+  background:var(--bg,#efe9dd);
+  border-bottom:1px solid rgba(128,128,128,.28);
+}
+.ntx details.ntfold>summary::after{
+  content:"";
+}
+.ntx details.ntfold[open]>summary::after{
+  content:" · 點內容可摺回";
+  font-weight:400;font-size:.82em;opacity:.55;
+}
+.ntx details.ntfold .dict-line{display:block;margin:.18em 0;line-height:1.65;}
+.ntx details.ntfold ul.dict-plain{margin:.2em 0 .5em;padding-left:1.2em;}
+.ntx details.ntfold ul.dict-plain>li{margin:.2em 0;}
+
+
+.orig-lit{margin:.4em 0 1em;}
+.orig-lit .orig-ref{margin:0 0 .55em;font-weight:700;}
+.orig-lit .orig-he{direction:rtl;text-align:right;font-size:1.25em;line-height:1.8;margin:.1em 0 .05em;unicode-bidi:isolate;}
+.orig-lit .orig-el{direction:ltr;text-align:left;font-size:1.15em;line-height:1.8;margin:.1em 0 .05em;}
+.orig-lit .orig-zh{margin:0 0 .7em;line-height:1.7;}
+.orig-lit .orig-note{margin:.15em 0 .7em;font-size:.92em;opacity:.8;}
+
+
+.gmean{margin-top:.65em;padding-top:.55em;border-top:1px solid rgba(128,128,128,.25);}
+.gmean p{margin:.4em 0;line-height:1.85;}
+.gmean .gl{font-weight:700;}
+.gkey{margin:.2em 0 .9em;}
+
+/* 年歲線表 */
+p.yr-method {margin:0.3em 0 0.7em;}
+
+.verse-nav{display:flex;flex-wrap:wrap;gap:.4em .8em;align-items:center;margin:8px 0 10px;font-size:.92em;}
+.verse-nav span,.verse-nav a{color:inherit;text-decoration:none;border:1px solid rgba(128,128,128,.35);border-radius:6px;padding:3px 10px;}
+.verse-nav.nav-bottom{margin-top:1.2em;margin-bottom:.2em;}
+.orig-gr{font-size:1.15em;line-height:1.8;margin:.2em 0 .6em;font-family:"Noto Serif","Times New Roman","Noto Sans HK",serif;}
+.orig-zh{margin:0 0 .7em;line-height:1.7;}
+.wlist{margin:.3em 0 .8em;padding-left:1.25em;}
+.wlist li{margin:.18em 0;}
+.wlist a{color:inherit;}
+.sem-blank{opacity:.8;}
+.sn a, a.snlink{color:inherit;text-decoration:underline;}
+
+.dict-restore{margin:.45em 0 .6em;padding:.4em .6em .5em;border-left:3px solid var(--ink);background:rgba(127,127,127,.06);}.dict-restore>p{margin:.25em 0;}
+
+.il-wrap{margin:.3em 0 1em;}
+.il{display:flex;flex-wrap:wrap;gap:.35em .45em;margin:.2em 0 .7em;align-items:stretch;}
+.ilw{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;min-width:3.4em;max-width:8.5em;text-align:center;padding:.2em .28em .25em;border:1px solid rgba(127,127,127,.28);border-radius:4px;}
+.il-g{font-size:1.12em;line-height:1.35;font-family:"Noto Serif","Times New Roman","Noto Sans HK",serif;text-decoration:none;color:inherit;}
+.il-t{font-size:.82em;opacity:.8;line-height:1.25;margin-top:.08em;}
+.il-z{font-size:.95em;line-height:1.3;margin-top:.12em;}
+.il-e{font-size:.78em;opacity:.75;line-height:1.25;margin-top:.08em;}
+.il-run{margin:.15em 0 .7em;line-height:1.95;}
+.dict-restore .en-src{display:block;font-size:.92em;opacity:.82;margin:.1em 0 .15em;padding-left:.2em;}
+
+/* ===== 2026-12-27 Post 10-Point Gold Master CSS ===== */
+#stickyTopNav{position:sticky;top:0;z-index:120;background:var(--bg);color:var(--ink);border-bottom:1px solid rgba(128,128,128,.32);padding:7px 10px;}
+#stickyTopNav .srow{max-width:1000px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;}
+#stickyTopNav .sgrp{display:flex;flex-wrap:wrap;align-items:center;gap:6px;}
+#stickyTopNav a,#stickyTopNav button{font:inherit;font-size:13px;padding:4px 10px;border-radius:7px;border:1px solid rgba(128,128,128,.45);background:transparent;color:inherit;text-decoration:none;cursor:pointer;line-height:1.4;}
+#stickyTopNav .stitle{font-weight:700;font-size:14px;padding:0 4px;}
+.ntx details.ntfold[open]>summary,.ntx details.fold[open]>summary{position:sticky;top:44px;z-index:20;background:var(--bg,#efe9dd);border-bottom:1px solid rgba(128,128,128,.28);}
+.ntx details.ntfold[open]>summary::after{content:"";}
+.mini-cp,.mini-fold{font:inherit;font-size:12px;line-height:1.3;padding:2px 8px;border-radius:6px;margin-left:8px;border:1px solid rgba(128,128,128,.45);background:rgba(128,128,128,.12);color:var(--ink);cursor:pointer;vertical-align:middle;}
+.mini-cp:hover,.mini-fold:hover{background:rgba(128,128,128,.24);}
+.toggle-foot{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;margin-top:12px;padding-top:10px;border-top:1px dashed rgba(128,128,128,.32);}
+.gcard-h{justify-content:space-between;}
+.gcard-hl{display:flex;align-items:baseline;gap:.55em;flex-wrap:wrap;}
+.orig-zh-list{margin:.4em 0 .8em;padding-left:1.35em;line-height:1.75;}
+.orig-zh-list li{margin:.2em 0;}
+.dict-h{margin:.75em 0 .25em;font-weight:700;color:var(--ink);}
+.dict-b{margin:.22em 0 .22em .6em;line-height:1.75;}
+.ntx .dict-line{margin:.2em 0;line-height:1.75;}
+.sem-ul{margin:.35em 0 .75em;padding-left:1.35em;}
+.sem-ul li{margin:.35em 0;line-height:1.85;}
+.sem-h{font-weight:700;margin:.9em 0 .3em;color:var(--ink);font-size:1.03em;}
+.sem-h:first-child{margin-top:.1em;}
+#dlAll{display:inline-block;font-size:16px !important;font-weight:700 !important;padding:12px 22px !important;border-radius:10px !important;background:#f2f2f0 !important;color:#1f1f1f !important;border:1.5px solid #bcbcb8 !important;text-decoration:none !important;box-shadow:0 2px 6px rgba(0,0,0,.08);}
+#dlAll:hover{background:#e7e7e4 !important;}
+#fabpanel{width:min(82vw,268px);max-height:76vh;overflow-y:auto;right:66px;bottom:24px;gap:8px;padding:12px 13px;}
+#fabpanel .fsec{font-size:11.5px;opacity:.72;margin-top:3px;border-top:1px solid #3c3833;padding-top:6px;text-align:left;}
+#fabpanel .fsec:first-child{border-top:none;padding-top:0;margin-top:0;}
+#fabpanel .frow{justify-content:space-between;flex-wrap:wrap;}
+#fabpanel .fbtn{flex:1 1 auto;padding:6px 8px;font-size:13px;}
+#fabpanel .fbtn.on{outline:2px solid #e8d9a0;font-weight:700;}
+
+</style>
+<style>
+details.fold:has(details.ntfold),details.ntfold{position:relative}details.fold:has(details.ntfold)>summary,details.ntfold>summary{padding-right:70px!important}.copy-toggle{position:absolute;right:6px;top:6px;z-index:4;border:1px solid #7776;border-radius:6px;background:var(--bg);color:var(--ink);font:11px/1.2 sans-serif;padding:5px 7px;cursor:pointer}.copied{background:#385b42!important;color:#fff!important}.mini-copy{float:right;margin-left:7px;padding:2px 5px;font:11px/1.4 sans-serif;border:1px solid #7776;border-radius:5px;background:var(--bg);color:var(--ink);cursor:pointer}
+</style>
+</head>
+<body>
+<nav id="stickyTopNav" aria-label="置頂導覽列">
+  <div class="srow">
+    <div class="sgrp">
+      <a href="../../index.html">🏠 首頁目錄</a>
+      <a href="act_27_34.html">‹ 上一節</a>
+      <span class="stitle">ACT 27 35</span>
+      <a href="act_27_37.html">下一節 ›</a>
+    </div>
+    <div class="sgrp">
+      <button type="button" onclick="setAllToggles(true)">▾ 全展</button>
+      <button type="button" onclick="setAllToggles(false)">▸ 全摺</button>
+    </div>
+  </div>
+</nav>
+<div id="bar">
+<div class="row">
+<span id="sw"></span>
+<span class="lbl">字</span><input id="fr" max="32" min="15" step="1" type="range" value="15"/><b id="fsv">15px</b>
+<span class="lbl">行距</span><input id="lr" max="2.6" min="1.4" step="0.1" type="range" value="1.9"/><b id="lhv">1.9</b>
+</div>
+<div class="row">
+<a class="mini" download="44_使徒行傳_Acts act_27_35_無聲_臨標.html" href="#" id="dlAllBar">⬇ 下載離線html</a>
+<button class="mini" id="mb">⬇ 下載 .md</button>
+<button class="mini" id="cb">⧉ 複製全文</button>
+<span class="hint">主題／字號可用 ｜ 無聲讀稿版（語音已剝） ｜ 點 ▸ 展開查經</span>
+</div>
+</div>
+<div id="wrap">
+<article id="doc">
+<p>使徒行傳 第27章35節<br/>保羅說了這話，就拿着餅，在眾人面前祝謝了　神，擘開吃。</p>
+</article>
+<hr class="sepBig"/>
+<div class="refhead">逐節查經<span class="refthemewrap">頁面變色 <span id="reftheme"></span></span></div>
+<details class="refbox" id="refbox" open="">
+<summary>▸ 撳一下展開／收起</summary>
+<div class="refbody">
+<div class="ntx">
+<h2 class="ntitle">使徒行傳 第27章35節</h2>
+<nav class="verse-nav"><a href="../../index.html">總目錄</a><a href="44_%E4%BD%BF%E5%BE%92%E8%A1%8C%E5%82%B3_Acts%20act_27_34_%E7%84%A1%E8%81%B2_%E8%87%A8%E6%A8%99.html">上一節</a><span>使徒行傳 第27章35節</span><a href="44_%E4%BD%BF%E5%BE%92%E8%A1%8C%E5%82%B3_Acts%20act_27_36_%E7%84%A1%E8%81%B2_%E8%87%A8%E6%A8%99.html">下一節</a></nav>
+<h2>一、經文。原文對照</h2>
+<p><strong>和合本（新標點）</strong></p>
+<p>保羅說了這話，就拿着餅，在眾人面前祝謝了　神，擘開吃。</p>
+<p><strong>WEB</strong></p>
+<p>When he had said this and had taken bread, he gave thanks to God in the presence of all; then he broke it and began to eat.</p>
+<p class="orig-ref">&lt; 使徒行傳 第27章35節 &gt;</p>
+<p><strong>原文直譯</strong></p>
+<p class="orig-gr">Εἴπας (Eipas) δὲ (de) ταῦτα (tauta) καὶ (kai) λαβὼν (labōn) ἄρτον (arton) εὐχαρίστησεν (eucharistēsen) τῷ (tō) θεῷ (theō) ἐνώπιον (enōpion) πάντων, (pantōn) καὶ (kai) κλάσας (klasas) ἤρξατο (ērxato) ἐσθίειν. (esthiein)</p>
+<blockquote>Εἴπας δὲ ταῦτα
+保羅說了這話，
+καὶ λαβὼν ἄρτον εὐχαρίστησεν τῷ θεῷ
+就拿著餅，
+ἐνώπιον πάντων,
+在眾人面前
+καὶ κλάσας ἤρξατο ἐσθίειν.
+祝謝了神，然後擘開吃。</blockquote>
+<details class="fold" open><summary>詞表（含形態標記）</summary><div class="foldbody">
+<p class="orig-gr">Εἴπας (Eipas) δὲ (de) ταῦτα (tauta) καὶ (kai) λαβὼν (labōn) ἄρτον (arton) εὐχαρίστησεν (eucharistēsen) τῷ (tō) θεῷ (theō) ἐνώπιον (enōpion) πάντων, (pantōn) καὶ (kai) κλάσας (klasas) ἤρξατο (ērxato) ἐσθίειν. (esthiein)</p>
+<ul class="orig-zh-list"><li>告訴</li><li>然後、但是、而</li><li>這個（人/事/物）</li><li>並且、然後、和</li><li>接受、得到、領受</li><li>麵包</li><li>感謝、回報謝意</li><li>視情況翻譯，有時可譯成「這個」、「那個」等</li><li>上帝</li><li>後接所有格，意思是「在...前面」</li><li>所有</li><li>並且、然後、和</li><li>擘開</li><li>管理、統治，關身時意思是「開始」</li><li>吃</li></ul>
+<div class="il-wrap">
+<div class="il">
+<span class="ilw"><a class="il-g snlink" href="#G02036">Εἴπας</a><span class="il-t">Eipas</span><span class="il-z">告訴</span><span class="il-e">Having said</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G01161">δὲ</a><span class="il-t">de</span><span class="il-z">然後、但是、而</span><span class="il-e">now</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G03778">ταῦτα</a><span class="il-t">tauta</span><span class="il-z">這個（人/事/物）</span><span class="il-e">these things</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G02532">καὶ</a><span class="il-t">kai</span><span class="il-z">並且、然後、和</span><span class="il-e">and</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G02983">λαβὼν</a><span class="il-t">labōn</span><span class="il-z">接受、得到、領受</span><span class="il-e">having taken</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G00740">ἄρτον</a><span class="il-t">arton</span><span class="il-z">麵包</span><span class="il-e">bread</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G02168">εὐχαρίστησεν</a><span class="il-t">eucharistēsen</span><span class="il-z">感謝、回報謝意</span><span class="il-e">he gave thanks</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G03588">τῷ</a><span class="il-t">tō</span><span class="il-z">視情況翻譯，有時可譯成「這個」、「那個」等</span><span class="il-e">&lt;the&gt;</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G02316">θεῷ</a><span class="il-t">theō</span><span class="il-z">上帝</span><span class="il-e">to God</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G01799">ἐνώπιον</a><span class="il-t">enōpion</span><span class="il-z">後接所有格，意思是「在...前面」</span><span class="il-e">before</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G03956">πάντων,</a><span class="il-t">pantōn</span><span class="il-z">所有</span><span class="il-e">all,</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G02532">καὶ</a><span class="il-t">kai</span><span class="il-z">並且、然後、和</span><span class="il-e">and</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G02806">κλάσας</a><span class="il-t">klasas</span><span class="il-z">擘開</span><span class="il-e">having broken [it]</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G00757">ἤρξατο</a><span class="il-t">ērxato</span><span class="il-z">管理、統治，關身時意思是「開始」</span><span class="il-e">he began</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G02068">ἐσθίειν.</a><span class="il-t">esthiein</span><span class="il-z">吃</span><span class="il-e"></span></span>
+</div>
+</div>
+<ul class="wlist"><li><a class="snlink" href="#G02036">Εἴπας</a> (Eipas)　Having said　告訴　<code>G2036=V-2AAP-NSM</code></li><li><a class="snlink" href="#G01161">δὲ</a> (de)　now　然後、但是、而　<code>G1161=CONJ</code></li><li><a class="snlink" href="#G03778">ταῦτα</a> (tauta)　these things　這個（人/事/物）　<code>G3778=D-APN</code></li><li><a class="snlink" href="#G02532">καὶ</a> (kai)　and　並且、然後、和　<code>G2532=CONJ</code></li><li><a class="snlink" href="#G02983">λαβὼν</a> (labōn)　having taken　接受、得到、領受　<code>G2983=V-2AAP-NSM</code></li><li><a class="snlink" href="#G00740">ἄρτον</a> (arton)　bread　麵包　<code>G0740=N-ASM</code></li><li><a class="snlink" href="#G02168">εὐχαρίστησεν</a> (eucharistēsen)　he gave thanks　感謝、回報謝意　<code>G2168=V-AAI-3S</code></li><li><a class="snlink" href="#G03588">τῷ</a> (tō)　&lt;the&gt;　視情況翻譯，有時可譯成「這個」、「那個」等　<code>G3588=T-DSM</code></li><li><a class="snlink" href="#G02316">θεῷ</a> (theō)　to God　上帝　<code>G2316=N-DSM-T</code></li><li><a class="snlink" href="#G01799">ἐνώπιον</a> (enōpion)　before　後接所有格，意思是「在...前面」　<code>G1799=PREP</code></li><li><a class="snlink" href="#G03956">πάντων,</a> (pantōn)　all,　所有　<code>G3956=A-GPM</code></li><li><a class="snlink" href="#G02532">καὶ</a> (kai)　and　並且、然後、和　<code>G2532=CONJ</code></li><li><a class="snlink" href="#G02806">κλάσας</a> (klasas)　having broken [it]　擘開　<code>G2806=V-AAP-NSM</code></li><li><a class="snlink" href="#G00757">ἤρξατο</a> (ērxato)　he began　管理、統治，關身時意思是「開始」　<code>G0757=V-ADI-3S</code></li><li><a class="snlink" href="#G02068">ἐσθίειν.</a> (esthiein)　　吃　<code>G2068=V-PAN</code></li></ul></div></details>
+<h2>二、逐句剖析</h2>
+<div class="sem-h">1. <code>Εἴπας δὲ ταῦτα καὶ λαβὼν ἄρτον</code></div>
+<p><strong>保羅說了這話，就拿著餅</strong></p>
+<p><code>λαμβάνω</code>（拿起來、取在手裏，<a class="snlink" href="#G02983"><code class="sn">G02983</code></a>，主值 924、序數 64）配 <code>ἄρτος</code>（餅、麵包，<a class="snlink" href="#G00740"><code class="sn">G00740</code></a>，主值 671、序數 70）。</p>
+<p>這四個連貫動作：拿餅（<code>λαβών</code>）、祝謝（<code>εὐχαρίστησεν</code>）、擘開（<code>κλάσας</code>）、吃（<code>ἐσθίειν</code>），與路加福音裏主耶穌五餅二魚餵飽眾人（路 9章16節）、最後晚餐（路 22章19節）以及以馬忤斯擘餅（路 24章30節）的語彙幾乎完全一致。</p>
+<div class="sem-h">2. <code>εὐχαρίστησεν τῷ θεῷ ἐνώπιον πάντων</code></div>
+<p><strong>在眾人面前祝謝了　神</strong></p>
+<p>動詞 <code>εὐχαριστέω</code>（感謝、祝謝，<a class="snlink" href="#G02168"><code class="sn">G02168</code></a>，主值 2421、序數 140）正是教會「聖餐祝謝」一詞的字源。</p>
+<p>保羅沒有躲在暗角裏低聲默禱，而是刻意在 <code>ἐνώπιον πάντων</code>（全體眾人眼前；<code>ἐνώπιον</code>，<a class="snlink" href="#G01799"><code class="sn">G01799</code></a>，主值 1065、序數 95）公開感謝獨一真　神（<code>θεός</code>，<a class="snlink" href="#G02316"><code class="sn">G02316</code></a>，主值 284、序數 46）。</p>
+<p>船上絕大多數是未信主的外邦水手與羅馬士兵，這一刻的公開謝飯禱告，本身就是一場無聲卻震動靈魂的見證：</p>
+<p>我們的性命與日用飲食，全出自這位聽禱告的創造主。</p>
+<div class="sem-h">3. <code>καὶ κλάσας ἤρξατο ἐσθίειν.</code></div>
+<p><strong>擘開吃</strong></p>
+<p><code>κλάω</code>（擘開，<a class="snlink" href="#G02806"><code class="sn">G02806</code></a>，主值 851、序數 46）後接著 <code>ἄρχω</code>（開始，<a class="snlink" href="#G00757"><code class="sn">G00757</code></a>，主值 1501、序數 64）去 <code>ἐσθίω</code>（吃，<a class="snlink" href="#G02068"><code class="sn">G02068</code></a>，主值 1024、序數 64）。</p>
+<p>雖然這頓飯並不是專為受洗信徒設立的教會聖餐，而是一頓尋常的謝飯用餐，但路加刻意用聖餐般的莊重動詞來記述。</p>
+<p>讓同船的基督徒（保羅、路加、亞里達古）在風暴黎明裏深切記念為人捨命的主，也讓外邦眾人真實摸到從　神而來的平安。</p>
+<p>在搖晃破船的黎明甲板上，保羅當著二百七十五名外邦官兵水手的面坦然拿餅、祝謝、擘開先吃。</p>
+<p>以安穩感恩的身教把天上的平安帶入人群。</p>
+<div class="sem-h">淺白總結</div>
+<p>保羅說完勉勵的話，便親自拿起一塊餅，當著全船二百七十六人的面公開向　神祝謝感恩，隨後把餅擘開，帶頭先吃了起來。</p>
+<hr/>
+<details class="fold"><summary>三、數值備考</summary><div class="foldbody"><div class="gcards"><div class="gcard"><div class="gcard-h"><span class="gw">ἔπω</span><span class="gid">G02036</span></div><ul><li><b>主數值</b> 885</li><li><b>G_iso</b> 885</li><li><b>G序數</b> 45</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">δέ</span><span class="gid">G01161</span></div><ul><li><b>主數值</b> 9</li><li><b>G_iso</b> 9</li><li><b>G序數</b> 9</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">οὗτος</span><span class="gid">G03778</span></div><ul><li><b>主數值</b> 1040</li><li><b>G_iso</b> 1040</li><li><b>G序數</b> 87</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">καί</span><span class="gid">G02532</span></div><ul><li><b>主數值</b> 31</li><li><b>G_iso</b> 31</li><li><b>G序數</b> 20</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">λαμβάνω</span><span class="gid">G02983</span></div><ul><li><b>主數值</b> 924</li><li><b>G_iso</b> 924</li><li><b>G序數</b> 64</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">ἄρτος</span><span class="gid">G00740</span></div><ul><li><b>主數值</b> 671</li><li><b>G_iso</b> 671</li><li><b>G序數</b> 70</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">εὐχαριστέω</span><span class="gid">G02168</span></div><ul><li><b>主數值</b> 2421</li><li><b>G_iso</b> 2421</li><li><b>G序數</b> 140</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">ὁ</span><span class="gid">G03588</span></div><ul><li><b>主數值</b> 70</li><li><b>G_iso</b> 70</li><li><b>G序數</b> 15</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">θεός</span><span class="gid">G02316</span></div><ul><li><b>主數值</b> 284</li><li><b>G_iso</b> 284</li><li><b>G序數</b> 46</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">ἐνώπιον</span><span class="gid">G01799</span></div><ul><li><b>主數值</b> 1065</li><li><b>G_iso</b> 1065</li><li><b>G序數</b> 95</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">πᾶς</span><span class="gid">G03956</span></div><ul><li><b>主數值</b> 281</li><li><b>G_iso</b> 281</li><li><b>G序數</b> 35</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">κλάω</span><span class="gid">G02806</span></div><ul><li><b>主數值</b> 851</li><li><b>G_iso</b> 851</li><li><b>G序數</b> 46</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">ἄρχω</span><span class="gid">G00757</span></div><ul><li><b>主數值</b> 1501</li><li><b>G_iso</b> 1501</li><li><b>G序數</b> 64</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">ἐσθίω</span><span class="gid">G02068</span></div><ul><li><b>主數值</b> 1024</li><li><b>G_iso</b> 1024</li><li><b>G序數</b> 64</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">ταῦτα</span><span class="gid">G05023</span></div><ul><li><b>主數值</b> 1002</li><li><b>G_iso</b> 1002</li><li><b>G序數</b> 60</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">ἄρχομαι</span><span class="gid">G00756</span></div><ul><li><b>主數值</b> 822</li><li><b>G_iso</b> 822</li><li><b>G序數</b> 77</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div></div></div></details>
+<h2>四、對照經文</h2>
+<div class="ntcallout"><div class="nticon">📖</div><div class="ntbody">
+<div class="sem-h">1. 主耶穌最後晚餐拿餅祝謝擘開：路加福音 22章19節</div>
+<ul class="sem-ul"><li>路加筆下這套熟悉的「拿餅、祝謝、擘開」動作，直接呼應主耶穌在受難夜立下的榜樣。</li></ul>
+<ul class="sem-ul"><li>經文記載：「又拿起餅來，祝謝了，就擘開，遞給他們，說：「這是我的身體，為你們捨的，你們也應當如此行，為的是記念我。」」</li></ul>
+<ul class="sem-ul"><li>雖然船上是尋常飲食，保羅卻把主耶穌那份安穩感恩的生命氣息帶到了眾人當中。</li></ul>
+<div class="sem-h">2. 凡物感謝著領受都成為聖潔：提摩太前書 4章4至5節</div>
+<ul class="sem-ul"><li>保羅在書信裏同樣教導，在日常飲食上向　神感恩是何等美好。</li></ul>
+<ul class="sem-ul"><li>和合本寫道：「凡　神所造的物都是好的，若感謝着領受，就沒有一樣可棄的。」「都因　神的道和人的祈求成為聖潔了。」</li></ul>
+<ul class="sem-ul"><li>一塊被風浪打濕的船上乾糧，因著真誠的祝謝，成了滿載天恩的祝福。</li></ul>
+<div class="sem-h">3. 船上眾人隨即放下心一同吃飯：使徒行傳 27章36節</div>
+<ul class="sem-ul"><li>保羅帶頭謝飯進食的安定身教，比千言萬語更能撫平全船的恐懼。</li></ul>
+<ul class="sem-ul"><li>經文緊接著說：「於是他們都放下心，也就吃了。」</li></ul>
+<ul class="sem-ul"><li>一顆在風暴中依然懂得感恩的心，能迅速點亮整群人的勇氣。</li></ul>
+</div></div>
+<h2>五、語意</h2>
+<div class="ntcallout"><div class="nticon">💧</div><div class="ntbody">
+<div class="sem-h">1. Peshat（經文直意與原文字典鑰匙）</div>
+<p>這節以極其莊重溫馨的筆法，記錄保羅在狂風黎明中公開謝飯的動人一幕。</p>
+<p>三個原文字意義深遠：</p>
+<ul class="sem-ul"><li><strong>拿餅擘開（<code>ἄρτος</code>，<a class="snlink" href="#G00740"><code class="sn">G00740</code></a>；<code>κλάω</code>，<a class="snlink" href="#G02806"><code class="sn">G02806</code></a>）</strong>：猶太家長用餐前的標準動作，保羅此刻成了全船二百七十六人的屬靈家長。</li></ul>
+<ul class="sem-ul"><li><strong>祝謝感恩（<code>εὐχαριστέω</code>，<a class="snlink" href="#G02168"><code class="sn">G02168</code></a>）</strong>：在船即將撞毀、尚未上岸之前就先獻上感謝，是信心最美的流露。</li></ul>
+<ul class="sem-ul"><li><strong>在眾人面前（<code>ἐνώπιον</code>，<a class="snlink" href="#G01799"><code class="sn">G01799</code></a>）</strong>：毫不遮掩地公開歸榮耀給真　神，以日常敬虔向萬邦作見證。</li></ul>
+<div class="sem-h">2. Remez（語法與詞形線索）</div>
+<p>留意這四個連貫動作 <code>λαβών... εὐχαρίστησεν... κλάσας... ἤρξατο ἐσθίειν</code>（拿起、祝謝、擘開、開始吃），節奏從容不迫，與前後幾節砍繩、拋貨、驚濤拍岸的緊繃畫面形成強烈對照。</p>
+<p>外面的大海還在翻騰，保羅這短短幾秒的謝飯時刻，卻彷彿把天上的安息直接拉進了破船甲板。</p>
+<p>若想細查 <code>εὐχαριστέω</code> 與 <code>κλάω</code> 的原典條目，可參閱文末附錄的原文字典。</p>
+<div class="sem-h">3. Derash（同詞跨經暗門）</div>
+<p><code>ἄρτος</code>（餅）在七十士譯本裏對應希伯來文糧食、餅（<a class="snlink" href="#H03899"><code class="sn">H03899</code></a>），詩篇 23篇5節頌讚：「在我敵人面前，你為我擺設筵席。」</p>
+<p>此刻在怒海狂風與隨時沉船的威脅面前，主正是藉著保羅手裏這塊祝謝過的餅。</p>
+<p>在驚濤駭浪之中為二百七十六人擺設了平安的筵席。</p>
+<div class="sem-h">4. Sod（全卷與聖經結構對折）</div>
+<p>回顧路加福音第 9、22、24 章以及使徒行傳第 2、20、27 章，「拿餅、祝謝、擘開」就像一條貫穿路加上下兩卷書的金線：</p>
+<p>從加利利野地、耶路撒冷樓房、以馬忤斯村莊、特羅亞聚會，一路延伸到地中海遇難的亞歷山大運糧船上。</p>
+<p>福音的團契與感恩，走到哪裏就把主的同在帶到哪裏。</p>
+<div class="sem-h">5. Spirit（深意默想）</div>
+<p>在平安順遂、滿桌佳餚的時候低頭謝飯很容易。</p>
+<p>難得的是，船還沒靠岸、大船馬上就要撞碎、前方生死未卜。</p>
+<p>保羅卻能拿起一塊尋常乾糧，當著滿船不信之人的面，真心實意地向　神祝謝。</p>
+<p>這種「先於看見結果的感恩」，不是自欺欺人，而是深信這位應許的主必然成就他的話。</p>
+<div class="sem-h">常見問難回應</div>
+<ul class="sem-ul"><li><strong>問難</strong>：保羅「拿著餅，在眾人面前祝謝了　神，擘開吃」，這四個動作很像主耶穌設立聖餐，保羅是在這艘載滿外邦水手和兵丁的船上舉行聖餐嗎？</li><li><strong>回應</strong>：[定論] 並非舉行教會聖餐禮。拿餅、祝謝、擘開、進食本就是第一世紀猶太家長在每餐飯前必行的謝飯常禮；船上二百七十六人絕大多數是未信主的外邦水手、羅馬士兵與囚犯，並不具備領受聖餐的條件。然而路加身為福音書作者，刻意保留這組與耶穌給五千人吃飽及最後晚餐相呼應的動詞，讓讀者看見使徒在絕境中自然活出基督的樣式，把一頓尋常充饑的乾糧化作榮耀　神的公開見證。</li></ul>
+</div></div>
+<h2>六、總意</h2>
+<p>話音剛落，保羅沒有光說不練，而是親自起立示範。在搖晃不止、浪花四濺的甲板上，他伸手拿起一塊尋常的乾糧餅，當著全船二百七十六名水手、兵丁、商人與囚犯的面，坦然無懼地舉目向　神祝謝感恩，隨後將餅擘開，帶頭先吃了起來。拿餅、祝謝、擘開、吃下，這四個莊重而樸實的猶太家長餐前動作，叫原本身為階下囚的保羅，在無形中成了整艘飄搖大船最令人信服的屬靈家長。</p>
+<p>這一幕最震撼靈魂的地方，在於「祝謝感恩」發生的時間點。此刻大船還未靠岸，海浪依然洶湧拍打船舷，前方等著眾人的還是船體撞毀、跳海求生的驚險一役；一切看似都還沒落定，保羅卻已經真心實意地在眾人面前向　神獻上感謝。這份先於看見結果的感恩，絕非逃避現實的自我催眠，而是源於對主應許毫不動搖的篤信：既然　神已宣告全員必得保全，這頓黎明前的乾糧，便已是提前慶賀拯救的感恩筵席。更難能可貴的是，他在滿船異教徒面前毫不遮掩自己的信仰，用最日常的一句謝飯禱告，把榮耀清清楚楚歸給獨一真　神。</p>
+<p>坐在安穩明亮的餐桌前、面對滿桌佳餚時低頭謝飯並不困難；真正考驗心靈深度的，是在前路依然未明、大船眼看就要觸礁的清晨，仍能拿起手邊一塊樸素的餅，誠心向　神獻上感謝。願主把保羅這份明亮而坦蕩的感恩心志種進我們裏頭，叫我們不必等到所有難題徹底消失才肯讚美，而是在風浪尚未止息的當下，就憑信向信實慈愛的　神獻上敬拜與感謝。</p>
+<details class="fold"><summary>附錄：原文字典與出處</summary><div class="foldbody">
+<p class="subpage">本機中文原條保留；只有判定需補譯的條目，才按已審主庫加入中文補譯及英文原句。英文原文完整保留；已知來源缺項不猜填。</p>
+<details class="ntfold" id="G02036"><summary>G02036 — ἔπω「告訴」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G02036｜ἔπω｜épō｜動詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 告訴, 說</li></ul><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) to speak, say</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【2036】ἔπω</li>
+<li>＜音譯＞ épō</li>
+<li>＜讀音＞ ep'-o</li>
+<li>＜詞性＞ 動詞</li>
+<li>＜字源＞ [字源] a primary verb (used only in the definite past tense, the others being borrowed from , , and ); to speak or say (by word or writing)</li>
+<li>＜欽定本用法＞ say 859, speak 57, tell 41, command 8, bid 5, misc 6, vr say 1; 977</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>02036 ἔπω 見 SG1510c</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] a primary verb (used only in the definite past tense, the others being borrowed from , , and );
+to speak or say (by word or writing)</li><li>1) to speak, say</li></ul></div>
+</div></details> <details class="ntfold" id="G01161"><summary>G01161 — δέ「(連接相關敘事) 並且」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G01161｜δέ｜dé｜連接詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) (連接相關敘事) 並且, 至於</li><li>2) (連接敘事段落) 那麼, 現在, 並且, 所以, 亦即</li><li>3) (表達額外的事情,或有對照之意) 同時 ( 多1:1 )</li><li>4) (表達對比) 然而, 另一方面</li><li>5) (強調) 而且</li></ul><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) but, moreover, and, etc. Frequency count based on Scrivener's 1894 Greek New Testament. J.B. Smith listed no count.</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【1161】δέ</li>
+<li>＜音譯＞ dé</li>
+<li>＜讀音＞ deh</li>
+<li>＜詞性＞ 連接詞</li>
+<li>＜字源＞ [字源] a primary particle (adversative or continuative); but, and, etc.</li>
+<li>＜欽定本用法＞ but 1237, and 935, now 166, then 132, also 18, yet 16, yea 13, so 13, moreover 13, nevertheless 11, for 4, even 3, misc 9, not tr 300; 2870</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>01161 δέ 質詞 希臘文最常用的質詞之一，用以連接兩個有具相對意味的子句（但其相對意味有時無法辨出）。</div><div class="dict-line">最普遍的翻譯為：明顯相對時譯但；</div><div class="dict-line">只用以連接，無明顯相對時譯「 和 、 且 」；</div><div class="dict-line">亦常無法譯出。</div><div class="dict-h"><strong>一、</strong>強調一個對比： A. 一般用法： 太6:1,6,15,17 8:20 9:17 23:25 可2:21,22 路5:36,37 10:6 12:9,10 13:9 林前2:15 及其他多處。</div><div class="dict-line">B. 表示關聯性用μέν…δέ見μέν－ SG3303 。</div><div class="dict-line">C. 用於一組相似事物中，用以更清楚地區別其間的差異： 太1:2-16 彼後1:5-8 ；</div><div class="dict-line">將兩個教訓連起來－ 太5:31 6:16 羅14:1 林前7:1 8:1 12:1 15:1 16:1 。</div><div class="dict-line">D. 用於否定詞之後：「 然而 」。</div><div class="dict-line">太6:33 路10:20 徒12:9,14 羅3:4 弗4:15 來4:13,15 6:12 9:12 ；</div><div class="dict-line">加強用法－δὲ μᾶλλον 來12:13 太10:6,28 。</div><div class="dict-line">E. 用於－假設或時間條件子句之後，以導入歸結子句，且表明前後者間的對比關係： 徒11:17 公認經文; 彼後1:5 （條件子句為3,4節）; 西1:22 （條件子句為21節之分詞結構）。</div><div class="dict-h"><strong>二、</strong>經常只單純作為轉換質詞，不具相對意味：「 如此 ， 於是 」。</div><div class="dict-line">太1:18,24 2:19 3:1 8:30 可5:11 7:24 16:9 路3:21 12:2,11,13,15,16,50 13:1,6,10 15:1,11 等; 徒4:5 6:1,8 9:10 12:10,17,20 23:10 24:17 羅8:28 林前16:12,17 林後4:7 8:1 加3:23 。</div><div class="dict-line">尤用以插入一個解釋－ 即 。</div><div class="dict-line">羅3:22 9:30 林前10:11 15:56 弗5:32 腓2:8 。</div><div class="dict-line">亦用以補述－ἦσαν δὲ ἡμέραι τῷν ἀζύμων而那是除酵的日子， 徒12:3 原文。</div><div class="dict-h"><strong>三、</strong>用以重新開始一個被打斷的話題： 太3:4 路4:1 羅5:8 林後10:2 。</div><div class="dict-h"><strong>四、</strong>與其他質詞同用： A. δὲ και「 但…也 ， 但連… 」， 太3:10 公認經文; 太10:30 18:17 可14:31 路11:18 16:22 約2:2 3:23 18:2,5 徒22:28 林前15:15 。</div><div class="dict-line">而且甚至 ， 路14:26 異版; 徒2:26 （ 詩16:9 ）。</div><div class="dict-line">B. καὶ…δέ 且…也 ， 但…也 ， 太10:18 16:18 約6:51 8:16,17 15:27 徒3:24 22:29 提前3:10 提後3:12 約一1:3 。</div><div class="dict-line">通常δέ在子句中出列在第二，有時第三， 太10:11 18:25 可4:34 路10:31 徒17:6 28:6 等，偶而第四， 太10:18 約6:51 8:16 林前4:18 約一1:3 。</div><div class="dict-line">甚至第五， 約8:17 約一2:2 。</div><div class="dict-line"></p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] a primary particle (adversative or continuative);
+but, and, etc.</li><li>1) but, moreover, and, etc. Frequency count based on Scrivener's 1894 Greek New Testament. J.B. Smith listed no count.</li></ul></div>
+</div></details> <details class="ntfold" id="G03778"><summary>G03778 — οὗτος「這」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G03778｜οὗτος｜hoûtos｜代名詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 這, 這個</li></ul><div class="dict-restore"><p><strong>按英文補譯（完整沒刪，不是本機中文原條）</strong></p><ul class="dict-plain"><li>1) 這個<span class="en-src">this</span></li></ul></div><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) this</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【3778】οὗτος</li>
+<li>＜音譯＞ hoûtos</li>
+<li>＜讀音＞ hoo'-tos</li>
+<li>＜詞性＞ 代名詞</li>
+<li>＜字源＞ 源自 3588 與 846 ; 代名詞</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>03778 οὗτος, αὕτη, τουτο 指示代名詞 可作形容詞和實名詞；</div><div class="dict-line">「 這個 」。</div><div class="dict-line">指著比較上離自己較近的某事物，正如ἐκεῖνος是指著比較上離自己較遠的某事物；</div><div class="dict-line">參 路18:14 雅4:15 。</div><div class="dict-h"><strong>一、</strong>實名詞： A. 一般用法：</div><div class="dict-b">• 1. 論及此處和現在的某事物，使注意力集中向它：οὗτός ἐστιν ὁ υἱός μου 這 是我的兒子， 太3:17 17:5 可9:7 路7:44 以下; 約1:15,30 徒2:15 4:10 （οὗτος）；</div><div class="dict-line">彼後1:17 及其他多處。</div><div class="dict-line">τοῦτό ἐστιν τὸ σῶμά μου 這 是我的身體， 太26:26 可14:22 路22:19 林前11:24 。</div><div class="dict-line">τοῦτο ἐστιν τὸ αἷμά μου 這 是我的血， 太26:28 可14:24 。</div><div class="dict-line">附帶有輕視的意味－ 路5:21 7:39,49 約6:42,52 。</div><div class="dict-line">太13:55,56 ;又 可6:2,3 約7:15 的上下文也暗示同樣的含意。</div><div class="dict-line">附帶有驚奇或驚訝的含意－ 太21:10 徒9:21 。</div><div class="dict-b">• 2. 論及前文剛描述過的某事物：「 這一位 」（就是剛才所提到的那一位） 路1:32 約1:2 6:71 提後3:6,8 猶1:7 。</div><div class="dict-line">用在一段敘述的開頭，論及前面已經提過的一個人－ 太3:3 路16:1 約1:41 3:2 12:21 21:21 上; 徒21:24 。</div><div class="dict-line">強調已經提過的一個人－（ 正是 ） 這一位 ， 約9:9 徒4:10 （ἐν τούτῳ） ；</div><div class="dict-line">徒9:20 約一5:6 彼後2:17 。</div><div class="dict-line">καὶ τοῦτον ἐσταυρωμένον並這被釘十字架的那位， 林前2:2 。</div><div class="dict-line">καὶ τούτους ἀποτρέπου 這等人 你要躲開（如我剛才所描述的） 提後3:5 。</div><div class="dict-line">καὶ οὗτος 這位 （剛提過的）也， 來8:3 。</div><div class="dict-b">• 3. 論及在一段落中被疏遠，但較接近全文主要論點的主題： 徒4:11 7:19 約二1:7 。</div><div class="dict-b">• 4. 論及那隨後而來者，後接關係代名詞後：οὗτος ὅς 這 … 的一位 ， 路5:21 。</div><div class="dict-line">οὗτοί εἰσιν οἵτινες 這些人 就是那些…的人， 路8:15 。</div><div class="dict-line">οὗτοί εἰσιν οἱ ἐπὶ τὰ πετρώδη σπειρόμενοι, οἳ… 這些就 是那些撒在石頭地上的，他們…， 可4:16 。</div><div class="dict-line">ταύτην…εἰς ἣν στῆτε 這 …是你們在上所站立的， 彼前5:12 。</div><div class="dict-line">οὗτοι…ὅπου 這些 在…的， 可4:15 見ὅπου－ SG3699 一A.</div><div class="dict-b">• 1.。</div><div class="dict-line">後接ὅτι︰αὕτη ἐστιν ἡ κρίσις ὅτι 這 是審判，因為， 約3:19 ;參 約一1:5 5:11,14 。</div><div class="dict-line">後接ἵνα：αὔτη ἐστὶν ἡ ἐντολή ἡ ἐμή, ἵνα 這 就是我的命令，好叫， 約15:12 ;參 約17:3 約一3:11,23 5:3 約二1:6 上，下。</div><div class="dict-line">τοῦτό ἐστι τὸ ἔργον, τὸ θέλημα τοῦ θεοῦ, ἵνα 這 是工作，就是神的旨意，好叫， 約6:29,39,40 。</div><div class="dict-line">後接不定詞: 雅1:27 。</div><div class="dict-line">後接分詞：οὗτος ὁ ἀνοίξας 這個人 ，就是開啟…的， 約11:37 。</div><div class="dict-line">οὗτοί εἰσιν οἱ τὸν λόγον ἀκούσαντες 這些 是聽見道的那些人， 可4:18 。</div><div class="dict-line">ἀδελφοί μου οὗτοί εἰσιν οἱ…ἀκούοντες καὶ ποιοῦντες 我的 這些 弟兄是聽道而遵行的那些人， 路8:21 。</div><div class="dict-line">後接實名詞：αὕτη ἐστὶν ἡ νίκη…ἡ πίστις ἡμῶν 這是 勝利…就是我們的信心， 約一5:4 。</div><div class="dict-b">• 5. 再論以前提過的某事物，而具特殊的強調性：一個實名詞－Μωϋσῆν, ὃν ἠρνήσαντο … τοῦτον ὁ θεὸς…摩西，是他們所棄絕的， 這一位 正是神所…的， 徒7:35 。</div><div class="dict-line">τῶν ἀνδρῶν … ἕνα τούτων（作伴的）人， 這些人 中的一位， 徒1:21,22 。</div><div class="dict-line">οὐ τὰ τέκνα τ. σαρκὸς ταῦτα τέκνα τ. θεοῦ 這些 神的兒女，不是肉身生的兒女， 羅9:8 ；</div><div class="dict-line">參 羅9:6 節。</div><div class="dict-line">ἕκαστος ἐν τῇ κλήσει ᾗ ἐκλήθη, ἐν ταύτῃ μενέτω 各人在什麼呼召中蒙召，讓他保留在 這一個 ， 林前7:20 。</div><div class="dict-line">參 約10:25 徒2:23 4:10 羅7:10 加3:7 。</div><div class="dict-line">關係子句－ ὃς ἂν ποιήσῃ καὶ διδάξῃ, οὗτος…凡遵行又教訓（人）的， 這 人…，※ 太5:19 。</div><div class="dict-line">可3:35 6:16 路9:24 下， 路9:26 約3:26 羅8:30 。</div><div class="dict-line">ὃ … τοῦτο 那…的， 這 人…， 徒3:6 羅7:15,16,19,20 加6:7 ；</div><div class="dict-line">或ἃ…,ταῦτα那…的， 這些事 …，※ 約8:26 加5:17 下; 腓4:9 提後2:2 。</div><div class="dict-line">ὅστις … οὗτός 凡…的， 這人 …， 太18:4 。</div><div class="dict-line">ἅτινα…ταῦτα那些事…， 這些事 ， 腓3:7 。</div><div class="dict-line">ὅσοι… οὗτοι凡…的， 這些 人， 羅8:14 加6:12 。</div><div class="dict-line">分詞－ ὁ ὑπομείνας, οὗτος σωθήσεται忍耐…的， 這人 必然得救， 太10:22 。</div><div class="dict-line">太13:20,22 24:13 26:23 可12:40 路9:48 約6:46 15:5 徒15:38 林前6:4 。</div><div class="dict-line">在εἴ τις之後－ 羅8:9 林前3:17 8:3 雅1:23 3:2 。</div><div class="dict-line">ὅσα ἐστὶν ἀληθῆ, ὅσα σεμνά, ὅσα …（ὅσα 共用了六次）， εἴ τις ἀρετὴ καὶ εἴ τις　ἔπαινος, ταῦτα λογίζεσθε 凡是真實的，凡是…，若有什麼德行，若有什麼稱讚， 這些事 你們都要思想， 腓4:8 。</div><div class="dict-line">在ἐάν τις之後， 約9:31 。</div><div class="dict-line">在ὅταν之後， 羅2:14 。</div><div class="dict-line">在καθώς之後， 約8:28 。</div><div class="dict-line">在帶冠詞的不定詞之後－εἰ τὸ ζῆν ἐν σαρκί, τοῦτό …若在肉身活著， 這 …， 腓1:22 。</div><div class="dict-b">• 6. 與αὐτός同用：αὐτὸς οὗτος 他 自己， 徒25:25 。</div><div class="dict-line">複數－ 徒24:15,20 。</div><div class="dict-b">• 7. 作為主詞，指示代名詞可用它的述語的性：τὸ καλὸν σπέρμα, οὗτοί εἰσιν οἱ υἱοὶ τῆς βασιλείας好種， 這些 就是國度之子， 太13:38 。</div><div class="dict-line">參 路8:14,15 。</div><div class="dict-line">太7:12 路2:12 8:11 22:53 約1:19 羅11:27 （ 賽59:21 ）; 林前9:3 加4:24 。</div><div class="dict-line">B. 在特殊的情況時用中性：</div><div class="dict-b">• 1. 論及前述者： 路5:6 約6:61 徒19:17 。</div><div class="dict-line">作為陳述動詞中的受詞： 路24:40 約6:6 7:9 8:6 12:33 18:38 等。</div><div class="dict-line">常帶介詞：ἐν τούτῳ 為 這 緣故， 約16:30 徒24:16 林前4:4 林後5:2 ; 藉此 ， 約一3:19 。</div><div class="dict-line">ἐπὶ τούτῳ參ἐπί－ SG1909 乙二。</div><div class="dict-line">μετὰ τοῦτο參μετά－ SG3326 貳乙三。</div><div class="dict-line">τούτου χάριν因這緣故， 弗3:14 。</div><div class="dict-line">複數以綜合前述者， 路8:8 11:27 24:26 約5:34 15:11 21:24 及其他多處。</div><div class="dict-b">• 2. 論及後續者，特別在它所導出表達事實，目的，結果或條件的子句之前：τοῦτο λέγω後接直接引述－ 這 是我所說的意思， 加3:17 ；</div><div class="dict-line">省略用法－τοῦτο δέ要點或重點是 這個 ， 林後9:6 ；</div><div class="dict-line">後接ὅτι－ 林前1:12 。</div><div class="dict-line">τοῦτό φημι ὅτι我說 這要點 ，就是， 林前7:29 公認經文；</div><div class="dict-line">林前15:50 。</div><div class="dict-line">τοῦτο γινώσκειν ὅτι知道 這一點 就是， 路10:11 12:39 羅6:6 提後3:1 彼後1:20 3:3 。</div><div class="dict-line">λογίζῃ τοῦτο, ὅτι…；</div><div class="dict-line">你以為 這一點 就是…？ 羅2:3 ；</div><div class="dict-line">ὁμολογῶ τοῦτό, ὅτι 這一點 我承認，就是，※ 徒24:14 。</div><div class="dict-line">εἰδὼς τοῦτο, ὅτι要明白 這 ，就是， 提前1:9 。</div><div class="dict-line">τοῦτο ἔχεις, ὅτι你有 這一點 ，就是， 啟2:6 。</div><div class="dict-line">後接ἵνα－πόθεν μοι τοῦτο, ἵνα ἔλθῃ ἡ μήτηρ… 這 是從那裡臨到我呢？就是（我主的）母親來到…？ 路1:43 。</div><div class="dict-line">參 約6:29,39 。</div><div class="dict-line">帶介系詞：ἐν τούτῳ, ὅτι因 這 ，就是， 路10:20 約9:30 （有版本用τοῦτο）；</div><div class="dict-line">約一3:16,24 4:9,10 。</div><div class="dict-line">περὶ τούτου, ὅτι…關於 這點 ，就是， 約16:19 。</div><div class="dict-line">διὰ τοῦτο, ὅτι為 這緣故 ，就是， 約5:16,18 8:47 。</div><div class="dict-line">εἰς τοῦτο, ἵνα為 這事 …，好叫，※ 約18:37 徒9:21 羅14:9 林後2:9 等；</div><div class="dict-line">或διὰ τοῦτο ἵνα， 林後13:10 提前1:16 門1:15 ；</div><div class="dict-line">或ἐν τούτῳ, ἵνα， 約15:8 約一4:17 。</div><div class="dict-line">ἐν τούτῳ ἐὰν 因 這 …若， 約13:35 約一2:3 。</div><div class="dict-line">ἐν τούτῳ, ὅταν從 這 …當， 約一5:2 。</div><div class="dict-line">在不定詞之前－τοῦτο κέκρικεν…τηρεῖν τὴν ἑαυτοῦ παρθένον 堅持 這 …，保守自己的貞潔， 林前7:37 。</div><div class="dict-line">參 林後2:1 。</div><div class="dict-line">在帶直接受格的不定詞之前， 弗4:17 。</div><div class="dict-line">甚至導出一個接續的實名詞：τοῦτο εὐχόμεθα, τὴν ὑμῶν κατάρτισιν（並且）我們為這祈求，就是你們的完全， 林後13:9 。</div><div class="dict-line">關於αὐτό τοῦτο參αὐτός－ SG846 一H.。</div><div class="dict-b">• 3. καὶ τοῦτο「 更甚者 ， 尤其是 」。</div><div class="dict-line">羅13:11 林前6:6,8 弗2:8 。</div><div class="dict-line">καὶ ταῦτα其意義由 更甚者 轉變為 雖然 ， 來11:12 。</div><div class="dict-b">• 4. 指示一個相等的觀念：τοῦτο μὲν…τοῦτο δέ不僅…但他， 來10:33 。</div><div class="dict-b">• 5. τοῦτ᾽ ἔστιν, τουτέστι[ν] 就是 或 意思是 （另參ἐιμί－ SG1510 乙三）， 太27:46 可7:2 徒1:19 19:4 羅7:18 9:8 10:6,7,8 門1:12 。</div><div class="dict-line">來2:14 等。</div><div class="dict-line">參 羅1:12 （帶δέ）。</div><div class="dict-b">• 6. 假設含有反面的暗示：καὶ ταῦτά τινες ἦτε 從前你們就是 這一類的 人（至少你們之中有些人是這樣）， 林前6:11 。</div><div class="dict-h"><strong>二、</strong>作形容詞： A. 在帶冠詞的實名詞（或實名詞用語）前：ἐν τούτῳ τῷ αἰῶνι在 今 世， 太12:32 。</div><div class="dict-line">參 太16:18 20:12 可9:29 路7:44 約4:15 徒1:11 羅11:24 提前1:18 來7:1 約一4:21 啟19:9 20:14 等，帶輕微的藐視－ 路18:11 ;參 路14:30 15:30 。</div><div class="dict-line">B. 接在帶冠詞的實名詞後：ἐκ τῶν λίθων τούτων從 這些 石頭中， 太3:9 。</div><div class="dict-line">參 太5:19 可12:16 路11:31 約4:13,21 徒6:13 羅15:28 林前1:20 2:6 11:26 林後4:1,7 8:6 11:10 弗3:8 5:32 提後2:19 啟2:24 。</div><div class="dict-line">（在抄本中οὗτος的位置常改變，有時在名詞之前，有時在其後）。</div><div class="dict-line">有時有另一個形容詞與這名詞同時存在－ἀπὸ τῆς γενεᾶς τῆς σκολιᾶς ταύτης 這 彎曲的世代， 徒2:40 。</div><div class="dict-line">ἡ χήρα αὕτη ἡ πτωχὴ 這 窮寡婦， 路21:3 。</div><div class="dict-line">參πάντα τὰ ῥήματα ταῦτα 這 一切的事， 路2:19,51 異版。</div><div class="dict-line">C. 無冠詞時，指示代名詞和名詞之間就無真正連繫，但其中之一必為述語：ταύτην ἐποίησεν ἀρχὴν τῶν σημείων 這 是他所行的頭一個神蹟， 約2:11 （見下文 約4:54 ）。</div><div class="dict-line">τοῦτο ἀληθὲς εἴρηκας你說 這話 是真的，⊙ 約4:18 。</div><div class="dict-line">此用法在表示數量概念時尤常見，不帶冠詞的名詞通常當作述語的一部份－οὗτος μὴν ἕκτος ἐστὶν 這 已是…第六個月了，※ 路1:36 。</div><div class="dict-line">αὕτη ἀπογραφὴ πρώτη ἐγένετο 這 是第一次戶口登記，⊙ 路2:2 。</div><div class="dict-line">τοῦτο πάλιν δεύτερον σημεῖον ἐποίησεν 這 是他…所行的第二件神蹟， 約4:54 （見上文 約2:11 ）。</div><div class="dict-line">τρίτην ταύτην ἡμέραν 這 是第三天了， 路24:21 。</div><div class="dict-line">τοῦτο τρίτον ἐφανερώθη 這 是他第三次…的顯現， 約21:14 。</div><div class="dict-line">τρίτον τοῦτο ἔρχομαι 這 是我第三次要到… 林後13:1 ;參 林後12:14 （參 創27:36 δεύτερον τοῦτο。</div><div class="dict-line">民14:22 士16:15 ）。</div><div class="dict-line">較難解釋者－οὐ μετὰ πολλὰς ταύτας ἡμέρας 從現在 起不多幾日， 徒1:5 。</div><div class="dict-line">最不好懂的是－ περὶ μιᾶς ταύτης φωνῆς 為了… 這 一個聲音，※ 徒24:21 。</div><div class="dict-line"></p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] from the article and ;
+the he (she or it), i.e. this or that (often with article repeated)</li><li>1) this</li></ul></div>
+</div></details> <details class="ntfold" id="G02532"><summary>G02532 — καί「和」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G02532｜καί｜kaí｜連接詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 和, 並且, 即使, 事實上, 但是, 也, 甚至於</li></ul><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) and, also, even, indeed, but</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【2532】καί</li>
+<li>＜音譯＞ kaí</li>
+<li>＜讀音＞ kahee</li>
+<li>＜詞性＞ 連接詞</li>
+<li>＜字源＞ [字源] apparently, a primary particle, having a copulative and sometimes also a cumulative force; and, also, even, so then, too, etc.; often used in connection (or composition) with other particles or small words</li>
+<li>＜欽定本用法＞ and 8182, also 515, even 108, both 43, then 20, so 18, likewise 13, not tr. 354, misc 46, vr and 1; 9280</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>02532 καί 連接詞 是新約所有希臘文中最常出現的質詞；</div><div class="dict-line">它不僅比希臘文的其它文獻用得更普遍，而且常帶不同的意思，或情況，故它對新約的風格提供了不少特殊的色彩。</div><div class="dict-line">甲、連接詞：「 和 」。</div><div class="dict-line">用以：</div><div class="dict-h"><strong>一、</strong>連接單字： A. 一般用法：Ἰάκωβος καὶ Ἰωσὴφ καὶ Σίμων καὶ Ἰούδας雅各，約瑟，西門 和 猶太，⊙ 太13:55 。</div><div class="dict-line">χρυσὸν καὶ λίβανον καὶ σμύρναν黃金，乳香 和 沒藥， 太2:11 。</div><div class="dict-line">ἡ ἐντολὴ ἁγία καὶ δικαία καὶ ἀγαθή 誡命也是聖潔的，公義 和 良善的，⊙ 羅7:12 。</div><div class="dict-line">πολυμερῶς καὶ πολυτρόπως多次 和 多方， 來1:1 。</div><div class="dict-line">ὁ θεὸς καὶ Πατήρ神，也是父， 林前15:24 原文;參 林後1:3 11:31 弗1:3 雅1:27 3:9 等。</div><div class="dict-line">B. 帶數字，以數目大的在先：δέκα καὶ ὀκτώ十八， 路13:16 。</div><div class="dict-line">τεσσεράκοντα κ. ἔξ四十六， 約2:20 。</div><div class="dict-line">τετρακόσιοι κ. πεντήκοντα四百五十， 徒13:20 。</div><div class="dict-line">καί 在 林後13:1 ，ἐπὶ στόματος δύο μαρτύρων καὶ τριῶν σταθήσεται πᾶν ῥῆμα 憑著兩個 和 （＝「或」〔 太18:16 的異版有讀作ἣ τριῶν〕；</div><div class="dict-line">參 雅4:13 公認經文。</div><div class="dict-line">σήμερον καὶ αὔριον＝「今天或明天」）三個人的口作證，句句都要定準（引述 申19:15 ）。</div><div class="dict-line">C. 把整體加進部份裡： 和一般的 。</div><div class="dict-line">Πέτρος καὶ οἱ ἀπόστολοι 彼得 和 其餘的使徒們， 徒5:29 。</div><div class="dict-line">οἱ δὲ ἀρχιερεῖς κ. τὸ συνέδριον ὅλον 祭司長 和 公會所有其餘的人， 太26:59 原文。</div><div class="dict-line">或把一（特別重要的）部份加進整個裡： 並特別的 （πᾶς Ιουδα καὶ Ιερουσαλημ 所有猶大 和 耶路撒冷人， 代下35:24 ;參 代下35:32,33 ）τοῖς μαθηταῖς κ. τῷ Πέτρῳ 其餘的門徒 和 彼得， 可16:7 原文。</div><div class="dict-line">σὺν γυναιξὶ καὶ Μαριὰμ同著幾個婦人 和 …馬利亞， 徒1:14 。</div><div class="dict-line">D. 由καί所連接的措辭可以合併成為重名法的形式：ἐξίσταντο ἐπὶ τῇ συνέσει καὶ ταῖς ἀποκρίσεσιν αὐτοῦ 他們都驚奇他聰明的對答，⊙ 路2:47 。</div><div class="dict-line">δώσω ὑμῖν στόμα κ. σοφίαν我必賜你們智慧的口才， 路21:15 。</div><div class="dict-line">τροφὴ κ. εὐφροσύνη 對（你們的）食物滿心歡喜， 徒14:17 原文。</div><div class="dict-line">ἐλπὶς κ. ἀνάστασις 復活的盼望， 徒23:6 原文。</div><div class="dict-line">E. 用作一種通俗語的特徵就是連接兩個對等的動詞，其中之一必須是分詞：ἀποτολμᾷ κ. λέγει＝ἀποτολμῶν λέγει 他如此的放膽以致說， 羅10:20 原文。</div><div class="dict-line">ἔσκαψεν κ. ἐβάθυνεν（＝βαθύνας）挖深了地，⊙ 路6:48 。</div><div class="dict-line">ἐκρύβη κ. ἐξῆλθεν（＝ἐξελθών）躲起來…出去了⊙ 約8:59 。</div><div class="dict-line">相類似者－χαίρων κ. βλέπων我歡喜看見， 西2:5 原文。</div><div class="dict-h"><strong>二、</strong>連接子句和句子： A. 一般用法：ἐν γαστρὶ ἕξει κ. τέξεται υἱόν 懷孕生子， 太1:23 （ 賽7:14 ）。</div><div class="dict-line">εἰσῆλθον … κ. ἐδίδασκον進到…施教，⊙ 徒5:21 。</div><div class="dict-line">διακαθαριεῖ τὴν ἅλωνα αὐτοῦ καὶ συνάξει τὸν σῖτον要揚淨他的場，把麥子收在倉裡， 太3:12 及其他多處。</div><div class="dict-line">連接兩個問句： 太21:23 。</div><div class="dict-line">或引句（ 徒1:20 ）和對話（ 路21:8 ），或另一個可能性（ 路13:18 ）。</div><div class="dict-line">B. 另一普遍的特徵（引自希伯來文或日常之談話的習慣），是以κ.用作連接詞，取代其他更清楚的質詞：καὶ εἶδον καὶ（代替ὅτι）σεισμὸς ἐγένετο我看見發生地震， 啟6:12 原文。</div><div class="dict-line">καὶ ἤκουσεν ὁ βασιλεύς…καὶ（代替ὅτι）ἔλεγον王聽見他們說， 可6:14 原文。</div><div class="dict-line">τέξεται υἱὸν καὶ καλέσεις τὸ ὄνομα αὐτοῦ（代替οὗ τὸ ὄνομα καλ.）他將要生一個兒子，他的名字你要稱， 太1:21 原文;參 路6:6 11:44 。</div><div class="dict-line">καλόν ἐστιν ἡμᾶς ὧδε εἶναι καὶ ποιήσωμεν σκηνάς在這裡對我們來說是好的，容我們搭棚， 可9:5 原文。</div><div class="dict-line">特別常用在歷史敘述的慣用語中－καὶ ἐγένετο (ἐγένετο δέ)…καὶ（像ὤ…ψηιψ.ὤ）事情是這樣發生的…就是， 太9:10 可2:15 路5:1,12,17 6:12 14:1 17:11 等。</div><div class="dict-line">正如在通俗的談話中，κ.是頻密的出現， 太14:9 下; 可1:12 下; 路18:32 下; 林前12:5,6 啟6:12 下; 啟9:1 下。</div><div class="dict-line">在這種通俗的談話中，它將獨立子句而非附屬子句與另一句子連接。</div><div class="dict-line">C. 當κ.將一時間辭句與當時所發生的事連接時，它亦是表示對等而非附屬：ἤγγικεν ἡ ὥρα κ. παραδίδοται時候到了，當他要被交， 太26:45 。</div><div class="dict-line">κ. ἐσταύρωσαν αὐτόν他們釘他十字架的時候，⊙ 可15:25 。</div><div class="dict-line">κ. ἀνέβη εἰς Ἱεροσόλυμα當他上耶路撒冷的時候， 約2:13 原文。</div><div class="dict-line">κ. συντελέσω我要立定的時候， 來8:8 原文（參 耶31:31 ）；</div><div class="dict-line">參 約4:35 7:33 路19:43 23:44 徒5:7 。</div><div class="dict-line">D. 用καί導出結果子句的用法是受希伯來文的影響：καὶ ὅτε ἐπλήσθησαν ἡμέραι ὀκτὼ…, κ. ἐκλήθη τὸ ὅνομα αὐτοῦ並且當滿了八天… 同時 給他起名， 路2:21 原文。</div><div class="dict-line">參 啟3:20 異版。</div><div class="dict-line">κ. ἰδού在結果子句中， 路7:12 徒1:10 。</div><div class="dict-line">E. 用以連接否定與肯定子句： 路3:14 。</div><div class="dict-line">οὔτε ἄντλημα ἔχεις κ. τὸ φρέαρ ἐστὶ βαθύ 你沒有打水的器具， 而且 井又深， 約4:11 原文;參 約三1:10 。</div><div class="dict-line">在一個影響子句之否定子句之後，以καί來開始：μήποτε καταπατήσουσιν…κ. στραφέντες ῥήξωσιν ὑμᾶς免得他們踐踏， 並且 轉過咬你們， 太7:6 原文;參 太5:25 10:38 13:15 （ 賽6:10 ）; 太27:64 路12:58 21:34 約6:53 12:40 （ 賽6:10 ）; 徒28:27 （ 賽6:10 ）; 帖前3:5 來12:15 啟16:15 。</div><div class="dict-line">F. 導出從前文而致的結果：「 然後 ， 所以 」， 太5:15 23:32 林後11:9 來3:19 約一3:19 。</div><div class="dict-line">καὶ ἔχομεν 所以 我們有， 彼後1:19 原文。</div><div class="dict-line">特別在命令語氣，或具有命令性質的辭句之後－δεῦτε ὀπίσω μου καὶ ποιήσω 然後 我要使， 太4:19 原文。</div><div class="dict-line">εἰπὲ Λόγῳ, κ. ἰαθήσεται ὁ παῖς μου說一句話，然後我的僕人必得醫治， 太8:8 原文; 路7:7 ;參 太7:7 可6:22 路10:28 約14:16 雅4:7,10 啟4:1 。</div><div class="dict-line">καὶ導出一短子句以確定某物應如此存在：ἵνα τέκνα θεοῦ κληθῶμεν, καὶ ἐσμέν使我們得稱為神的兒女， 這樣 我們真的是（καλέω－ SG2564 一A.</div><div class="dict-b">• 4.） 約一3:1 原文。</div><div class="dict-line">G. 強調一個令人驚訝的事實，在意料之外的或是值得注意的：「 然而 ， 卻 ， 儘管 」。</div><div class="dict-line">κ. σὺ ἔρχῃ πρὸς μέ；</div><div class="dict-line">你 卻 到我這裡來麼？⊙ 太3:14 ;參 太6:26 10:29 可12:12 約1:5,10 3:11,32 5:40 6:70 7:28 林前5:2 林後6:9 來3:9 （ 詩95:9 ）; 啟3:1 。</div><div class="dict-line">亦連接那意料之外的事或具某種企圖而值得注意之事： 但 ， 卻 。</div><div class="dict-line">ζητεῖ κ. οὐχ εὑρίσκει他 卻 尋不著， 太12:43 。</div><div class="dict-line">ἐπεθύμησαν ἰδεῖν κ. οὐκ εἶδαν 卻 沒有看見（它） 太13:17 ;參 太26:60 路13:7 帖前2:18 。</div><div class="dict-line">或 可5:20 。</div><div class="dict-line">H. 導出一個常表達驚訝，敵意，不信等的突發問句：κ. πόθεν μοι τοῦτο；</div><div class="dict-line">怎樣 使我配得這事呢？ 路1:43 原文。</div><div class="dict-line">κ. τίς；</div><div class="dict-line">難道 誰呢？ 可10:26 原文; 路10:29 約9:36 。</div><div class="dict-line">καὶ τί γέγονεν ὅτι…；</div><div class="dict-line">它 如何 發生以致？ 約14:22 原文。</div><div class="dict-line">帶一假定子句－εἰ γὰρ ἐγὼ λυπῶ ὑμᾶς, κ. τίς ὁ εὐφραίνων με；</div><div class="dict-line">如果我使你們憂愁， 難道 誰還能使我快樂呢？ 林後2:2 原文。</div><div class="dict-line">因此 腓1:22 可能要加標點符號如下：εἰ δὲ τὸ ζῆν ἐν σαρκί, τοῦτό μοι καρπὸς ἔργου, καὶ τί αἱρήσομαι︰οὐ γνωρίζω那麼我該選那一樣呢？ I. 用以導入插句：καὶ ἐκωλύθην ἄχρι τοῦ δεῦρο 可是 直到現在我還有阻礙，⊙ 羅1:13 。</div><div class="dict-h"><strong>三、</strong>它常是解釋詞；</div><div class="dict-line">即一個字或子句藉著καί與另一字或子句連接，為了要解釋前者的意義：「 因此 ， 就是 」。</div><div class="dict-line">χάριν καὶ ἀποστολὴν恩典， 就是 使徒的職份， 羅1:5 原文。</div><div class="dict-line">ἀπήγγειλαν πάντα καὶ τὰ τῶν δαιμονιζομένων他們報告一切的事情， 就是 被鬼附的人所遭遇的事， 太8:33 原文。</div><div class="dict-line">καὶ χάριν ἀντὶ χάριτος 即是 恩典再加上恩典， 約1:16 原文。</div><div class="dict-line">參 林前3:5 15:38 。</div><div class="dict-line">太21:5 。</div><div class="dict-line">其他解釋詞的用法是－καὶ αὗτος, καὶ τοῦτο, καὶ ταῦτα而且，亦有強調含義， 而且確實地 ， 而且誠然 。</div><div class="dict-line">Ἰ. Χρ. καὶ τοῦτον ἐσταυρωμένον耶穌基督，（ 而且 ）他確實地釘在十字架上， 林前2:2 原文。</div><div class="dict-line">καὶ τοῦτο 而且 在那， 羅13:11 林前6:6,8 弗2:8 。</div><div class="dict-line">καὶ ταῦτα帶分詞－ 而且誠然 ， 來11:12 。</div><div class="dict-line">καί強調之含意亦明顯見於Ῥωμαῖον καὶ ἀκατάκριτον是羅馬人，又沒有定罪， 徒22:25 。</div><div class="dict-line">ἔρχεται ὥρα καὶ νῦν ἐστιν時候將到，現在 就是 了， 約5:25 。</div><div class="dict-h"><strong>四、</strong>在πολύς之後並在第二個形容詞之前，從現代語文的觀點看，καί是冗言用法：πολλὰ … κ. ἄλλα σημεῖα 另外…許多神蹟， 約20:30 。</div><div class="dict-line">πολλὰ κ. βαρέα αἰτιώματα許多嚴重的控告，⊙ 徒25:7 。</div><div class="dict-line">πολλὰ…κ. ἕτερα 許多別的話， 路3:18 。</div><div class="dict-line">許多不受約束的（人），⊙ 多1:10 異版。</div><div class="dict-h"><strong>五、</strong>導出新而關係不大的事情： 太4:23 8:14,23,28 9:1,9,27,35 10:1 12:27 可5:1,21 路8:26 約1:19 及其他多處。</div><div class="dict-h"><strong>六、</strong>καὶ…καί 「 不但 … 而且 ， 不僅 … 但也 」。</div><div class="dict-line">連接單一辭句： 太10:28 羅11:33 腓2:13 4:12 。</div><div class="dict-line">κ. ἐν ὀλίγῳ κ. ἐν μεγάλῳ 不但 是少數 而且 更是多處， 徒26:29 原文。</div><div class="dict-line">κ. ἄπαξ κ. δίς（見ἄπαξ－ SG530 一）一而再的，⊙ 腓4:16 帖前2:18 。</div><div class="dict-line">連接整個子句或句子： 可9:13 約7:28 9:37 12:28 林前1:22 。</div><div class="dict-line">引介出對比： 雖然 … 可是 。</div><div class="dict-line">約15:24 徒23:3 。</div><div class="dict-line">καὶ…κ. οὐ 而且 …卻不， 路5:36 約6:36 。</div><div class="dict-line">καὶ οὐ … καί 雖然 不… 卻 ， 約17:25 ；</div><div class="dict-line">κ.…κ.如今…現在， 可9:22 。</div><div class="dict-line">有關τὲ…καί見τέ－ SG5037 。</div><div class="dict-line">乙、近似於副詞：「 也 ， 亦 ， 同此 」。</div><div class="dict-h"><strong>一、</strong>簡單用法：κ. τὴν ἄλλην 連 另一面也， 太5:39 ;參 太5:40 6:21 12:45 可1:38 2:26 8:7 及其他多處。</div><div class="dict-line">常與代名詞並用：κἀγώ（另見）καὶ σύ你也， 太26:73 。</div><div class="dict-line">κ. ὑμεῖς你們 也 ， 太20:4,7 路21:31 約7:47 及其他多處。</div><div class="dict-line">κ. αὐτός（見αὐτος－ SG846 一G.）。</div><div class="dict-h"><strong>二、</strong>強調的：「 甚至 」。</div><div class="dict-line">太5:46,47 10:30 可1:27 4:41 路10:17 徒5:39 22:28 林前2:10 林後1:8 加2:17 弗5:12 門1:21 來7:25 彼前4:19 猶1:23 。</div><div class="dict-line">用以表達意願的慣用語： ὄφελον καὶ 若能 ， 但願 ， 加5:12 。</div><div class="dict-line">與比較級連接：κ. περισσότερον προφήτου他 甚至 比先知更大， 太11:9 原文。</div><div class="dict-line">καὶ μείζονα ποιήσει他 甚至 要作比…更大的， 約14:12 原文。</div><div class="dict-h"><strong>三、</strong>在表示對比的一些句子中，καί以不同的方式出現，有時它出現在比較的雙方中，在我們看來，常是冗言用法：καθάπερ…οὕτως καὶ 既… 照樣也 ， 林後8:11 。</div><div class="dict-line">ὥσπερ…οὔτως καί正如…照樣 也 ， 羅5:19 11:30,31 林前11:12 15:22 加4:29 。</div><div class="dict-line">ὡς…，οὕτως καί既然…照樣 也 ， 羅5:15,18 。</div><div class="dict-line">ὃν τρόπον …，οὕτως καί 用甚麼方法… 也 這樣，※ 提後3:8 。</div><div class="dict-line">οὕτως καὶ 也 這樣，⊙ 羅6:11 。</div><div class="dict-line">ὡσαύτως καί也照樣， 林前11:25 。</div><div class="dict-line">ὁμοίως καί 也是 這樣， 約6:11 猶1:8 。</div><div class="dict-line">ὡς καί像… 一樣 ， 徒11:17 林前7:7 9:5 。</div><div class="dict-line">καθὼς καί如同… 一樣 ， 羅15:7 林前13:12 林後1:14 弗4:17 。</div><div class="dict-line">καθάπερ καί正如…也，※ 羅4:6 林後1:14 。</div><div class="dict-line">καὶ亦可單獨置於第二部份而具也同樣之意義。</div><div class="dict-line">ὡς…καί如… 也同樣 ， 太6:10 徒7:51 加1:9 腓1:20 。</div><div class="dict-line">καθὼς…καί怎樣… 照樣 ， 路6:31 異版; 約6:57 13:15 林前15:49 。</div><div class="dict-line">οἷος …, τοιοῦτος καὶ 怎樣… 也 怎樣， 林前15:48 。</div><div class="dict-line">在比較級之後，ὅσῳ καί 也 以如此之多， 來8:6 原文。</div><div class="dict-line">καί同時在比較的雙方中－ 羅1:13 帖前2:14 。</div><div class="dict-line">καθὼς καὶ…οὕτως καί怎樣… 也 照樣，⊙ 西3:13 。</div><div class="dict-h"><strong>四、</strong>帶導出原因或結果的辭句，此處亦為相當程度之冗言用法：διὰ τοῦτο καί為這緣故（ 也 ） 路11:49 約12:18 。</div><div class="dict-line">διὸ καί因此 也 ， 路1:35 徒10:29 羅4:22 來13:12 。</div><div class="dict-line">εἰς τοῦτο καί為此也， 林後2:9 。</div><div class="dict-line">ὥστε καί所以， 彼前4:19 。</div><div class="dict-line">ὅθεν καί為此， 來7:25 11:19 。</div><div class="dict-h"><strong>五、</strong>在疑問句之後：「 全然 ， 還要 」。</div><div class="dict-line">ἱνατί καὶ τ. γῆν καταργεῖ；</div><div class="dict-line">何必 還要 讓它白佔地土呢？ 路13:7 。</div><div class="dict-line">τί καί為何 仍然 ？ －τίς καὶ ἐλπίζει；</div><div class="dict-line">他為何 仍舊 盼望呢？ 羅8:24 原文。</div><div class="dict-line">τὶ καὶ βαπτίζονται，為什麼 還要 替他們受洗呢？ 林前15:29 原文；</div><div class="dict-line">參 林前15:30 。</div><div class="dict-h"><strong>六、</strong>與關係詞同用時，它常加強後置關係子句的獨立性： 路10:30 徒1:3,11 7:45 10:39 11:30 12:4 13:22 28:10 羅9:24 林前11:23 加2:10 西1:29 等。</div><div class="dict-h"><strong>七、</strong>與介系詞並用的冗言用法：帶μετά， 腓4:3 。</div><div class="dict-h"><strong>八、</strong>帶雙重的名字：ὁ καί 也 稱為…。</div><div class="dict-line">Σαῦλος ὁ καὶ Παῦλος掃羅 又 名保羅， 徒13:9 。</div><div class="dict-line">有關κ.…γάρ, καί γε, κ.…δέ, δὲ καί見γάρ, γέ, δέ。</div><div class="dict-line">有關ἀλλὰ κ., ἐὰν κ., εἰ κ., ἢ κ.見ἀλλά, ἐάν, εἰ, ἡ.。</div><div class="dict-line"></p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] apparently, a primary particle, having a copulative and sometimes also a cumulative force;
+and, also, even, so then, too, etc.; often used in connection (or composition) with other particles or small words</li><li>1) and, also, even, indeed, but</li></ul></div>
+</div></details> <details class="ntfold" id="G02983"><summary>G02983 — λαμβάνω「拿」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G02983｜λαμβάνω｜lambánō｜動詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 拿, 拿住. 拿在手裡</li><li>2) 移走</li><li>3) 取得, 拿到</li><li>4) 接受 (付款)</li><li>5) 納入</li><li>6) 選擇 ( 來 5:1 )</li><li>7) 領受(為真)</li><li>8) 領悟, 成為己有 ( 腓 3:12 )</li><li>9) 特殊用法: 偏愛, 鼓起勇氣嘗試, 徵詢</li><li>10) 接受, 得到, 獲得回 同義字請參見 5877</li></ul><div class="dict-restore"><p><strong>按英文補譯（完整沒刪，不是本機中文原條）</strong></p><ul class="dict-plain"><li>1a) 用手抓住任何人或物以使用。<span class="en-src">to take with the hand, lay hold of, any person or thing in order to use it</span></li><li>1a1) 拿起物件攜帶。<span class="en-src">to take up a thing to be carried</span></li><li>1a2) 承擔。<span class="en-src">to take upon one's self</span></li><li>1b) 拿走。<span class="en-src">to take in order to carry away</span></li><li>1b1) 不含暴力，即移開、拿走。<span class="en-src">without the notion of violence, i,e to remove, take away</span></li><li>1c) 拿自己的、歸自己所有。<span class="en-src">to take what is one's own, to take to one's self, to make one's own</span></li><li>1c1) 為自己索取、取得；招作自己的同伴、侍從。<span class="en-src">to claim, procure, for one's self 1c1a) to associate with one's self as companion, attendant</span></li><li>1c2) 抓住後不放，捉住、逮捕。<span class="en-src">of that which when taken is not let go, to seize, to lay hold of, apprehend</span></li><li>1c3) 以詭計捕捉，如獵人漁夫；以欺詐勝過。<span class="en-src">to take by craft (our catch, used of hunters, fisherman, etc.), to circumvent one by fraud</span></li><li>1c4) 領受、抓住、佔有、據為己有。<span class="en-src">to take to one's self, lay hold upon, take possession of, i.e. to appropriate to one's self</span></li><li>1c5) 伸手爭取、努力獲得。<span class="en-src">catch at, reach after, strive to obtain</span></li><li>1c6) 收取應得之物、收集（稅款）。<span class="en-src">to take a thing due, to collect, gather (tribute)</span></li><li>1d) 接受。<span class="en-src">to take</span></li><li>1d1) 接納。<span class="en-src">to admit, receive</span></li><li>1d2) 接受所供之物。<span class="en-src">to receive what is offered</span></li><li>1d3) 不拒絕、不排斥。<span class="en-src">not to refuse or reject</span></li><li>1d4) 接待某人，使他可接近自己。<span class="en-src">to receive a person, give him access to one's self,</span></li><li>1d41) 看重某人的能力、地位、外在情況，因而作不公義或疏忽之事。<span class="en-src">to regard any one's power, rank, external circumstances, and on that account to do some injustice or neglect something</span></li><li>1f) 開始、證明、試驗、經歷。<span class="en-src">to take beginning, to prove anything, to make a trial of, to experience</span></li></ul></div><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) to take</li><li>1a) to take with the hand, lay hold of, any person or thing in order to use it</li><li>1a1) to take up a thing to be carried</li><li>1a2) to take upon one's self</li><li>1b) to take in order to carry away</li><li>1b1) without the notion of violence, i,e to remove, take away</li><li>1c) to take what is one's own, to take to one's self, to make one's own</li><li>1c1) to claim, procure, for one's self 1c1a) to associate with one's self as companion, attendant</li><li>1c2) of that which when taken is not let go, to seize, to lay hold of, apprehend</li><li>1c3) to take by craft (our catch, used of hunters, fisherman, etc.), to circumvent one by fraud</li><li>1c4) to take to one's self, lay hold upon, take possession of, i.e. to appropriate to one's self</li><li>1c5) catch at, reach after, strive to obtain</li><li>1c6) to take a thing due, to collect, gather (tribute)</li><li>1d) to take</li><li>1d1) to admit, receive</li><li>1d2) to receive what is offered</li><li>1d3) not to refuse or reject</li><li>1d4) to receive a person, give him access to one's self,</li><li>1d41) to regard any one's power, rank, external circumstances, and on that account to do some injustice or neglect something</li><li>1e) to take, to choose, select</li><li>1f) to take beginning, to prove anything, to make a trial of, to experience</li><li>2) to receive (what is given), to gain, get, obtain, to get back For Synonyms See entry 5877</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【2983】λαμβάνω</li>
+<li>＜音譯＞ lambánō</li>
+<li>＜讀音＞ lam-ban'-o</li>
+<li>＜詞性＞ 動詞</li>
+<li>＜字源＞ [字源] a prolonged form of a primary verb, which is use only as an alternate in certain tenses; to take (in very many applications, literally and figuratively (properly objective or active, to get hold of; whereas is rather subjective or passive, to have offered to one; while is more violent, to seize or remove))</li>
+<li>＜欽定本用法＞ receive 133, take 106, have 3, catch 3, not tr 1, misc 17; 263</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>02983 λαμβάνω 動詞 不完ἐλάμβανον；</div><div class="dict-line">未λήμψομαι；</div><div class="dict-line">2不定式ἔλαβον，命令λάβε；</div><div class="dict-line">完成εἴληφα，2單εἴληφας 和εἴληφες（ 啟11:17 ），分詞εἰληφώς；</div><div class="dict-line">完成被動3單εἴληπται。</div><div class="dict-h"><strong>一、</strong>（較為主動）「 拿 」。</div><div class="dict-line">A. 「 拿 」在手中，「 抓住 ， 抓緊 」ἄρτον 餅 ， 太26:26 上; 可14:22 上; 徒27:35 。</div><div class="dict-line">τ. βιβλίον書卷， 啟5:8,9 。</div><div class="dict-line">τ. κάλαμον葦子， 太27:30 。</div><div class="dict-line">λαμπαδας 拿著 燈， 太25:1,3 。</div><div class="dict-line">μάχαιραν拔刀（ 創34:25 ） 太26:52 。</div><div class="dict-line">獨立用法，λάβετε 拿著 ， 太26:26 下; 可14:22 下。</div><div class="dict-line">λαβών有時為冗言法的用法，使得所說的話更有生氣，如同在古典希臘文一般，但亦與希伯來文的用法一致， 太13:31,33 可9:36 路13:19,21 約12:3 徒9:25 16:3 。</div><div class="dict-line">有時這裡的分詞能譯作介系詞 帶 ，表示出來，λαβὼν τὴν σπεῖραν ἔρχεται 領了 一隊兵…來， 約18:3 。</div><div class="dict-line">λαβὼν τὸ αἷμα…τὸν λαὸν ἐρράντισε 他 拿 …把血灑在眾百姓身上， 來9:19 。</div><div class="dict-line">常常，並列子句代替分詞的結構，ἔλαβεν τὸν Ἰησοῦν καὶ ἐμαστίγωσεν他 將 耶穌鞭打了， 約19:1 。</div><div class="dict-line">λαβεῖν τὸν ἄρτον … καὶ βαλεῖν 拿 餅丟， 太15:26 可7:27 。</div><div class="dict-line">ἔλαβον τὰ ἱμάτια αὐτοῦ καὶ ἐποίησαν τέσσαρα μέρη他們就 拿 他的衣服分為四份， 約19:23 。</div><div class="dict-line">也為喻意：ἀφορμὴν λ. 趁著 機會， 羅7:8,11 （見ἀφορμή－ SG874 ）；</div><div class="dict-line">ὑπόδειγμα λάβετε 當 做榜樣， 雅5:10 。</div><div class="dict-line">用於十字架，將之當做殉道者死的象徵， 太10:38 。</div><div class="dict-line">下列亦可能有此義，ἔλαβεν τὰ ἱμάτια αὐτοῦ 他就 穿上 衣服， 約13:12 。</div><div class="dict-line">也可能相似μορφὴν δούλου λ. 取了 奴僕的形象， 腓2:7 。</div><div class="dict-line">用於食物和飲料，拿， 可15:23 。</div><div class="dict-line">ὅτε ἔλαβεν τὸ ὄξος 嚐了 那醋， 約19:30 。</div><div class="dict-line">λαβὼν τροφὴν ἐνίσχυσεν 吃過 飯就健壯了， 徒9:19 。</div><div class="dict-line">提前4:4 （見二下）也可屬於這裡。</div><div class="dict-line">B. 「 拿走 ， 移動 」用力或不用力，τὰ ἀργύρια 拾起 銀錢（從聖殿） 太27:6 。</div><div class="dict-line">τὰς ἀσθενείας疾病， 太8:17 ﹔ τὸν στέφανόν冠冕， 啟3:11 ﹔τὴν εἰρήνην ἐκ τῆς γῆς 從地上 奪去 太平， 啟6:4 。</div><div class="dict-line">C. 「 得到 ， 獲得 」τὶ某事，τὸν χιτῶνα裡衣， 太5:40 。</div><div class="dict-line">οὐδέν， 約3:27 。</div><div class="dict-line">ἑαυτῷ βασιλείαν 要 得 國， 路19:12 ﹔λ. γυναῖκα 娶妻（ 創4:19 6:2 ） 可12:19-21 路20:28-31 （ 林前7:28 ）。</div><div class="dict-line">用於耶穌的命，祂自動放棄它，為要再次 取 回來，這是出於他自己的權柄， 約10:18 上ἑαυτῷ τ. τὴν τιμὴν λ.人自 取 尊榮， 來5:4 ；</div><div class="dict-line">「 抓住 」，帶人的直接受格，此人被用力的 抓住 ， 太21:35,39 可12:3,8 。</div><div class="dict-line">指一個邪靈 抓住 病人， 路9:39 。</div><div class="dict-line">尤用於感覺，感情 抓住 ，控制τινά某人（ 出15:15 ），ἔκστασις ἔλαβεν ἅπαντας 驚奇 抓住 了眾人， 路5:26 原文。</div><div class="dict-line">φόβος驚奇， 路7:16 。</div><div class="dict-line">相似πειρασμὸς ὑμᾶς οὐκ εἴληφεν εἰ μὴ ἀνθρώπινος你們所 受 的試探，無非是人所能 受 的， 林前10:13 。</div><div class="dict-line">用於狩獵和打魚：捕捉，οὐδέν沒有， 路5:5 。</div><div class="dict-line">喻意εἴ τις λαμβάνει (ὑμᾶς) 例如有人強你們做奴僕，或侵吞你們， 林後11:20 ；</div><div class="dict-line">δόλῳ τινὰ λ.用心計 牢籠 某人， 林後12:16 。</div><div class="dict-line">D. 「 得到 ， 接受 τὶ 某物 ， 稅 」等。</div><div class="dict-line">有 收 丁 稅 的人， 太17:24 ；</div><div class="dict-line">收十分之一， 來7:8,9 ；</div><div class="dict-line">果子當做租金， 太21:34 。</div><div class="dict-line">τὶ ἀπό τινος從某人收取某物， 太17:25 。</div><div class="dict-line">παρὰ τῶν γεωργῶν λ. ἀπὸ τῶν καρπῶν從園戶 收 葡萄園果子， 可12:2 。</div><div class="dict-line">τὶ παρὰ τινος從某人得某物，οὐ παρὰ ἀνθρώπου τὴν μαρτυρίαν λ.我所 收 的見證不是從人來的， 約5:34 ;參 約5:44 節; 約3:11,32,33 。</div><div class="dict-line">E. 「 接收 ， 接受 」。</div><div class="dict-b">• 1. τινὰ某人εἰς進入，字義：εἰς τὸ πλοῖον 接 某人 上 船， 約6:21 。</div><div class="dict-line">εἰς οἰκίαν 接 到家裡， 約二1:10 ；</div><div class="dict-line">εἰς τὰ ἴδια 接 他到自己家裡， 約19:27 。</div><div class="dict-line">接待 某人為認識他的權柄的意思， 約1:12 5:43 上，下; 約13:20 上，中，下。</div><div class="dict-line">οἱ ὑπηρέται ῥαπίσμασιν αὐτὸν ἔλαβον差役把他拉過去 用掌摑 他， 可14:65 原文。</div><div class="dict-b">• 2. τὶ某事，喻意：τὰ ῥήματά τινος 領受 某人的話（當作指引）， 約12:48 17:8 。</div><div class="dict-line">τὸν λόγον 領受 道理， 太13:20 可4:16 。</div><div class="dict-line">λαμβάνειν πρόσωπον舊約為以外貌 取人 （見πρόσωπον－ SG4383 一B.末） 路20:21 加2:6 。</div><div class="dict-line">F. 「 選擇 ， 挑選 」，πᾶς ἀρχιερεὺς ἐξ ἀνθρώπων λαμβανόμενος凡從人間 挑選 的大祭司， 來5:1 （參 民8:6 摩2:11 ）。</div><div class="dict-line">G. 使成為某人的，心裡或靈裡的理解與「 領悟 」，指「 領會 」基督（反於κατελήμφθην ὑπὸ Χριστοῦ）ἔλαβον我已經 得著 了（即Χριστόν基督）， 腓3:12 。</div><div class="dict-line">H. 特殊的指示：θάρσος λ. 鼓起 勇氣，見θάρσος；</div><div class="dict-line">πεῖραν τινος λ. 嚐試某事（ 申28:56 ）， 來11:29 （這個用語在36節有一個不同的意思，見下二）。</div><div class="dict-line">συμβούλιον λαμβάνειν商量，字義：「 商議 」， 太27:7 28:12 。</div><div class="dict-line">帶ὅπος， 太22:15 ；</div><div class="dict-line">帶κατά τινος對付某人，以及ὅπως， 太12:14 。</div><div class="dict-line">帶κατά τινος 和ὥστε以致， 太27:1 。</div><div class="dict-h"><strong>二、</strong>（較被動），「 接受 ， 得到 ， 獲得 」。</div><div class="dict-line">獨立用法：λαβών 得著 ， 太7:8 路11:10 約16:24 ；</div><div class="dict-line">（反於διδόναι） 太10:8 徒20:35 。</div><div class="dict-line">帶事物的直接受格。</div><div class="dict-line">τὶ（ 但2:6 ）τὸ ψωμίον 受了 那點餅， 約13:30 。</div><div class="dict-line">ὕδωρ ζωῆς δωρεάν白白 取 生命的水， 啟22:17 。</div><div class="dict-line">μισθόν（見一）賞賜， 太10:41 上，下; 約4:36 林前3:8,14 。</div><div class="dict-line">銀錢：ἀργύρια銀錢， 太28:15 。</div><div class="dict-line">ἀνὰ δηνάριον一錢銀子， 太20:9,10 ；</div><div class="dict-line">ἐλεημοσύνην 賙濟 ， 徒3:3 。</div><div class="dict-line">βραχύ τι一點， 約6:7 ；</div><div class="dict-line">永生， 可10:30 ；</div><div class="dict-line">聖靈， 約7:39 徒2:38 ;參 加3:14 林前2:12 林後11:4 ；</div><div class="dict-line">赦罪， 徒10:43 ，恩惠， 羅1:5 ;參 羅5:17 ；</div><div class="dict-line">獎賞， 林前9:24,25 ；</div><div class="dict-line">生命的冠冕， 雅1:12 ；</div><div class="dict-line">秋雨春雨， 雅5:7 。</div><div class="dict-line">ἔλεος憐恤， 來4:16 。</div><div class="dict-line">διάδοχον 接 一個繼位者， 徒24:27 。</div><div class="dict-line">τὴν ἐπισκοπὴν αὐτοῦ λαβέτω ἕτερος願別人 得 他的職份， 徒1:20 （ 詩109:8 ）。</div><div class="dict-line">τόπον ἀπολογίας λ.（τόπος SG5117 二C.） 得 機會分訴， 徒25:16 。</div><div class="dict-line">λ. τι μετὰ εὐχαριστίας感謝著 領受 ， 提前4:4 。</div><div class="dict-line">τὶ ἔχεις ὃ οὐκ ἔλαβες你有什麼不是 領受 的呢？ 林前4:7 。</div><div class="dict-line">用於刑罰，λ. περισσότερον κρίμα要 受 更重的刑罰， 太23:14 公認經文；</div><div class="dict-line">可12:40 路20:47 ;參 雅3:1 。</div><div class="dict-line">οἱ ἀνθεστηκότες ἑαυτοῖς κρίμα λήμψονται 抗拒的必自 取 刑罰， 羅13:2 。</div><div class="dict-line">πεῖραν τινος λ.成為熟悉，經驗，為某事 受 苦，μαστίγων πεῖραν λ. 戲弄， 來11:36 ，（此片語與29節的意義不同，見一H.上）。</div><div class="dict-line">並且是代替被動的結構：οἰκοδομὴν λ.被造就， 林前14:5 。</div><div class="dict-line">περιτομὴν 受 割禮， 約7:23 。</div><div class="dict-line">τὸ χάραγμα 受了 印記， 啟14:9,11 19:20 20:4 。</div><div class="dict-line">καταλλαγήν 和好， 羅5:11 。</div><div class="dict-line">ὑπομνησίν τινος 想到 ， 提後1:5 ；</div><div class="dict-line">λήθην τινός λ.忘記某事， 彼後1:9 ；</div><div class="dict-line">ἀρχὴν λ.開始， 來2:3 。</div><div class="dict-line">λ. τι ἀπό τινος 從某人 接受 某物， 約一2:27 3:22 。</div><div class="dict-line">並τὶ παρά τινος（見παρά－ SG3844 甲一C.</div><div class="dict-b">• 2.）， 約10:18 下; 徒2:33 3:5 20:24 雅1:7 約二1:4 啟2:27 。</div><div class="dict-line">λ. τὸ ἱκανὸν παρὰ τοῦ Ἰάσονος 取了 耶孫…的保狀， 徒17:9 （見ἰκανός－ SG2425 一C.）。</div><div class="dict-line">λ. τι ὑπό τινος 被某人給某物， 林後11:24 。</div><div class="dict-line">λ. τι ἔκ τινος 從大量的供應中 接受 某物，ἐκ τοῦ πληρώματος αὐτοῦ ἐλάβομεν χάριν 從他豐滿的恩典裡，我們都 領受 了， 約1:16 。</div><div class="dict-line">λ. ἐξ ἀναστάσεως τοὺς νεκροὺς αὐτῶν（見ἀνάστασις－ SG386 二A.） 得 自己的死人復活， 來11:35 。</div><div class="dict-line"></p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] a prolonged form of a primary verb, which is use only as an alternate in certain tenses; to take (in very many applications, literally and figuratively (properly objective or active, to get hold of; whereas is rather subjective or passive, to have offered to one;
+while is more violent, to seize or remove))</li><li>1) to take</li><li>1a) to take with the hand, lay hold of, any person or thing in order to use it</li><li>1a1) to take up a thing to be carried</li><li>1a2) to take upon one's self</li><li>1b) to take in order to carry away</li><li>1b1) without the notion of violence, i,e to remove, take away</li><li>1c) to take what is one's own, to take to one's self, to make one's own</li><li>1c1) to claim, procure, for one's self 1c1a) to associate with one's self as companion, attendant</li><li>1c2) of that which when taken is not let go, to seize, to lay hold of, apprehend</li><li>1c3) to take by craft (our catch, used of hunters, fisherman, etc.), to circumvent one by fraud</li><li>1c4) to take to one's self, lay hold upon, take possession of, i.e. to appropriate to one's self</li><li>1c5) catch at, reach after, strive to obtain</li><li>1c6) to take a thing due, to collect, gather (tribute)</li><li>1d) to take</li><li>1d1) to admit, receive</li><li>1d2) to receive what is offered</li><li>1d3) not to refuse or reject</li><li>1d4) to receive a person, give him access to one's self,</li><li>1d41) to regard any one's power, rank, external circumstances, and on that account to do some injustice or neglect something</li><li>1e) to take, to choose, select</li><li>1f) to take beginning, to prove anything, to make a trial of, to experience</li><li>2) to receive (what is given), to gain, get, obtain, to get back For Synonyms See entry 5877</li></ul></div>
+</div></details> <details class="ntfold" id="G00740"><summary>G00740 — ἄρτος「麵包」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G00740｜ἄρτος｜ártos｜名詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 麵包</li><li>1a) 一般的</li><li>1b) 獻祭用的</li><li>1c) 主餐用的</li><li>2) 食物</li></ul><div class="dict-restore"><p><strong>按英文補譯（完整沒刪，不是本機中文原條）</strong></p><ul class="dict-plain"><li>1) 麵粉加水混合並烘成的食物。<span class="en-src">food composed of flour mixed with water and baked</span></li><li>1a) 以色列人做成長形或圓餅，厚如拇指、大如盤子，因此是掰開而非切開。<span class="en-src">the Israelites made it in the form of an oblong or round cake, as thick as one's thumb, and as large as a plate or platter hence it was not to be cut but broken</span></li><li>1c) 愛筵及主餐所用的餅。<span class="en-src">of the bread used at the love-feasts and at the Lord's Table</span></li></ul></div><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) food composed of flour mixed with water and baked</li><li>1a) the Israelites made it in the form of an oblong or round cake, as thick as one's thumb, and as large as a plate or platter hence it was not to be cut but broken</li><li>1b) loaves were consecrated to the Lord</li><li>1c) of the bread used at the love-feasts and at the Lord's Table</li><li>2) food of any kind</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【740】ἄρτος</li>
+<li>＜音譯＞ ártos</li>
+<li>＜讀音＞ ar'-tos</li>
+<li>＜詞性＞ 名詞</li>
+<li>＜字源＞ [字源] from ; bread (as raised) or a loaf</li>
+<li>＜欽定本用法＞ bread 72, loaf 23, shewbread + 4286 + 3588 4; 99</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>00740 ἄρτος, ου, ὁ 名詞 「 糧食 ， 餅 」。</div><div class="dict-h"><strong>一、</strong>字義和明確的用法：指餅作為食物。</div><div class="dict-line">A. 一般用法：「 餅 」或「 一塊 （ 麵包 ）」 太4:4 （ 申8:3 ）; 申14:17,19 15:26,33,34 16:8,9,10 可6:38,44,52 7:27 8:4,5,6,14,16,17 路4:4 （ 申8:3 ）; 路9:13 11:5 約6:5,23,26 21:9 林後9:10 （ 賽55:10 ）。</div><div class="dict-line">反於λίθος 太4:3 和 路4:3 太7:9 路11:11 異版。</div><div class="dict-line">帶水（ 申9:9,18 何2:7 ）。</div><div class="dict-line">家裡父親在開飯時要拿一塊 餅 ，祝謝，擘開並分出去：λαμβάνειν τὸν ἄ., (κατα) κλάσαι τὸν ἄ. 拿起 餅 ，擘開 餅 （ 耶16:7 ） 太14:19 15:36 可6:41 8:19 路9:16 24:30 約6:11 21:13 徒20:11 27:35 。</div><div class="dict-line">參 路24:35 。</div><div class="dict-line">常在旅行時帶著－ 可6:8 路9:3 ;參 太16:5,7 可8:14 。</div><div class="dict-line">帶所有格：指價錢διακοσίων δηναρίων ἄρτοι二十兩銀子的 餅 ， 約6:7 可6:37 。</div><div class="dict-line">ἄρτοι κριθίνοι大麥 餅 （ 士7:13 王下4:42 ） 約6:9,13 。</div><div class="dict-line">B. 指陳設餅ἄρτοι τῆς προθέσεως（ 出40:23 撒上21:6 代上9:32 23:29 代下4:19 參代下13:11 ）。</div><div class="dict-line">供獻的餅 ，字義為 獻與的餅 ， 太12:4 可2:26 路6:4 來9:2 。</div><div class="dict-line">C. 指主餐的餅，照樣在祝謝後擘開來吃， 太26:26 可14:22 路22:19 徒2:42,46 20:7 林前10:16,17 （16節用直接受格是受關係代名詞ὅν 影響，參 創31:16 ）; 林前11:23,26-28 。</div><div class="dict-h"><strong>二、</strong>一般的「 食物 」（因餅是最重要的食物；</div><div class="dict-line">參לֶחֶם，如 賽65:25 ）。</div><div class="dict-line">τερισσεύεσθαι ἄρτων 口糧 有餘，即足夠吃， 路15:17 （參 箴20:13 ）。</div><div class="dict-line">分給飢餓者（ 賽58:7,10 ）。</div><div class="dict-line">ἄ. ἐσθίειν吃 飯 （ 創37:25 撒下12:20 傳9:7 ） 太15:2 可3:20 7:2,5 路14:1 。</div><div class="dict-line">δωρεὰν ἄ. φαγεῖν παρά τινος 白吃人的 飯 ， 帖後3:8 。</div><div class="dict-line">反於τὸν ἑαυτῶν ἄρτον ἐσθίειν吃自己的 飯 ， 帖後3:12 。</div><div class="dict-line">用於苦修的生活方式－μὴ ἐσθίων ἄρτον μήτε πίνων οἶνον不吃 餅 ，不喝酒，即禁食， 路7:33 。</div><div class="dict-line">ἄ. ἐπιούσιος 日用的 飲食 ， 太6:11 路11:3 （見 ἐπιούσιος－ SG1967 ） 。</div><div class="dict-line">τρώγειν τινὸς τὸν ἄ. 同某人吃 飯 ， 約13:18 （參 詩41:9 ）。</div><div class="dict-line">依照猶太人和外邦人普遍的觀念，永遠的極樂是以宴會形式享受的－φάγειν ἄ. ἐν τῇ βασιλείᾳ τοῦ θεοῦ在神國裡吃 飯 ，即分享永遠的極樂或救恩， 路14:15 。</div><div class="dict-line">在約翰福音中ἄ. ἐκ τ. οὐρανοῦ 天上來的 糧 （ 詩78:24 ;參 出16:4 尼9:15 詩105:40 ）是指基督和聖餐中祂的身體， 約6:31,33,41,50,58 ，或僅指基督本身，如ἄ. τῆς ζωῆς 生命的 糧 ， 約6:35,48 ；</div><div class="dict-line">ὁ ἄ. ὁ ζῶν， 約6:51 。</div><div class="dict-line"></p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] from ;
+bread (as raised) or a loaf</li><li>1) food composed of flour mixed with water and baked</li><li>1a) the Israelites made it in the form of an oblong or round cake, as thick as one's thumb, and as large as a plate or platter hence it was not to be cut but broken</li><li>1b) loaves were consecrated to the Lord</li><li>1c) of the bread used at the love-feasts and at the Lord's Table</li><li>2) food of any kind</li></ul></div>
+</div></details> <details class="ntfold" id="G02168"><summary>G02168 — εὐχαριστέω「感激」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G02168｜εὐχαριστέω｜eucharistéō｜動詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 感激, 感覺一定要致謝</li><li>2) 感謝, 表達謝意, 回報謝意</li></ul><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) to be grateful, feel thankful</li><li>2) give thanks</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【2168】εὐχαριστέω</li>
+<li>＜音譯＞ eucharistéō</li>
+<li>＜讀音＞ yoo-khar-is-teh'-o</li>
+<li>＜詞性＞ 動詞</li>
+<li>＜字源＞ 源自 2170 ; TDNT - 9:407,1298; 動詞</li>
+<li>＜欽定本用法＞ give thanks 26, thank 12, be thankful 1; 39</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>02168 εὐχαριστέω 動詞 1不定式εὐχαρίστησα（ηὐχ. 羅1:21 ）；</div><div class="dict-line">1不定式被假3單εὐχαριστήθῃ。</div><div class="dict-h"><strong>一、</strong>「 感激 ， 存感謝的心 」。</div><div class="dict-line">此意可用於某些經文，如 路18:11 羅16:4 。</div><div class="dict-line">但並絕對需要指此意義。</div><div class="dict-line">其中 羅16:4 是新約唯一用來指對人的感激。</div><div class="dict-line">但εὐ.一般的規則是用作對神感謝；</div><div class="dict-line">如意二。</div><div class="dict-h"><strong>二、</strong>「 感謝 ， 答謝 」αὐτῷ他（指耶穌，他用神蹟顯明祂是神）， 路17:16 。</div><div class="dict-line">τῷ θεῷ （μου）（我的）神， 徒28:15 林前14:18 腓1:3 西1:3,12 3:17 門1:4 。</div><div class="dict-line">羅1:21 略去τῷ θεῷ神，因前面已用ὡς θεόν表示；</div><div class="dict-line">帖前5:18 。</div><div class="dict-line">特別指用餐前的祝謝，帶間接受格：τῷ θεῷ神， 徒27:35 羅14:6 。</div><div class="dict-line">獨立用法： 太15:36 26:27 可8:6 14:23 路22:17,19 約6:11,23 林前11:24 。</div><div class="dict-line">περί τινος為某人，因某人， 帖前1:2 ；</div><div class="dict-line">或後接ὅτι因為， 羅1:8 林前1:4,5 帖後1:3 2:13 。</div><div class="dict-line">或ὑπέρ τινος帶人稱所有格，乃因他所作的使人感謝， 林後1:11 弗1:16 。</div><div class="dict-line">ὑπέρ τινος帶事物所有格，為某物感謝， 林前10:30 弗5:20 。</div><div class="dict-line">或ἐπί τινι， 林前1:4 （帶τινί）和後接ὅτι， 路18:11 約11:41 林前1:14 帖前2:13 啟11:17 。</div><div class="dict-line">獨立用法：σὺ εὐχαριστεῖς你 感謝 ， 林前14:17 。</div><div class="dict-line">用於插入之子句中：εὐχαριστῶ τῷ θεῷ 感謝 神， 林前14:18 。</div><div class="dict-line">被動：ἵνα ἐκ πολλῶν προσώπων τὸ εἰς ἡμᾶς χάρισμα διὰ πολλῶν εὐχαριστηθῇ ὑπὲρ ἡμῶν好叫 感謝 因我們由於所蒙的恩而被許多人獻上， 林後1:11 原文（有關εὐ. τι，見上）。</div><div class="dict-line"></p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] from ;
+to be grateful, i.e. (actively) to express gratitude (towards); specially, to say grace at a meal</li><li>1) to be grateful, feel thankful</li><li>2) give thanks</li></ul></div>
+</div></details> <details class="ntfold" id="G03588"><summary>G03588 — ὁ「這」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G03588｜ὁ｜ho｜冠詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 這, 那,</li><li>2) 他, 她, 它</li></ul><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) this, that, these, etc. Only significant renderings other than "the" counted</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【3588】ὁ</li>
+<li>＜音譯＞ ho</li>
+<li>＜讀音＞ ho</li>
+<li>＜詞性＞ 冠詞</li>
+<li>＜字源＞ 源自指示代名詞：「 這 」。因為討論冠詞的使用或省略屬於文法的範圍，本辭典只討論它用法主要特徵。由於作者對文體的看法享有充分的自由，所以很難對冠詞的用法定下明確而嚴格的規則。 甲、冠詞作指示名詞：「 這個 ， 那個 」。 一、詩體的用法：τοῦ γὰρ καὶ γένος ἐσμέν 我們也是 祂 （字義： 這一位的 ）所生的， 徒17:28 。 二、ὁ μὲν…ὁ δέ「 這個 … 那個 」。複數：οἱ μὲν …οἱ δέ 「 有些 … 另一些 」，論及前面的名詞：ἐσχίσθη τὸ πλῆθος …οἱ μὲν ἦσαν σὺν τοῖς Ἰουδαίοις, οἱ δὲ σὺν τοῖς ἀποστόλοις眾人就分了黨， 有 附從猶太人的， 有 附從使徒的， 徒14:4 17:32 28:24 林前7:7 加4:23 腓1:16,17 。或沒有表達以上這種關係：τούς μὲν ἀποστόλους, τοὺς δὲ προφήτας, τοὺς δὲ εὐαγγελιστάς 有 使徒， 有 先知， 有 傳福音的， 弗4:11 。οἱ μὲν…ὁ δέ 那些 … 惟獨 ，※ 來7:5,6,20,21 。οἱ μὲν…ἄλλοι(δέ) 有 … 另有 ，※ 約7:12 。οἱ μὲν ἄλλοι δὲ…ἕτεροι δέ 有 人… 另有 人， 太16:14 。τινὲς…οἱ δέ 有些人 … 還有人 ， 徒17:18 原文。 太26:67 28:17 之οἱ δέ導入另一批人，在此以前全體（不只是第一批人）曾被提及。 三、為指出故事的進展，ὁ δέ, οἱ δέ 但 他 ，但 他們 （字義：「 這位 ， 他們 」）也可不用前置ὁ μέν： 太2:9,14 4:4 9:31 等。ὁ μὲν οὖν於是 他 ， 徒23:18 28:5 。οἱ μὲν οὖν於是 他們 ， 徒1:6 5:41 15:3,30 。 乙、作冠詞：「 這 」。 一、帶名詞： A. 帶總稱名詞或普通名詞，在此（如同在古典希臘文中）冠詞具有雙重含意，即特殊，或個別性的，以及同類性的。 1. 個別性的用法將注意力放在一件事或一個概念上，如已知的，或有更肯定限制的：具獨特類別的事件或人物－ὁ ἥλιος太陽，ἡ σελήνη月亮，ὁ οὐρανός 天，ἡ γῆ 地，ἡ θάλασσα 海，ὁ κόσμος 世界，ἡ κτίσις 創造，ὁ θεός神，ὁ διάβολος 魔鬼，ὁ λόγος道（ 約1:1,14 ），τὸ φῶς 光，ἡ σκοτία 黑暗，ἡ ζωή 生命，ὁ θάνατος 死亡等（但有時冠詞會被省略，特別是當與介系詞用時）。ἐν συναγωγῇ καὶ ἐν τῷ ἱερῶ在會堂和殿裡， 約18:20 。美德，惡行等－ἡ ἀγάπη 愛，ἡ ἀλήθεια 真理，ἡ ἁμαρτία罪，ἡ δικαισσύνη公義，ἡ σοφία智慧等。個別性用法的冠詞置於前面已提過的普通名詞（未帶冠詞者）前：τούς πέντε ἄρτους 這 五個餅， 路9:16 （接在πέντε ἄρτοι五個餅之後， 路9:13 ）。τὸ βιβλίον 這 書， 路4:17 下（接在βιβλίον書之後，17上），τούς μάγους 這些 博士， 太2:7 原文（接在μάγοι之後， 太2:1 ）。 約4:43 （40）; 約12:6 （5）; 約20:1 （ 約19:41 ）; 徒9:17 （11）； 雅2:3 （2）; 啟15:6 （1）。個別性用法的冠詞在特定情況下，也置於一普通名詞前，以特別強調它在同類中是唯一或顯而易見的：τῷ ὑπηρέτῃ給執事（看守會堂的） 路4:20 原文。εἰς τὸν νιπτῆρα在 這 盆裡（指放在該處為此用處的） 約13:5 。ἰδοὺ ὁ ἄνθρ.你們看 這個人 （不幸的，可憐的） 約19:5 。ἐκ τῆς παιδίσκης是（有名的）使女或ἐλευθέρας自主婦人（夏甲和撒拉） 加4:22,23 。τόν σῖτον麥子， 徒27:38 。ἐν τῇ ἐπιστολῇ在信上，※ 林前5:9 （見ἐπιστολή）。τὸ ὄρος（附近的）這山， 太5:1 8:1 14:23 可3:13 6:46 路6:12 9:28 等；ἡ πεισμονή 這 （樣的）勸導， 加5:8 。ἡ μαρτυρία 這 （必須的）見證， 約5:36 。冠詞承接了κατ᾽ ἐξοχήν「出類拔萃」的觀念：ὁ ἐρχομενος 那 將要來的，指彌賽亞， 太11:3 路7:19 。ὁ πορφήτης 那 先知， 約1:21,25 7:40 。ὁ διδάσκαλος τ. Ἰσραὴλ 以色列人的那先生， 約3:10 。帶事物：ἡ κρίσις（末後的）審判， 太12:41 。ἡ ἡμέρα 那 日子， 林前3:13 來10:25 。ἡ σωτηρία指基督徒在這時代結束時的救恩， 羅13:11 。 2. 其同類性用法：將該類型典型的個體獨立出來，而非該類型本身：ὁ ἀγαθὸς ἄνθρωπος 善人， 太12:35 。κοινοῖ τὸν ἄνθρωπον污穢人， 太15:11 。ὥσπερ ὁ ἐθνικός 像外邦人， 太18:17 。ὁ ἐργάτης工人， 路10:7 。 ἐγίνωσκεν τί ἦν ἐν τῷ ἀνθρώπῳ祂知道人心裡所存的， 約2:25 。τὰ σημεῖα τοῦ ἀποστόλου使徒的憑據， 林後12:12 。ὁ κληρονόμος承受產業的， 加4:1 。亦用於比喻和寓言中－ὁ οἰκοδεσπότης家主， 太24:43 。參 約10:11 下， 約10:12 。 B. 冠詞與個別的人名同用時有多種變化；一般規則中，帶冠詞的人名指明這人是認識的人，不帶冠詞則僅表示提到他。不過，這規則還需加上相當的附帶條件；現代希臘文中有個毫無疑問的趨勢，就是每個名詞都有冠詞。抄本的傳統也有相當程度的變化。在福音書中，冠詞通常與Ἰησοῦς耶穌這名字同時出現；但當Ἰ.伴著帶有冠詞的同位語時，該冠詞則被省略：Ἰ. ὁ Γαλιλαῖος 那 加利利人耶穌， 太26:69 ；Ἰ. ὁ Ναζωραῖος拿撒勒人耶穌， 太26:71 ；Ἰ. ὁ λεγόμενος Χριστός 稱為基督的耶穌， 太27:17,22 。類似的，Μαριὰμ ἡ μήτηρ τοῦ Ἰ.耶穌的母親馬利亞， 徒1:14 。冠詞：有時也置於無變格之人名的斜格之前，似乎為表明其格。但在此亦難以定出一明確而嚴格的規則來。 C. 冠詞：照慣例也與國名同時出現：較少與城名出現：帶Ἰερουσαλήμ或Ἱεροσόλυμα耶路撒冷時，冠詞被省略（見 SG2414 ）；除非該名字有修飾語時才必須有冠詞－ἡ νῦν Ἰ.現在的耶路撒冷， 加4:25 ，ἡ ἄνω Ἰ.在上的耶路撒冷， 加4:26 ；ἡ καινὴ Ἰ.新耶路撒冷， 啟3:12 。但既使有修飾詞是跟在後面的；仍會缺少冠詞－ 來12:22 。河流的名稱有冠詞：ὁ Ἰορδάνης約但河，ὁ Εὐφράτης幼發拉底河。同此，海的名稱有冠詞：ὁ Ἀδρίας亞底亞海， 徒27:27 。 D. 冠詞加在伴有所有格代名詞（μοῦ, σοῦ, ἡμῶν, ὑμῶν, αὐτοῦ, ἑαυτοῦ, αὐτῶν）之名詞前面： 太1:21,25 5:45 6:10-12 12:49 可9:17 路6:27 10:7 16:6 羅4:19 6:6 ;及其他多處。（僅少數有省略： 太19:28 路1:72 2:32 林後8:23 雅5:20 等）。 E. 當名詞隨伴著所有格代名詞ἐμός, σός, ἡμέτερος, ὑμέτερος時，名詞必定有冠詞，而代名詞多數置於冠詞和名詞之間： 太18:20 可8:38 路9:26 徒26:5 羅3:7 及多處。但約翰福音書中少見（ 約4:42 5:47 7:16 ）。他較喜歡在名詞之後重覆其冠詞並帶同冠詞的所有格－ἡ κρίσις ἡ ἐμή 我的審判， 約5:30 ;參 約7:6 17:17 約一1:3 等。 F. 當形容詞（或分詞）修飾有冠詞的名詞時，它或置於冠詞和名詞之間：ἡ ἀγαθὴ μερίς 那 上好的福份， 路10:42 。τὸ ἄγιον πνεῦμα聖靈， 路12:10 徒1:8 。ἡ δικαία κρίσις公義的判斷，※ 約7:24 及其他多處，或在名詞之後而重覆冠詞；τὸ πνεῦμα τὸ ἅγιον聖靈， 可3:29 約14:26 徒1:16 來3:7 9:8 10:15 。ἡ ζωὴ ἡ αἰώνιος永遠的生命， 約一1:2 2:25 。τὴν πύλην τὴν σιδηρᾶν 鐵門， 徒12:10 。但少見沒有冠詞的形容詞置立於有冠詞的名詞之前：ἀκατακαλύπτῳ τῇ κεφαλῇ 不蒙著頭， 林前11:5 。εἶπεν μεγάλῃ τῇ φωνῇ 大聲說， 徒14:10 異版；參 徒26:24 。κοιναῖς ταῖς χερσίν俗污的手，※ 可7:5 異版。雙重修飾語：τὸ πῦρ τὸ αἰώνιον τὸ ἡτοιμασμένον τῷ διαβόλῳ 為魔鬼所預備的永火裡去， 太25:41 。τὸ θυσιαστήριον τὸ χρυσοῦν τὸ ἐνώπιον τοῦ θρόνου寶座前的金壇上， 啟8:3 9:13 。ἡ πόρνη ἡ μεγάλη ἡ καθημένη 坐在…的大淫婦， 啟17:1 。 可5:36 τὸν λόγον λαλούμενον可能是錯誤的拼法（異版為τὸν λαλ.，另一異版為τοῦτον τὸν λ.不帶λαλούμενον ）。帶冠詞的ὅλος－ SG3650 ，πᾶς－ SG3956 ，πολύς－ SG4183 各見該字。 G. 如E.中的所有格代名詞和F.中形容詞一樣外，其他能修飾名詞的措辭也具有同樣用法：ἡ κατ᾽ ἐκλογὴν πρόθεσις按揀選的定旨，※ 羅9:11 。ἡ παρ᾽ ἐμοῦ διαθήκη我 這 方面的約，※ 羅11:27 。ὁ λόγος ὁ τοῦ σταυροῦ十字架的道理， 林前1:18 。ἡ ἐντολὴ ἡ εἰς ζωήν叫人活的誡命， 羅7:10 。ἡ πίστις ὑμῶν ἡ πρὸς τὸν θεόν你們向神的信心， 帖前1:8 。ἡ διακονία ἡ εἰς τοὺς ἀγίους 供應聖徒的事上，⊙ 林後8:4 。 H. 當一個與屬於名詞的指示代名詞（οὖτος, ἐκεῖνος）置於名詞之前或後時，這名詞之前須有冠詞：如οὖτος ὁ ἄνθρωπος 這 個人， 路14:30 約9:24 。οὗτος ὁ λαός 這 百姓， 可7:6 。οὗτος ὁ υἱός μου我 這 個兒子， 路15:24 。οὗτος ὁ τελώνης 這 個稅吏， 路18:11 及其他多處。ὁ ἄνθρωπος οὗτος 這 個人， 可14:71 路2:25 23:4,14,47 。ὁ λαὸς οὗτος 這 百姓， 太15:8 。 ὁ υἱός σου οὗτος 你 這 個兒子， 路15:30 及其他多處。ἐκείνη ἡ ἡμέρα 那 日， 太7:22 22:46 。ἐκ. ἡ ὥρα 那 時候， 太10:19 18:1 26:55 。ἐκ. ὁ καιρός 那 時， 太11:25 12:1 14:1 。ἐκ. ὁ πλάνος 那 誘惑人的， 太27:63 及其他多處。ἡ οἰκία ἐκείνη 那 房子， 太7:25,27 。ἡ ὥρα ἐκ. 那 時， 太8:13 9:22 ；ἡ γῆ ἐκ. 那 地方， 太9:26,31 ；ἡ ἡμέρα ἐκ.當 那 一天， 太13:1 。ὁ ἀγρὸς ἐκ. 那 地， 太13:44 及其他多處。ὁ αὐτός見αὐτός－ SG846 四。 I. 當冠詞置於名詞主格前時，可使它成為呼格：ναί, ὁ πατήρ父啊！是的， 太11:26 。τὸ κοράσιον, ἔγειρε閨女…你起來， 可5:41 。參 太7:23 27:29 異版; 路8:54 11:39 18:11,13 約19:3 及其他多處。 二、形容詞加上冠詞而成為實名詞： A. ὁ πονηρός 那 惡者， 弗6:16 。οἱ σοφοί 有智慧的， 林前1:27 。οἱ ἄγιοι, οἱ πολλοί 群眾等。相似者，中性：τὸ Κρυπτόν暗中的事， 太6:4 。τὸ ἄγιον 聖物， 太7:6 。τὸ μέσον在當中的， 可3:3 。τὸ θνητόν 這 必死的， 林後5:4 。τὰ ἀδύνατα 不能的事， 路18:27 。τὸ ἔλαττον位份小的， 來7:7 。後可接所有格－τὰ ἀγαθά σου你的美物，※ 路16:25 。τὸ μωρὸν, τὸ ἀσθενὲς τοῦ θεοῦ 神的愚拙…神的軟弱， 林前1:25 ;參 林前1:27,28 。τὸ γνωστὸν τοῦ θεοῦ 神之事所能知的，※ 羅1:19 。τὰ ἀόρατα τοῦ θεοῦ神那看不見的事，⊙ 羅1:20 。τὸ ἀδύνατον τοῦ νόμου律法…有所不能行的， 羅8:3 。τὰ κρυπτὰ τῆς αἰσχύνης 暗昧可恥的事， 林後4:2 。 B. 屬性形容詞修飾的名詞通常若被省略，它就具實名詞的意義，因而帶有冠詞：ἡ περίχωρος全周圍地區的人，※ 太3:5 ；ἡ ξηρά陸地（γῆ地） 太23:15 。ἡ ἀριστερά, ἡ δεξιά左的…右的（要意會χείρ手） 太6:3 。ἡ ἐπιοῦσα第二（要意會ἡμέρα天） 徒16:11 。ἡ ἔρημος曠野（要意會χώρα地區） 太11:7 。 C. 帶冠詞的中性形容詞可具抽象名詞的意義：τὸ χρηστὸν τοῦ θεοῦ神的恩慈， 羅2:4 τὸ δυνατόν權能， 羅9:22 。τό σύμφορον益處， 林前7:35 。τὸ γνήσιον真實性， 林後8:8 。τὸ ἐπιεικές 謙讓， 腓4:5 等。 D. 如古典希臘文，冠詞帶數字表明部份已經知道的數目是被提及過的：οἱ ἐννέα 那 九個， 路17:17 。參 路15:4 太18:12,13 。οἱ δέκα 那 十個（門徒）， 太20:24 可10:41 。οἱ πέντε…ὁ εἷς…ὁ ἄλλος五位…一位…另一位，⊙ 啟17:10 。 三、帶冠詞的分詞含有－ A. 實名詞的意義ὁ πειράζων 那 試探人的， 太4:3 帖前3:5 。ὁ βαπτίζων施洗的， 可6:14 。ὁ σπείρων一個撒種的， 太13:3 路8:5 。ὁ ὀλεθρεύων 那 滅命的，⊙ 來11:28 。τὸ ὀφειλόμενον 所欠的債， 太18:30,34 。τό αὐλούμενον 所吹…的，※ 林前14:7 。τὸ λαλούμενον所說的，9節。τὰ γινόμενα 所發生的…事，⊙ 路9:7 。τὰ ἐρχόμενα 將來的事， 約16:13 。τὰ ἐξουθενημένα 被人厭惡的， 林前1:28 。τὰ ὑπάρχοντα財物（見ὑπάρχω－ SG5224 一）。在英文用法中，許多中性分詞是由關係子句所取代，如下文B.。 B. 關係子句的意義ὁ δεχόμενος ὑμᾶς接待你們的， 太10:40 。τῷ τύπτοντί σε有人打你， 路6:29 。ὁ ἐμὲ μισῶν恨我的， 約15:23 。οὐδὲ γὰρ ὄνομά ἐστιν ἕτερον τὸ δεδομένον (ὃ δέδοται) 因為…沒有賜下別的名（所被賜下的）， 徒4:12 。τινές εἰσιν οἱ ταράσσοντες ὑμᾶς有些攪擾你們的人，⊙ 加1:7 。參 路7:32 18:9 約12:12 西2:8 彼前1:7 約二1:7 猶1:4 等。如此，特別是在πᾶς之後：πᾶς ὁ ὀργιζόμενός凡…動怒的， 太5:22 。πᾶς ὁ κρίνων一切論斷人的人，※ 羅2:1 等。在μακάριος福之後， 太5:4,6,10 。在οὐαὶ ὑμῖν對你們來說，有禍了， 路6:25 （原文）。 四、帶中性冠詞的不定詞用法： A. 代替名詞：τὸ (ἀνίπτοις χερσὶν) φαγεῖν （不洗手）吃飯， 太15:20 。τὸ (ἐκ νεκρῶν) ἀναστῆναι（從死人中）復活，⊙ 可9:10 。τὸ ἀγαπᾶν愛， 可12:33 ；參 羅13:8 。τὸ ποιῆσαι, τὸ ἐπιτελέσαι作，完成，⊙ 林後8:11 。τὸ καθίσαι坐。 太20:23 。τὸ θέλειν立志， 羅7:18 林後8:10 。－經常與介詞同用ἀντὶ τοῦ, διὰ τό, διὰ τοῦ, ἐκ τοῦ, ἐν τῷ, ἔνκεν τοῦ, ἔως τοῦ, μετὰ τό, πρὸ τοῦ, πρὸς τό等等。 B. 不帶介詞的帶冠詞的不定詞所有格，是特別的頻繁，不定詞這種的用法在路加和保羅是特別的普遍，而在馬太和馬可卻是相反，其他的作者更是罕有，所有格： 1. 依賴支配所有格的字眼：ἄξιον值得，※ 林前16:4 （參ἄξιος－ SG514 一C.）。ἐξαπορηθῆναι τοῦ ζῆν對活命都絕望， 林後1:8 （原文）。ἔλαχε τοῦ θυμιᾶσαι抽中了籤…燒香，⊙ 路1:9 ，（參 撒上14:47 異版Σαοὺλ ἔλαχεν τοῦ βασιλεύειν掃羅勢掌…國權）。 2. 依賴名詞：ὁ χρόνος τοῦ τεκεῖν 產期到了， 路1:57 。ἐπλήσθησαν αἱ ἡμέραι τοῦ τεκεῖν αὐτήν生產的日子到了，※ 路2:6 。ἐξουσία τοῦ πατεῖν權柄，可以踐踏， 路10:19 。εὐκαιρίαν τοῦ παραδοῦναι 機會…交 路22:6 。ἐλπὶς τοῦ σῴζεσθαι得救的指望， 徒27:20 ；τοῦ μετέχειν分享的，※ 林前9:10 。ἐπιποθία τοῦ ἐλθεῖν切心想望到， 羅15:23 。χρείαν ἔχειν τοῦ διδάσκειν你們竟還需要…教，⊙ 來5:12 。καιρὸς τοῦ ἄρξασθαι時候到了， 彼前4:17 。τ. ἐνέργειαν τοῦ δύνασθαι運用自己的大能（使祂能夠的大能），⊙ 腓3:21 。ἡ προθυμία τοῦ θέλειν 願意…的心，⊙ 林後8:11 。 3. 某些時候，它與名詞的連繫非常的鬆散，當轉移至表示結果的含意時是不容質疑的：ἐπλήσθησαν ἡμέραι ὀκτὼ τοῦ περιτεμεῖν αὐτὸν 滿了八天，就給孩子（他）行割禮， 路2:21 。ὀφειλέται …τοῦ κατὰ σάρκα ζῆν欠…債（字義：欠債的）…隨著肉體而活，⊙ 羅8:12 。εἰς ἀκαθαρσίαν τοῦ ἀτιμάζεσθαι污穢的事…玷辱， 羅1:24 。ὀφθαλμοὺς τοῦ μὴ βλέπειν不能看的眼，※ 羅11:8 。 τὴν ἔκβασιν τοῦ δύνασθαι ὑπενεγκεῖν 一條出路，叫你們能忍受得住， 林前10:13 。 4. 在妨礙，停止等這兩個動詞後面帶不定詞，帶τοῦ μή：καταπαύειν攔住， 徒14:18 。κατέχειν留住， 路4:42 。κρατεῖσθαι蒙蔽了，⊙ 路24:16 。κωλύειν禁止， 徒10:47 。παύειν禁止， 彼前3:10 （ 詩34:15 ）ὑποστέλλεσθαι 避諱， 徒20:20,27 。不帶μή︰ἐγκόπτεσθαι τοῦ ἐλθεῖν被擋阻…到， 羅15:22 。 5. 不定詞的所有格在決定勸勉，命令等的動詞之後（ 代上19:19 ）ἐγένετο γνώμης定意， 徒20:3 。ἐντέλλεσθαι吩咐， 路4:10 （ 詩91:11 ）。ἐπιστέλλειν寫信， 徒15:20 。κατανεύειν招呼， 路5:7 。κρίνειν定規， 徒27:1 。παρακαλεῖν 勸勉21:12 。προσεύχεσθαι禱告， 雅5:17 。τὸ πρόσωπον στηρίζειν定意（面）向， 路9:51 。συντίθεσθαι約定， 徒23:20 。 6. 帶τοῦ和τοῦ μή的不定詞具有最終（目的）的意義是十分清楚的：ἐξῆλθεν ὁ σπείρων τοῦ σπείρειν，有一個撒種的出去撒種， 太13:3 。ζητεῖν τοῦ ἀπολέσαι＝ἵνα ἀπολέσῃ 尋找…要除滅＝為了要除滅， 太2:13 。τοῦ δοῦναι γνῶσιν賜給知識， 路1:77 （原文）。τοῦ κατευθῦναι τοὺς πόδας 引導…腳，⊙ 路1:79 。τοῦ σινιάσαι篩， 路22:31 。τοῦ μηκέτι δουλεύειν不再…做奴僕，※ 羅6:6 。τοῦ ποιῆσαι αὐτά行這一切的事， 加3:10 （原文）。τοῦ γνῶναι αὐτόν認識他（基督）， 腓3:10 。參 太3:13 11:1 24:45 路2:24,27 8:5 24:29 徒3:2 20:30 26:18 來10:7 （ 詩40:8 ）; 來11:5 。 7. 接連而來的意義（結果），也同6.上文。μετεμελήθητε τοῦ πιστεῦσαι αὐτῷ你們…懊悔（改變你們的心意）去信祂， 太21:32 。τοῦ μὴ εἶναι αὐτὴν μοιχαλίδα（他）也不是淫婦， 羅7:3 。τοῦ ποιεῖν τὰ βρέφη ἔκθετα丟棄嬰孩， 徒7:19 。參 徒3:12 10:25 。 五、冠詞與介詞語句同用τῆς ἐκκλησίας τῆς ἐν Κεγχρεαῖς堅革哩教會， 羅16:1 。τοῖς ἐν τῇ οἰκίᾳ所有在家裡的人，※ 太5:15 。πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς我們在天上的父， 太6:9 。οἱ ἀπὸ τῆς Ἰταλίας從義大利來的人， 來13:24 。οἱ ἐν Χριστῷ Ἰησοῦ在基督耶穌裡的人， 羅8:1 。οἱ ἐξ ἐριθείας 那些自私自利…的人，⊙ 羅2:8 。οἱ ἐκ νόμου屬於律法的人， 羅4:14 ;參 羅4:16 。οἱ ἐκ τῆς Καίσαρος οἰκίας該撒家裡的人， 腓4:22 。οἱ ἐξ εὐωνύμων那左邊的人， 太25:41 。οἱ παρ᾽ αὐτοῦ 那些和他在一起的人，⊙ 可3:21 。οἱ μετ᾽ αὐτοῦ跟他在一起的人，⊙ 太12:3 。οἱ περὶ αὐτόν 那些跟著他的，※ 可4:10 路22:49 等。中性－τὰ ἀπὸ τοῦ πλοίου船上的東西， 徒27:44 。τὰ περὶ τινος關於某人的事， 路24:19,27 徒24:10 腓1:27 。τὰ περὶ τινα 某人的事， 腓2:23 。τὰ κατ᾽ ἐμέ我的事情， 弗6:21 西4:7 ；我所遭遇的事， 腓1:12 。τὰ κατὰ τὸν νόμον照律法應辦的事，※ 路2:39 。τὸ ἐξ ὑμῶν 其在你們的，※ 羅12:18 。τὰ πρὸς τὸν θεόν在神的事上， 羅15:17 來2:17 5:1 。τὰ παρ᾽ αὐτῶν他們所供給的， 路10:7 。 六、帶副詞或作副詞的語句：τὸ ἔμπροσθεν前頭， 路19:4 。τὸ ἔξωθεν外面， 太23:25 。τὸ πέραν那邊， 太8:18,28 。τὰ ἄνω上頭的， 約8:23 西3:1,2 。τὰ κάτω下頭的， 約8:23 。τὰ ὀπίσω後面的， 可13:16 。τὰ ὧδε 這裡的事， 西4:9 。ὁ πλησίον鄰舍， 太5:43 。οἱ καθεξῆς後繼的，※ 徒3:24 。τὸ κατὰ σάρκα按肉體說， 羅9:5 。τὸ ἐκ μέρους這部份的，⊙ 林前13:10 。特別指明時間－τό, τὰ νῦν見νῦν－ SG3568 三。τὸ πάλιν再， 林後13:2 。τὸ λοιπόν從此以後， 林前7:29 腓3:1 。τὸ πρῶτον先前，※ 約10:40 12:16 19:39 。τὸ πρότερον 原先， 約6:62 加4:13 。τὸ καθ᾽ ἡμέραν 每天， 路11:3 。τὸ πλεῖστον至多， 林前14:27 。 七、後接所有格的冠詞表示親屬，物主權或附屬權的關係： Ἰάκωβος ὁ τοῦ Ζεβεδαίου西庇太的兒子雅各， 太10:2 。Μαρία ἡ Ἰακώβου雅各的母親馬利亞， 路24:10 。ἡ τοῦ Οὐρίου烏利亞的妻子， 太1:6 。οἱ Χλόης革來氏家裡的人， 林前1:11 。οἱ Ἀριστοβούλου, οἱ Ναρκίσσου亞利多布家裡的人，拿其數家…的人， 羅16:10,11 。οἱ αὐτοῦ 屬乎他的人， 徒16:33 。οἱ τοῦ Χριστοῦ 那些屬基督的， 林前15:23 加5:24 。Καισαρείας ἡ Φιλίππου 該撒利亞腓立比，即屬於腓立的城， 可8:27 。τό, τά, τινος某人的東西，事情，情況，τὰ τοῦ θεοῦ, τῶν ἀνθρώπων 神的事，人的事， 太16:23 22:21 可8:33 ;參 林前2:11 。τὰ τῆς σαρκός, τοῦ πνεύματος肉體的事，聖靈的事， 羅8:5 ;參 羅14:19 林前7:33,34 13:11 。τὰ ὑμῶν你們的， 林後12:14 。τὰ τῆς ἀσθενείας μου我軟弱的事， 林後11:30 。τὰ τοῦ νόμου律法上的事， 羅2:14 。τό τῆς συκῆς無花果樹上所行的事， 太21:21 ；參 太8:33 。τὰ ἑαυτῆς自己的益處， 林前13:5 ;參 腓2:4,21 。τὸ τῆς παροιμίας 俗語所說的，⊙ 彼後2:22 。ἐν τοῖς τοῦ πατρός μου在我父的家，或我父的事， 路2:49 （ 斯7:9 伯18:19 ）。 太20:15 例入此處。亦見ἐμός－ SG1699 二。 八、中性冠詞置於： A. 整個句子或子句之前：τὸ οὐ φονεύσεις, οὐ μοιχεύσεις κτλ.不可殺人，不可姦淫（引自十誡） 太19:18 羅13:9 。τό καὶ μετὰ ἀνόμων ἐλογίσθη他和不法者同列（引自 賽53:12 ），※ 路22:37 。參 加5:14 。 τὸ Εἰ δύνῃ就你的話「你若能」來說， 可9:23 。同此，在間接問句之前：τὸ τί ἂν θέλοι καλεῖσθαι αὐτό問他要叫這孩子什麼名字， 路1:62 。 τὸ τίς ἂν εἴη μείζων αὐτῶν在他們當中誰將最大， 路9:46 。τὸ πῶς δεῖ ὑμᾶς περιπατεῖν你們…應該怎樣行事為人， 帖前4:1 。參 路19:48 22:2,4,23,24 徒4:21 22:30 羅8:26 。 B. 置於一個引自前文而照原樣敘述的單字之前：τὸ ἀνέβη᾽「他升上」這句話，⊙ 弗4:9 。τὸ ἔτι ἅπαξ᾽「下一次」這句話，⊙ 來12:27 。τὸ Ἅγάρ᾽這「夏甲」二字， 加4:25 。 九、其他值得注意的冠詞用法： A. 縮略用法（讓句子的某帶冠詞的部份，可由上下文來判知被省略的部份）：ὁ τὰ δύο那兩（千）的，即ὁ τὰ. δύο τάλαντα λαβών那領兩千兩銀子的， 太25:17 ;參 太25:22 。τῷ τὸν φόρον向誰上稅， 羅13:7 。ὁ τὸ πολύ, ὀλίγον多（收）的，少（收）的， 林後8:15 （根據 出16:18 ）。 B. Σαῦλος, ὁ καὶ Παῦλος掃羅，也就是保羅，※ 徒13:9 ；見καί－ SG2532 乙八。 C. 陰性冠詞亦出現在以下之特別用法中：ἡ οὐαί（＝ἡ θλίψις或ἡ πληγή）第一樣災禍（＝患難或災禍） 啟9:12 11:14 。相似者－ὁ Ἀμήν那為阿們的（編按：此為陽性冠詞，應為耶穌的別名之故，見 SG281 四）， 啟3:14 。 十、一個冠詞可以同時應用於多個由καί所連接的名詞： A. 當不同的字（單數或複數），想藉著一個共用的冠詞拉攏在一起時τοὺς ἀρχιερεῖς καὶ γραμματεῖς祭司長和…文士， 太2:4 ;參 太16:21 可15:1 。ἐν τοῖς προφήταις κ. ψαλμοῖς 先知的書和詩篇上， 路24:44 。τῇ Ἰουδαίᾳ καὶ Σαμαρείᾳ 猶太…和撒瑪利亞， 徒1:8 ;參 徒8:1 路5:17 等。甚至不同性別的名詞也可用這方式連接－κατὰ τὰ ἐντάλματα καὶ διδασκαλίας 照著…命令和教訓， 西2:22 。參 路1:6 。εἰς τὰς ὁδοὺς καὶ φραγμούς到路上和籬笆， 路14:23 。 B. 當同一個人具有超過一個屬性時：πρὸς τὸν πατέρα μου καὶ πατέρα ὑμῶν 我的父，也是你們的父， 約20:17 。ὁ θεὸς καὶ πατὴρ τοῦ κυρίου Ἰ. 神，主耶穌的父， 羅15:6 原文; 林後1:3 11:31 弗1:3 彼前1:3 。ὁ θεὸς καὶ πατὴρ (ἡμῶν)我們…的父神， 弗5:20 腓4:20 帖前1:3 3:11,13 。指基督：τοῦ κυρίου ἡμῶν καὶ σωτῆρος我們的主，救主，※ 彼後1:11 ;參 彼後2:20 3:18 。τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν 我們的至大神，救主，※ 多2:13 。 C. 反之，當提及兩個不同的人，冠詞須重覆：ὁ φυτεύων καὶ ὁ ποτίζων栽種的和澆灌的， 林前3:8 。ὁ βασιλεύς καὶ ὁ ἡγεμών王和巡撫， 徒26:30 。 十一、在一個確定的陳述中，當一個所有格名詞依附於另一個名詞時，通常它或具有兩個冠詞或完全沒有：τὸ πνεῦμα τοῦ θεοῦ神的靈， 林前3:16 ；πνεῦμα θεοῦ神的靈， 羅8:9 。ὁ λόγος τοῦ θεοῦ神的道， 林後2:17 ；λόγοςθεοῦ神的道， 帖前2:13 。ἡ ἡμέρα τοῦ κυρίου主的日子， 帖後2:2 ；ἡμ. κ.主的日子， 帖前5:2 。ὁ υἱὸς τοῦ ἀνθρώπου人子， 太8:20 ；υἱ. ἀ.人子， 來2:6 。ἡ ἀνάστασις τῶν νεκρῶν 死人復活， 太22:31 ；ἀ. ν. 死人復活， 徒23:6 。κοιλία τῆς μητρός母腹， 約3:4 ；κ. μ.母胎，※ 徒19:12 。</li>
+<li>＜欽定本用法＞ which 413, who 79, the things 11, the son 8, misc 32; 543</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>03588 ὁ, ἡ, τό 複數οἱ, αἱ, τά　冠詞 源自指示代名詞：「 這 」。</div><div class="dict-line">因為討論冠詞的使用或省略屬於文法的範圍，本辭典只討論它用法主要特徵。</div><div class="dict-line">由於作者對文體的看法享有充分的自由，所以很難對冠詞的用法定下明確而嚴格的規則。</div><div class="dict-line">甲、冠詞作指示名詞：「 這個 ， 那個 」。</div><div class="dict-h"><strong>一、</strong>詩體的用法：τοῦ γὰρ καὶ γένος ἐσμέν 我們也是 祂 （字義： 這一位的 ）所生的， 徒17:28 。</div><div class="dict-h"><strong>二、</strong>ὁ μὲν…ὁ δέ「 這個 … 那個 」。</div><div class="dict-line">複數：οἱ μὲν …οἱ δέ 「 有些 … 另一些 」，論及前面的名詞：ἐσχίσθη τὸ πλῆθος …οἱ μὲν ἦσαν σὺν τοῖς Ἰουδαίοις, οἱ δὲ σὺν τοῖς ἀποστόλοις眾人就分了黨， 有 附從猶太人的， 有 附從使徒的， 徒14:4 17:32 28:24 林前7:7 加4:23 腓1:16,17 。</div><div class="dict-line">或沒有表達以上這種關係：τούς μὲν ἀποστόλους, τοὺς δὲ προφήτας, τοὺς δὲ εὐαγγελιστάς 有 使徒， 有 先知， 有 傳福音的， 弗4:11 。</div><div class="dict-line">οἱ μὲν…ὁ δέ 那些 … 惟獨 ，※ 來7:5,6,20,21 。</div><div class="dict-line">οἱ μὲν…ἄλλοι(δέ) 有 … 另有 ，※ 約7:12 。</div><div class="dict-line">οἱ μὲν ἄλλοι δὲ…ἕτεροι δέ 有 人… 另有 人， 太16:14 。</div><div class="dict-line">τινὲς…οἱ δέ 有些人 … 還有人 ， 徒17:18 原文。</div><div class="dict-line">太26:67 28:17 之οἱ δέ導入另一批人，在此以前全體（不只是第一批人）曾被提及。</div><div class="dict-h"><strong>三、</strong>為指出故事的進展，ὁ δέ, οἱ δέ 但 他 ，但 他們 （字義：「 這位 ， 他們 」）也可不用前置ὁ μέν： 太2:9,14 4:4 9:31 等。</div><div class="dict-line">ὁ μὲν οὖν於是 他 ， 徒23:18 28:5 。</div><div class="dict-line">οἱ μὲν οὖν於是 他們 ， 徒1:6 5:41 15:3,30 。</div><div class="dict-line">乙、作冠詞：「 這 」。</div><div class="dict-h"><strong>一、</strong>帶名詞： A. 帶總稱名詞或普通名詞，在此（如同在古典希臘文中）冠詞具有雙重含意，即特殊，或個別性的，以及同類性的。</div><div class="dict-b">• 1. 個別性的用法將注意力放在一件事或一個概念上，如已知的，或有更肯定限制的：具獨特類別的事件或人物－ὁ ἥλιος太陽，ἡ σελήνη月亮，ὁ οὐρανός 天，ἡ γῆ 地，ἡ θάλασσα 海，ὁ κόσμος 世界，ἡ κτίσις 創造，ὁ θεός神，ὁ διάβολος 魔鬼，ὁ λόγος道（ 約1:1,14 ），τὸ φῶς 光，ἡ σκοτία 黑暗，ἡ ζωή 生命，ὁ θάνατος 死亡等（但有時冠詞會被省略，特別是當與介系詞用時）。</div><div class="dict-line">ἐν συναγωγῇ καὶ ἐν τῷ ἱερῶ在會堂和殿裡， 約18:20 。</div><div class="dict-line">美德，惡行等－ἡ ἀγάπη 愛，ἡ ἀλήθεια 真理，ἡ ἁμαρτία罪，ἡ δικαισσύνη公義，ἡ σοφία智慧等。</div><div class="dict-line">個別性用法的冠詞置於前面已提過的普通名詞（未帶冠詞者）前：τούς πέντε ἄρτους 這 五個餅， 路9:16 （接在πέντε ἄρτοι五個餅之後， 路9:13 ）。</div><div class="dict-line">τὸ βιβλίον 這 書， 路4:17 下（接在βιβλίον書之後，17上），τούς μάγους 這些 博士， 太2:7 原文（接在μάγοι之後， 太2:1 ）。</div><div class="dict-line">約4:43 （40）; 約12:6 （5）; 約20:1 （ 約19:41 ）; 徒9:17 （11）；</div><div class="dict-line">雅2:3 （2）; 啟15:6 （1）。</div><div class="dict-line">個別性用法的冠詞在特定情況下，也置於一普通名詞前，以特別強調它在同類中是唯一或顯而易見的：τῷ ὑπηρέτῃ給執事（看守會堂的） 路4:20 原文。</div><div class="dict-line">εἰς τὸν νιπτῆρα在 這 盆裡（指放在該處為此用處的） 約13:5 。</div><div class="dict-line">ἰδοὺ ὁ ἄνθρ.你們看 這個人 （不幸的，可憐的） 約19:5 。</div><div class="dict-line">ἐκ τῆς παιδίσκης是（有名的）使女或ἐλευθέρας自主婦人（夏甲和撒拉） 加4:22,23 。</div><div class="dict-line">τόν σῖτον麥子， 徒27:38 。</div><div class="dict-line">ἐν τῇ ἐπιστολῇ在信上，※ 林前5:9 （見ἐπιστολή）。</div><div class="dict-line">τὸ ὄρος（附近的）這山， 太5:1 8:1 14:23 可3:13 6:46 路6:12 9:28 等；</div><div class="dict-line">ἡ πεισμονή 這 （樣的）勸導， 加5:8 。</div><div class="dict-line">ἡ μαρτυρία 這 （必須的）見證， 約5:36 。</div><div class="dict-line">冠詞承接了κατ᾽ ἐξοχήν「出類拔萃」的觀念：ὁ ἐρχομενος 那 將要來的，指彌賽亞， 太11:3 路7:19 。</div><div class="dict-line">ὁ πορφήτης 那 先知， 約1:21,25 7:40 。</div><div class="dict-line">ὁ διδάσκαλος τ. Ἰσραὴλ 以色列人的那先生， 約3:10 。</div><div class="dict-line">帶事物：ἡ κρίσις（末後的）審判， 太12:41 。</div><div class="dict-line">ἡ ἡμέρα 那 日子， 林前3:13 來10:25 。</div><div class="dict-line">ἡ σωτηρία指基督徒在這時代結束時的救恩， 羅13:11 。</div><div class="dict-b">• 2. 其同類性用法：將該類型典型的個體獨立出來，而非該類型本身：ὁ ἀγαθὸς ἄνθρωπος 善人， 太12:35 。</div><div class="dict-line">κοινοῖ τὸν ἄνθρωπον污穢人， 太15:11 。</div><div class="dict-line">ὥσπερ ὁ ἐθνικός 像外邦人， 太18:17 。</div><div class="dict-line">ὁ ἐργάτης工人， 路10:7 。</div><div class="dict-line">ἐγίνωσκεν τί ἦν ἐν τῷ ἀνθρώπῳ祂知道人心裡所存的， 約2:25 。</div><div class="dict-line">τὰ σημεῖα τοῦ ἀποστόλου使徒的憑據， 林後12:12 。</div><div class="dict-line">ὁ κληρονόμος承受產業的， 加4:1 。</div><div class="dict-line">亦用於比喻和寓言中－ὁ οἰκοδεσπότης家主， 太24:43 。</div><div class="dict-line">參 約10:11 下， 約10:12 。</div><div class="dict-line">B. 冠詞與個別的人名同用時有多種變化；</div><div class="dict-line">一般規則中，帶冠詞的人名指明這人是認識的人，不帶冠詞則僅表示提到他。</div><div class="dict-line">不過，這規則還需加上相當的附帶條件；</div><div class="dict-line">現代希臘文中有個毫無疑問的趨勢，就是每個名詞都有冠詞。</div><div class="dict-line">抄本的傳統也有相當程度的變化。</div><div class="dict-line">在福音書中，冠詞通常與Ἰησοῦς耶穌這名字同時出現；</div><div class="dict-line">但當Ἰ.伴著帶有冠詞的同位語時，該冠詞則被省略：Ἰ. ὁ Γαλιλαῖος 那 加利利人耶穌， 太26:69 ；</div><div class="dict-line">Ἰ. ὁ Ναζωραῖος拿撒勒人耶穌， 太26:71 ；</div><div class="dict-line">Ἰ. ὁ λεγόμενος Χριστός 稱為基督的耶穌， 太27:17,22 。</div><div class="dict-line">類似的，Μαριὰμ ἡ μήτηρ τοῦ Ἰ.耶穌的母親馬利亞， 徒1:14 。</div><div class="dict-line">冠詞：有時也置於無變格之人名的斜格之前，似乎為表明其格。</div><div class="dict-line">但在此亦難以定出一明確而嚴格的規則來。</div><div class="dict-line">C. 冠詞：照慣例也與國名同時出現：較少與城名出現：帶Ἰερουσαλήμ或Ἱεροσόλυμα耶路撒冷時，冠詞被省略（見 SG2414 ）；</div><div class="dict-line">除非該名字有修飾語時才必須有冠詞－ἡ νῦν Ἰ.現在的耶路撒冷， 加4:25 ，ἡ ἄνω Ἰ.在上的耶路撒冷， 加4:26 ；</div><div class="dict-line">ἡ καινὴ Ἰ.新耶路撒冷， 啟3:12 。</div><div class="dict-line">但既使有修飾詞是跟在後面的；</div><div class="dict-line">仍會缺少冠詞－ 來12:22 。</div><div class="dict-line">河流的名稱有冠詞：ὁ Ἰορδάνης約但河，ὁ Εὐφράτης幼發拉底河。</div><div class="dict-line">同此，海的名稱有冠詞：ὁ Ἀδρίας亞底亞海， 徒27:27 。</div><div class="dict-line">D. 冠詞加在伴有所有格代名詞（μοῦ, σοῦ, ἡμῶν, ὑμῶν, αὐτοῦ, ἑαυτοῦ, αὐτῶν）之名詞前面： 太1:21,25 5:45 6:10-12 12:49 可9:17 路6:27 10:7 16:6 羅4:19 6:6 ;及其他多處。</div><div class="dict-line">（僅少數有省略： 太19:28 路1:72 2:32 林後8:23 雅5:20 等）。</div><div class="dict-line">E. 當名詞隨伴著所有格代名詞ἐμός, σός, ἡμέτερος, ὑμέτερος時，名詞必定有冠詞，而代名詞多數置於冠詞和名詞之間： 太18:20 可8:38 路9:26 徒26:5 羅3:7 及多處。</div><div class="dict-line">但約翰福音書中少見（ 約4:42 5:47 7:16 ）。</div><div class="dict-line">他較喜歡在名詞之後重覆其冠詞並帶同冠詞的所有格－ἡ κρίσις ἡ ἐμή 我的審判， 約5:30 ;參 約7:6 17:17 約一1:3 等。</div><div class="dict-line">F. 當形容詞（或分詞）修飾有冠詞的名詞時，它或置於冠詞和名詞之間：ἡ ἀγαθὴ μερίς 那 上好的福份， 路10:42 。</div><div class="dict-line">τὸ ἄγιον πνεῦμα聖靈， 路12:10 徒1:8 。</div><div class="dict-line">ἡ δικαία κρίσις公義的判斷，※ 約7:24 及其他多處，或在名詞之後而重覆冠詞；</div><div class="dict-line">τὸ πνεῦμα τὸ ἅγιον聖靈， 可3:29 約14:26 徒1:16 來3:7 9:8 10:15 。</div><div class="dict-line">ἡ ζωὴ ἡ αἰώνιος永遠的生命， 約一1:2 2:25 。</div><div class="dict-line">τὴν πύλην τὴν σιδηρᾶν 鐵門， 徒12:10 。</div><div class="dict-line">但少見沒有冠詞的形容詞置立於有冠詞的名詞之前：ἀκατακαλύπτῳ τῇ κεφαλῇ 不蒙著頭， 林前11:5 。</div><div class="dict-line">εἶπεν μεγάλῃ τῇ φωνῇ 大聲說， 徒14:10 異版；</div><div class="dict-line">參 徒26:24 。</div><div class="dict-line">κοιναῖς ταῖς χερσίν俗污的手，※ 可7:5 異版。</div><div class="dict-line">雙重修飾語：τὸ πῦρ τὸ αἰώνιον τὸ ἡτοιμασμένον τῷ διαβόλῳ 為魔鬼所預備的永火裡去， 太25:41 。</div><div class="dict-line">τὸ θυσιαστήριον τὸ χρυσοῦν τὸ ἐνώπιον τοῦ θρόνου寶座前的金壇上， 啟8:3 9:13 。</div><div class="dict-line">ἡ πόρνη ἡ μεγάλη ἡ καθημένη 坐在…的大淫婦， 啟17:1 。</div><div class="dict-line">可5:36 τὸν λόγον λαλούμενον可能是錯誤的拼法（異版為τὸν λαλ.，另一異版為τοῦτον τὸν λ.不帶λαλούμενον ）。</div><div class="dict-line">帶冠詞的ὅλος－ SG3650 ，πᾶς－ SG3956 ，πολύς－ SG4183 各見該字。</div><div class="dict-line">G. 如E.中的所有格代名詞和F.中形容詞一樣外，其他能修飾名詞的措辭也具有同樣用法：ἡ κατ᾽ ἐκλογὴν πρόθεσις按揀選的定旨，※ 羅9:11 。</div><div class="dict-line">ἡ παρ᾽ ἐμοῦ διαθήκη我 這 方面的約，※ 羅11:27 。</div><div class="dict-line">ὁ λόγος ὁ τοῦ σταυροῦ十字架的道理， 林前1:18 。</div><div class="dict-line">ἡ ἐντολὴ ἡ εἰς ζωήν叫人活的誡命， 羅7:10 。</div><div class="dict-line">ἡ πίστις ὑμῶν ἡ πρὸς τὸν θεόν你們向神的信心， 帖前1:8 。</div><div class="dict-line">ἡ διακονία ἡ εἰς τοὺς ἀγίους 供應聖徒的事上，⊙ 林後8:4 。</div><div class="dict-line">H. 當一個與屬於名詞的指示代名詞（οὖτος, ἐκεῖνος）置於名詞之前或後時，這名詞之前須有冠詞：如οὖτος ὁ ἄνθρωπος 這 個人， 路14:30 約9:24 。</div><div class="dict-line">οὗτος ὁ λαός 這 百姓， 可7:6 。</div><div class="dict-line">οὗτος ὁ υἱός μου我 這 個兒子， 路15:24 。</div><div class="dict-line">οὗτος ὁ τελώνης 這 個稅吏， 路18:11 及其他多處。</div><div class="dict-line">ὁ ἄνθρωπος οὗτος 這 個人， 可14:71 路2:25 23:4,14,47 。</div><div class="dict-line">ὁ λαὸς οὗτος 這 百姓， 太15:8 。</div><div class="dict-line">ὁ υἱός σου οὗτος 你 這 個兒子， 路15:30 及其他多處。</div><div class="dict-line">ἐκείνη ἡ ἡμέρα 那 日， 太7:22 22:46 。</div><div class="dict-line">ἐκ. ἡ ὥρα 那 時候， 太10:19 18:1 26:55 。</div><div class="dict-line">ἐκ. ὁ καιρός 那 時， 太11:25 12:1 14:1 。</div><div class="dict-line">ἐκ. ὁ πλάνος 那 誘惑人的， 太27:63 及其他多處。</div><div class="dict-line">ἡ οἰκία ἐκείνη 那 房子， 太7:25,27 。</div><div class="dict-line">ἡ ὥρα ἐκ. 那 時， 太8:13 9:22 ；</div><div class="dict-line">ἡ γῆ ἐκ. 那 地方， 太9:26,31 ；</div><div class="dict-line">ἡ ἡμέρα ἐκ.當 那 一天， 太13:1 。</div><div class="dict-line">ὁ ἀγρὸς ἐκ. 那 地， 太13:44 及其他多處。</div><div class="dict-line">ὁ αὐτός見αὐτός－ SG846 四。</div><div class="dict-line">I. 當冠詞置於名詞主格前時，可使它成為呼格：ναί, ὁ πατήρ父啊！是的， 太11:26 。</div><div class="dict-line">τὸ κοράσιον, ἔγειρε閨女…你起來， 可5:41 。</div><div class="dict-line">參 太7:23 27:29 異版; 路8:54 11:39 18:11,13 約19:3 及其他多處。</div><div class="dict-h"><strong>二、</strong>形容詞加上冠詞而成為實名詞： A. ὁ πονηρός 那 惡者， 弗6:16 。</div><div class="dict-line">οἱ σοφοί 有智慧的， 林前1:27 。</div><div class="dict-line">οἱ ἄγιοι, οἱ πολλοί 群眾等。</div><div class="dict-line">相似者，中性：τὸ Κρυπτόν暗中的事， 太6:4 。</div><div class="dict-line">τὸ ἄγιον 聖物， 太7:6 。</div><div class="dict-line">τὸ μέσον在當中的， 可3:3 。</div><div class="dict-line">τὸ θνητόν 這 必死的， 林後5:4 。</div><div class="dict-line">τὰ ἀδύνατα 不能的事， 路18:27 。</div><div class="dict-line">τὸ ἔλαττον位份小的， 來7:7 。</div><div class="dict-line">後可接所有格－τὰ ἀγαθά σου你的美物，※ 路16:25 。</div><div class="dict-line">τὸ μωρὸν, τὸ ἀσθενὲς τοῦ θεοῦ 神的愚拙…神的軟弱， 林前1:25 ;參 林前1:27,28 。</div><div class="dict-line">τὸ γνωστὸν τοῦ θεοῦ 神之事所能知的，※ 羅1:19 。</div><div class="dict-line">τὰ ἀόρατα τοῦ θεοῦ神那看不見的事，⊙ 羅1:20 。</div><div class="dict-line">τὸ ἀδύνατον τοῦ νόμου律法…有所不能行的， 羅8:3 。</div><div class="dict-line">τὰ κρυπτὰ τῆς αἰσχύνης 暗昧可恥的事， 林後4:2 。</div><div class="dict-line">B. 屬性形容詞修飾的名詞通常若被省略，它就具實名詞的意義，因而帶有冠詞：ἡ περίχωρος全周圍地區的人，※ 太3:5 ；</div><div class="dict-line">ἡ ξηρά陸地（γῆ地） 太23:15 。</div><div class="dict-line">ἡ ἀριστερά, ἡ δεξιά左的…右的（要意會χείρ手） 太6:3 。</div><div class="dict-line">ἡ ἐπιοῦσα第二（要意會ἡμέρα天） 徒16:11 。</div><div class="dict-line">ἡ ἔρημος曠野（要意會χώρα地區） 太11:7 。</div><div class="dict-line">C. 帶冠詞的中性形容詞可具抽象名詞的意義：τὸ χρηστὸν τοῦ θεοῦ神的恩慈， 羅2:4 τὸ δυνατόν權能， 羅9:22 。</div><div class="dict-line">τό σύμφορον益處， 林前7:35 。</div><div class="dict-line">τὸ γνήσιον真實性， 林後8:8 。</div><div class="dict-line">τὸ ἐπιεικές 謙讓， 腓4:5 等。</div><div class="dict-line">D. 如古典希臘文，冠詞帶數字表明部份已經知道的數目是被提及過的：οἱ ἐννέα 那 九個， 路17:17 。</div><div class="dict-line">參 路15:4 太18:12,13 。</div><div class="dict-line">οἱ δέκα 那 十個（門徒）， 太20:24 可10:41 。</div><div class="dict-line">οἱ πέντε…ὁ εἷς…ὁ ἄλλος五位…一位…另一位，⊙ 啟17:10 。</div><div class="dict-h"><strong>三、</strong>帶冠詞的分詞含有－ A. 實名詞的意義ὁ πειράζων 那 試探人的， 太4:3 帖前3:5 。</div><div class="dict-line">ὁ βαπτίζων施洗的， 可6:14 。</div><div class="dict-line">ὁ σπείρων一個撒種的， 太13:3 路8:5 。</div><div class="dict-line">ὁ ὀλεθρεύων 那 滅命的，⊙ 來11:28 。</div><div class="dict-line">τὸ ὀφειλόμενον 所欠的債， 太18:30,34 。</div><div class="dict-line">τό αὐλούμενον 所吹…的，※ 林前14:7 。</div><div class="dict-line">τὸ λαλούμενον所說的，9節。</div><div class="dict-line">τὰ γινόμενα 所發生的…事，⊙ 路9:7 。</div><div class="dict-line">τὰ ἐρχόμενα 將來的事， 約16:13 。</div><div class="dict-line">τὰ ἐξουθενημένα 被人厭惡的， 林前1:28 。</div><div class="dict-line">τὰ ὑπάρχοντα財物（見ὑπάρχω－ SG5224 一）。</div><div class="dict-line">在英文用法中，許多中性分詞是由關係子句所取代，如下文B.。</div><div class="dict-line">B. 關係子句的意義ὁ δεχόμενος ὑμᾶς接待你們的， 太10:40 。</div><div class="dict-line">τῷ τύπτοντί σε有人打你， 路6:29 。</div><div class="dict-line">ὁ ἐμὲ μισῶν恨我的， 約15:23 。</div><div class="dict-line">οὐδὲ γὰρ ὄνομά ἐστιν ἕτερον τὸ δεδομένον (ὃ δέδοται) 因為…沒有賜下別的名（所被賜下的）， 徒4:12 。</div><div class="dict-line">τινές εἰσιν οἱ ταράσσοντες ὑμᾶς有些攪擾你們的人，⊙ 加1:7 。</div><div class="dict-line">參 路7:32 18:9 約12:12 西2:8 彼前1:7 約二1:7 猶1:4 等。</div><div class="dict-line">如此，特別是在πᾶς之後：πᾶς ὁ ὀργιζόμενός凡…動怒的， 太5:22 。</div><div class="dict-line">πᾶς ὁ κρίνων一切論斷人的人，※ 羅2:1 等。</div><div class="dict-line">在μακάριος福之後， 太5:4,6,10 。</div><div class="dict-line">在οὐαὶ ὑμῖν對你們來說，有禍了， 路6:25 （原文）。</div><div class="dict-h"><strong>四、</strong>帶中性冠詞的不定詞用法： A. 代替名詞：τὸ (ἀνίπτοις χερσὶν) φαγεῖν （不洗手）吃飯， 太15:20 。</div><div class="dict-line">τὸ (ἐκ νεκρῶν) ἀναστῆναι（從死人中）復活，⊙ 可9:10 。</div><div class="dict-line">τὸ ἀγαπᾶν愛， 可12:33 ；</div><div class="dict-line">參 羅13:8 。</div><div class="dict-line">τὸ ποιῆσαι, τὸ ἐπιτελέσαι作，完成，⊙ 林後8:11 。</div><div class="dict-line">τὸ καθίσαι坐。</div><div class="dict-line">太20:23 。</div><div class="dict-line">τὸ θέλειν立志， 羅7:18 林後8:10 。</div><div class="dict-line">－經常與介詞同用ἀντὶ τοῦ, διὰ τό, διὰ τοῦ, ἐκ τοῦ, ἐν τῷ, ἔνκεν τοῦ, ἔως τοῦ, μετὰ τό, πρὸ τοῦ, πρὸς τό等等。</div><div class="dict-line">B. 不帶介詞的帶冠詞的不定詞所有格，是特別的頻繁，不定詞這種的用法在路加和保羅是特別的普遍，而在馬太和馬可卻是相反，其他的作者更是罕有，所有格：</div><div class="dict-b">• 1. 依賴支配所有格的字眼：ἄξιον值得，※ 林前16:4 （參ἄξιος－ SG514 一C.）。</div><div class="dict-line">ἐξαπορηθῆναι τοῦ ζῆν對活命都絕望， 林後1:8 （原文）。</div><div class="dict-line">ἔλαχε τοῦ θυμιᾶσαι抽中了籤…燒香，⊙ 路1:9 ，（參 撒上14:47 異版Σαοὺλ ἔλαχεν τοῦ βασιλεύειν掃羅勢掌…國權）。</div><div class="dict-b">• 2. 依賴名詞：ὁ χρόνος τοῦ τεκεῖν 產期到了， 路1:57 。</div><div class="dict-line">ἐπλήσθησαν αἱ ἡμέραι τοῦ τεκεῖν αὐτήν生產的日子到了，※ 路2:6 。</div><div class="dict-line">ἐξουσία τοῦ πατεῖν權柄，可以踐踏， 路10:19 。</div><div class="dict-line">εὐκαιρίαν τοῦ παραδοῦναι 機會…交 路22:6 。</div><div class="dict-line">ἐλπὶς τοῦ σῴζεσθαι得救的指望， 徒27:20 ；</div><div class="dict-line">τοῦ μετέχειν分享的，※ 林前9:10 。</div><div class="dict-line">ἐπιποθία τοῦ ἐλθεῖν切心想望到， 羅15:23 。</div><div class="dict-line">χρείαν ἔχειν τοῦ διδάσκειν你們竟還需要…教，⊙ 來5:12 。</div><div class="dict-line">καιρὸς τοῦ ἄρξασθαι時候到了， 彼前4:17 。</div><div class="dict-line">τ. ἐνέργειαν τοῦ δύνασθαι運用自己的大能（使祂能夠的大能），⊙ 腓3:21 。</div><div class="dict-line">ἡ προθυμία τοῦ θέλειν 願意…的心，⊙ 林後8:11 。</div><div class="dict-b">• 3. 某些時候，它與名詞的連繫非常的鬆散，當轉移至表示結果的含意時是不容質疑的：ἐπλήσθησαν ἡμέραι ὀκτὼ τοῦ περιτεμεῖν αὐτὸν 滿了八天，就給孩子（他）行割禮， 路2:21 。</div><div class="dict-line">ὀφειλέται …τοῦ κατὰ σάρκα ζῆν欠…債（字義：欠債的）…隨著肉體而活，⊙ 羅8:12 。</div><div class="dict-line">εἰς ἀκαθαρσίαν τοῦ ἀτιμάζεσθαι污穢的事…玷辱， 羅1:24 。</div><div class="dict-line">ὀφθαλμοὺς τοῦ μὴ βλέπειν不能看的眼，※ 羅11:8 。</div><div class="dict-line">τὴν ἔκβασιν τοῦ δύνασθαι ὑπενεγκεῖν 一條出路，叫你們能忍受得住， 林前10:13 。</div><div class="dict-b">• 4. 在妨礙，停止等這兩個動詞後面帶不定詞，帶τοῦ μή：καταπαύειν攔住， 徒14:18 。</div><div class="dict-line">κατέχειν留住， 路4:42 。</div><div class="dict-line">κρατεῖσθαι蒙蔽了，⊙ 路24:16 。</div><div class="dict-line">κωλύειν禁止， 徒10:47 。</div><div class="dict-line">παύειν禁止， 彼前3:10 （ 詩34:15 ）ὑποστέλλεσθαι 避諱， 徒20:20,27 。</div><div class="dict-line">不帶μή︰ἐγκόπτεσθαι τοῦ ἐλθεῖν被擋阻…到， 羅15:22 。</div><div class="dict-b">• 5. 不定詞的所有格在決定勸勉，命令等的動詞之後（ 代上19:19 ）ἐγένετο γνώμης定意， 徒20:3 。</div><div class="dict-line">ἐντέλλεσθαι吩咐， 路4:10 （ 詩91:11 ）。</div><div class="dict-line">ἐπιστέλλειν寫信， 徒15:20 。</div><div class="dict-line">κατανεύειν招呼， 路5:7 。</div><div class="dict-line">κρίνειν定規， 徒27:1 。</div><div class="dict-line">παρακαλεῖν 勸勉21:12 。</div><div class="dict-line">προσεύχεσθαι禱告， 雅5:17 。</div><div class="dict-line">τὸ πρόσωπον στηρίζειν定意（面）向， 路9:51 。</div><div class="dict-line">συντίθεσθαι約定， 徒23:20 。</div><div class="dict-b">• 6. 帶τοῦ和τοῦ μή的不定詞具有最終（目的）的意義是十分清楚的：ἐξῆλθεν ὁ σπείρων τοῦ σπείρειν，有一個撒種的出去撒種， 太13:3 。</div><div class="dict-line">ζητεῖν τοῦ ἀπολέσαι＝ἵνα ἀπολέσῃ 尋找…要除滅＝為了要除滅， 太2:13 。</div><div class="dict-line">τοῦ δοῦναι γνῶσιν賜給知識， 路1:77 （原文）。</div><div class="dict-line">τοῦ κατευθῦναι τοὺς πόδας 引導…腳，⊙ 路1:79 。</div><div class="dict-line">τοῦ σινιάσαι篩， 路22:31 。</div><div class="dict-line">τοῦ μηκέτι δουλεύειν不再…做奴僕，※ 羅6:6 。</div><div class="dict-line">τοῦ ποιῆσαι αὐτά行這一切的事， 加3:10 （原文）。</div><div class="dict-line">τοῦ γνῶναι αὐτόν認識他（基督）， 腓3:10 。</div><div class="dict-line">參 太3:13 11:1 24:45 路2:24,27 8:5 24:29 徒3:2 20:30 26:18 來10:7 （ 詩40:8 ）; 來11:5 。</div><div class="dict-b">• 7. 接連而來的意義（結果），也同</div><div class="dict-b">• 6.上文。</div><div class="dict-line">μετεμελήθητε τοῦ πιστεῦσαι αὐτῷ你們…懊悔（改變你們的心意）去信祂， 太21:32 。</div><div class="dict-line">τοῦ μὴ εἶναι αὐτὴν μοιχαλίδα（他）也不是淫婦， 羅7:3 。</div><div class="dict-line">τοῦ ποιεῖν τὰ βρέφη ἔκθετα丟棄嬰孩， 徒7:19 。</div><div class="dict-line">參 徒3:12 10:25 。</div><div class="dict-h"><strong>五、</strong>冠詞與介詞語句同用τῆς ἐκκλησίας τῆς ἐν Κεγχρεαῖς堅革哩教會， 羅16:1 。</div><div class="dict-line">τοῖς ἐν τῇ οἰκίᾳ所有在家裡的人，※ 太5:15 。</div><div class="dict-line">πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς我們在天上的父， 太6:9 。</div><div class="dict-line">οἱ ἀπὸ τῆς Ἰταλίας從義大利來的人， 來13:24 。</div><div class="dict-line">οἱ ἐν Χριστῷ Ἰησοῦ在基督耶穌裡的人， 羅8:1 。</div><div class="dict-line">οἱ ἐξ ἐριθείας 那些自私自利…的人，⊙ 羅2:8 。</div><div class="dict-line">οἱ ἐκ νόμου屬於律法的人， 羅4:14 ;參 羅4:16 。</div><div class="dict-line">οἱ ἐκ τῆς Καίσαρος οἰκίας該撒家裡的人， 腓4:22 。</div><div class="dict-line">οἱ ἐξ εὐωνύμων那左邊的人， 太25:41 。</div><div class="dict-line">οἱ παρ᾽ αὐτοῦ 那些和他在一起的人，⊙ 可3:21 。</div><div class="dict-line">οἱ μετ᾽ αὐτοῦ跟他在一起的人，⊙ 太12:3 。</div><div class="dict-line">οἱ περὶ αὐτόν 那些跟著他的，※ 可4:10 路22:49 等。</div><div class="dict-line">中性－τὰ ἀπὸ τοῦ πλοίου船上的東西， 徒27:44 。</div><div class="dict-line">τὰ περὶ τινος關於某人的事， 路24:19,27 徒24:10 腓1:27 。</div><div class="dict-line">τὰ περὶ τινα 某人的事， 腓2:23 。</div><div class="dict-line">τὰ κατ᾽ ἐμέ我的事情， 弗6:21 西4:7 ；</div><div class="dict-line">我所遭遇的事， 腓1:12 。</div><div class="dict-line">τὰ κατὰ τὸν νόμον照律法應辦的事，※ 路2:39 。</div><div class="dict-line">τὸ ἐξ ὑμῶν 其在你們的，※ 羅12:18 。</div><div class="dict-line">τὰ πρὸς τὸν θεόν在神的事上， 羅15:17 來2:17 5:1 。</div><div class="dict-line">τὰ παρ᾽ αὐτῶν他們所供給的， 路10:7 。</div><div class="dict-h"><strong>六、</strong>帶副詞或作副詞的語句：τὸ ἔμπροσθεν前頭， 路19:4 。</div><div class="dict-line">τὸ ἔξωθεν外面， 太23:25 。</div><div class="dict-line">τὸ πέραν那邊， 太8:18,28 。</div><div class="dict-line">τὰ ἄνω上頭的， 約8:23 西3:1,2 。</div><div class="dict-line">τὰ κάτω下頭的， 約8:23 。</div><div class="dict-line">τὰ ὀπίσω後面的， 可13:16 。</div><div class="dict-line">τὰ ὧδε 這裡的事， 西4:9 。</div><div class="dict-line">ὁ πλησίον鄰舍， 太5:43 。</div><div class="dict-line">οἱ καθεξῆς後繼的，※ 徒3:24 。</div><div class="dict-line">τὸ κατὰ σάρκα按肉體說， 羅9:5 。</div><div class="dict-line">τὸ ἐκ μέρους這部份的，⊙ 林前13:10 。</div><div class="dict-line">特別指明時間－τό, τὰ νῦν見νῦν－ SG3568 三。</div><div class="dict-line">τὸ πάλιν再， 林後13:2 。</div><div class="dict-line">τὸ λοιπόν從此以後， 林前7:29 腓3:1 。</div><div class="dict-line">τὸ πρῶτον先前，※ 約10:40 12:16 19:39 。</div><div class="dict-line">τὸ πρότερον 原先， 約6:62 加4:13 。</div><div class="dict-line">τὸ καθ᾽ ἡμέραν 每天， 路11:3 。</div><div class="dict-line">τὸ πλεῖστον至多， 林前14:27 。</div><div class="dict-h"><strong>七、</strong>後接所有格的冠詞表示親屬，物主權或附屬權的關係： Ἰάκωβος ὁ τοῦ Ζεβεδαίου西庇太的兒子雅各， 太10:2 。</div><div class="dict-line">Μαρία ἡ Ἰακώβου雅各的母親馬利亞， 路24:10 。</div><div class="dict-line">ἡ τοῦ Οὐρίου烏利亞的妻子， 太1:6 。</div><div class="dict-line">οἱ Χλόης革來氏家裡的人， 林前1:11 。</div><div class="dict-line">οἱ Ἀριστοβούλου, οἱ Ναρκίσσου亞利多布家裡的人，拿其數家…的人， 羅16:10,11 。</div><div class="dict-line">οἱ αὐτοῦ 屬乎他的人， 徒16:33 。</div><div class="dict-line">οἱ τοῦ Χριστοῦ 那些屬基督的， 林前15:23 加5:24 。</div><div class="dict-line">Καισαρείας ἡ Φιλίππου 該撒利亞腓立比，即屬於腓立的城， 可8:27 。</div><div class="dict-line">τό, τά, τινος某人的東西，事情，情況，τὰ τοῦ θεοῦ, τῶν ἀνθρώπων 神的事，人的事， 太16:23 22:21 可8:33 ;參 林前2:11 。</div><div class="dict-line">τὰ τῆς σαρκός, τοῦ πνεύματος肉體的事，聖靈的事， 羅8:5 ;參 羅14:19 林前7:33,34 13:11 。</div><div class="dict-line">τὰ ὑμῶν你們的， 林後12:14 。</div><div class="dict-line">τὰ τῆς ἀσθενείας μου我軟弱的事， 林後11:30 。</div><div class="dict-line">τὰ τοῦ νόμου律法上的事， 羅2:14 。</div><div class="dict-line">τό τῆς συκῆς無花果樹上所行的事， 太21:21 ；</div><div class="dict-line">參 太8:33 。</div><div class="dict-line">τὰ ἑαυτῆς自己的益處， 林前13:5 ;參 腓2:4,21 。</div><div class="dict-line">τὸ τῆς παροιμίας 俗語所說的，⊙ 彼後2:22 。</div><div class="dict-line">ἐν τοῖς τοῦ πατρός μου在我父的家，或我父的事， 路2:49 （ 斯7:9 伯18:19 ）。</div><div class="dict-line">太20:15 例入此處。</div><div class="dict-line">亦見ἐμός－ SG1699 二。</div><div class="dict-h"><strong>八、</strong>中性冠詞置於： A. 整個句子或子句之前：τὸ οὐ φονεύσεις, οὐ μοιχεύσεις κτλ.不可殺人，不可姦淫（引自十誡） 太19:18 羅13:9 。</div><div class="dict-line">τό καὶ μετὰ ἀνόμων ἐλογίσθη他和不法者同列（引自 賽53:12 ），※ 路22:37 。</div><div class="dict-line">參 加5:14 。</div><div class="dict-line">τὸ Εἰ δύνῃ就你的話「你若能」來說， 可9:23 。</div><div class="dict-line">同此，在間接問句之前：τὸ τί ἂν θέλοι καλεῖσθαι αὐτό問他要叫這孩子什麼名字， 路1:62 。</div><div class="dict-line">τὸ τίς ἂν εἴη μείζων αὐτῶν在他們當中誰將最大， 路9:46 。</div><div class="dict-line">τὸ πῶς δεῖ ὑμᾶς περιπατεῖν你們…應該怎樣行事為人， 帖前4:1 。</div><div class="dict-line">參 路19:48 22:2,4,23,24 徒4:21 22:30 羅8:26 。</div><div class="dict-line">B. 置於一個引自前文而照原樣敘述的單字之前：τὸ ἀνέβη᾽「他升上」這句話，⊙ 弗4:9 。</div><div class="dict-line">τὸ ἔτι ἅπαξ᾽「下一次」這句話，⊙ 來12:27 。</div><div class="dict-line">τὸ Ἅγάρ᾽這「夏甲」二字， 加4:25 。</div><div class="dict-h"><strong>九、</strong>其他值得注意的冠詞用法： A. 縮略用法（讓句子的某帶冠詞的部份，可由上下文來判知被省略的部份）：ὁ τὰ δύο那兩（千）的，即ὁ τὰ. δύο τάλαντα λαβών那領兩千兩銀子的， 太25:17 ;參 太25:22 。</div><div class="dict-line">τῷ τὸν φόρον向誰上稅， 羅13:7 。</div><div class="dict-line">ὁ τὸ πολύ, ὀλίγον多（收）的，少（收）的， 林後8:15 （根據 出16:18 ）。</div><div class="dict-line">B. Σαῦλος, ὁ καὶ Παῦλος掃羅，也就是保羅，※ 徒13:9 ；</div><div class="dict-line">見καί－ SG2532 乙八。</div><div class="dict-line">C. 陰性冠詞亦出現在以下之特別用法中：ἡ οὐαί（＝ἡ θλίψις或ἡ πληγή）第一樣災禍（＝患難或災禍） 啟9:12 11:14 。</div><div class="dict-line">相似者－ὁ Ἀμήν那為阿們的（編按：此為陽性冠詞，應為耶穌的別名之故，見 SG281 四）， 啟3:14 。</div><div class="dict-h"><strong>十、</strong>一個冠詞可以同時應用於多個由καί所連接的名詞： A. 當不同的字（單數或複數），想藉著一個共用的冠詞拉攏在一起時τοὺς ἀρχιερεῖς καὶ γραμματεῖς祭司長和…文士， 太2:4 ;參 太16:21 可15:1 。</div><div class="dict-line">ἐν τοῖς προφήταις κ. ψαλμοῖς 先知的書和詩篇上， 路24:44 。</div><div class="dict-line">τῇ Ἰουδαίᾳ καὶ Σαμαρείᾳ 猶太…和撒瑪利亞， 徒1:8 ;參 徒8:1 路5:17 等。</div><div class="dict-line">甚至不同性別的名詞也可用這方式連接－κατὰ τὰ ἐντάλματα καὶ διδασκαλίας 照著…命令和教訓， 西2:22 。</div><div class="dict-line">參 路1:6 。</div><div class="dict-line">εἰς τὰς ὁδοὺς καὶ φραγμούς到路上和籬笆， 路14:23 。</div><div class="dict-line">B. 當同一個人具有超過一個屬性時：πρὸς τὸν πατέρα μου καὶ πατέρα ὑμῶν 我的父，也是你們的父， 約20:17 。</div><div class="dict-line">ὁ θεὸς καὶ πατὴρ τοῦ κυρίου Ἰ. 神，主耶穌的父， 羅15:6 原文; 林後1:3 11:31 弗1:3 彼前1:3 。</div><div class="dict-line">ὁ θεὸς καὶ πατὴρ (ἡμῶν)我們…的父神， 弗5:20 腓4:20 帖前1:3 3:11,13 。</div><div class="dict-line">指基督：τοῦ κυρίου ἡμῶν καὶ σωτῆρος我們的主，救主，※ 彼後1:11 ;參 彼後2:20 3:18 。</div><div class="dict-line">τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν 我們的至大神，救主，※ 多2:13 。</div><div class="dict-line">C. 反之，當提及兩個不同的人，冠詞須重覆：ὁ φυτεύων καὶ ὁ ποτίζων栽種的和澆灌的， 林前3:8 。</div><div class="dict-line">ὁ βασιλεύς καὶ ὁ ἡγεμών王和巡撫， 徒26:30 。</div><div class="dict-h"><strong>十一、</strong>在一個確定的陳述中，當一個所有格名詞依附於另一個名詞時，通常它或具有兩個冠詞或完全沒有：τὸ πνεῦμα τοῦ θεοῦ神的靈， 林前3:16 ；</div><div class="dict-line">πνεῦμα θεοῦ神的靈， 羅8:9 。</div><div class="dict-line">ὁ λόγος τοῦ θεοῦ神的道， 林後2:17 ；</div><div class="dict-line">λόγοςθεοῦ神的道， 帖前2:13 。</div><div class="dict-line">ἡ ἡμέρα τοῦ κυρίου主的日子， 帖後2:2 ；</div><div class="dict-line">ἡμ. κ.主的日子， 帖前5:2 。</div><div class="dict-line">ὁ υἱὸς τοῦ ἀνθρώπου人子， 太8:20 ；</div><div class="dict-line">υἱ. ἀ.人子， 來2:6 。</div><div class="dict-line">ἡ ἀνάστασις τῶν νεκρῶν 死人復活， 太22:31 ；</div><div class="dict-line">ἀ. ν. 死人復活， 徒23:6 。</div><div class="dict-line">κοιλία τῆς μητρός母腹， 約3:4 ；</div><div class="dict-line">κ. μ.母胎，※ 徒19:12 。</div><div class="dict-line"></p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] the definite article;
+the (sometimes to be supplied, at others omitted, in English idiom)</li><li>1) this, that, these, etc. Only significant renderings other than "the" counted</li></ul></div>
+</div></details> <details class="ntfold" id="G02316"><summary>G02316 — θεός「神或女神」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G02316｜θεός｜theós｜名詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 神或女神, 神或神格的統稱</li><li>2) 神性, 三位一體</li><li>2a) 上帝天父, 三位一體的第一位</li><li>2b) 基督, 三位一體的第二位</li><li>2c) 聖靈, 三位一體的第三位</li><li>3) 神 (用來形容值得特別尊敬的對象)</li><li>3a) 人 ( 約 10:34 )</li><li>3b) 肚腹 ( 腓 3:19 )</li><li>4) 魔鬼 ( 林後 4:4 )</li></ul><div class="dict-restore"><p><strong>按英文補譯（完整沒刪，不是本機中文原條）</strong></p><ul class="dict-plain"><li>3) 獨一真神。<span class="en-src">spoken of the only and true God</span></li><li>3a) 屬神的事物。<span class="en-src">refers to the things of God</span></li><li>3b) 神的計劃、權益及當歸給祂的事物。<span class="en-src">his counsels, interests, things due to him</span></li><li>4) 任何在某方面可比作神或相似祂的事物。<span class="en-src">whatever can in any respect be likened unto God, or resemble him in any way</span></li><li>4a) 神的代表或代理者。<span class="en-src">God's representative or viceregent</span></li><li>4a1) 官長與審判官。<span class="en-src">of magistrates and judges</span></li></ul></div><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) a god or goddess, a general name of deities or divinities</li><li>2) the Godhead, trinity</li><li>2a) God the Father, the first person in the trinity</li><li>2b) Christ, the second person of the trinity</li><li>2c) Holy Spirit, the third person in the trinity</li><li>3) spoken of the only and true God</li><li>3a) refers to the things of God</li><li>3b) his counsels, interests, things due to him</li><li>4) whatever can in any respect be likened unto God, or resemble him in any way</li><li>4a) God's representative or viceregent</li><li>4a1) of magistrates and judges</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【2316】θεός</li>
+<li>＜音譯＞ theós</li>
+<li>＜讀音＞ theh'-os</li>
+<li>＜詞性＞ 名詞</li>
+<li>＜字源＞ [字源] of uncertain affinity; a deity, especially (with ) the supreme Divinity; figuratively, a magistrate; by Hebraism, very</li>
+<li>＜欽定本用法＞ God 1320, God 13, godly 3, God-ward + 4214 2, misc 5; 1343</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>02316 θεός, οῦ, ὁ 和 ἡ 名詞 呼θεέ 太27:46 ，更常用ὁ θεός（見下二和三C.H.），「 神 」。</div><div class="dict-h"><strong>一、</strong>指一般有神位格者： 徒28:6 帖後2:4 。</div><div class="dict-line">θεὸς Ῥαιφάν 理番 神 ， 徒7:43 （ 摩5:26 ）。</div><div class="dict-line">οὐδεὶς θεὸς εἰ μὴ εἷς 神 只有一位，再沒有別的， 林前8:4 。</div><div class="dict-line">θεοῦ φωνὴ καὶ οὐκ ἀνθρώπου這是 神 的聲音，不是人的， 徒12:22 。</div><div class="dict-line">ἡ θεός女 神 ， 徒19:37 。</div><div class="dict-line">複數： 徒7:40 （ 出32:1 ）。</div><div class="dict-line">參 徒14:11 19:26 。</div><div class="dict-line">εἴπερ εἰσὶν λεγόμενοι θεοί 雖有稱為 神 的， 林前8:5 上；</div><div class="dict-line">參5節下。</div><div class="dict-line">οἱ φύσει μὴ ὄντες θεοίς那些本來不是 神 的， 加4:8 下。</div><div class="dict-h"><strong>二、</strong>新約一些著作中用θ.指基督，其中有些經文的解釋仍有爭論。</div><div class="dict-line">羅9:5 的解釋決定於標點符號，如ὁ ὢν κτλ.之前為句點則應指神，如為逗點則應指基督。</div><div class="dict-line">彼後1:1 約一5:20 的翻譯仍有所爭論，而以下經文之θ.則定然指基督： 約1:1 下， 約1:18 下。</div><div class="dict-line">ὁ κύριός μου καὶ ὁ θεός μου我的主，我的 神 （主格加冠詞等於呼格，見本字開頭部份）， 約20:28 （κύριος和θεός的合用見三C.）。</div><div class="dict-line">多2:13 （μέγας θ.）。</div><div class="dict-line">來1:8,9 （引自 詩45:6,7 ） 猶1:5 異版。</div><div class="dict-h"><strong>三、</strong>主要用以指真神。</div><div class="dict-line">有時帶有時不帶冠詞： A. ὁ θεός： 太1:23 3:9 5:8,34 可2:12 13:19 路2:13 約3:2 下; 徒2:22 下; 加2:6 等。</div><div class="dict-line">帶介系詞：εἰς τὸν θ.， 徒24:15 。</div><div class="dict-line">ἐκ τοῦ θεοῦ， 約8:42 下， 約8:47 約一3:9,10 4:1 以下， 約一4:6,7 5:1,4 林後3:5 5:18 等；</div><div class="dict-line">ἐν τῷ θ. 羅5:11 西3:3 。</div><div class="dict-line">ἔναντι τοῦ θεοῦ 路1:8 ；</div><div class="dict-line">ἐπὶ τὸν θ. 徒15:19 26:18,20 ；</div><div class="dict-line">ἐπὶ τῷ θ. 路1:47 ；</div><div class="dict-line">παρὰ τοῦ θ. 約8:40 ；</div><div class="dict-line">παρὰ τῷ θ. 羅2:13 9:14 ；</div><div class="dict-line">πρὸς τὸν θ. 約1:2 徒24:16 。</div><div class="dict-line">τὰ πρὸς τὸν θεὸν 神 的事， 來2:17 5:1 羅15:17 ，此片語屬關聯直接受語：和與神的關係有關的，或有屬於神的，源於神的事（ 出4:16 18:19 ）。</div><div class="dict-line">B. 不帶冠詞： 太6:24 路2:14 20:38 約1:18 上; 羅8:8,33 下; 林後1:21 5:19 加2:19 4:8,9 帖後1:8 多1:16 3:8 來3:4 。</div><div class="dict-line">帶介系詞：ἀπὸ θεοῦ 約3:2 上; 約16:30 。</div><div class="dict-line">ἐκ θεοῦ 徒5:39 林後5:1 腓3:9 。</div><div class="dict-line">κατὰ θεόν照著 神 的旨意， 羅8:27 林後7:9 以下。</div><div class="dict-line">παρὰ θεῷ 太19:26 路2:52 。</div><div class="dict-line">C. 帶所有格以表示－特別關係： ὁ θεὸς Ἀβραάμ 亞伯拉罕的 神 ， 太22:32 可12:26 路20:37 徒3:13 7:32 （以上皆引自 出3:6 ）。</div><div class="dict-line">ὁ. θ.(τοῦ) Ἰσραήλ 以色列的 神 （ 結44:2 ） 太15:31 路1:68 ;參 徒13:17 林後6:16 來11:16 。</div><div class="dict-line">ὁ θ. μου我的 神 ， 羅1:8 林前1:4 異版; 林後12:21 腓1:3 4:19 門1:4 。</div><div class="dict-line">引自舊約之κύριος ὁ θ. σου（ἡμῶν, ὑμῶν, αὐτῶν）主你（我們，你們，他們）的 神 ， 太4:7 （ 申6:16 ）; 太22:37 （ 申6:5 ）; 可12:29 （ 申6:4 ）; 路1:16 4:8 （ 申6:13 ）; 路10:27 （ 申6:5 ）; 徒2:39 。</div><div class="dict-line">ὁ κύριος καὶ ὁ θεὸς ἡμῶν主我們的 神 ， 啟4:11 （舊約中常將κύριος和θεός合用）： 撒下7:28 王上18:39 耶31:18 亞13:9 詩30:2 35:23 86:15 。</div><div class="dict-line">ὁ θεὸς τοῦ κυρίου ἡμῶν Ἰ. Χ.我們主耶穌基督的 神 ， 弗1:17 。</div><div class="dict-line">D. 與πατήρ父同用（見πατήρ－ SG3963 三A.）ὁ θ. καὶ πατὴρ τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ 神 我們主耶穌基督的父， 羅15:6 林後1:3 弗1:3 西1:3 彼前1:3 。</div><div class="dict-line">ὁ θ. καὶ πατὴρ ἡμῶν 我們父 神 ， 加1:4 腓4:20 帖前1:3 3:11,13 。</div><div class="dict-line">ὁ θ. καὶ πατήρ 父 神 ， 林前15:24 弗5:20 雅1:27 。</div><div class="dict-line">θ. πατήρ 腓2:11 彼前1:2 ;參 林前8:6 。</div><div class="dict-line">ἀπὸ θεοῦ πατρὸς ἡμῶν從我們的父 神 ， 羅1:7 下; 林前1:3 林後1:2 加1:3 弗1:2 腓1:2 西1:2 門1:3 ；</div><div class="dict-line">ἀπὸ θ. π.從父神， 加1:3 異版; 弗6:23 帖後1:2 提後1:2 多1:4 ；</div><div class="dict-line">或παρὰ θεοῦ π. 彼後1:17 約二1:3 。</div><div class="dict-line">E. 帶神按其本性所賜下之物的所有格：ὁ θ. τῆς εἰρήνης賜平安的 神 ， 羅15:33 帖前5:23 。</div><div class="dict-line">τῆς ἐλπίδος使人有盼望的， 羅15:13 。</div><div class="dict-line">πάσης παρακλήσεως 賜各樣安慰的， 林後1:3 下。</div><div class="dict-line">ὁ θ. τῆς ἀγάπης仁愛…的 神 ， 林後13:11 。</div><div class="dict-line">ὁ θ. πάσης χάριτος賜諸般恩典的 神 ， 彼前5:10 。</div><div class="dict-line">林前14:33 中οὐ γάρ ἐστιν ἀκαταστασίας ὁ θωός可在ἀκατ.前補－θεός： 神 不是叫人混亂的 神 。</div><div class="dict-line">F. 所有格（τοῦ）θεοῦ作用：</div><div class="dict-b">• 1. 主詞所有格：特別常與一些字連用，如βασιλεία, δόξα, θέλημα, ἐντολή, εὐαγγέλιον, λόγος, ναός, οἶκος, πνεῦμα, υἱός, υἱοί, τέκνα及其他多字。</div><div class="dict-line">林前1:25 或屬此：τὸ μωρὸν τ. θ. 神 （看似）的愚拙。</div><div class="dict-b">• 2. 受詞所有格：ἡ ἀγάπη τοῦ θ.對 神 的愛， 路11:42 約5:42 ；</div><div class="dict-line">ἡ προσευχὴ τοῦ θ.向 神 的禱告， 路6:12 。</div><div class="dict-line">πίστις θεοῦ對 神 的信心， 可11:22 。</div><div class="dict-line">φόβος θεοῦ對 神 的畏懼， 羅3:18 等（見φόβος－ SG5401 二B.</div><div class="dict-b">• 1.）。</div><div class="dict-b">• 3. τὰ τοῦ θεοῦ指 神 的事務，方法，思想或隱秘的目的， 林前2:11 。</div><div class="dict-line">φρονεῖν τὰ τ. θ.體貼 神 的意思， 太16:23 可8:33 見φρονέω－ SG5426 二。</div><div class="dict-line">ἀποδιδόναι τὰ τ. θ. τῷ θεῷ 神 的物當歸給神， 太22:21 可12:17 路20:25 。</div><div class="dict-line">G. 間接受格τῷ θεῷ用作：</div><div class="dict-b">• 1. 利益間接受格：為神， 林後5:13 。</div><div class="dict-line">ὅπλα δυνατὰ τῷ θ. 林後10:4 或為此意（見</div><div class="dict-b">• 2.）。</div><div class="dict-line">羅6:10,11 之間接受格更宜指擁有者。</div><div class="dict-b">• 2. 倫理性間接受格：「 在神眼中 」，表最高級意味， 非常 。</div><div class="dict-line">ἀστεῖος τῷ θ.俊美 非凡 ， 徒7:20 。</div><div class="dict-line">ὅπλα δυνατὰ τ. θ. 或為此意，在 神 面前有大能的兵器， 林後10:4 （見</div><div class="dict-b">• 1.）此意常以ἐνώπιον τοῦ θ.表示。</div><div class="dict-line">H. ὁ θ.用作呼格： 可15:34 （ 詩22:1 ）; 路18:11 來1:8 （詩45:6）; 來10:7 （ 詩40:8 ）。</div><div class="dict-line">另見二和三C.並本字開頭部份。</div><div class="dict-line">I. θ. τῶν αἰώνων見αἰών－ SG165</div><div class="dict-h"><strong>三、</strong>四；</div><div class="dict-line">θ. αἰώνιος 見αἰώνιος－ SG166 二；</div><div class="dict-line">θ. ἀληθινός見ἀληθινός－ SG228 三；</div><div class="dict-line">εἷς ὁ θεός見εἷς－ SG1519 二B.；</div><div class="dict-line">(ὁ) θ. (ὁ) ζῶν 見〔ζάω－ SG2198 〕一A.</div><div class="dict-b">• 5.。</div><div class="dict-line">ὁ μόνος θεός 獨一之 神 （ 王下19:15,20 詩86:10 賽37:20 但3:45 ） 約5:44 提前1:17 。</div><div class="dict-line">ὁ μόνος ἀληθινὸς θ.獨一的真 神 ， 約17:3 。</div><div class="dict-line">參類似之μόνος θ.片語， 羅16:27 猶1:25 。</div><div class="dict-line">θ. σωτήρ見σωτήρ－ SG4990 一。</div><div class="dict-h"><strong>四、</strong>喻意：指配受尊崇敬重者。</div><div class="dict-line">A. 指人：θεοί眾神（如אֱלֹֹהִים） 約10:34,35 （ 詩82:6 ；</div><div class="dict-line">舊約中稱人為θ.的尚有 出7:1 22:27 ）。</div><div class="dict-line">B. 指肚腹（即食慾）。</div><div class="dict-line">為某些人的神， 腓3:19 。</div><div class="dict-h"><strong>五、</strong>指那惡者。</div><div class="dict-line">ὁ θ. τοῦ αἰῶνος τούτου 這世界的 神 ， 林後4:4 （αἰών－ SG165 二Ａ.）。</div><div class="dict-line"></p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] of uncertain affinity;
+a deity, especially (with ) the supreme Divinity; figuratively, a magistrate; by Hebraism, very</li><li>1) a god or goddess, a general name of deities or divinities</li><li>2) the Godhead, trinity</li><li>2a) God the Father, the first person in the trinity</li><li>2b) Christ, the second person of the trinity</li><li>2c) Holy Spirit, the third person in the trinity</li><li>3) spoken of the only and true God</li><li>3a) refers to the things of God</li><li>3b) his counsels, interests, things due to him</li><li>4) whatever can in any respect be likened unto God, or resemble him in any way</li><li>4a) God's representative or viceregent</li><li>4a1) of magistrates and judges</li></ul></div>
+</div></details> <details class="ntfold" id="G01799"><summary>G01799 — ἐνώπιον「在 (某人或某物) 的前面」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G01799｜ἐνώπιον｜enṓpion｜介系詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 在 (某人或某物) 的前面</li><li>2) 在...眼中, 在....眼前, 在...之中</li><li>3) 根據.....的意見或判斷</li></ul><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) in the presence of, before</li><li>1a) of occupied place: in that place which is before, or over against, opposite, any one and towards which another turns his eyes</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【1799】ἐνώπιον</li>
+<li>＜音譯＞ enṓpion</li>
+<li>＜讀音＞ en-o'-pee-on</li>
+<li>＜詞性＞ 介系詞</li>
+<li>＜字源＞ [字源] neuter of a compound of and a derivative of ; in the face of (literally or figuratively)</li>
+<li>＜欽定本用法＞ before 64, in the sight of 16, in the presence of 7, in (one's) sight 5, in (one's) presence 2, to 1, not tr 2; 97</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>01799 ἐνώπιον 介系詞 正確是ἐνώπιος之中性，用作非正式介系詞（見ἀνά－ SG303 開頭部份）帶所有格：特別用在路（22次），徒（13次）和啟（32次）；</div><div class="dict-line">而太，可，彼後，約二，猶皆未用；</div><div class="dict-line">約，約一，約三，雅，彼前各用一次。</div><div class="dict-line">「 在 … 前 」。</div><div class="dict-h"><strong>一、</strong>指空間：「 在 某人或某物 之前 」－εἶναι ἐ. τινος 啟7:15 ；</div><div class="dict-line">εἶναι常略去， 啟1:4 4:5,6 8:3 9:13 。</div><div class="dict-line">於「站」，「放」，「立」等之後－στῆναι站， 徒10:30 ；</div><div class="dict-line">或ἑστηκέναι 啟7:9 8:2 （或作隨侍）， 啟11:4 12:4 20:12 ；</div><div class="dict-line">或παρεστηκέναι（參 王上12:6 士20:28 ）， 路1:19 徒4:10 ；</div><div class="dict-line">或ἱστάναι 徒6:6 ；</div><div class="dict-line">καθῆσθαι坐， 啟11:16 。</div><div class="dict-line">θύρα ἠνεῳγμένη ἐ. τινος 在 … 之前 的一個敞開的門， 啟3:8 。</div><div class="dict-line">在動作動詞之後－τιθέναι放， 路5:18 ；</div><div class="dict-line">βάλλειν擲， 啟4:10 ；</div><div class="dict-line">ἀναβαίνειν升， 啟8:4 ；</div><div class="dict-line">πίπτειν指敬拜者 在 …之 面前 下拜（ 撒上25:23 ） 啟4:10 5:8 ;參 啟7:11 ；</div><div class="dict-line">προσκυνεῖν 跪拜（ 詩22:27 ，參29） 路4:7 啟3:9 15:4 。</div><div class="dict-line">用於先鋒或前鋒：在προέρχεσθαι先行之後（參 代下1:10 ; 撒上12:2 上下） 路1:17 ；</div><div class="dict-line">或προπορεύεσθαι 路1:76 。</div><div class="dict-line">σκάνδαλα βάλλειν ἐ. τινος將絆腳石放 在 某人 面前 ， 啟2:14 。</div><div class="dict-h"><strong>二、</strong>「 在 … 面前 」。</div><div class="dict-line">A. 字義：φαγεῖν ἐ. τινος「 在 某人 面前 」吃， 路24:43 13:26 （參 撒下11:13 王上1:25 ）。</div><div class="dict-line">σημεῖα ποιεῖν行神蹟， 約20:30 。</div><div class="dict-line">ἀνακρίνειν審問， 路23:14 ;參 路5:25 8:47 徒19:9,19 27:35 啟13:13 14:3,10 約三1:6 ；</div><div class="dict-line">ἐ. πολλῶν μαρτύρων 在 許多見證人 面前 ， 提前6:12 。</div><div class="dict-line">ἐ. πάντων 在 眾人 面前 ， 提前5:20 ；</div><div class="dict-line">參 路11:53 異版；</div><div class="dict-line">βαπτισθῆναι ἐ. αὐτοῦ 在 他 面前 受洗， 路3:7 異版。</div><div class="dict-line">B. 非字義：ἡμεῖς ἐ. τοῦ θεοῦ πάρεσμεν 我們都 在 神 面前 ， 徒10:33 。</div><div class="dict-line">亦在動作動詞之後：βαστάζειν τὸ ὄνομά μου ἐ. τ. ἐθνῶν 在 外邦人 面前 宣揚…名， 徒9:15 。</div><div class="dict-line">在ἀρνεῖσθαι不承認之後， 路12:9 ；</div><div class="dict-line">或ὁμολογεῖν 啟3:5 ；</div><div class="dict-line">κατηγορεῖν控告， 啟12:10 ；</div><div class="dict-line">καυχᾶσθαι 誇口， 林前1:29 ；</div><div class="dict-line">δικαιοῦν ἑαυτόν自稱為義， 路16:15 。</div><div class="dict-line">πίστιν κατὰ σεαυτὸν ἔχε ἐ. τοῦ θεοῦ信心當 在 神 面前 守著（＝至少神能看見它） 羅14:22 ；</div><div class="dict-line">參 林後4:2 。</div><div class="dict-line">描述在神面前的斷言或誓言時喜用此措辭，因神看見一切－ 加1:20 提前5:21 6:13 提後2:14 4:1 。</div><div class="dict-line">προορώμην τ. κύριον ἐ. μου 我看見主在我眼前， 徒2:25 （ 詩16:8 ）。</div><div class="dict-h"><strong>三、</strong>「 依 … 的意見 」，或「 依 … 的判斷 」。</div><div class="dict-line">ἐ. ἀνθρώπων眾人以為， 羅12:17 林後8:21 下（參 箴3:4 ）。</div><div class="dict-line">平常（見A.）用於θεός神或κύριος主；</div><div class="dict-line">在下列字之後也是：τὰ ἀρεστά喜悅的事， 約一3:22 ；</div><div class="dict-line">βδέλυγμα可憎之物， 路16:15 ；</div><div class="dict-line">δίκαιος義的， 路1:6 異版；</div><div class="dict-line">徒4:19 ；</div><div class="dict-line">δικαιοσύνη公義， 路1:75 ；</div><div class="dict-line">δικαιοῦσθαι稱義， 羅3:20 ；</div><div class="dict-line">εὐάρεστος喜悅的， 來13:21 ；</div><div class="dict-line">καλός美好的，ἀπόδεκτος可悅納的， 提前2:3 5:4 ；</div><div class="dict-line">μέγας大的（ 王下5:1 ）， 路1:15 ；</div><div class="dict-line">πολυτελής寶貴的， 彼前3:4 ；</div><div class="dict-line">πεπληρωμένος完全的， 啟3:2 。</div><div class="dict-line">上面所提之ἀρεστός和εὐάρεστος ἐ. τινος複合語是形成複合詞之轉接語，其中ἐ.帶所有格可以：</div><div class="dict-h"><strong>四、</strong>代替間接受格：ἤρεσεν ὁ λόγος ἐ. παντὸς τ. πλήθους 這話 為 大眾所喜悅， 徒6:5 原文（參 申1:23 異版; 撒下3:36 ）。</div><div class="dict-line">φανεροῦσθαι ἐ. τοῦ θεοῦ 在 神 面前 表明， 林後7:12 ;參 路24:11 來4:13 。</div><div class="dict-h"><strong>五、</strong>特別用法： A. 「 在 … 中間 ， 在 … 前 」。</div><div class="dict-line">γίνεται χαρὰ ἐ. τῶν ἀγγέλων 在 使者 面前 也是歡喜， 路15:10 。</div><div class="dict-line">ἔσται σοι δόξα ἐ. πάντων 你 在 眾人 面前 就有光彩了， 路14:10 。</div><div class="dict-line">εὐρίσκειν χάριν ἐ. τοῦ θεοῦ 在 神 面前 蒙恩， 徒7:46 （參 創6:8 異版）。</div><div class="dict-line">在記憶或遺忘之動詞後：μνησθῆναι ἐ. τοῦ θεοῦ 在 神 面前 蒙記念， 徒10:31 啟16:19 。</div><div class="dict-line">ἐπιλελησμένον ἐ. τοῦ θεοῦ 在 神 面前 被忘記， 路12:6 。</div><div class="dict-line">B. 與下列有關：ἁμαρτάνειν ἐ. τινος得罪了某人， 路15:18,21 （參 撒上7:6 20:1 ）。</div><div class="dict-line">ταπεινώθητε ἐ. κυρίου 在 主 面前 自卑， 雅4:10 。</div><div class="dict-line">C. 「 藉 … 之權柄 ， 為 …」。</div><div class="dict-line">啟13:12,14 19:20 。</div><div class="dict-line">亦為簡單之 藉 ， 路3:7 異版。</div><div class="dict-line">*</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] neuter of a compound of and a derivative of ;
+in the face of (literally or figuratively)</li><li>1) in the presence of, before</li><li>1a) of occupied place: in that place which is before, or over against, opposite, any one and towards which another turns his eyes</li></ul></div>
+</div></details> <details class="ntfold" id="G03956"><summary>G03956 — πᾶς「(重點在個體) 每一個」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G03956｜πᾶς｜pâs｜形容詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) (重點在個體) 每一個, 任何</li><li>2) (整體中的一個) 每一個, 任何一個</li><li>3) (最高程度的) 所有</li><li>4) 整體, 全部</li><li>5) 每一種, 各種</li></ul><div class="dict-restore"><p><strong>按英文補譯（完整沒刪，不是本機中文原條）</strong></p><ul class="dict-plain"><li>1) 個別而言。<span class="en-src">individually</span></li><li>2) 集合而言。<span class="en-src">collectively</span></li><li>2a) 各種類中的一部分。<span class="en-src">some of all types</span></li></ul></div><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) individually</li><li>1a) each, every, any, all, the whole, everyone, all things, everything</li><li>2) collectively</li><li>2a) some of all types</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【3956】πᾶς</li>
+<li>＜音譯＞ pâs</li>
+<li>＜讀音＞ pas</li>
+<li>＜詞性＞ 形容詞</li>
+<li>＜字源＞ [字源] including all the forms of declension; apparently a primary word; all, any, every, the whole</li>
+<li>＜欽定本用法＞ all 748, all things 170, every 117, all men 41, whosoever 31, everyone 28, whole 12, all manner of 11, every man 11, no + 3756 9, every thing 7, any 7, whatsoever 6, whosoever + 3739 + 302 3, always + 1223 3, daily + 2250 2, any thing 2, no + 3361 2, not tr 7, misc 26; 1243</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>03956 πᾶς, πᾶσα, πᾶν 形容詞 所有格是παντός, πάσης, παντός（在抄本中不同間接受格複數的字形是πᾶσι及πᾶσιν）。</div><div class="dict-h"><strong>一、</strong>形容詞，與名詞同用。</div><div class="dict-line">A. 與不加冠詞的單數名詞同用。</div><div class="dict-b">• 1. 強調該名詞中所屬的各項目：「 每一 ， 各 ， 任何 」。</div><div class="dict-line">與複數的「所有」意思大同小異：πᾶν δένδρον 凡 …的樹， 太3:10 路3:9 。</div><div class="dict-line">πᾶσα φυτεία 凡 栽種的物， 太15:13 。</div><div class="dict-line">πᾶσα φάραγξ, πᾶν ὄρος 一切 山崖， 每一 山崗（直譯）， 路3:5 （ 賽40:4 ）。</div><div class="dict-line">πᾶς τόπος 各 地方，※ 路4:37 。</div><div class="dict-line">πᾶς ἄνθρωπος 一切 的人， 約1:9 2:10 羅3:4 （ 詩116:11 ）; 加5:3 西1:28 上，中，下; 雅1:19 。</div><div class="dict-line">πᾶν ἔθνος 萬 族， 徒17:26 上，πᾶσα ψυχή 眾 人， 徒2:43 3:23 （參 利23:29 ）；</div><div class="dict-line">羅2:9 。</div><div class="dict-line">πᾶσα ἡμέρα 每 日， 徒5:42 17:17 。</div><div class="dict-line">πᾶν σάββατον 每 安息日， 徒18:4 。</div><div class="dict-line">πᾶσα ἀρχὴ καὶ πᾶσα ἐξουσία 各 執政的， 各 掌權的，※ 林前15:24 。</div><div class="dict-line">πᾶσα συνείδησις 各 人的良心， 林後4:2 。</div><div class="dict-line">πᾶς ἄγιος 各位 聖徒， 腓4:21 。</div><div class="dict-line">πᾶς οἶκος 每一 間房屋， 來3:4 。</div><div class="dict-line">πᾶσα ἀντιλογία 一無 可駁， 來7:7 。</div><div class="dict-line">πᾶσα παιδεία 凡 管教的事， 來12:11 。</div><div class="dict-line">πᾶς ὀφθαλμός 眾 目， 啟1:7 上。</div><div class="dict-line">πᾶν κτίσμα 一切所有 被造之物， 啟5:13 上。</div><div class="dict-line">太23:35 路2:23 （ 出13:2 ）; 路4:13 21:36 帖後2:4 （ 但11:36 ）。</div><div class="dict-line">πᾶσα κτίσις 一切 被造的， 西1:15 ；</div><div class="dict-line">ἐν πάσῃ κτίσει 凡 受造的， 西1:23 節。</div><div class="dict-line">πᾶσα γραφή 每一部 的經典， 提後3:16 （參γραφή－ SG1124 二A.）。</div><div class="dict-line">πᾶσα σάρξ 凡 有血氣的， 路3:6 （ 賽40:5 ），通常與否定詞連用οὐ（或μή）…πᾶσα σάρξ 凡 有血氣的總沒有，即無人， 太24:22 可13:20 羅3:20 林前1:29 加2:16 。</div><div class="dict-line">οὐ…πᾶν ῥῆμα 事… 沒有 一件（或話沒有一句）， 路1:37 。</div><div class="dict-line">οὐδέποτε ἔφαγον πᾶν κοινὸν 凡 俗物我從來沒有吃過， 徒10:14 ；</div><div class="dict-line">參 啟7:1,16 9:4 21:27 。</div><div class="dict-line">也以相反的結構次序：πᾶς…οὐ或μή（ 出12:16 ） 徒18:23 弗4:29 5:5 彼後1:20 約一2:21 3:15 下。</div><div class="dict-line">分詞很少與πᾶς這樣連用：παντὸς ἀκούοντος 凡 聽見的， 太13:19 。</div><div class="dict-line">παντὶ ὀφείλοντι 凡 虧欠的， 路11:4 。</div><div class="dict-b">• 2. 取代新約中未使用的παντοδαπός及παντοῖος：意即「 各樣 ， 一切 」，即一名詞中所包括的同類之各種事項：πᾶσαν νόσον καὶ πᾶσαν μαλακίαν 各樣 疾病， 各樣 病症，※ 太4:23 ，γέμουσιν πάσης ἀκαθαρσίας他們裝滿了 一切的 污穢， 太23:27 。</div><div class="dict-line">πᾶσα ἐξουσία 所有的 權柄， 太28:18 ，ἀπό παντὸς ἔθνους從 各 國， 徒2:5 ，參 徒7:22 13:10 上，下; 羅1:18,29 。</div><div class="dict-line">πᾶσα ἐπιθυμία 諸般的 貪心， 羅7:8 。</div><div class="dict-line">ἐν παντὶ λόγῳ καὶ πάσῃ γνώσει 一切 口才， 一切 知識，※ 林前1:5 下，πᾶν ἁμάρτημα 各樣 罪過，※ 林前6:18 ，參 林後7:1 9:8 中，下; 林後10:5 上，下; 弗1:3,8,21 上; 弗4:19 5:3 腓1:9 帖後2:17 。</div><div class="dict-line">πᾶν ἔργον ἀγαθόν 各樣 善事， 多1:16 3:1 。</div><div class="dict-line">參 多2:14 來13:21 ；</div><div class="dict-line">πᾶσα δόσις, πᾶν δώρημα 各樣 恩賜， 各樣 賞賜， 雅1:17 。</div><div class="dict-line">參 雅1:21 節; 彼前2:1 上，下; 啟8:7 等。</div><div class="dict-b">• 3. 「 各樣 ， 逐一 ， 任何一個 ， 都 ， 全然 」。</div><div class="dict-line">μὴ παντὶ πνεύματι πιστεύετε你們別 都 信了，※ 約一4:1 。</div><div class="dict-line">περιφερόμενοι παντὶ ἀνέμῳ τῆς διδασκαλίας被 各樣 教義的風帶前帶後， 弗4:14 。</div><div class="dict-line">περὶ παντὸς πράγματος 一切 事，※ 太18:19 。</div><div class="dict-line">κατὰ πᾶσαν αἰτίαν因了 任何 緣故， 太19:3 。</div><div class="dict-line">參 太4:4 ＝ 路4:4 公認經文（ 申8:3 ）; 太12:31 林後1:4 下（關於ἐπὶ πάσῃ τῇ θλίψει ἡμῶν我們在 一切 患難中，4上，見一C.</div><div class="dict-b">• 2.）。</div><div class="dict-b">• 4. 用以指示最高比較級：「 全 ， 極 ， 都 」μετὰ παρρησίας πάσης 完全 放膽無懼，※ 徒4:29 ；</div><div class="dict-line">ἐν πάσῇ ἀσφαλείᾳ 極 妥， 徒5:23 。</div><div class="dict-line">πάσῃ συνειδήσει ἀγαθῇ 都是 憑著良心， 徒23:1 ，參 徒17:11 24:3 林後9:8 下; 林後12:12 弗4:2 。</div><div class="dict-line">ἐν πάσῃ προσκαρτερήσει以 十二分 的恆心，※ 弗6:18 下，參 腓1:20 2:29 西1:11 上，下; 提前2:2 下， 提前2:11,3:4 4:9 5:2 多2:15 雅1:2 彼後1:5 猶1:3 等。</div><div class="dict-b">• 5. 加在特有名詞，以地名為主：「 全 ， 所有 」。</div><div class="dict-line">πᾶσα Ἱεροσόλυμα耶路撒冷 合城 ， 太2:3 （見Ἱερ.）。</div><div class="dict-line">πᾶς Ἰσραήλ（ 王上8:65 11:16 ）以色列 全 家， 羅11:26 。</div><div class="dict-line">舊約也是πᾶς οἶκος Ἰσραήλ以色列 全 家的淵源（ 撒上7:2,3 ）， 徒2:36 。</div><div class="dict-line">另見ἐπὶ παντὸς προσώπου τῆς γῆς在 全 地上， 徒17:26 下（ 創2:6 7:23 11:4,8,9 ）。</div><div class="dict-line">或許πᾶσα οἰκοδομή 全 房， 弗2:21 。</div><div class="dict-line">B. 與不帶冠詞的複數名詞連用。</div><div class="dict-line">πάντες ἀνθρώποι「 萬 」人，即「 每一位 」， 徒22:15 羅5:12 上， 羅5:18 上，下; 羅12:17,18 林前7:7 15:19 林後3:2 腓4:5 帖前2:15 提前2:4 4:10 多2:11 。</div><div class="dict-line">πάντες ἄγγελοι θεοῦ神的 眾 使者，※ 來1:6 （ 申32:43 ）。</div><div class="dict-line">C. 與有帶冠詞的單數名詞連用。</div><div class="dict-b">• 1. 加在有冠詞之名詞之前：「 全部 ， 所有 」。</div><div class="dict-line">πᾶσα ἡ Ἰουδαία καὶ πᾶσα ἡ περίχωρος耶路撒冷和猶大 全 城， 太3:5 。</div><div class="dict-line">πᾶσα ἡ ἀγέλη 全 群， 太8:32 ，參 太8:34 節；</div><div class="dict-line">太13:2 21:10 27:25,45 可2:13 4:1 。</div><div class="dict-line">πᾶσα ἡ ἀλήθεια 一切 實情，※ 太8:33 。</div><div class="dict-line">πᾶσα ἡ κτίσις 一切 被造的， 可16:15 羅8:22 。</div><div class="dict-line">參 路1:10 2:1,10 徒3:9,11 5:21 15:12 。</div><div class="dict-line">πᾶς ὁ κόσμος 普 世， 羅3:19 下; 西1:6 。</div><div class="dict-line">πᾶν τὸ σπέρμα 一切 後裔， 羅4:16 。</div><div class="dict-line">πᾶσα ἡ γῆ 全 地上，※ 羅9:17 （ 出9:16 ）; 路4:25 。</div><div class="dict-line">πᾶσα ἡ γνῶσις, πᾶσα ἡ πίστις 全備 的知識， 全備 的信， 林前13:2 中，下。</div><div class="dict-line">πᾶν τὸ πλήρωμα 全部 的豐盛， 弗3:19 西1:19 2:9 。</div><div class="dict-line">πᾶν τό σῶμα 全 身， 弗4:16 西2:19 來9:19 中，下，與指示代名詞連用，πας ὁ λαὸς οὗτος這 整 群人， 路9:13 。</div><div class="dict-line">πᾶσα ἡ ὀφειλὴ ἐκείνη那 全部的 債，※ 太18:32 。</div><div class="dict-line">連於帶冠詞的名詞之後：τὴν κρίσιν πᾶσαν 整個 審判的事， 約5:22 。</div><div class="dict-line">εἰς τὴν ἀλήθειαν πᾶσαν進入真理的 每一部份 ， 約16:13 。</div><div class="dict-line">τὴν ἐξουσίαν … πᾶσαν 所有的 權柄， 啟13:12 。</div><div class="dict-b">• 2. 「 一切 」。</div><div class="dict-line">ἐπὶ πάσῃ τῇ θλίψει ἡμῶν我們在 一切 患難中， 林後1:4 上（關於ἐν πάσῃ θλίψει遭遇患難的 每一部份 ，4下半節，見上述一A.</div><div class="dict-b">• 3.）；</div><div class="dict-line">林後7:4 帖前3:7 。</div><div class="dict-line">ἐπὶ πάσῃ τῇ μνείᾳ ὑμῶν我 每逢 想念你們， 腓1:3 。</div><div class="dict-line">πᾶσαν τὴν μέριμναν ὑμῶν憂慮的 每一部份 ， 彼前5:7 。</div><div class="dict-b">• 3. 「 一般上 」，πᾶς ὁ, πᾶσα ἡ, πᾶν τό是與分詞連用：「 各人 ， 凡 」。</div><div class="dict-line">πᾶς ὁ ὀργιζόμενος 凡 動怒的， 太5:22 ，參 太5:28,32 節; 太7:8,26 （＝πᾶς ὅστις 凡 ， 太7:24 節；</div><div class="dict-line">見下列</div><div class="dict-b">• 3.）；</div><div class="dict-line">路6:47 11:10 14:11 16:18 18:14 19:26 約3:8,15,16,20 4:13 6:40 8:34 18:37 徒10:43 下， 徒13:39 羅2:1,10 10:4,11 林前9:25 加3:13 提後2:19 來5:13 約一2:23,29 等; 約二1:9 啟22:18 。</div><div class="dict-line">πᾶν τό 凡 物：πᾶν τὸ εἰσπορευόμενον 凡 入口的， 太15:17 可7:18 。</div><div class="dict-line">πᾶν τὸ ὀφειλόμενον 所欠 一切的 債，※ 太18:34 ，πᾶν τὸ πωλούμενον 凡 所賣的， 林前10:25 ；</div><div class="dict-line">參 林前10:27 節。</div><div class="dict-line">πᾶν τὸ φανερούμενον 一切 能顯明的， 弗5:13 。</div><div class="dict-line">πᾶν τὸ γεγεννημένον 凡 從神生的， 約一5:4 。</div><div class="dict-line">另一同義辭是πᾶς ὅς （或ὅστις）, πᾶν ὅ「 每一個 ， 一切 」（見上述</div><div class="dict-b">• 3.），陽性： 太7:24 10:32 19:29 路12:8,10,48 14:33 徒2:21 ;（ 珥2:32 ）; 羅10:13 （ 珥3:5 ）; 加3:10 。</div><div class="dict-line">中性: 約6:37,39 17:2 下; 羅14:23 （ὃ ἄν 凡 ）；</div><div class="dict-line">西3:17 （πᾶν ὅ τι ἐάν 凡 ）。</div><div class="dict-line">D. 與帶冠詞的複數名詞連用：「 一切 」。</div><div class="dict-b">• 1. 實名詞：πᾶσαι αἱ γενεαί 共 有（十四）代， 太1:17 路1:48 弗3:21 。</div><div class="dict-line">πάντας τοὺς ἀρχιερεῖ 眾 祭司長， 太2:4 ，參 太2:16 節; 太4:8 11:13 可4:13,31,32 6:33 路1:6 2:51 6:26 約18:20 徒1:18 3:18 10:12,43 上; 徒14:16 羅1:5 15:11 （ 詩117:1 ）; 羅16:4 林前12:26 上，下; 林後8:18 11:28 弗4:10 6:16 下; 西2:13 提前6:10 來4:4 （ 創2:2 ）; 來9:21 雅1:8 啟1:7 下; 啟7:11 15:4 等。</div><div class="dict-line">與指示代名詞連用：πᾶσαι αἱ παρθένοι ἐκεῖναι 那些 童女， 太25:7 。</div><div class="dict-line">πάντας τοὺς λόγους τούτους 一切 的話， 太26:1 。</div><div class="dict-line">πάντα τὰ ῥήματα ταῦτα 一切的 事， 路1:65 2:19 。</div><div class="dict-line">有時接在名詞之後：τὰς πόλεις πάσας 各 城， 太9:35 徒8:40 ；</div><div class="dict-line">οἱ μαθηταὶ πάντες 門徒 都 ， 太26:56 。</div><div class="dict-line">αἱ θύραι πᾶσαι 所有的 門， 徒16:26 上。</div><div class="dict-line">參 羅16:16 林前7:17 13:2 上; 林前15:7 16:20 帖前5:26 提後4:21 啟8:3 。</div><div class="dict-line">οἱ Ἱεροσολυμῖται πάντες耶路撒冷 所有的 人， 可1:5 。</div><div class="dict-b">• 2. 與分詞連用πάντες οἱ︰πάντες οἱ κακῶς ἔχοντες 一切 有病的， 太4:24 。</div><div class="dict-line">πάντες οἱ κοπιῶντες 凡 勞苦的， 太11:28 ；</div><div class="dict-line">參 太21:12 26:52 路1:66 2:47 13:17 徒1:19 2:44 4:16 5:5,11 6:15 9:14 28:30 羅1:7 4:11 林前1:2 弗6:24 帖前1:7 帖後1:10 提後3:12 4:8 來5:9 13:24 約二1:1 啟13:8 18:24 。</div><div class="dict-line">接於分詞之後，οἱ κατοικοῦντες πάντες 一切 住在…， 徒2:14 。</div><div class="dict-line">ἐν τοῖς ἡγιασμένοις πᾶσιν 一切 成聖的人， 徒20:32 。</div><div class="dict-line">πάντα τὰ︰πάντα τὰ Γενόμενα 一切 事， 太18:31 。</div><div class="dict-line">πᾶντα τὰ ὑπάρχοντα 一切 的資財，※ 太24:47 路12:44 。</div><div class="dict-line">林前13:3 。</div><div class="dict-line">參 路17:10 18:31 21:36 約18:4 徒10:33 下。</div><div class="dict-line">與提示代名詞連用：περὶ πάντων τῶν συμβεβηκότων τούτων所遇見的 一切 事， 路24:14 。</div><div class="dict-line">接於τὰ γινόμενα πάντα所有的 一切 事， 路9:7 。</div><div class="dict-b">• 3. 介系詞性的用法，需加上：ὄντες (ὄντα)︰πάντες οἱ ἐν τῇ οἰκίᾳ 一 家的人， 太5:15 徒16:32 。</div><div class="dict-line">πάντες οἱ σὺν αὐτῷ 一切 同在的人， 路5:9 。</div><div class="dict-line">πάντες οἱ ἐν τοῖς μνημείοις 凡 在墳墓裡的， 約5:28 。</div><div class="dict-line">πάντες οἱ εἰς μακράν 一切 在遠方的人， 徒2:39 。</div><div class="dict-line">參5:17 。</div><div class="dict-line">πάντες οἱ ἐξ Ἰσραήλ 從以色列生的不 都是 ， 羅9:6 。</div><div class="dict-line">參 提後1:15 彼前5:14 。</div><div class="dict-line">πάντα τὰ ἐν αὐτοῖς其中 萬 物， 徒4:24 14:15 （ 出20:11 ）;參 徒17:24 。</div><div class="dict-line">接於οἱ μετ᾽ ἐμοῦ πάντες同我在一處的人 都 …， 多3:15 上。</div><div class="dict-line">E. π.與代名詞連用：</div><div class="dict-b">• 1. 與人稱的代名詞：πάντες ἡμεῖς我們 都 ， 徒2:32 10:33 上; 徒26:14 28:2 羅4:16 下。</div><div class="dict-line">πάντες ὑμεῖς你們 都 ， 太23:8 26:31 路9:48 徒4:10 上; 徒22:3 羅1:8 15:33 林後7:15 加3:28 腓1:4,7 上，下， 腓1:8 帖前1:2 帖後3:16 下， 帖後3:18 多3:15 下; 來13:25 。</div><div class="dict-line">πάντες αὐτοί 眾 人， 徒4:33 19:17 下; 徒20:36 。</div><div class="dict-line">接在代名詞之後：ἡμεῖς πάντες我們 都 ， 約1:16 羅8:32 上; 林後3:18 弗2:3 。</div><div class="dict-line">ὑμεῖς πάντες你們 都 ， 徒20:25 。</div><div class="dict-line">αὐτοὶ πάντες 他們 都 ，※ 太12:15 林前15:10 。</div><div class="dict-line">與冠詞連用οἵ πάντες ἡμεῖς我們 眾 人， 林後5:10 。</div><div class="dict-b">• 2. 與指示代名詞連用：πάντες οὗτοι這些人 都 ，※ 徒2:7 。</div><div class="dict-line">一般上是接於代名詞之後：οὗτοι πάντες這些人 都 ， 徒1:14 17:7 來11:13,39 。</div><div class="dict-line">πάντα ταῦτα這 一切 ， 太6:32 24:8 路7:18 徒24:8 林前12:11 西3:14 帖前4:6 。</div><div class="dict-line">ταῦτα πάντα這 一切 ， 太4:9 6:33 13:34,51 路12:30 徒7:50 羅8:37 彼後3:11 。</div><div class="dict-b">• 3. πάντες ὅσοι, πάντα ὅσα 「 凡 ， 一切 」，陽性： 路4:40 異版（原版ἄπαντες）；</div><div class="dict-line">約10:8 。</div><div class="dict-line">中性；</div><div class="dict-line">太7:12 13:46 18:25 21:22 可11:24 12:44 下; 路18:12,22 約10:41 。</div><div class="dict-line">F. 當πᾶς及πάντες置於冠詞與名詞之間，就成為修飾詞。</div><div class="dict-line">這是指整體而論的名詞，不是單獨個體性的名詞。</div><div class="dict-b">• 1. 單數ὁ πᾶς νόμος 全 律法， 加5:14 。</div><div class="dict-line">τὸν πάντα χρόνον 一直 ，※ 徒20:18 。</div><div class="dict-b">• 2. 複數：αἱ πᾶσαι ψυχαί 所有的人 ， 徒27:37 直譯：οἱ κατὰ τὰ ἔθνη πάντας Ἰουδαίοι 一切 在外邦的猶太人， 徒21:21 。</div><div class="dict-line">οἱ σὺν αὐτοῖς πάντες ἅγίοι 眾 聖徒， 羅16:15 。</div><div class="dict-line">οἱ σὺν ἐμοὶ πάντες ἀδελφοι 與我同在的 眾 弟兄， 加1:2 。</div><div class="dict-line">與數目連用οἱ πάντες ἄνδρες ὡσεὶ δώδεκα 一共 約有十二個人， 徒19:7 。</div><div class="dict-h"><strong>二、</strong>實名詞。</div><div class="dict-line">A. 沒有冠詞：</div><div class="dict-b">• 1. πᾶς 人人 ，沒有例外的， 路16:16 。</div><div class="dict-b">• 2. πᾶν與介系詞連用：διὰ παντός見διά－ SG1223 壹乙一A.。</div><div class="dict-line">ἐν παντί 各方面 ，πλουτίζεσθαι 都 富足，※ 林前1:5 林後9:11 。</div><div class="dict-line">參 林後4:8 7:5,11,16 8:7 9:8 下; 林後11:6 上， 林後11:9 弗5:24 腓4:6 帖前5:18 。</div><div class="dict-b">• 3. πάντες, πᾶσαι 眾人 ， 太10:22 14:20 15:37 21:26 26:27 可1:37 5:20 路1:63 並經常出現。</div><div class="dict-line">πάντες ἤμαρτον 眾人 都犯罪， 羅5:12 直譯。</div><div class="dict-line">οὐ πάντες不是 一切 人， 太19:11 。</div><div class="dict-line">參 約13:10 羅10:16 。</div><div class="dict-line">πάντων當作表部分的詞及比較性的所有格，ὕστερον πάντων 儘 末後，※ 太22:27 ;參 可12:22,43 。</div><div class="dict-line">也用以指示陰性ἐντολὴ πρώτη πάντων誡命中 第一 的， 可12:28 。</div><div class="dict-b">• 4. πάντα 一切 事物，各樣事物。</div><div class="dict-line">獨立用法： 太11:27 ＝ 路10:22 （見υἱός－ SG5207 二B.）。</div><div class="dict-line">一般認為πάντα不是用於職權，而是用於知識與教導；</div><div class="dict-line">約1:3 3:35 21:17 林前2:10 15:27 上（ 詩8:6 ），下， 林前15:28 中，下; 弗1:22 上（ 詩8:6 ）; 啟21:5 。</div><div class="dict-line">ὁ ὢν ἐπὶ πάντων θεός在 萬有 之上的神， 羅9:5 （θεός－ SG2316 二）也可列在內。</div><div class="dict-line">上下文隱含著「全部」：πάντα ἀποδώσω σοι 一切 我 都 要還你，※ 太18:26 。</div><div class="dict-line">參 太22:4 可4:34 路1:3 羅8:28 林後6:10 加4:1 腓2:14 帖前5:21 提後2:10 多1:15 約一2:27 。</div><div class="dict-line">πάντα ὑμῶν ἐστιν 萬有全 是你們的， 林前3:21 ，參 林前3:22 節。</div><div class="dict-line">πάντα ὑμῶν 凡你們所作的，※ 林前16:14 。</div><div class="dict-line">πρῶτον πάντων第一要緊的，※ 提前2:1 ，πάντα 凡事 ，採用四次，作為首語重複法（修辭法的重複）， 林前13:7 。</div><div class="dict-line">指明性的直接受格，幾乎可當作副詞，πάντα︰ 在各方面 ， 在各種情形下 ， 完全地 ： 徒20:35 林前9:25 下，πάντα πᾶσιν ἀρέσκω（見ἀρέσκω－ SG700 一）我 凡事 都叫 眾人 喜歡， 林前10:33 11:2 。</div><div class="dict-line">見下列τὰ πάντα二B.</div><div class="dict-b">• 2.。</div><div class="dict-line">與介系詞連用：εἰς πάντα 在各方面 ， 在各情形下 ， 林後2:9 。</div><div class="dict-line">ἐν πᾶσιν在各方面，在各情況下直譯， 提前3:11 提後2:7 4:5 多2:9,10 下; 來13:4,18 彼前4:11 。</div><div class="dict-line">亦可包括， 弗1:23 下。</div><div class="dict-line">ἐν πᾶσι τούτοις在 一切 之中（ 伯2:10 12:9 ），※ 路16:26 。</div><div class="dict-line">κατὰ πάντα 見κατά－ SG2596 乙六。</div><div class="dict-line">περὶ πάντων 凡事 ， 約三1:2 。</div><div class="dict-line">πρὸ πάντων 最要緊的 ， 雅5:12 彼前4:8 。</div><div class="dict-line">B. 與冠詞連用。</div><div class="dict-b">• 1. οἱ πάντες 眾人 （反於一部份）， 羅11:32 上，下；</div><div class="dict-line">林前9:22 腓2:21 。</div><div class="dict-line">（我們，他們） 眾人 ， 可14:64 林前10:17 林後5:14 下，μέχρι καταντήσωμεν οἱ πάντες直到我們眾人都有，※ 弗4:13 。</div><div class="dict-b">• 2. τὰ πάντα獨立用法：「 一切受造之物 ， 宇宙萬有 」， 羅11:36 林前8:6 上，下; 林前15:28 上，下; 弗3:9 4:10 下; 腓3:21 西1:16 上，下， 西1:17 下; 來1:3 2:10 上，下; 啟4:11 。</div><div class="dict-line">比較性的用法，按經文內容的指示： 各樣的事 ， ἐν παραβολαῖς τὰ πάντα γίνεται 凡事 （即所有的教訓）用比喻， 可4:11 。</div><div class="dict-line">參 徒17:25 下; 羅8:32 下，用於天上地下需要救贖與合一的一切， 弗1:10 西1:20 。</div><div class="dict-line">τὰ πάντα 都是 （用於身上的肢體）， 林前12:19 。</div><div class="dict-line">中性詞也用於人： 加3:22 ;參 提前6:13 （包括人類及一切有生命之物）。</div><div class="dict-line">作指明性的直接受格，相等於副詞：τὰ πάντα 在各方面 ， 凡事 ， 弗4:15 （見πάντα上列二A.</div><div class="dict-b">• 4.）。</div><div class="dict-line">作前面事項的總括：「 這一切 ， 凡事 」， 林後4:15 腓3:8 下; 西3:8 。</div><div class="dict-line"></p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] including all the forms of declension; apparently a primary word;
+all, any, every, the whole</li><li>1) individually</li><li>1a) each, every, any, all, the whole, everyone, all things, everything</li><li>2) collectively</li><li>2a) some of all types</li></ul></div>
+</div></details> <details class="ntfold" id="G02806"><summary>G02806 — κλάω「擘開」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G02806｜κλάω｜kláō｜動詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 擘開</li></ul><div class="dict-restore"><p><strong>按英文補譯（完整沒刪，不是本機中文原條）</strong></p><ul class="dict-plain"><li>1a) 新約用於擘餅或聖餐。<span class="en-src">used in the NT of the breaking of bread or communion</span></li></ul></div><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) to break</li><li>1a) used in the NT of the breaking of bread or communion</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【2806】κλάω</li>
+<li>＜音譯＞ kláō</li>
+<li>＜讀音＞ klah'-o</li>
+<li>＜詞性＞ 動詞</li>
+<li>＜字源＞ [字源] a primary verb; to break (specially, of bread)</li>
+<li>＜欽定本用法＞ break 15; 15</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>02806 κλάω 動詞 1不定式ἔκλασα。</div><div class="dict-line">「 破碎 」，在新約中僅用於擘餅，一家之主的父親以此作為開飯的信號（פָּרַם פָּתַת לֶחֶם）。</div><div class="dict-line">這是耶穌的慣例， 太14:19 15:36 26:26 可8:6,19 14:22 路22:19 24:30 林前11:24 ，同此，指早期基督徒的宗教聖餐， 徒2:46 20:7,11 27:35 林前10:16 。</div><div class="dict-line">*</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] a primary verb;
+to break (specially, of bread)</li><li>1) to break</li><li>1a) used in the NT of the breaking of bread or communion</li></ul></div>
+</div></details> <details class="ntfold" id="G00757"><summary>G00757 — ἄρχω「統治」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G00757｜ἄρχω｜árchō｜動詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 統治, 管轄 ( 可10:42 羅15:12 )</li></ul><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) to be chief, to lead, to rule</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【757】ἄρχω</li>
+<li>＜音譯＞ árchō</li>
+<li>＜讀音＞ ar'-kho</li>
+<li>＜詞性＞ 動詞</li>
+<li>＜字源＞ [字源] a primary verb; to be first (in political rank or power)</li>
+<li>＜欽定本用法＞ rule over 1, reign over 1; 2</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>00757 ἄρχω 動詞 未關ἄρξομαι；</div><div class="dict-line">1不定式ἠρξάμην。</div><div class="dict-line">字義：「 為首 」。</div><div class="dict-h"><strong>一、</strong>主動：「 統治 」。</div><div class="dict-line">帶所有格－在某事或某人之上。</div><div class="dict-line">τῶν ἐθνῶν外邦人， 可10:42 羅15:12 （ 賽11:10 ）。</div><div class="dict-h"><strong>二、</strong>關身：「 開始 」。</div><div class="dict-line">A. 帶現在不定詞：</div><div class="dict-b">• 1. 字義：表示人開始作的事，以現在不定詞表示－λέγειν 太11:7 ；</div><div class="dict-line">ὀνειδίζειν 太11:20 ；</div><div class="dict-line">τύπτειν 太24:49 ；</div><div class="dict-line">κηρύσσειν 太4:17 可5:20 。</div><div class="dict-line">可強調它為開始， 路15:14 21:28 徒2:4 11:15 。</div><div class="dict-line">或暗示它與其他事為相對（如以後連續做者） 可6:7 8:31 ;或完成， 太14:30 約13:5 ;或打斷， 太12:1 26:22 徒27:35 。</div><div class="dict-line">μὴ ἄρξησθε λέγειν ἐν ἑαυτοῖς不要自己心裡 起意 說，※ 路3:8 。</div><div class="dict-b">• 2. 通常ἄ.只表示所論的人已從事某事，而現在他的活動有新的轉變， 太26:37,74 路4:21 5:21 7:15,24,38,49 等。</div><div class="dict-line">在這種情況下。</div><div class="dict-line">照後來猶太人的用法，ἄ.幾乎沒有必要，如 ὧν ἤρξατο ὁ Ἰησ. ποιεῖν耶穌 開頭 …所行的， 徒1:1 ，意思僅指耶穌 所行的 。</div><div class="dict-line">B. 獨立用法：（上下文中的不定詞省略） ἦν Ἰησοῦς ἀρχόμενος ὡσεὶ ἐτῶν τριάκοντα 耶穌 開始 …年紀約有三十歲， 路3:23 。</div><div class="dict-line">在ἀρξάμενος Πέτρος ἐξετίθετο中ἀ.所指的可從隨後的καθξῆς看出來：彼得開始按次序解釋， 徒11:4 。</div><div class="dict-line">C. 有指明起點：ἄ. ἀπὸ τότε 從那時 起 ， 太4:17 16:21 ；</div><div class="dict-line">ἄ. ἀπό τινος 從某人 起 （ 結9:6 ）。</div><div class="dict-line">ἀρξάμενος ἀπὸ Μωϋσέως從摩西 起 ， 路24:27 ；</div><div class="dict-line">ἄ. ἀπὸ τῆς γραφῆς ταύτης 從這經上 起 ， 徒8:35 約8:9 彼前4:17 。</div><div class="dict-line">指地點上， 徒10:37 。</div><div class="dict-line">帶起點和終點的指示（ 創44:12 ）ἀπό τινος ἔως τινός 從某人到某人：ἀπό τ. ἐσχάτων ἔων πρώτων 從後來的 起 到先來的， 太20:8 徒1:22 ;指地點， 路23:5 。</div><div class="dict-line"></p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] a primary verb;
+to be first (in political rank or power)</li><li>1) to be chief, to lead, to rule</li></ul></div>
+</div></details> <details class="ntfold" id="G02068"><summary>G02068 — ἐσθίω「吃」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G02068｜ἐσθίω｜esthíō｜動詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 吃</li><li>2) 隱喻: 吞食, 耗盡</li></ul><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) to eat</li><li>2) to eat (consume) a thing</li><li>2a) to take food, eat a meal</li><li>3) metaph. to devour, consume</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【2068】ἐσθίω</li>
+<li>＜音譯＞ esthíō</li>
+<li>＜讀音＞ es-thee'-o</li>
+<li>＜詞性＞ 動詞</li>
+<li>＜字源＞ [字源] strengthened for a primary (to eat); used only in certain tenses, the rest being supplied by ; to eat (usually literal)</li>
+<li>＜欽定本用法＞ eat 63, live 1, devour 1; 65</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>02068 ἐσθίω 動詞 或為ἔσθω，主要用在分詞上（七十士有ἔσθων〔利17:14;撒上14:30〕；</div><div class="dict-line">可1:6 路7:33,34 異版; 路10:7 。</div><div class="dict-line">ἔσθητε〔民15:19〕；</div><div class="dict-line">路22:30 ）；</div><div class="dict-line">不完ἤσθιον；</div><div class="dict-line">未ἔδομαι；</div><div class="dict-line">2不定式ἔφαγον， 詩78:29 ἐφάγοσαν；</div><div class="dict-line">未φάγομαι，2人稱單φάγεσαι（ 路17:8 ；</div><div class="dict-line">〔 得2:14 〕）「 吃 」。</div><div class="dict-h"><strong>一、</strong>字義 A. 帶物的直接受格：τί φάγωσιν（隨否定詞） 吃 什麼， 太15:32 可6:36 8:1,2 ;參 太6:25,31 路12:22 。</div><div class="dict-line">τούς ἄρτους τῆς προθέσεως陳設餅， 太12:4 可2:26 路6:4 。</div><div class="dict-line">蝗蟲和野蜜， 可1:6 。</div><div class="dict-line">嗎哪（ 詩78:24 ） 約6:31,49 。</div><div class="dict-line">蔬菜， 羅14:2 下。</div><div class="dict-line">肉， 羅14:21 林前8:13 。</div><div class="dict-line">τὰ εἰδωλόθυτα 祭偶像之物， 林前8:10 ;參 林前8:7 啟2:14,20 。</div><div class="dict-line">τὰς θυσίας祭物（ 詩106:28 ） 林前10:18 。</div><div class="dict-line">τὰ ἐκ τοῦ ἱεροῦ 殿中的物， 林前9:13 。</div><div class="dict-line">τὴν σάρκα τ. υἱοῦ τ. ἀνθρώπου人子的肉， 約6:53 （此處許多學者認為指主餐，另有人主張指因信而在屬靈上接受基督）。</div><div class="dict-line">πάντα百物， 羅14:2 上。</div><div class="dict-line">τὰ παρατιθέμενα所擺上的食物， 路10:8 林前10:27 。</div><div class="dict-line">τὸ ἐν μακέλλῳ πωλούμενον市上賣的， 林前10:25 。</div><div class="dict-line">τὸ βιβλαρίδιον小書卷， 啟10:10 （參 結2:8 3:3 ）。</div><div class="dict-line">τὸ πάσχα逾越節的筵席，尤指逾越節羊羔（ 拉6:21 代下30:18 ）， 太26:17 可14:12,14 路22:8,11,15 約18:28 。</div><div class="dict-line">κυριακὸν δεῖπνον φαγεῖν 吃 主的晚餐， 林前11:20 。</div><div class="dict-line">ἄρτον ἐσθίειν 吃 飯，主食為餅（ 出2:20 撒上20:34 撒下9:7 王上13:15 等） 太15:2 可3:20 7:2,5 路14:1 ；</div><div class="dict-line">指彌賽亞筵席， 路14:15 。</div><div class="dict-line">τὸν ἑαυτοῦ ἄρτον ἐ.自己的飯， 帖後3:12 。</div><div class="dict-line">ἄρτον φαγεῖν παρά τινος 吃 別人的飯， 帖後3:8 。</div><div class="dict-line">τὰ παρὰ τινος某人所供給的， 路10:7 。</div><div class="dict-line">否定：οὐκ ἔφαγεν οὐδέν沒有 吃 什麼， 路4:2 （參 伯21:25 οὐ φαγών οὐδὲν ἀγαθόν 沒有吃什麼好的）。</div><div class="dict-line">指完全禁戒食物μὴ ἐσθίων ἄρτον μήτε πίνων οἶνον不 吃 餅，不喝酒， 路7:33 。</div><div class="dict-line">οὐδέποτε ἔφαγον πᾶν κοινόν凡俗物我從來沒有 吃 過， 徒10:14 。</div><div class="dict-line">指動物：（ 王上13:28 賽65:25 ）鳥。</div><div class="dict-line">τὰς σάρκας τινός某人的屍體（ 創40:19 ） 啟19:18 ;參 啟17:16 。</div><div class="dict-line">豬， 路15:16 （ὧν在此是ἅ所轉變的，而非所有格）。</div><div class="dict-line">B. 帶介系詞，表示人吃的物：</div><div class="dict-b">• 1. 帶ἀπό τινος（ 利22:6 民15:19 申14:12,19 箴13:2 但4:33 上）：狗－ἐ. ἀπὸ τῶν ψιχίων 吃 碎渣， 太15:27 可7:28 （關於中性之κυνάρια後用複數ἐσθίουσιν參 路11:7 ）。</div><div class="dict-b">• 2. 帶ἔκ τινος：ἐκ τοῦ ἄρτου 吃 這餅（的一部份）（ 撒下12:3 ） 林前11:28 ;參 約6:26,50,51 。</div><div class="dict-line">ἐκ τοῦ γάλακτος τοῦ ποιμνιου牛羊的奶， 林前9:7 。</div><div class="dict-line">ἐκ τ. θυσιαστηρίου祭物， 來13:10 。</div><div class="dict-line">ἐκ τ. ξύλου τ. ζωῆς生命樹的果子， 啟2:7 ；</div><div class="dict-line">參μηκέτι ἐκ σοῦ μηδεὶς καρπὸν φάγοι 永沒有人 吃 你的果子， 可11:14 。</div><div class="dict-line">C. 與其他介系詞連用：ἐ. μετά τινος 與某人同 吃 （ 撒上9:19 伯1:4 結47:22 ） 太9:11 24:49 可2:16 14:18 （參 詩41:9 ）; 路5:30 7:36 。</div><div class="dict-line">ἐνώπιον τινος在人面前 吃 （參ἐναντίον τ. θεοῦ 出18:12 結44:3 ） 出13:26 24:43 。</div><div class="dict-line">ἐπὶ τ. τραπέζης τινός在某人的席上（ 撒下9:11 ;參 撒下9:13 但11:27 ） 路22:30 。</div><div class="dict-line">διὰ προσκόμματος ἐ. 吃 而使人跌倒（即在吃上絆倒人，或被絆倒） 羅14:20 。</div><div class="dict-line">D. 獨立用法： 太12:1 14:20 26:21,26 可7:3,4 14:18 上， 可14:22 徒27:35 。</div><div class="dict-line">帶λαμβάνειν拿（ 創3:22 ）－λάβετε φάγετε拿著 吃 ， 太26:26 下；</div><div class="dict-line">οἱ ἐσθίοντες 吃的人 ， 太14:21 15:38 。</div><div class="dict-line">φάγωμεν κ. πίωμεν我們就 吃吃 喝喝吧， 林前15:32 （ 賽22:13 ）。</div><div class="dict-line">φάγε, πίε, εὐφραίνου安安逸逸的 吃 喝， 路12:19 。</div><div class="dict-line">τὸ φαγεῖν 吃 飯， 太15:20 林前11:21 。</div><div class="dict-line">διδόναι τινὶ φαγεῖν給某人 吃 （ 出16:8,15 民11:18,21 ） 太14:16 25:35 可5:43 6:37 路8:55 9:13 約6:52 啟2:7 。</div><div class="dict-line">φέρειν τινὶ φαγεῖν拿給某人吃（參 撒下17:29 ） 約4:33 。</div><div class="dict-line">εὐκαιρέω φαγεῖν我找時間 吃飯 ， 可6:31 。</div><div class="dict-line">ἔχω βρῶσιν φαγεῖν我有食物 吃 ， 約4:32 。</div><div class="dict-line">E. ἐ.和πίνω時常連用，如以上所引經節。</div><div class="dict-b">• 1. 指接受供應， 林前9:4 。</div><div class="dict-b">• 2. 指用餐， 路5:30 17:8 林前11:22 。</div><div class="dict-line">指分別為聖的食物， 林前10:7 （ 出32:6 ）。</div><div class="dict-b">• 3. 與禁食相對（對否定詞的ἐ.和πίνω禁食；</div><div class="dict-line">太11:18 路4:2 異版; 路7:33 徒9:9 23:12,21 ） 太11:19 路5:33 7:34 。</div><div class="dict-b">• 4. 指日常的活動， 路17:27,28 。</div><div class="dict-b">• 5. 指無憂無慮，甚至奢侈，放蕩的生活， 太24:49 路12:19,45 林前15:32 （參 賽22:13 ）。</div><div class="dict-h"><strong>二、</strong>喻意：「 毀滅 ， 破壞 」。</div><div class="dict-line">（ 賽10:17 26:11 ）πυρὸς ἐσθίειν μέλλοντος τ. ὑπεναντίους 燒滅 眾敵人的烈火， 來10:27 （ 賽26:11 ）。</div><div class="dict-line">ὁ ἰὸς … φάγεται τ. σάρκας ὑμῶν ὡς πῦρ那銹…要 吃 你們的肉如同火燒， 雅5:3 （參 賽30:27 ἡ ἀργὴ τοῦ θυμοῦ ὡς πῦρ ἔδεται他忿怒的怒氣像 吞滅 的火）。</div><div class="dict-line"></p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] strengthened for a primary (to eat);
+used only in certain tenses, the rest being supplied by ; to eat (usually literal)</li><li>1) to eat</li><li>2) to eat (consume) a thing</li><li>2a) to take food, eat a meal</li><li>3) metaph. to devour, consume</li></ul></div>
+</div></details>
+</div></details>
+<nav class="verse-nav nav-bottom"><a href="../../index.html">總目錄</a><a href="44_%E4%BD%BF%E5%BE%92%E8%A1%8C%E5%82%B3_Acts%20act_27_34_%E7%84%A1%E8%81%B2_%E8%87%A8%E6%A8%99.html">上一節</a><span>使徒行傳 第27章35節</span><a href="44_%E4%BD%BF%E5%BE%92%E8%A1%8C%E5%82%B3_Acts%20act_27_36_%E7%84%A1%E8%81%B2_%E8%87%A8%E6%A8%99.html">下一節</a></nav>
+<hr/>
+
+</div>
+</div>
+</details>
+<nav class="footbar">
+<button class="mini" id="toTop">↑ 回頂部</button>
+<a class="mini" download="44_使徒行傳_Acts act_27_35_無聲_臨標.html" href="#" id="dlAll">⬇ 下載本節全部（文字，單一檔）</a>
+</nav>
+
+</div>
+<div id="fabpanel" aria-label="快捷全功能面板">
+  <div class="fsec">字級・行距</div>
+  <div class="frow">
+    <button type="button" id="fpFsM">A−</button><span class="fv" id="fpFsV">15px</span><button type="button" id="fpFsP">A＋</button>
+  </div>
+  <div class="frow">
+    <button type="button" id="fpLhM">行−</button><span class="fv" id="fpLhV">1.9</span><button type="button" id="fpLhP">行＋</button>
+  </div>
+  <div class="fsec">摺層控制（Toggle）</div>
+  <div class="frow">
+    <button type="button" class="fbtn" onclick="setAllToggles(true)">▾ 全展開</button>
+    <button type="button" class="fbtn" onclick="setAllToggles(false)">▸ 全摺起</button>
+  </div>
+  <div class="fsec">頁面變色</div>
+  <div class="frow theme" id="ftheme"></div>
+</div>
+<button id="fab" title="頁面變色">✎</button>
+<button id="topFab" title="回頂部">↑</button>
+<script>
+
+'use strict';
+function el(id){ return document.getElementById(id); }
+var THEME = [
+  ['宣紙', '#efe9dd', '#3a352d'],
+  ['夜書', '#1c1b1f', '#cfcabd'],
+  ['青瓷', '#e4ece7', '#2f3a35'],
+  ['茶褐', '#efe7de', '#4a3f36'],
+  ['藍箋', '#e6ebf1', '#2b3542'],
+  ['暮灰', '#e9e9e9', '#3c3c3c']
+];
+var ti = 0, fs = 15, lh = 1.9;
+function Sv(k, v){ try { localStorage.setItem(k, v); } catch (e) {} }
+function Gv(k, d){ try { var v = localStorage.getItem(k); return (v === null) ? d : v; } catch (e) { return d; } }
+function apply(){
+  var T = THEME[ti];
+  var r = document.documentElement.style;
+  r.setProperty('--bg', T[1]);
+  r.setProperty('--ink', T[2]);
+  r.setProperty('--fs', fs + 'px');
+  r.setProperty('--lh', lh);
+  var fsv = el('fsv'), lhv = el('lhv');
+  if (fsv) fsv.textContent = fs + 'px';
+  if (lhv) lhv.textContent = Number(lh).toFixed(1);
+  // sync theme buttons
+  document.querySelectorAll('#sw .sw, #ftheme .ftsw, #reftheme .rtsw').forEach(function(b){
+    var idx = parseInt(b.getAttribute('data-ti'), 10);
+    var on = (idx === ti);
+    if (b.classList.contains('sw')) b.className = 'sw' + (on ? ' on' : '');
+    if (b.classList.contains('ftsw')) { b.className = 'ftsw' + (on ? ' on' : ''); }
+    if (b.classList.contains('rtsw')) { b.className = 'rtsw' + (on ? ' on' : ''); }
+  });
+}
+function buildThemeButtons(host, cls){
+  if (!host) return;
+  host.innerHTML = '';
+  THEME.forEach(function(T, idx){
+    var b = document.createElement('button');
+    b.className = cls + (idx === ti ? ' on' : '');
+    b.setAttribute('data-ti', String(idx));
+    b.textContent = T[0];
+    b.style.background = T[1];
+    b.style.color = T[2];
+    b.onclick = function(){ ti = idx; Sv('ti', String(idx)); apply(); };
+    host.appendChild(b);
+  });
+}
+function studyPlain(){
+  var box = document.querySelector('.refbody');
+  return box ? box.innerText.trim() + '\n' : '';
+}
+function saveMD(){
+  var blob = new Blob(['\ufeff' + studyPlain()], {type: 'text/markdown;charset=utf-8'});
+  var a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = decodeURIComponent(location.pathname.split('/').pop() || '逐節查經.html').replace(/\.html?$/i,'')+'.md';
+  document.body.appendChild(a); a.click();
+  setTimeout(function(){ if (a.parentNode) a.parentNode.removeChild(a); }, 800);
+}
+function copyAll(){
+  var t = studyPlain();
+  writeCopyText(t);
+}
+function toastLater(){
+  alert('讀稿／語音後補（本版先做靜態查經殼）');
+}
+
+ti = parseInt(Gv('ti', '0'), 10);
+if (!(ti >= 0 && ti < THEME.length)) ti = 0;
+fs = parseFloat(Gv('sscos_fs_v2', '15')) || 15;
+lh = parseFloat(Gv('sscos_lh_v2', '1.9')) || 1.9;
+if (fs < 15) fs = 15; if (fs > 32) fs = 32;
+if (lh < 1.4) lh = 1.4; if (lh > 2.6) lh = 2.6;
+
+buildThemeButtons(el('sw'), 'sw');
+buildThemeButtons(el('ftheme'), 'ftsw');
+buildThemeButtons(el('reftheme'), 'rtsw');
+apply();
+
+var fr = el('fr'), lr = el('lr');
+if (fr) {
+  fr.value = fs;
+  fr.oninput = function(){ fs = parseInt(fr.value, 10); Sv('sscos_fs_v2', String(fs)); apply(); };
+}
+if (lr) {
+  lr.value = lh;
+  lr.oninput = function(){ lh = parseFloat(lr.value); Sv('sscos_lh_v2', String(lh)); apply(); };
+}
+
+['pb','sb','fb','vs0','vs1','rm','rp','rr'].forEach(function(id){
+  var n = el(id);
+  if (!n) return;
+  n.disabled = true;
+  n.classList.add('btn-dis');
+  n.onclick = toastLater;
+});
+document.querySelectorAll('#vbx .vb, #fabpanel button').forEach(function(b){
+  if (b.id === 'topFab') return;
+  if (b.closest && b.closest('#ftheme')) return;
+  if (b.classList.contains('ftsw') || b.classList.contains('rtsw')) return;
+  if (['fplay','fstop','fminus','fplus','fvolm','fvolp','fv1','fv2'].indexOf(b.id) >= 0) {
+    b.disabled = true;
+    b.onclick = toastLater;
+  }
+});
+
+var mb = el('mb'); if (mb) mb.onclick = saveMD;
+var cb = el('cb'); if (cb) cb.onclick = copyAll;
+
+var fab = el('fab'), fabpanel = el('fabpanel');
+if (fab && fabpanel) {
+  fab.title = '頁面變色';
+  fab.textContent = '✎';
+  fab.onclick = function(){
+    fabpanel.classList.toggle('open');
+    fab.classList.toggle('open');
+  };
+}
+var topFab = el('topFab');
+if (topFab) topFab.onclick = function(){ window.scrollTo({top:0, behavior:'auto'}); };
+var tt = el('toTop');
+if (tt) tt.onclick = function(){ window.scrollTo({top:0, behavior:'auto'}); };
+
+// download current page html
+function wireDl(a){
+  if (!a) return;
+  a.onclick = function(ev){
+    ev.preventDefault();
+    var html = '<!doctype html>\n' + document.documentElement.outerHTML;
+    var blob = new Blob([html], {type: 'text/html;charset=utf-8'});
+    var url = URL.createObjectURL(blob);
+    var x = document.createElement('a');
+    x.href = url;
+    x.download = decodeURIComponent(location.pathname.split('/').pop() || '逐節查經.html');
+    document.body.appendChild(x); x.click();
+    setTimeout(function(){ URL.revokeObjectURL(url); if (x.parentNode) x.parentNode.removeChild(x); }, 800);
+  };
+}
+wireDl(el('dlAllBar'));
+wireDl(el('dlAll'));
+
+// open study by default on mobile-friendly: keep closed like gold (user expands)
+
+</script>
+
+<p class="mech-source-note" id="mech-source-note-t2506">備註（機械標明，不猜填）：本頁字典字源有「from ;」，屬本機原字典缺字源號，不猜填。</p>
+</div><script>
+function writeCopyText(t){
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).catch(function(){legacyCopyText(t);});}
+  else{legacyCopyText(t);}
+}
+function legacyCopyText(t){
+  var x=document.createElement('textarea');x.value=t;x.style.position='fixed';x.style.opacity='0';document.body.appendChild(x);x.focus();x.select();document.execCommand('copy');x.remove();
+}
+async function copyText(text,button,original){text=text.replace(/\n{3,}/g,'\n\n').trim();try{await navigator.clipboard.writeText(text)}catch(e){const a=document.createElement('textarea');a.value=text;a.style.position='fixed';a.style.left='-9999px';document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}button.textContent='已複製';button.classList.add('copied');setTimeout(()=>{button.textContent=original;button.classList.remove('copied')},1400)}
+function miniButton(host,number,getText){const strong=host.querySelector('strong');if(!strong)return;const b=document.createElement('button');b.type='button';b.className='mini-copy';b.textContent='小複製'+number;strong.appendChild(b);b.addEventListener('click',async e=>{e.preventDefault();e.stopPropagation();await copyText(getText(),b,'小複製'+number)})}
+function bindDetails(){const root=(function(){let a=null;document.querySelectorAll('details.fold').forEach(d=>{const s=d.querySelector(':scope>summary');if(s&&s.textContent.includes('附錄：原文字典與出處'))a=d});return a})();if(!root)return;[root,...root.querySelectorAll('details')].forEach(details=>{const summary=details.querySelector(':scope>summary');if(!summary)return;details.addEventListener('click',e=>{if(!details.open||e.target.closest('summary,button,a,input,select,textarea')||e.target.closest('details')!==details)return;const body=details.querySelector(':scope>.foldbody,:scope>.ntbody');if(body&&body.contains(e.target))details.open=false});const original=details.classList.contains('ntfold')?'全複製':'複製',b=document.createElement('button');b.type='button';b.className='copy-toggle';b.textContent=original;details.appendChild(b);b.addEventListener('click',async e=>{e.preventDefault();e.stopPropagation();const c=details.cloneNode(true);c.querySelectorAll('.copy-toggle,.mini-copy').forEach(x=>x.remove());await copyText(c.innerText,b,original)})});root.querySelectorAll('details.ntfold').forEach(details=>{const body=details.querySelector(':scope>.ntbody');if(!body)return;const s=[...body.querySelectorAll(':scope>.dict-sec')];if(s.length<5)return;const basic=s[0],cbol=s[1],restore=cbol.querySelector('.dict-restore'),englishP=[...cbol.querySelectorAll(':scope>p')].find(p=>p.textContent.includes('英文分類'));miniButton(basic,1,()=>{const b=basic.cloneNode(true),c=cbol.cloneNode(true);b.querySelectorAll('.mini-copy').forEach(x=>x.remove());c.querySelectorAll('.dict-restore,.mini-copy').forEach(x=>x.remove());c.querySelectorAll(':scope>p').forEach(p=>{if(p.textContent.includes('英文分類')){if(p.nextElementSibling)p.nextElementSibling.remove();p.remove()}});return details.querySelector(':scope>summary').textContent+'\n'+b.innerText+'\n'+c.innerText});if(restore)miniButton(restore,2,()=>{const c=restore.cloneNode(true);c.querySelectorAll('.mini-copy').forEach(x=>x.remove());return c.innerText});if(englishP)miniButton(englishP,3,()=>{const c=englishP.cloneNode(true);c.querySelectorAll('.mini-copy').forEach(x=>x.remove());return c.innerText+'\n'+(englishP.nextElementSibling?englishP.nextElementSibling.innerText:'')});[3,4,5].forEach((n,i)=>{const section=s[i+2];miniButton(section,n+1,()=>{const c=section.cloneNode(true);c.querySelectorAll('.mini-copy').forEach(x=>x.remove());return c.innerText})})})}
+bindDetails();
+</script>
+<script>
+(function(){
+  function copyTextBtn(btn, txt){
+    if(!txt) return;
+    var orig = btn.textContent;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(function(){
+        btn.textContent = '✓ 已複製';
+        setTimeout(function(){ btn.textContent = orig; }, 1200);
+      }).catch(function(){});
+    }
+  }
+  window.cpSec = function(btn, ev){
+    if(ev){ ev.stopPropagation(); ev.preventDefault(); }
+    var sec = btn.closest('.dict-sec');
+    if(!sec) return;
+    var clone = sec.cloneNode(true);
+    clone.querySelectorAll('button').forEach(function(b){ b.remove(); });
+    copyTextBtn(btn, clone.innerText.trim());
+  };
+  document.querySelectorAll('details').forEach(function(d){
+    var sum = d.querySelector(':scope > summary');
+    if(sum && !sum.querySelector('.mini-cp')){
+      var cp = document.createElement('button');
+      cp.type = 'button'; cp.className = 'mini-cp'; cp.textContent = '⧉ 複製';
+      cp.onclick = function(ev){
+        ev.stopPropagation(); ev.preventDefault();
+        var clone = d.cloneNode(true);
+        clone.querySelectorAll('.toggle-foot, .mini-cp, .mini-fold').forEach(function(x){ x.remove(); });
+        copyTextBtn(cp, clone.innerText.trim());
+      };
+      sum.appendChild(cp);
+    }
+    var body = d.querySelector(':scope > .foldbody, :scope > .ntbody, :scope > .refbody');
+    if(body && !body.querySelector(':scope > .toggle-foot')){
+      var tf = document.createElement('div'); tf.className = 'toggle-foot';
+      var cp2 = document.createElement('button'); cp2.type = 'button'; cp2.className = 'mini-cp'; cp2.textContent = '⧉ 複製本欄';
+      cp2.onclick = function(ev){
+        ev.stopPropagation();
+        var clone = body.cloneNode(true);
+        clone.querySelectorAll('.toggle-foot, .mini-cp, .mini-fold').forEach(function(x){ x.remove(); });
+        copyTextBtn(cp2, clone.innerText.trim());
+      };
+      var cl = document.createElement('button'); cl.type = 'button'; cl.className = 'mini-fold'; cl.textContent = '▲ 收起此欄';
+      cl.onclick = function(ev){ ev.stopPropagation(); d.open = false; d.scrollIntoView({behavior:'smooth', block:'nearest'}); };
+      tf.appendChild(cp2); tf.appendChild(cl); body.appendChild(tf);
+    }
+  });
+  document.querySelectorAll('.gcard').forEach(function(card){
+    var h = card.querySelector('.gcard-h');
+    if(!h || h.querySelector('.mini-cp')) return;
+    var left = document.createElement('span'); left.className = 'gcard-hl';
+    while(h.firstChild) left.appendChild(h.firstChild);
+    h.appendChild(left);
+    var cp = document.createElement('button'); cp.type = 'button'; cp.className = 'mini-cp'; cp.textContent = '⧉ 複製';
+    cp.onclick = function(ev){
+      ev.stopPropagation();
+      var clone = card.cloneNode(true);
+      clone.querySelectorAll('button').forEach(function(b){ b.remove(); });
+      copyTextBtn(cp, clone.innerText.trim());
+    };
+    h.appendChild(cp);
+  });
+  window.setAllToggles = function(openState){
+    document.querySelectorAll('details').forEach(function(d){ d.open = !!openState; });
+  };
+  function syncTypoPanel(){
+    var fr = document.getElementById('fr'), lr = document.getElementById('lr');
+    var fpFsV = document.getElementById('fpFsV'), fpLhV = document.getElementById('fpLhV');
+    if(fr && fpFsV) fpFsV.textContent = fr.value + 'px';
+    if(lr && fpLhV) fpLhV.textContent = Number(lr.value).toFixed(1);
+  }
+  function stepSlider(id, delta, minV, maxV, fixed){
+    var inp = document.getElementById(id);
+    if(!inp) return;
+    var nxt = Math.max(minV, Math.min(maxV, parseFloat(inp.value) + delta));
+    inp.value = fixed ? nxt.toFixed(1) : String(Math.round(nxt));
+    inp.dispatchEvent(new Event('input'));
+    syncTypoPanel();
+  }
+  var bFsM = document.getElementById('fpFsM'), bFsP = document.getElementById('fpFsP');
+  var bLhM = document.getElementById('fpLhM'), bLhP = document.getElementById('fpLhP');
+  if(bFsM) bFsM.onclick = function(){ stepSlider('fr', -1, 15, 32, false); };
+  if(bFsP) bFsP.onclick = function(){ stepSlider('fr', +1, 15, 32, false); };
+  if(bLhM) bLhM.onclick = function(){ stepSlider('lr', -0.1, 1.4, 2.6, true); };
+  if(bLhP) bLhP.onclick = function(){ stepSlider('lr', +0.1, 1.4, 2.6, true); };
+  var frEl = document.getElementById('fr'), lrEl = document.getElementById('lr');
+  if(frEl) frEl.addEventListener('input', syncTypoPanel);
+  if(lrEl) lrEl.addEventListener('input', syncTypoPanel);
+  var fab = document.getElementById('fab');
+  if(fab){ fab.textContent = '⚙'; fab.title = '全功能控制面板'; }
+  syncTypoPanel();
+})();
+</script>
+</body>
+</html>

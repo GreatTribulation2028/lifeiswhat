@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/>
+<title>使徒行傳 7:47 原文逐節查經（離線備用樣本）</title>
+<style>
+:root{--bg:#efe9dd;--ink:#3a352d;--fs:15px;--lh:1.9;}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-size:var(--fs);line-height:var(--lh);}
+body{font-family:"Noto Sans HK","Microsoft JhengHei","PingFang HK","Heiti TC",sans-serif;
+     transition:background .18s ease,color .18s ease;}
+#bar{position:sticky;top:0;z-index:9;padding:8px 12px;border-bottom:1px solid rgba(128,128,128,.28);
+     background:var(--bg);}
+#bar .row{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin:3px 0;}
+button{font:inherit;cursor:pointer;border:1px solid rgba(128,128,128,.45);border-radius:7px;
+       padding:5px 11px;background:transparent;color:inherit;}
+button:hover{border-color:rgba(128,128,128,.85);}
+.pri{border-width:2px;font-weight:700;}
+.alt{opacity:.85;}
+.tg.on{border-width:2px;font-weight:700;}
+.mini{font-size:.86em;opacity:.9;}
+.sw{padding:3px 9px;font-size:.84em;}
+.sw.on{border-width:2px;font-weight:700;}
+.vb{padding:3px 8px;font-size:.82em;}
+.vb.on{border-width:2px;font-weight:700;}
+.lbl{font-size:.82em;opacity:.72;margin-left:4px;}
+b{font-variant-numeric:tabular-nums;font-size:.86em;min-width:2.4em;display:inline-block;}
+#meta{font-size:.88em;opacity:.8;min-width:7.5em;font-variant-numeric:tabular-nums;}
+.hint{font-size:.78em;opacity:.6;margin-left:6px;}
+input[type=range]{width:110px;accent-color:currentColor;}
+#wrap{max-width:46em;margin:0 auto;padding:16px 18px 120px;font-size:var(--fs);line-height:var(--lh);}
+#wrap,#doc,article{font-size:var(--fs);line-height:var(--lh);}
+#doc{font-size:var(--fs);line-height:var(--lh);}
+#doc p{margin:0 0 .55em;padding:2px 6px;border-radius:6px;cursor:pointer;transition:background .15s ease;}
+#doc p:hover{background:rgba(128,128,128,.14);}
+#doc p.on{background:rgba(128,128,128,.26);}
+.foot{margin-top:26px;padding-top:12px;border-top:1px solid rgba(128,128,128,.28);font-size:.82em;opacity:.75;}
+.foot a{color:inherit;}
+
+/* ===== 2026-10-25 UI 增強 ===== */
+/* 🔴 「預設：活潑男聲（撳掣切換，會記住）」提示要開新一行，唔好擠爆控制列
+   （Ollie 2026-10-25 20:37 實測）*/
+.hint2{display:block;margin-left:0;margin-top:3px;white-space:normal;line-height:1.4;}
+/* 🔴 #bar 唔做 sticky：模板原樣係 position:sticky，而 bar 內有 4 行掣，
+   手機版約佔半個屏；bar 隨頁面捲走，靠右邊浮球做隨時控制 + 右下「回頂部」浮標。*/
+#bar{position:relative;}
+.vgroup{display:inline-block;white-space:nowrap;vertical-align:middle;}
+.vgroup .mini{margin-left:4px;padding:2px 8px;font-size:13px;line-height:1.5;}
+.vgroup .mini.on{outline:2px solid var(--ac);font-weight:700;}
+#doc p{margin:0 0 .95em;padding-bottom:.85em;border-bottom:1px solid rgba(128,128,128,.22);}
+#doc p:last-child{border-bottom:none;}
+.hint2{font-size:12px;opacity:.72;margin-left:8px;white-space:nowrap;}
+/* 載入遮罩 */
+#loadbox{position:fixed;left:0;right:0;top:0;z-index:999;pointer-events:none;
+  background:rgba(20,18,16,.92);color:#fff;padding:9px 12px;
+  display:flex;flex-direction:column;align-items:center;gap:6px;}
+#loadbox .lbar{width:min(78vw,420px);height:10px;border-radius:999px;background:rgba(255,255,255,.18);overflow:hidden;}
+#loadbar{height:100%;width:0;background:linear-gradient(90deg,#c9a227,#e8d9a0);transition:width .12s linear;}
+#loadtxt{font-size:16px;letter-spacing:.02em;}
+#loadbox .lhint{font-size:13px;opacity:.75;}
+/* 右邊虛浮控制球 */
+#fab{position:fixed;right:10px;top:42%;z-index:98;width:44px;height:44px;border-radius:50%;
+  border:1px solid rgba(128,128,128,.45);background:rgba(60,58,55,.42);color:#fff;font-size:19px;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;backdrop-filter:blur(6px);
+  box-shadow:0 2px 8px rgba(0,0,0,.16);opacity:.62;transition:opacity .18s, transform .18s;}
+/* 🔴 2026-10-25（Ollie：「浮標和回頂部不見了」）—— 實測（Chromium 實機）：
+   浮標用 transform/opacity/backdrop-filter 會變「合成層」→ 一撳開面板就令成頁淨畫得晒頭一段、
+   浮標亦消失（繪製崩潰）。⇒ 改成最樸素寫法：
+     · 唔用 transform / opacity / backdrop-filter（全部會提升成合成層）
+     · 用實色背景（唔用 rgba 透明）＋ 唔用 transition
+     · 用 bottom 定位（唔用 top:%，避免網址欄改變 viewport 高度）
+     · 「滾動淡少少」改用換背景色（唔用 opacity 淡出） */
+#fab{position:fixed;right:12px;bottom:86px;top:auto;z-index:98;width:48px;height:48px;border-radius:50%;
+  border:2px solid #d8d2c6;background:#3a3530;color:#fff;font-size:21px;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;
+  box-shadow:0 2px 8px rgba(0,0,0,.45);
+  /* 🔴 必須顯式清走模板殘留嘅 backdrop-filter／opacity／transition：
+     模板 #fab 規則有 backdrop-filter:blur(6px) → Android Chrome 遇到 fixed + backdrop-filter
+     會成粒唔畫（Ollie 2026-10-25 手機實測：浮標同回頂部同時消失） */
+  backdrop-filter:none;-webkit-backdrop-filter:none;opacity:1;transition:none;}
+#fab.mini{background:#7b746b;}
+#fab.open{background:#1f1c19;}
+#fabpanel{position:fixed;right:70px;bottom:86px;top:auto;z-index:97;display:none;
+  flex-direction:column;gap:7px;padding:12px;border-radius:14px;
+  background:#1c1b19;color:#fff;border:1px solid #55504a;
+  backdrop-filter:none;-webkit-backdrop-filter:none;}
+#fabpanel.open{display:flex;}
+#fabpanel .frow{display:flex;gap:6px;align-items:center;justify-content:center;}
+#fabpanel button{background:#33302c;border:1px solid #5c5751;color:#fff;
+  border-radius:9px;padding:7px 11px;font-size:14px;cursor:pointer;min-width:38px;}
+#fabpanel button:active{background:#4a453f;}
+#fabpanel .fv{font-size:12px;opacity:.8;min-width:44px;text-align:center;}
+/* 男女聲上方嘅聲線標題（字大少少）*/
+#fabpanel .ftitle{font-size:16px;font-weight:700;letter-spacing:.02em;text-align:center;
+  opacity:.95;margin:2px 0 0;padding:0 4px;}
+/* 男女聲下方嘅頁面變色選擇 */
+#fabpanel .frow.theme{flex-wrap:wrap;max-width:200px;gap:5px;}
+#fabpanel .ftsw{min-width:0;padding:5px 8px;font-size:12px;border-radius:7px;border:1px solid #5c5751;}
+#fabpanel .ftsw.on{outline:2px solid #fff;outline-offset:1px;font-weight:700;}
+/* 右下角回頂部浮標 */
+#topFab{position:fixed;right:12px;bottom:24px;z-index:98;width:48px;height:48px;border-radius:50%;
+  border:2px solid #d8d2c6;background:#3a3530;color:#fff;font-size:21px;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;
+  box-shadow:0 2px 8px rgba(0,0,0,.45);
+  backdrop-filter:none;-webkit-backdrop-filter:none;opacity:1;transition:none;}
+#topFab:active{background:#1f1c19;}
+/* 底部逐節查經區 */
+.sepBig{margin:2.6em auto 1.2em;max-width:1000px;border:0;border-top:2px solid rgba(128,128,128,.4);}
+.refhead{max-width:1000px;margin:0 auto .6em;font-size:1.15em;font-weight:700;}
+.refbox{max-width:1000px;margin:0 auto 1em;border:1px solid rgba(128,128,128,.35);border-radius:10px;
+  background:rgba(128,128,128,.06);}
+.refbox>summary{cursor:pointer;padding:.85em 1em;font-size:1.05em;list-style:none;}
+.refbox>summary::-webkit-details-marker{display:none;}
+.refbox>summary::before{content:"▸ ";opacity:.6;}
+.refbox[open]>summary::before{content:"▾ ";}
+.refbody{padding:.2em 1.4em 1.4em;font-size:inherit;line-height:inherit;}
+/* ===== Notion 原色資料層（.ntx）→ 完全唔影響上方讀稿 =====
+   🔴 2026-10-25（Ollie：「逐節查經裡能否同樣轉頁色？太白，我眼痛」）
+   → .ntx 改用**頁面主題變數**（--bg/--ink），6 款主題全部跟；色塊用半透明灰，深色主題都睇得清 */
+.ntx{background:var(--bg);color:var(--ink);border-radius:12px;padding:1.1em 1.25em;
+  border:1px solid rgba(128,128,128,.35);font-size:inherit;line-height:inherit;}
+.ntx h1{font-size:1.7em;color:var(--ink);margin:.9em 0 .45em;font-weight:700;line-height:1.3;}
+.ntx h2{font-size:1.4em;color:var(--ink);margin:1.15em 0 .5em;font-weight:700;line-height:1.35;}
+.ntx h3{font-size:1.16em;color:var(--ink);margin:.9em 0 .4em;font-weight:600;line-height:1.4;}
+.ntx h4{font-size:1.02em;color:var(--ink);margin:.8em 0 .3em;font-weight:600;}
+.ntx p{margin:.25em 0 .6em;color:var(--ink);}
+.ntx a{color:var(--ink);text-decoration:underline;text-underline-offset:2px;}
+.ntx strong{font-weight:700;}
+.ntx em{font-style:italic;}
+.ntx ul,.ntx ol{margin:.3em 0 .7em;padding-left:1.45em;}
+.ntx li{margin:.22em 0;}
+.ntx blockquote{margin:.55em 0;padding:.1em 0 .1em .9em;border-left:3px solid var(--ink);color:var(--ink);}
+.ntx code{background:rgba(128,128,128,.16);color:var(--ink);border-radius:3px;padding:.12em .35em;
+  font-family:Consolas,Menlo,monospace;font-size:.9em;}
+.ntx pre.ntcode{background:rgba(128,128,128,.16);color:var(--ink);border-radius:4px;padding:.9em 1em;
+  overflow-x:auto;font-size:.9em;line-height:1.6;white-space:pre-wrap;}
+.ntx hr{border:0;border-top:1px solid rgba(128,128,128,.3);margin:1.25em 0;}
+.ntx .ntcallout{display:flex;gap:.6em;background:rgba(128,128,128,.16);border-radius:4px;
+  padding:.85em 1em;margin:.75em 0;}
+.ntx .nticon{font-size:1.15em;line-height:1.55;flex:0 0 auto;}
+.ntx .ntbody{flex:1 1 auto;min-width:0;}
+.ntx .ntbody p{margin:.22em 0;}
+.ntx .ntbody>ul{margin:.25em 0 .5em;}
+.ntx details.ntfold{margin:.55em 0;border:0;padding:0;}
+.ntx details.ntfold>summary{cursor:pointer;font-weight:600;padding:.42em .25em;color:var(--ink);list-style:none;}
+.ntx details.ntfold>summary::-webkit-details-marker{display:none;}
+.ntx details.ntfold>summary::before{content:"▸ ";opacity:.55;}
+.ntx details.ntfold[open]>summary::before{content:"▾ ";}
+.ntx details.ntfold>summary:hover{background:rgba(128,128,128,.12);}
+/* 摺起嘅分節（fold）*/
+.ntx details.fold{margin:.7em 0;border:1px solid rgba(128,128,128,.3);border-radius:8px;
+  background:rgba(128,128,128,.07);padding:0;}
+.ntx details.fold>summary{cursor:pointer;font-weight:700;font-size:1.06em;padding:.7em .9em;
+  list-style:none;color:var(--ink);}
+.ntx details.fold>summary::-webkit-details-marker{display:none;}
+.ntx details.fold>summary::before{content:"▸ ";opacity:.55;}
+.ntx details.fold[open]>summary::before{content:"▾ ";}
+.ntx .foldbody{padding:.1em .95em .95em;border-top:1px solid rgba(128,128,128,.2);}
+/* Gematria：大小標題 ＋ 點列（唔用表格）*/
+.gcards{display:flex;flex-direction:column;gap:.75em;}
+.gcard{border:1px solid rgba(128,128,128,.3);border-radius:9px;padding:.75em .95em;background:rgba(128,128,128,.07);}
+.gcard-h{display:flex;align-items:baseline;gap:.55em;flex-wrap:wrap;margin-bottom:.4em;}
+.gcard-h .gw{font-size:1.3em;font-weight:700;color:var(--ink);line-height:1.3;}
+.gcard-h .gid{font-size:.8em;background:rgba(128,128,128,.2);border-radius:999px;padding:.16em .65em;color:var(--ink);}
+.gcard ul{margin:.15em 0 0;padding-left:1.25em;}
+.gcard li{margin:.24em 0;}
+.gcard li b{color:var(--ink);}
+.gcard .gsub{margin:.25em 0 .15em;font-weight:600;opacity:.8;}
+.ntx .subpage{opacity:.75;font-size:.92em;}
+.sn{color:#c62828;font-weight:600;}
+.gcard-h .gid{color:#c62828;font-weight:600;background:rgba(198,40,40,.12);}
+.ntx details.ntfold .dict-sec{margin:.45em 0 .55em;}
+.ntx details.ntfold .dict-sec>strong{display:block;margin-bottom:.25em;color:var(--ink);}
+.ntx details.ntfold ol.dict-ol{margin:.2em 0 .4em;padding-left:1.35em;}
+.ntx details.ntfold ol.dict-ol ol{margin:.15em 0;padding-left:1.2em;list-style-type:lower-alpha;}
+.ntx details.ntfold ol.dict-ol ol ol{list-style-type:lower-roman;}
+.ntx details.ntfold ul.dict-meta{margin:.2em 0 .5em;padding-left:1.2em;}
+.ntx details.ntfold .dict-blob{white-space:pre-wrap;font-size:.92em;line-height:1.65;margin:.3em 0;}
+.ntx details.ntfold>summary .heb{font-size:1.12em;}
+.ntx details.ntfold ul.dict-meta{margin:.25em 0 .4em;padding-left:1.2em;}
+.ntx details.ntfold ul.dict-meta li{margin:.18em 0;}
+
+/* 逐節查經區嘅頁面變色掣 */
+.refthemewrap{margin-left:12px;font-size:13px;font-weight:400;opacity:.85;
+  display:inline-flex;align-items:center;gap:5px;vertical-align:middle;white-space:nowrap;}
+.rtsw{padding:3px 8px;font-size:12px;border-radius:6px;border:1px solid rgba(128,128,128,.45);
+  cursor:pointer;line-height:1.5;}
+.rtsw.on{outline:2px solid currentColor;font-weight:700;}
+/* 底部導航 ＋「完成，只是草稿」*/
+.footbar{max-width:1000px;margin:1.2em auto 1em;display:flex;flex-wrap:wrap;gap:8px;align-items:center;}
+.footbar .mini{padding:6px 12px;font-size:14px;}
+.donebar{max-width:1000px;margin:.4em auto 3.2em;padding:1em 1.2em;border-radius:12px;
+  border:2px dashed rgba(128,128,128,.45);background:rgba(128,128,128,.07);text-align:center;}
+.donebar .dt{font-size:1.25em;font-weight:700;letter-spacing:.04em;margin-bottom:.35em;}
+.donebar .ds{font-size:.95em;opacity:.78;line-height:inherit;}
+
+button:disabled,.btn-dis{opacity:.45;cursor:not-allowed;}
+.audio-later{font-size:.84em;opacity:.72;margin-left:6px;}
+#loadbox{display:none!important;}
+
+
+/* ntfold：打開後 summary 黏頂，長字典唔使搵返三角形先摺得 */
+.ntx details.ntfold[open]>summary{
+  position:sticky;top:0;z-index:3;
+  background:var(--bg,#efe9dd);
+  border-bottom:1px solid rgba(128,128,128,.28);
+}
+.ntx details.ntfold>summary::after{
+  content:"";
+}
+.ntx details.ntfold[open]>summary::after{
+  content:" · 點內容可摺回";
+  font-weight:400;font-size:.82em;opacity:.55;
+}
+.ntx details.ntfold .dict-line{display:block;margin:.18em 0;line-height:1.65;}
+.ntx details.ntfold ul.dict-plain{margin:.2em 0 .5em;padding-left:1.2em;}
+.ntx details.ntfold ul.dict-plain>li{margin:.2em 0;}
+
+
+.orig-lit{margin:.4em 0 1em;}
+.orig-lit .orig-ref{margin:0 0 .55em;font-weight:700;}
+.orig-lit .orig-he{direction:rtl;text-align:right;font-size:1.25em;line-height:1.8;margin:.1em 0 .05em;unicode-bidi:isolate;}
+.orig-lit .orig-el{direction:ltr;text-align:left;font-size:1.15em;line-height:1.8;margin:.1em 0 .05em;}
+.orig-lit .orig-zh{margin:0 0 .7em;line-height:1.7;}
+.orig-lit .orig-note{margin:.15em 0 .7em;font-size:.92em;opacity:.8;}
+
+
+.gmean{margin-top:.65em;padding-top:.55em;border-top:1px solid rgba(128,128,128,.25);}
+.gmean p{margin:.4em 0;line-height:1.85;}
+.gmean .gl{font-weight:700;}
+.gkey{margin:.2em 0 .9em;}
+
+/* 年歲線表 */
+p.yr-method {margin:0.3em 0 0.7em;}
+
+.verse-nav{display:flex;flex-wrap:wrap;gap:.4em .8em;align-items:center;margin:8px 0 10px;font-size:.92em;}
+.verse-nav span,.verse-nav a{color:inherit;text-decoration:none;border:1px solid rgba(128,128,128,.35);border-radius:6px;padding:3px 10px;}
+.verse-nav.nav-bottom{margin-top:1.2em;margin-bottom:.2em;}
+.orig-gr{font-size:1.15em;line-height:1.8;margin:.2em 0 .6em;font-family:"Noto Serif","Times New Roman","Noto Sans HK",serif;}
+.orig-zh{margin:0 0 .7em;line-height:1.7;}
+.wlist{margin:.3em 0 .8em;padding-left:1.25em;}
+.wlist li{margin:.18em 0;}
+.wlist a{color:inherit;}
+.sem-blank{opacity:.8;}
+.sn a, a.snlink{color:inherit;text-decoration:underline;}
+
+.dict-restore{margin:.45em 0 .6em;padding:.4em .6em .5em;border-left:3px solid var(--ink);background:rgba(127,127,127,.06);}.dict-restore>p{margin:.25em 0;}
+
+.il-wrap{margin:.3em 0 1em;}
+.il{display:flex;flex-wrap:wrap;gap:.35em .45em;margin:.2em 0 .7em;align-items:stretch;}
+.ilw{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;min-width:3.4em;max-width:8.5em;text-align:center;padding:.2em .28em .25em;border:1px solid rgba(127,127,127,.28);border-radius:4px;}
+.il-g{font-size:1.12em;line-height:1.35;font-family:"Noto Serif","Times New Roman","Noto Sans HK",serif;text-decoration:none;color:inherit;}
+.il-t{font-size:.82em;opacity:.8;line-height:1.25;margin-top:.08em;}
+.il-z{font-size:.95em;line-height:1.3;margin-top:.12em;}
+.il-e{font-size:.78em;opacity:.75;line-height:1.25;margin-top:.08em;}
+.il-run{margin:.15em 0 .7em;line-height:1.95;}
+.dict-restore .en-src{display:block;font-size:.92em;opacity:.82;margin:.1em 0 .15em;padding-left:.2em;}
+
+/* ===== 2026-12-27 Post 10-Point Gold Master CSS ===== */
+#stickyTopNav{position:sticky;top:0;z-index:120;background:var(--bg);color:var(--ink);border-bottom:1px solid rgba(128,128,128,.32);padding:7px 10px;}
+#stickyTopNav .srow{max-width:1000px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;}
+#stickyTopNav .sgrp{display:flex;flex-wrap:wrap;align-items:center;gap:6px;}
+#stickyTopNav a,#stickyTopNav button{font:inherit;font-size:13px;padding:4px 10px;border-radius:7px;border:1px solid rgba(128,128,128,.45);background:transparent;color:inherit;text-decoration:none;cursor:pointer;line-height:1.4;}
+#stickyTopNav .stitle{font-weight:700;font-size:14px;padding:0 4px;}
+.ntx details.ntfold[open]>summary,.ntx details.fold[open]>summary{position:sticky;top:44px;z-index:20;background:var(--bg,#efe9dd);border-bottom:1px solid rgba(128,128,128,.28);}
+.ntx details.ntfold[open]>summary::after{content:"";}
+.mini-cp,.mini-fold{font:inherit;font-size:12px;line-height:1.3;padding:2px 8px;border-radius:6px;margin-left:8px;border:1px solid rgba(128,128,128,.45);background:rgba(128,128,128,.12);color:var(--ink);cursor:pointer;vertical-align:middle;}
+.mini-cp:hover,.mini-fold:hover{background:rgba(128,128,128,.24);}
+.toggle-foot{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;margin-top:12px;padding-top:10px;border-top:1px dashed rgba(128,128,128,.32);}
+.gcard-h{justify-content:space-between;}
+.gcard-hl{display:flex;align-items:baseline;gap:.55em;flex-wrap:wrap;}
+.orig-zh-list{margin:.4em 0 .8em;padding-left:1.35em;line-height:1.75;}
+.orig-zh-list li{margin:.2em 0;}
+.dict-h{margin:.75em 0 .25em;font-weight:700;color:var(--ink);}
+.dict-b{margin:.22em 0 .22em .6em;line-height:1.75;}
+.ntx .dict-line{margin:.2em 0;line-height:1.75;}
+.sem-ul{margin:.35em 0 .75em;padding-left:1.35em;}
+.sem-ul li{margin:.35em 0;line-height:1.85;}
+.sem-h{font-weight:700;margin:.9em 0 .3em;color:var(--ink);font-size:1.03em;}
+.sem-h:first-child{margin-top:.1em;}
+#dlAll{display:inline-block;font-size:16px !important;font-weight:700 !important;padding:12px 22px !important;border-radius:10px !important;background:#f2f2f0 !important;color:#1f1f1f !important;border:1.5px solid #bcbcb8 !important;text-decoration:none !important;box-shadow:0 2px 6px rgba(0,0,0,.08);}
+#dlAll:hover{background:#e7e7e4 !important;}
+#fabpanel{width:min(82vw,268px);max-height:76vh;overflow-y:auto;right:66px;bottom:24px;gap:8px;padding:12px 13px;}
+#fabpanel .fsec{font-size:11.5px;opacity:.72;margin-top:3px;border-top:1px solid #3c3833;padding-top:6px;text-align:left;}
+#fabpanel .fsec:first-child{border-top:none;padding-top:0;margin-top:0;}
+#fabpanel .frow{justify-content:space-between;flex-wrap:wrap;}
+#fabpanel .fbtn{flex:1 1 auto;padding:6px 8px;font-size:13px;}
+#fabpanel .fbtn.on{outline:2px solid #e8d9a0;font-weight:700;}
+
+</style>
+<style>
+details.fold:has(details.ntfold),details.ntfold{position:relative}details.fold:has(details.ntfold)>summary,details.ntfold>summary{padding-right:70px!important}.copy-toggle{position:absolute;right:6px;top:6px;z-index:4;border:1px solid #7776;border-radius:6px;background:var(--bg);color:var(--ink);font:11px/1.2 sans-serif;padding:5px 7px;cursor:pointer}.copied{background:#385b42!important;color:#fff!important}.mini-copy{float:right;margin-left:7px;padding:2px 5px;font:11px/1.4 sans-serif;border:1px solid #7776;border-radius:5px;background:var(--bg);color:var(--ink);cursor:pointer}
+</style>
+</head>
+<body>
+<nav id="stickyTopNav" aria-label="置頂導覽列">
+  <div class="srow">
+    <div class="sgrp">
+      <a href="../../index.html">🏠 首頁目錄</a>
+      <a href="act_07_41.html">‹ 上一節</a>
+      <span class="stitle">ACT 07 47</span>
+      <a href="act_07_50.html">下一節 ›</a>
+    </div>
+    <div class="sgrp">
+      <button type="button" onclick="setAllToggles(true)">▾ 全展</button>
+      <button type="button" onclick="setAllToggles(false)">▸ 全摺</button>
+    </div>
+  </div>
+</nav>
+<div id="bar">
+<div class="row">
+<span id="sw"></span>
+<span class="lbl">字</span><input id="fr" max="32" min="15" step="1" type="range" value="15"/><b id="fsv">15px</b>
+<span class="lbl">行距</span><input id="lr" max="2.6" min="1.4" step="0.1" type="range" value="1.9"/><b id="lhv">1.9</b>
+</div>
+<div class="row">
+<a class="mini" download="44_使徒行傳_Acts act_07_47_無聲_臨標.html" href="#" id="dlAllBar">⬇ 下載離線html</a>
+<button class="mini" id="mb">⬇ 下載 .md</button>
+<button class="mini" id="cb">⧉ 複製全文</button>
+<span class="hint">主題／字號可用 ｜ 無聲讀稿版（語音已剝） ｜ 點 ▸ 展開查經</span>
+</div>
+</div>
+<div id="wrap">
+<article id="doc">
+<p>使徒行傳 第7章47節<br/>卻是所羅門為　神造成殿宇。</p>
+</article>
+<hr class="sepBig"/>
+<div class="refhead">逐節查經<span class="refthemewrap">頁面變色 <span id="reftheme"></span></span></div>
+<details class="refbox" id="refbox" open="">
+<summary>▸ 撳一下展開／收起</summary>
+<div class="refbody">
+<div class="ntx">
+<h2 class="ntitle">使徒行傳 第7章47節</h2>
+<nav class="verse-nav"><a href="../../index.html">總目錄</a><a href="44_%E4%BD%BF%E5%BE%92%E8%A1%8C%E5%82%B3_Acts%20act_07_46_%E7%84%A1%E8%81%B2_%E8%87%A8%E6%A8%99.html">上一節</a><span>使徒行傳 第7章47節</span><a href="44_%E4%BD%BF%E5%BE%92%E8%A1%8C%E5%82%B3_Acts%20act_07_48_%E7%84%A1%E8%81%B2_%E8%87%A8%E6%A8%99.html">下一節</a></nav>
+<h2>一、經文。原文對照</h2>
+<p><strong>和合本（新標點）</strong></p>
+<p>卻是所羅門為　神造成殿宇。</p>
+<p><strong>WEB</strong></p>
+<p>But Solomon built him a house.</p>
+<p class="orig-ref">&lt; 使徒行傳 第7章47節 &gt;</p>
+<p><strong>原文直譯</strong></p>
+<p class="orig-gr">Σολομὼν (Solomōn) δὲ (de) οἰκοδόμησεν (oikodomēsen) αὐτῷ (autō) οἶκον. (oikon)</p>
+<blockquote>Σολομὼν δὲ οἰκοδόμησεν αὐτῷ οἶκον.
+所羅門卻為神建造了殿宇。</blockquote>
+<details class="fold" open><summary>詞表（含形態標記）</summary><div class="foldbody">
+<p class="orig-gr">Σολομὼν (Solomōn) δὲ (de) οἰκοδόμησεν (oikodomēsen) αὐτῷ (autō) οἶκον. (oikon)</p>
+<ul class="orig-zh-list"><li>大衛的兒子</li><li>然後、但是、而</li><li>建造、建立</li><li>他</li><li>屋子、聖殿、聖所</li></ul>
+<div class="il-wrap">
+<div class="il">
+<span class="ilw"><a class="il-g snlink" href="#G04672">Σολομὼν</a><span class="il-t">Solomōn</span><span class="il-z">大衛的兒子</span><span class="il-e">Solomon</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G01161">δὲ</a><span class="il-t">de</span><span class="il-z">然後、但是、而</span><span class="il-e">however</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G03618">οἰκοδόμησεν</a><span class="il-t">oikodomēsen</span><span class="il-z">建造、建立</span><span class="il-e">built</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G00846">αὐτῷ</a><span class="il-t">autō</span><span class="il-z">他</span><span class="il-e">for Him</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G03624">οἶκον.</a><span class="il-t">oikon</span><span class="il-z">屋子、聖殿、聖所</span><span class="il-e"></span></span>
+</div>
+</div>
+<ul class="wlist"><li><a class="snlink" href="#G04672">Σολομὼν</a> (Solomōn)　Solomon　大衛的兒子　<code>G4672G=N-NSM-P</code></li><li><a class="snlink" href="#G01161">δὲ</a> (de)　however　然後、但是、而　<code>G1161=CONJ</code></li><li><a class="snlink" href="#G03618">οἰκοδόμησεν</a> (oikodomēsen)　built　建造、建立　<code>G3618=V-AAI-3S</code></li><li><a class="snlink" href="#G00846">αὐτῷ</a> (autō)　for Him　他　<code>G0846=P-DSM</code></li><li><a class="snlink" href="#G03624">οἶκον.</a> (oikon)　　屋子、聖殿、聖所　<code>G3624G=N-ASM</code></li></ul></div></details>
+<h2>二、逐句剖析</h2>
+<div class="sem-h">1. <code>Σολομὼν δὲ</code></div>
+<p><strong>卻是所羅門</strong></p>
+<p>連詞 <code>δέ</code>（然而、卻是）承接上一節大衛的祈求，把建造者指向大衛的兒子 <code>Σολομών</code>（所羅門，<a class="snlink" href="#G04672"><code class="sn">G04672</code></a>，主值 1260、序數 108）。</p>
+<p>大衛只求「尋得居所」（<code>σκήνωμα</code>），真正動工興建永久石造建築的則是所羅門。</p>
+<p>這短短兩個字，忠實交代了撒母耳記下 7章13節與列王紀上 6章1節的歷史事實。</p>
+<div class="sem-h">2. <code>οἰκοδόμησεν αὐτῷ οἶκον.</code></div>
+<p><strong>為　神造成殿宇。</strong></p>
+<p>動詞 <code>οἰκοδομέω</code>（建造、興建，<a class="snlink" href="#G03618"><code class="sn">G03618</code></a>，主值 1089、序數 109）採不定過去式 <code>οἰκοδόμησεν</code>，受詞則是同源名詞 <code>οἶκον</code>（房屋、殿宇、<code>οἶκος</code> <a class="snlink" href="#G03624"><code class="sn">G03624</code></a>，主值 370、序數 67），直譯就是「為祂造了一座房子」。</p>
+<p>與格代詞 <code>αὐτῷ</code>（為他）指為獨一真　神而建。</p>
+<p>司提反刻意用樸素的「建造一座房屋」來形容所羅門聖殿，既沒有否定所羅門建殿的合法性。</p>
+<p>也立刻在字面上顯出人手所建「房屋」的有限性，好銜接下一節「至高者並不住人手所造的」。</p>
+<p>司提反只用極度簡省克制的一組希臘原文，平實交代最終由大衛的兒子所羅門為　神建成殿宇。</p>
+<p>他沒有刻意渲染建築的富麗堂皇，反倒以樸素的「房屋」一詞，替下一節超越聖殿的宣告鋪路。</p>
+<p>從亞伯拉罕到大衛歷經千餘年皆無石頭聖殿，所羅門造殿只是歷史後段的輔助記號。</p>
+<p>這句平淡克制的過渡，直接將聽眾的目光引向下一節至高者無限超越的威嚴。</p>
+<div class="sem-h">淺白總結</div>
+<p>大衛雖曾祈求為　神尋得居所，最終卻是由他的兒子所羅門親手為　神建造了一座殿宇。</p>
+<p>司提反用極簡樸的字眼平實敘述此事，既尊重史實，也為下一節超越聖殿的宣告鋪下台階。</p>
+<hr/>
+<details class="fold"><summary>三、數值備考</summary><div class="foldbody"><div class="gcards"><div class="gcard"><div class="gcard-h"><span class="gw">δέ</span><span class="gid">G01161</span></div><ul><li><b>主數值</b> 9</li><li><b>G_iso</b> 9</li><li><b>G序數</b> 9</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">οἰκοδομέω</span><span class="gid">G03618</span></div><ul><li><b>主數值</b> 1089</li><li><b>G_iso</b> 1089</li><li><b>G序數</b> 109</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">αὐτός</span><span class="gid">G00846</span></div><ul><li><b>主數值</b> 971</li><li><b>G_iso</b> 971</li><li><b>G序數</b> 73</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">Σολομών</span><span class="gid">G04672</span></div><ul><li><b>主數值</b> 1260</li><li><b>G_iso</b> 1260</li><li><b>G序數</b> 108</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">οἶκος</span><span class="gid">G03624</span></div><ul><li><b>主數值</b> 370</li><li><b>G_iso</b> 370</li><li><b>G序數</b> 67</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div></div></div></details>
+<h2>四、對照經文</h2>
+<div class="ntcallout"><div class="nticon">📖</div><div class="ntbody">
+<div class="sem-h">1. 耶和華應許所羅門必為祂建殿：撒母耳記下 7章13節</div>
+<ul class="sem-ul"><li>所羅門建造殿宇，原本就在耶和華給大衛的應許之內。</li></ul>
+<ul class="sem-ul"><li>「他必為我的名建造殿宇；我必堅定他的國位，直到永遠。」</li></ul>
+<ul class="sem-ul"><li>聖殿是為耶和華的「名」所立的記號，而非把　神關在裏面的牢籠。</li></ul>
+<div class="sem-h">2. 所羅門在作王第四年開工建殿：列王紀上 6章1節</div>
+<ul class="sem-ul"><li>列王紀精準記下了這座石造聖殿破土動工的歷史年份。</li></ul>
+<ul class="sem-ul"><li>「以色列人出 埃及地後四百八十年， 所羅門作 以色列王第四年西弗月，就是二月，開工建造耶和華的殿。」</li></ul>
+<ul class="sem-ul"><li>換言之，出埃及後將近五百年之久，以色列百姓敬拜的從來都沒有石頭聖殿。</li></ul>
+<div class="sem-h">3. 所羅門獻殿時親口承認天尚且不足　神居住：列王紀上 8章27節</div>
+<ul class="sem-ul"><li>連親手造成這座宏偉殿宇的所羅門本人，在獻殿禱告時都清醒無比。</li></ul>
+<ul class="sem-ul"><li>「　神果真住在地上嗎？看哪，天和天上的天尚且不足你居住的，何況我所建的這殿呢？」</li></ul>
+<ul class="sem-ul"><li>司提反下一節的宣告，其實正與建殿者所羅門自己的禱告完全一致。</li></ul>
+</div></div>
+<h2>五、語意</h2>
+<div class="ntcallout"><div class="nticon">💧</div><div class="ntbody">
+<div class="sem-h">1. Peshat（經文直意與原文字典鑰匙）</div>
+<p>本節只有寥寥數語，卻是整篇講道中語氣最克制、轉折最有力的一步：</p>
+<ul class="sem-ul"><li><strong>所羅門（<code>Σολομών</code>，<a class="snlink" href="#G04672"><code class="sn">G04672</code></a>）</strong>：大衛的繼承者，將流動帳幕換成了耶路撒冷的固定石殿。</li></ul>
+<ul class="sem-ul"><li><strong>建造（<code>οἰκοδομέω</code>，<a class="snlink" href="#G03618"><code class="sn">G03618</code></a>）</strong>：施工砌造建築物，屬於人類雙手的工程範疇。</li></ul>
+<ul class="sem-ul"><li><strong>殿宇、房屋（<code>οἶκος</code>，<a class="snlink" href="#G03624"><code class="sn">G03624</code></a>）</strong>：直譯為「房屋」，與 7章49節以賽亞書「你們要為我造何等的殿宇（<code>οἶκον</code>）」直接對接。</li></ul>
+<div class="sem-h">2. Remez（語法與詞形線索）</div>
+<p>留意 <code>οἰκοδομέω</code>（建造）與 <code>οἶκος</code>（殿宇）這組同源詞，在第四十七節與第四十九節之間形成一問一答的張力：47節說所羅門「為祂建造了一座殿宇」（<code>οἰκοδόμησεν αὐτῷ οἶκον</code>）；49節主卻藉以賽亞反問：「你們要為我建造何等的殿宇（<code>ποῖον οἶκον οἰκοδομήσετέ μοι</code>）？」</p>
+<p>司提反不用多說一句批評的話，單靠經文自身的詞彙對接，就把聖殿的正確定位擺得明明白白。</p>
+<p>若想細查「所羅門」「建造」與「殿宇」的原典語料，文末附錄備有詳盡原文字典可供查考。</p>
+<div class="sem-h">3. Derash（同詞跨經暗門）</div>
+<p><code>οἶκος</code>（房屋、殿宇，<a class="snlink" href="#G03624"><code class="sn">G03624</code></a>）在舊約與新約裏都有雙重含義：既指石頭砌成的「殿宇」，也指由活人組成的「家室、聖民」（如 7章42節「以色列家」）。</p>
+<p>到了新約彼得前書 2章5節，彼得說信徒「就像活石，被建造成為靈宮（<code>οἶκος πνευματικός</code>）」。</p>
+<p>昔日所羅門用死石頭建造了一座會朽壞的殿宇；如今主基督正用蒙恩的活石，建造一座永不傾倒的屬靈殿宇。</p>
+<div class="sem-h">4. Sod（全卷與聖經結構對折）</div>
+<p>公會指責司提反糟踐聖所，司提反卻從亞伯拉罕一路講到所羅門，沒有否認聖殿的歷史地位，卻精準還原了它在救恩史中的比例。</p>
+<p>從亞伯拉罕到摩西，再到約書亞與大衛，足足經過一千多年，　神的榮耀與同在從未缺乏，直到歷史的後半段才有所羅門造的殿宇。</p>
+<p>可見聖殿從來是敬拜的輔助記號，而不是把　神綁在耶路撒冷的憑據。</p>
+<div class="sem-h">5. Spirit（深意默想）</div>
+<p>人很容易在不知不覺間，愛上了自己為主蓋的「房子」，甚至超過了愛這位應當住在裏面的主。</p>
+<p>一座宏偉的禮拜堂、一個運作順暢的機構、一套成熟的制度，起初都像所羅門的殿宇一樣出於好意。</p>
+<p>可如果我們開始把安全感與驕傲押在「這座房子」上，忘了它原本只是指向至高者的記號，建築本身就可能變成遮擋視線的牆。</p>
+<div class="sem-h">常見問難回應</div>
+<ul class="sem-ul"><li><strong>問：司提反在四十六節講大衛祈求為　神尋得居所，四十七節接「卻是所羅門為　神造成殿宇」，他是否在批評所羅門建殿是錯的？</strong></li><li>[並呈] 學者對此有兩種細膩解讀：多數解經家認為司提反並未否定所羅門建殿的歷史正當性（撒下七章明載　神應許所羅門建殿），轉折詞「卻是」重在說明建殿由大衛轉移到所羅門，並把聖殿還原為歷史中有限的建築記號，好對接下節「至高者並不住人手所造的」；另有一派認為司提反對固定石殿取代流動會幕帶有保留態度。兩派皆同意，經文核心在於破除公會將　神局限於耶路撒冷聖殿的迷思。</li></ul>
+</div></div>
+<h2>六、總意</h2>
+<p>使徒行傳七章四十七節只有寥寥數語，卻是司提反整篇講道中語氣最沉靜、轉折最有力的一步：「卻是所羅門為　神造成殿宇。」面對公會控告他不斷說糟踐聖所的指控，司提反從亞伯拉罕一路述說到大衛與所羅門，從頭到尾沒有否認聖殿的歷史事實，卻極其精準地還原了它在救贖史中的真實比例。從先祖蒙召到摩西領會幕，再到約書亞入迦南與大衛作王，漫長一千多年間　神的榮耀與同在從未缺乏，直到歷史後半段才出現所羅門親手砌造的固定石殿。</p>
+<p>原文裏「建造」與「殿宇」出自同一字根，恰與第四十九節所引以賽亞書「你們要為我建造何等的殿宇」構成一問一答的微妙張力。司提反無須多添一句激昂的批評，單靠經文自身的詞彙呼應，便把人類建築的界線劃得清清楚楚，連當年主持獻殿禮的所羅門王也親口承認，天和天上的天尚且不足　神居住。值得細味的是，希臘文「殿宇、房屋」一詞同時指向石頭砌成的建築與活人組成的聖民家室；日後彼得前書宣告信徒如同活石被建造成為靈宮，更顯出昔日會朽壞的石殿原是指向基督與教會的預表。</p>
+<p>人很容易懷著單純的熱心為主建造一座「房子」，卻在歲月流逝間漸漸愛上了自己砌起來的磚瓦，甚至超過了愛這位應當住在其中的主。無論是宏偉的禮拜堂、運作順暢的機構，還是多年建立的優良制度，起初都像所羅門的殿宇般出於美意；可一旦我們把驕傲與安全感押在有形的規模上，忘了它原本只是指向至高者的記號，建築本身便可能化作遮擋視線的高牆。願主保守我們的眼目，在忠心建設的同時，始終把敬愛與尊榮單單歸給超越一切殿宇的主。</p>
+<details class="fold"><summary>附錄：原文字典與出處</summary><div class="foldbody">
+<p class="subpage">本機中文原條保留；只有判定需補譯的條目，才按已審主庫加入中文補譯及英文原句。英文原文完整保留；已知來源缺項不猜填。</p>
+<details class="ntfold" id="G04672"><summary>G04672 — Σολομών「大衛的兒子」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G04672｜Σολομών｜Solomṓn｜專有名詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 大衛的兒子, 建造聖殿,並以智慧知名</li></ul><div class="dict-restore"><p><strong>按英文補譯（完整沒刪，不是本機中文原條）</strong></p><ul class="dict-plain"><li>1) 大衛的兒子，曾建造聖殿，也是史上最有智慧、最富有的君王。<span class="en-src">the son of David and was the wisest and richest king that ever lived</span></li></ul></div><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) the son of David and was the wisest and richest king that ever lived</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【4672】Σολομών</li>
+<li>＜音譯＞ Solomṓn</li>
+<li>＜讀音＞ sol-om-one'</li>
+<li>＜詞性＞ 專有名詞</li>
+<li>＜字源＞ 源自希伯來文 8010 ; TDNT - 7:459,1055; 陽性專有名詞</li>
+<li>＜欽定本用法＞ Solomon 12; 12 所羅門 = "和平的"</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>04672 Σολομών, ῶνος, ὁ 和 Σολομῶν, ῶντος, ὁ 人名 所羅門 （שְׁלֹמֹה－ SH8010 ），大衛之子和繼位者，他以熱愛榮華， 太6:29 路12:27 ，並他的智慧著名， 太12:42 上，下；</div><div class="dict-line">路11:31 上，下。</div><div class="dict-line">為耶路撒冷第一座聖殿的建造者， 徒7:47 。</div><div class="dict-line">在希律的殿中有一個廊子是以他為名， 約10:23 徒3:11 5:12 。</div><div class="dict-line">在耶穌的家譜中， 太1:6,7 。</div><div class="dict-line">*</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] of Hebrew origin ( );
+Solomon (i.e. Shelomoh), the son of David</li><li>1) the son of David and was the wisest and richest king that ever lived</li></ul></div>
+</div></details> <details class="ntfold" id="G01161"><summary>G01161 — δέ「(連接相關敘事) 並且」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G01161｜δέ｜dé｜連接詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) (連接相關敘事) 並且, 至於</li><li>2) (連接敘事段落) 那麼, 現在, 並且, 所以, 亦即</li><li>3) (表達額外的事情,或有對照之意) 同時 ( 多1:1 )</li><li>4) (表達對比) 然而, 另一方面</li><li>5) (強調) 而且</li></ul><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) but, moreover, and, etc. Frequency count based on Scrivener's 1894 Greek New Testament. J.B. Smith listed no count.</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【1161】δέ</li>
+<li>＜音譯＞ dé</li>
+<li>＜讀音＞ deh</li>
+<li>＜詞性＞ 連接詞</li>
+<li>＜字源＞ [字源] a primary particle (adversative or continuative); but, and, etc.</li>
+<li>＜欽定本用法＞ but 1237, and 935, now 166, then 132, also 18, yet 16, yea 13, so 13, moreover 13, nevertheless 11, for 4, even 3, misc 9, not tr 300; 2870</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>01161 δέ 質詞 希臘文最常用的質詞之一，用以連接兩個有具相對意味的子句（但其相對意味有時無法辨出）。</div><div class="dict-line">最普遍的翻譯為：明顯相對時譯但；</div><div class="dict-line">只用以連接，無明顯相對時譯「 和 、 且 」；</div><div class="dict-line">亦常無法譯出。</div><div class="dict-h"><strong>一、</strong>強調一個對比： A. 一般用法： 太6:1,6,15,17 8:20 9:17 23:25 可2:21,22 路5:36,37 10:6 12:9,10 13:9 林前2:15 及其他多處。</div><div class="dict-line">B. 表示關聯性用μέν…δέ見μέν－ SG3303 。</div><div class="dict-line">C. 用於一組相似事物中，用以更清楚地區別其間的差異： 太1:2-16 彼後1:5-8 ；</div><div class="dict-line">將兩個教訓連起來－ 太5:31 6:16 羅14:1 林前7:1 8:1 12:1 15:1 16:1 。</div><div class="dict-line">D. 用於否定詞之後：「 然而 」。</div><div class="dict-line">太6:33 路10:20 徒12:9,14 羅3:4 弗4:15 來4:13,15 6:12 9:12 ；</div><div class="dict-line">加強用法－δὲ μᾶλλον 來12:13 太10:6,28 。</div><div class="dict-line">E. 用於－假設或時間條件子句之後，以導入歸結子句，且表明前後者間的對比關係： 徒11:17 公認經文; 彼後1:5 （條件子句為3,4節）; 西1:22 （條件子句為21節之分詞結構）。</div><div class="dict-h"><strong>二、</strong>經常只單純作為轉換質詞，不具相對意味：「 如此 ， 於是 」。</div><div class="dict-line">太1:18,24 2:19 3:1 8:30 可5:11 7:24 16:9 路3:21 12:2,11,13,15,16,50 13:1,6,10 15:1,11 等; 徒4:5 6:1,8 9:10 12:10,17,20 23:10 24:17 羅8:28 林前16:12,17 林後4:7 8:1 加3:23 。</div><div class="dict-line">尤用以插入一個解釋－ 即 。</div><div class="dict-line">羅3:22 9:30 林前10:11 15:56 弗5:32 腓2:8 。</div><div class="dict-line">亦用以補述－ἦσαν δὲ ἡμέραι τῷν ἀζύμων而那是除酵的日子， 徒12:3 原文。</div><div class="dict-h"><strong>三、</strong>用以重新開始一個被打斷的話題： 太3:4 路4:1 羅5:8 林後10:2 。</div><div class="dict-h"><strong>四、</strong>與其他質詞同用： A. δὲ και「 但…也 ， 但連… 」， 太3:10 公認經文; 太10:30 18:17 可14:31 路11:18 16:22 約2:2 3:23 18:2,5 徒22:28 林前15:15 。</div><div class="dict-line">而且甚至 ， 路14:26 異版; 徒2:26 （ 詩16:9 ）。</div><div class="dict-line">B. καὶ…δέ 且…也 ， 但…也 ， 太10:18 16:18 約6:51 8:16,17 15:27 徒3:24 22:29 提前3:10 提後3:12 約一1:3 。</div><div class="dict-line">通常δέ在子句中出列在第二，有時第三， 太10:11 18:25 可4:34 路10:31 徒17:6 28:6 等，偶而第四， 太10:18 約6:51 8:16 林前4:18 約一1:3 。</div><div class="dict-line">甚至第五， 約8:17 約一2:2 。</div><div class="dict-line"></p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] a primary particle (adversative or continuative);
+but, and, etc.</li><li>1) but, moreover, and, etc. Frequency count based on Scrivener's 1894 Greek New Testament. J.B. Smith listed no count.</li></ul></div>
+</div></details> <details class="ntfold" id="G03618"><summary>G03618 — οἰκοδομέω「建造」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G03618｜οἰκοδομέω｜oikodoméō｜動詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 建造</li><li>1a) 建造</li><li>1b) 復建, 重建, 修復</li><li>2) (隱喻) 設立, 建立</li><li>3) 加強, 建立, 使之更能夠</li></ul><div class="dict-restore"><p><strong>按英文補譯（完整沒刪，不是本機中文原條）</strong></p><ul class="dict-plain"><li>1a) 從地基起建造。<span class="en-src">to build (up from the foundation)</span></li><li>2) 比喻用法。<span class="en-src">metaph.</span></li><li>2b) 促進人在基督徒智慧、愛心、恩典、德行、聖潔和福氣上成長。<span class="en-src">to promote growth in Christian wisdom, affection, grace, virtue, holiness, blessedness</span></li><li>2c) 在智慧和敬虔上成長。<span class="en-src">to grow in wisdom and piety</span></li></ul></div><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) to build a house, erect a building</li><li>1a) to build (up from the foundation)</li><li>1b) to restore by building, to rebuild, repair</li><li>2) metaph.</li><li>2a) to found, establish</li><li>2b) to promote growth in Christian wisdom, affection, grace, virtue, holiness, blessedness</li><li>2c) to grow in wisdom and piety</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【3618】οἰκοδομέω</li>
+<li>＜音譯＞ oikodoméō</li>
+<li>＜讀音＞ oy-kod-om-eh'-o</li>
+<li>＜詞性＞ 動詞</li>
+<li>＜字源＞ [字源] from the same as ; to be a house-builder, i.e. construct or (figuratively) confirm</li>
+<li>＜欽定本用法＞ build 24, edify 7, builder 5, build up 1, be in building 1, embolden 1; 39</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>03618 οἰκοδομέω 動詞 不完ᾠκοδόμουν；</div><div class="dict-line">未οἰκοδομήσω；</div><div class="dict-line">1不定式ᾠκοδόμησα。</div><div class="dict-line">被動；</div><div class="dict-line">不完3單ᾠκοδομεῖτο；</div><div class="dict-line">完不定ῳvκοδομῆσθαι，分οἰκοδομημένος；</div><div class="dict-line">過完3單ᾠκοδόμημτο；</div><div class="dict-line">1不定式ᾠκοδομήθην 或οἰκοδομήθην， 約2:20 ；</div><div class="dict-line">1未οἰκοδομηθήσομαι；</div><div class="dict-line">「 建造 」。</div><div class="dict-h"><strong>一、</strong>字義：指實在的建築物。</div><div class="dict-line">A. 帶受詞直接受格： 建造 ， 建立 οἰκίαν房子， 路6:48 上;被動－ 路6:48 下。</div><div class="dict-line">πύργον樓（ 賽5:2 ） 太21:33 可12:1 路14:28 。</div><div class="dict-line">ναόν殿， 可14:58 ；</div><div class="dict-line">被動－ 約2:20 。</div><div class="dict-line">ἀποθήκας倉房， 路12:18 （反於καθαιρεῖν；</div><div class="dict-line">見 SG2507 二A.</div><div class="dict-b">• 1.）。</div><div class="dict-line">τοὺς τάφους τῶν προφητῶν 先知的墳墓， 太23:29 。</div><div class="dict-line">τὰ μνημεῖα τῶν προφητῶν先知的紀念碑， 路11:47 原文（見μνημεῖον－ SG3419 一）。</div><div class="dict-line">οἰκ. τινί τι為某人 建造 某物－（ 創8:20 出1:11 結16:24 ）συναγωγὴν οἰκ. τινί為某人 建造 會堂， 路7:5 。</div><div class="dict-line">οἰκ. τινὶ οἶκον為某人 建造 房屋， 徒7:47,49 （後者見 賽66:1 ）。</div><div class="dict-line">帶受詞直接受格，後接ἐπί帶直接受格或所有格：τὴν οἰκίαν ἐπὶ τὴν πέτραν把房子 蓋 在盤石上， 太7:24 。</div><div class="dict-line">ἐπὶ τὴν ἄμμον在沙上， 太7:26 。</div><div class="dict-line">πόλις ἐπὶ τ. ὄρους 城在山上， 路4:29 。</div><div class="dict-line">ἐπὶ τὴν γῆν 在地上， 路6:49 。</div><div class="dict-line">B. 獨立用法：</div><div class="dict-b">• 1. 受詞可以由上下文判知︰ 路11:48 14:30 。</div><div class="dict-b">• 2. 但亦可完全沒有受詞：ᾠκοδόμουν他們 建造 ， 路17:28 。</div><div class="dict-line">οἱ οἰκοδομοῦντες 匠人 ， 石匠 （引自 詩118:22 ） 太21:42 可12:10 路20:17 徒4:11 公認經文; 彼前2:7 。</div><div class="dict-line">C. 重新建造 ， 重修 ，此意可由οἰκ.的上下文中判知（ 書6:26 詩51:18 69:35 ） 太26:61 27:40 可15:29 ，另見二。</div><div class="dict-h"><strong>二、</strong>喻意：指基督教會的建立（參 得4:11 ᾠκοδόμησαν τὸν οἶκον Ἰσραηλ建立以色列家）ἐπὶ ταύτῃ τῇ πέτρᾳ οἰκοδομήσω μου τὴν ἐκκλησίαν在這石上，我要 建立 我的教會，※ 太16:18 。</div><div class="dict-line">ὡς λίθοι ζῶντες οἰκοδομεῖσθε οἶκος πνευματικὸς 像活石，讓你們被 建造 （被動）或 建造 你們自己（關身）成為靈宮， 彼前2:5 另譯。</div><div class="dict-line">保羅論在其他基督徒已開始聖工的地方宣教是ἐπ᾽ ἀλλότριον θεμέλιον οἰκ. 建造 在別人的根基上， 羅15:20 。</div><div class="dict-line">他亦指稱某一個宗教觀點為建築物，以駁斥它為拆毀（καταλύειν），轉向它則為重新 建造 （見一C.） 加2:18 。</div><div class="dict-h"><strong>三、</strong>οἰκ.也常用以指非字義的意味，與它基本意義毫無關聯，而如 啟發 一詞在我們的宗教用法，但可能不含與之有關的情感因素（非字義用法亦見於七十士中： 詩28:5 耶33:7 ）：其意相似， 使 … 得益 ， 堅固 ， 建立 ，並 啟發 。</div><div class="dict-line">用於主－祂能 建立 信徒， 徒20:32 。</div><div class="dict-line">用於教會－被建立起來， 徒9:31 。</div><div class="dict-line">特別用於保羅書信－ἡ ἀγάπη οἰκοδομεῖ愛心能 造就 （與γνῶσις對立，使人自高自大） 林前8:1 。</div><div class="dict-line">πάντα ἔξεστιν, ἀλλ᾽ οὐ πάντα οἰκοδομεῖ凡事都可行，但不都 造就 人， 林前10:23 。</div><div class="dict-line">ὁ λαλῶν γλώσσῃ ἑαυτὸν οἰκοδομεῖ·ὁ δὲ προφητεύων ἐκκλησίαν οἰκοδομεῖ說方言的，是 造就 自己，作先知講道的，乃是 造就 教會， 林前14:4 ;參 林前14:17 。</div><div class="dict-line">οἰκοδομεῖτε εἷς τὸν ἕνα互相 建立 ， 帖前5:11 。</div><div class="dict-line">使徒在※ 林前8:10 暗暗諷刺那些在哥林多教會中「堅固」的一派，他們以為藉自己榜樣，可以 造就 那些「軟弱」的：οὐχὶ ἡ συνείδησις αὐτοῦ οἰκοδομηθήσεται εἰς τὸ τὰ εἰδωλόθυτα ἐσθίειν他的良知…豈不是要「 被建立起來 ！」去吃祭偶之物麼？。</div><div class="dict-line">*</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] from the same as ;
+to be a house-builder, i.e. construct or (figuratively) confirm</li><li>1) to build a house, erect a building</li><li>1a) to build (up from the foundation)</li><li>1b) to restore by building, to rebuild, repair</li><li>2) metaph.</li><li>2a) to found, establish</li><li>2b) to promote growth in Christian wisdom, affection, grace, virtue, holiness, blessedness</li><li>2c) to grow in wisdom and piety</li></ul></div>
+</div></details> <details class="ntfold" id="G00846"><summary>G00846 — αὐτός「自己的」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G00846｜αὐτός｜autós｜代名詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 自己的, 甚至, 正是</li><li>2) (前面加定冠詞) 同樣的 第三人稱代名詞 他, 她, 它</li></ul><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) himself, herself, themselves, itself</li><li>2) he, she, it</li><li>3) the same Wigram's frequency count is 4913 not 5118.</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【846】αὐτός</li>
+<li>＜音譯＞ autós</li>
+<li>＜讀音＞ ow-tos'</li>
+<li>＜詞性＞ 代名詞</li>
+<li>＜字源＞ 源自質詞/語助詞 au [可能與 0109 的字根相近, 取其"風無定向"之意]; 形容詞 第三人稱代名詞</li>
+<li>＜欽定本用法＞ him 1947, them 1148, her 195, it 152, not tr. 36, misc 1676; 5118 形容詞</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>00846 αὐτός, ή, ό 代名詞</div><div class="dict-h"><strong>一、</strong>「 自己 ， 本身 」。</div><div class="dict-line">用以加強語氣，將個體從其他人事物中分別出來，加以強調或作對比；</div><div class="dict-line">可用於所有的人稱、性、數。</div><div class="dict-line">A. 與主詞（名詞或帶名詞）同用：</div><div class="dict-b">• 1. 特別指明︰αὐτὸς Δαυίδ大衛 自己 ， 可12:36,37 路20:42 ；</div><div class="dict-line">αύτὸς ὁ Ἰησοῦς 耶穌 自己 ，馬可福音短結尾。</div><div class="dict-b">• 2. 明確指出：αὐ. ὁ θεός神 親自 ， 啟21:3 ；</div><div class="dict-line">αὐ. τ. ἐπουράνια天上物體的 本身 ，⊙ 來9:23 ；</div><div class="dict-line">αὐ. ἐγώ我 親自 ， 羅15:14 ；</div><div class="dict-line">αὐ. ἐγὼ Παῦλος我保羅 親自 ，⊙ 林後10:1 ；</div><div class="dict-line">αὐτοὶ ὑμεῖς你們 自己 ， 約3:28 ；</div><div class="dict-line">αὐτοὶ οὖτοι這些人 自己 ， 徒24:15 ；</div><div class="dict-line">ἐν ὑμῖν αὐτοῖς憑你們 自己 ， 林前11:13 原文。</div><div class="dict-line">B. 強調一已知的主題：指耶穌－ 太8:24 可8:29 路5:16,17 9:51 10:38 24:36 。</div><div class="dict-line">指神－ 來13:5 。</div><div class="dict-line">C. 與其他主題作區分，或指明其間的對比：αὐ. καὶ οἱ μετ᾽ αὐτοῦ 他 跟 他 的隨從，⊙ 可2:25 約2:12 4:53 18:1 路24:15 林前3:15 。</div><div class="dict-line">αὐτοὶ οὐκ εἰσήλθατε καὶ τοὺς εἰσερχομένους ἐκωλύσατε 自己 不進去，正要進去的人你們也攔阻， 路11:52 。</div><div class="dict-line">參 路11:46 節。</div><div class="dict-line">約9:21 太23:4 路6:11 徒18:15 帖前1:9 林前2:15 。</div><div class="dict-line">αὐτὸς μόνος 他 獨自（參μόνος－ SG3441 一A.2） 可6:47 約6:15 。</div><div class="dict-line">αὐτὸς ἐγώ 我 自己 ， 林後12:13 。</div><div class="dict-line">εἰ μὴ αὐτός除了他 自己 ， 啟19:12 。</div><div class="dict-line">αὐτὸς ὄγδοός ἐστιν 他 是第八位， 啟17:11 。</div><div class="dict-line">D. 「 親自 」， 約4:2 路24:36,39 。</div><div class="dict-line">E. 「 自身 」，無須外援。</div><div class="dict-line">約2:25 4:42 6:6 徒20:34 ；</div><div class="dict-line">αὐ. ᾠκοδόμησεν他 獨自 …建造，⊙ 路7:5 ；</div><div class="dict-line">αὐ. ὁ πατὴρ φιλεῖ ὑμᾶς 父 自己 愛你們， 約16:27 。</div><div class="dict-line">F. 出於自己的意願 ：αὐ. ἐγὼ τῷ νοῒ δουλεύω νόμῳ θεοῦ 我 自己 心裡服事神的律法，⊙ 羅7:25 。</div><div class="dict-line">參 可6:31 羅9:3 。</div><div class="dict-line">G. 加強用法：καὶ αὐτός「 甚至 」。</div><div class="dict-line">καὶ αὐτὴ ἡ κτίσις 甚至 被造的萬物， 羅8:21 。</div><div class="dict-line">καὶ αὐτὴ Σάρρα 連撒拉 自己 ， 來11:11 。</div><div class="dict-line">οὐδὲ ἡ φύσις αὐτὴ διδάσκει本性 自身 也不指示，⊙ 林前11:14 。</div><div class="dict-line">H. 「 甚至 ， 就是 」，即強調有別於其他的一個特定人物或事件，因此αὐ.可作指示詞用（參二末）：αὐ. τὰ ἔργα 就是 …所做的事， 約5:36 ；</div><div class="dict-line">αὐ. ὁ Ἰωάννης 這 約翰， 太3:4 ；</div><div class="dict-line">ἐν αὐ. τ. καιρῷ正當 那 時， 路13:1 。</div><div class="dict-line">－ 路23:12 24:13 。</div><div class="dict-line">－ 路2:38 10:21 12:12 。</div><div class="dict-line">－ 路10:7 。</div><div class="dict-line">αὐτὸ τοῦτο 正 是這事，同一件事， 林後7:11 加2:10 腓1:6 ；</div><div class="dict-line">εἰς αὐ. τοῦτο 正 在這事上， 羅9:17 13:6 林後5:5 弗6:22 西4:8 。</div><div class="dict-line">τοῦτο αὐ.這事， 林後2:3 和αὐ. τοῦτο 正 因這緣故， 彼後1:5 是副詞直接受格：「 為了這原因 」。</div><div class="dict-h"><strong>二、</strong>αὐτός或多或少強調主詞，並常重覆已提過的主詞：αὐτοὶ παρα κληθήσονται 他們 （非別的人）必得安慰， 太5:4 ;參 太5:5 以下。</div><div class="dict-line">οὐκ αὐτοὶ βλασφημοῦσιν 他們 不是褻瀆麼？ 雅2:7 。</div><div class="dict-line">αὐτὸς σώσει 他 要…救出， 太1:21 （參 詩130:8 ）。</div><div class="dict-line">αὐτὸς ἀποδώσει 他 …察看， 太6:4 公認經文。</div><div class="dict-line">可1:8 14:15 。</div><div class="dict-line">這種強調意味常不明顯－ 太14:2 路4:15 22:23 約6:24 徒22:19 （參 創12:12 ）。</div><div class="dict-line">也許αὐ.漸演變為οὖτος的傾向，開始對新約有一點的影響。</div><div class="dict-line">καὶ αὐκὸς ἦν Σαμαρίτης 這人 是撒瑪利亞人， 路17:16 （參 路3:23 19:2 和上列一H.）。</div><div class="dict-line">然而此處的αὐτὸς可指 獨自 ， 唯獨 他是撒瑪利亞人。</div><div class="dict-h"><strong>三、</strong>從格（主格，呼格以外的各種格）的αὐ.常代替第三人稱之代名詞，尤其是所有格代替所有代名詞： A. 指在前的名詞：διαφέρετε αὐτῶν你們比 他們 更寶貴，⊙ 太6:26 ；</div><div class="dict-line">καταβάντος αὐτοῦ 他 下了山， 太8:1 ；</div><div class="dict-line">ἀπεκάλυψας αὐτά將 這些事 …隱藏， 太11:25 。</div><div class="dict-line">－ 太26:43,44 可1:10 4:33 以下; 可12:19 路1:22 4:41 。</div><div class="dict-line">所有格有時無故地放在前面：αὐτοῦ τὰ σημεῖα 他的 神蹟， 約2:23 ，參 約3:19,21,33 4:47 12:40 。</div><div class="dict-line">αὐτῶν τὴν συνείδησιν 他們 … 的 良心， 林前8:12 。</div><div class="dict-line">類似－ 路1:36 的αὐτῇ τῇ καλουμένῃ στείρᾳ 那 素來稱為不生育的。</div><div class="dict-line">αὐ.的形式有時在一個系列中非固有地指不同的人：φέρουσιν αὐτῷ τυφλόν, καὶ παρακαλοῦσιν αὐτὸν ἵνα αὐτοῦ（即τοῦ τυφλοῦ）ἄψηται帶著一個瞎子來見 他 （耶穌），求 他 （耶穌）摸 他 （瞎子），※ 可8:22 。</div><div class="dict-line">B. 與上下文中的名詞有關：ἐν ταῖς συναγωγαῖς αὐτῶν（即τ. Γαλιλαίων）在 他們的 會堂裡（即加利利的），※ 太4:23 。</div><div class="dict-line">ἐν ταῖς πόλεσιν αὐτῶν在 他們的 市鎮裡，※ 太11:1 。</div><div class="dict-line">ἐκήρυσσεν αὐτοῖς 宣傳給 他們 （即當地的人），※ 徒8:5 。</div><div class="dict-line">παρακαλέσας αὐτούς鼓勵 他們 ，※ 徒20:2 。</div><div class="dict-line">ἀποταξάμενος αὐτοῖς辭別 他們 ， 林後2:13 原文。</div><div class="dict-line">τὰ γινόμενα ὑπ᾽ αὐτῶν 他們 …所行的， 弗5:12 。</div><div class="dict-line">ἐδημηγόρει πρὸς αὐτούς 對 他們 講論， 徒12:21 。</div><div class="dict-line">τὸν φόβον αὐτῶν 怕 他們 ，※ 彼前3:14 （參 彼前3:13 及見 賽8:12 ）。</div><div class="dict-line">太12:9 （參 太12:2 ）; 路2:22 18:15 19:9 23:51 約8:44 20:15 徒4:5 羅2:26 來8:9 。</div><div class="dict-line">C. 與動詞同用並不罕見（即使屬於這動詞的名詞已在前面）。</div><div class="dict-line">τοῖς καθημένοις ἐν σκιᾷ θανάτου φῶς ἀνέτειλεν αὐτοῖς　坐在死蔭之地的人，有光發現照著 他們 ， 太4:16 。</div><div class="dict-line">－ 太5:40 9:28 26:71 約15:2 18:11 雅4:17 啟2:7,17 6:4 等。</div><div class="dict-line">D. 冗加在關係詞之後，常在七十士譯本中出現，如 創1:11 （οὗ τὸ σπέρμα αὐτοῦ ἐν αὐτῷ 它 的果子在 其上 的）：οὗ τὸ πτύον ἐν τῇ χειρὶ αὐτοῦ 那有簸箕在 他 手裡的， 太3:12 原文；</div><div class="dict-line">路3:17 。</div><div class="dict-line">οὗ οὐκ εἰμὶ ἱκανὸς …τῶν ὑποδημάτων αὐτοῦ這人是我沒有資格彎腰為 他 解鞋帶的， 可1:7 原文。</div><div class="dict-line">ἧς εἶχεν τὸ θυγάτριον αὐτῆς 那 她的 女兒有…的， 可7:25 原文。</div><div class="dict-line">πᾶν ὃ δέδωκέν… ἀναστήσω αὐτὸ 他所賜給我的…叫 他 復活， 約6:39 徒15:17 。</div><div class="dict-line">ἣν οὐδεὶς δύναται κλεῖσαι αὐτήν是沒有人能關 它 的， 啟3:8 原文。</div><div class="dict-line">οἷς ἐδόθη αὐτοῖς 那被賜與 他們 權柄的， 啟7:2 原文，參 啟13:12 。</div><div class="dict-line">E. 在接續關係子句的結構中：ἐξ οὗ τὰ πάντα καὶ ἡμεῖς εἰς αὐτόν萬物都本於他，我們也歸於 他 ， 林前8:6 ；</div><div class="dict-line">οἷς τὸ κρίμα … καὶ ἡ ἀπώλεια αὐτῶν（代καὶ ὧν ἡ ἀπώλεια） 他們的 刑罰… 他們的 滅亡， 彼後2:3 。</div><div class="dict-line">F. 帶一個轉變：</div><div class="dict-b">• 1. 用於人稱的轉變－ 路1:45 啟18:24 。</div><div class="dict-b">• 2. 用於數目和性別的轉變－ἔθνη…αὐτούς 太28:19 。</div><div class="dict-line">τοῦ παιδίου … αὐτῇ 可5:41 。</div><div class="dict-line">φῶς…αὐτόν 約1:10 。</div><div class="dict-line">λαόν…αὐτῶν 太1:21 。</div><div class="dict-line">太14:14 可6:45,46 林後5:19 。</div><div class="dict-h"><strong>四、</strong>ὁ αὐτός, ἡ αὐτή, τὸ αὐτό： 同一個 。</div><div class="dict-line">A. 帶名詞：τὸν αὐ. λόγον 相同的 話， 太26:44 可14:39 ；</div><div class="dict-line">τὸ αὐ. φύραμα 同一團 的泥，⊙ 羅9:21 ;參 路23:40 林前1:10 10:3,4 12:4 以下; 林前15:39 腓1:30 。</div><div class="dict-line">B. 不帶名詞：τὸ (τὰ) αὐ. ποιεῖν 行 同樣的 事， 太5:46 路6:33 弗6:9 。</div><div class="dict-line">τὰ αὐτὰ πράσσειν 所行卻… 一樣 ， 羅2:1 。</div><div class="dict-line">τὸ αὐ. λέγειν 說 一樣的 話（不止是話：見λέγω－ SG3004 一A.） 林前1:10 。</div><div class="dict-line">ἀπαγγέλλειν τὰ αὐτά 報告 同樣的 事， 徒15:27 。</div><div class="dict-line">τὸ αὐτό 作副詞用－ 也是這樣的 ， 太27:44 。</div><div class="dict-line">ἐπὶ τὸ αὐτό（ 撒下2:13 詩2:2 ）。</div><div class="dict-line">指地點－ 在同一處 ， 在一起 ， 太22:34 林前11:20 14:23 ；</div><div class="dict-line">εἶναι ἐπὶ τὸ αὐ. 一同 ， 路17:35 徒1:15 2:1 ；</div><div class="dict-line">προστιθέναι ἐπὶ τὸ αὐ.加給 他們 的團體，⊙ 徒2:47 。</div><div class="dict-line">κατὰ τὸ αὐτὸ 一起 ，意指一伙的（ 王上3:18 ），又指同時， 徒14:1 ；</div><div class="dict-line">本節亦可能指以 同樣方法 。</div><div class="dict-line">ἓν καὶ τὸ αὐ. 也是 一樣 ， 林前11:5 ；</div><div class="dict-line">參 林前12:11 。</div><div class="dict-line">後來所有格：τὰ αὐτὰ τῶν παθημάτων 經歷 同樣的 苦難， 彼前5:9 。</div><div class="dict-line">非比較用：ὁ αὐτός εἶ 你仍是 一樣 ， 來1:12 （ 詩102:27 ）;參 來13:8 。</div><div class="dict-line">αὐτοῦ和αὑτοῦ，αὐτῶν和αὐτῶν在抄本中的變易，見ἑαυτοῦ－ SG1438 的開始。</div><div class="dict-line"></p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] from the particle (perhaps akin to the base of through the idea of a baffling wind) (backward);
+the reflexive pronoun self, used (alone or in the compound ) of the third person , and (with the proper personal pronoun) of the other persons</li><li>1) himself, herself, themselves, itself</li><li>2) he, she, it</li><li>3) the same Wigram's frequency count is 4913 not 5118.</li></ul></div>
+</div></details> <details class="ntfold" id="G03624"><summary>G03624 — οἶκος「房子」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G03624｜οἶκος｜oîkos｜名詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 房子</li><li>1a) 字意</li><li>1a1) 居住的地方</li><li>1a2) 指皇宮, 神的殿</li><li>1a3) 有時可廣義地指城市. ( 太 23:38 路 13:35 )</li><li>1b) 喻意</li><li>1b1) 信徒群體是神的殿</li><li>1b2) 人的身體 ( 太 12:44 路 11:24 )</li><li>2) 家庭, 家族</li><li>3) 後裔, 國家</li><li>4) 財產 ( 徒 7:10 ) 其同義字, 見 5867</li></ul><div class="dict-restore"><p><strong>按英文補譯（完整沒刪，不是本機中文原條）</strong></p><ul class="dict-plain"><li>1b) 任何建築物。<span class="en-src">any building whatever</span></li><li>1b1) 宮殿。<span class="en-src">of a palace</span></li><li>1b2) 神的殿、會幕。<span class="en-src">the house of God, the tabernacle</span></li><li>1c) 任何居所。<span class="en-src">any dwelling place</span></li><li>1c1) 人體作為附身鬼魔的居所。<span class="en-src">of the human body as the abode of demons that possess it</span></li><li>1c2) 帳棚、茅屋；後來亦指動物的巢、欄、穴。<span class="en-src">of tents, and huts, and later, of the nests, stalls, lairs, of animals</span></li><li>1c3) 固定居住的地方、住所。<span class="en-src">the place where one has fixed his residence, one's settled abode, domicile</span></li><li>2a) 神的家、基督教會、新舊約的教會。<span class="en-src">the family of God, of the Christian Church, of the church of the Old and New Testaments</span></li><li>3) 家族、某人的後裔。<span class="en-src">stock, family, descendants of one For Synonyms See entry 5867</span></li></ul></div><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) a house</li><li>1a) an inhabited house, home</li><li>1b) any building whatever</li><li>1b1) of a palace</li><li>1b2) the house of God, the tabernacle</li><li>1c) any dwelling place</li><li>1c1) of the human body as the abode of demons that possess it</li><li>1c2) of tents, and huts, and later, of the nests, stalls, lairs, of animals</li><li>1c3) the place where one has fixed his residence, one's settled abode, domicile</li><li>2) the inmates of a house, all the persons forming one family, a household</li><li>2a) the family of God, of the Christian Church, of the church of the Old and New Testaments</li><li>3) stock, family, descendants of one For Synonyms See entry 5867</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【3624】οἶκος</li>
+<li>＜音譯＞ oîkos</li>
+<li>＜讀音＞ oy'-kos</li>
+<li>＜詞性＞ 名詞</li>
+<li>＜字源＞ [字源] of uncertain affinity; a dwelling (more or less extensive, literal or figurative); by implication, a family (more or less related, literally or figuratively)</li>
+<li>＜欽定本用法＞ house 104, household 3, home + 1519 2, at home + 1722 2, misc 3; 114</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>03624 οἶκος, ου, ὁ 名詞</div><div class="dict-h"><strong>一、</strong>「 房子 」。</div><div class="dict-line">A. 字義：</div><div class="dict-b">• 1. 「 一個住處 」， 路11:17 （參πίπτω－ SG4098 一B.</div><div class="dict-b">• 2.）；</div><div class="dict-line">路12:39 14:23 徒2:2 。</div><div class="dict-line">εἰς τὸν οἶκόν τινος進入某人的 家 （ 士18:26 ）ἀπέρχεσθαι離開， 太9:7 可7:30 路1:23 5:25 ；</div><div class="dict-line">εἰσέρχεσθαι進去， 路1:40 7:36 8:41 徒11:12 16:15 下；</div><div class="dict-line">ἔρχεσθαι來， 可5:38 ；</div><div class="dict-line">或καταβαίνειν 路18:14 ；</div><div class="dict-line">或πορεύεσθαι 路5:24 ；</div><div class="dict-line">或ὑπάγειν 太9:6 可2:11 5:19 ；</div><div class="dict-line">或ὑποστρέφειν 路1:56 8:39 。</div><div class="dict-line">οἱ εἰς τὸν οἶκόν μου 我 家 裡的人， 路9:61 。</div><div class="dict-line">εἰς τὸν οἰκον進入 房子 裡；</div><div class="dict-line">家 裡：ἀνάγειν領， 徒16:34 。</div><div class="dict-line">ἔρχεσθαι來， 路15:5 。</div><div class="dict-line">ὑποστρέφειν回， 路7:10 。</div><div class="dict-line">εἰς οἶκόν τινος到某人的 房子 ；</div><div class="dict-line">家， 可8:3,26 。</div><div class="dict-line">εἰς οἶκόν τινος τῶν ἀρχόντων 到一個首領的 家 ， 路14:1 。</div><div class="dict-line">εἰς οἶκον 家 ：εἰσέρχεσθαι進去， 可7:17 9:28 。</div><div class="dict-line">ἔρχεσθαι來， 可3:20 。</div><div class="dict-line">ἐκ τοῦ οἴκου ἐκείνου出那 房子 ， 徒19:16 。</div><div class="dict-line">ἐν τῷ οἴκῳ τινός在某人 家 裡， 徒7:20 10:30 11:13 。</div><div class="dict-line">ἐν τῷ οἴκῳ在 家 裡， 約11:20 ；</div><div class="dict-line">或ἐν οἴκῳ（ 撒上19:9 ） 可2:1 林前11:34 14:35 。</div><div class="dict-line">κατὰ τοὺς οἴκους εἰσπορεύεσθαι逐 家 進去，⊙ 徒8:3 。</div><div class="dict-line">κατ᾽ οἴκους（反於δημοσίᾳ公眾面前）挨 家 ，即私下的※ 徒20:20 。</div><div class="dict-line">單數－κατ᾽ οἶκον（反於ἐν τῷ ἱερῷ在殿裡）在各人不同的 家 ， 徒2:46 5:42 。</div><div class="dict-line">ἡ κατ᾽ οἶκὸν τινος ἐκκλησία某人 家中 的教會， 羅16:5 林前16:19 西4:15 門1:2 （參ἐκκλησία－ SG1577 四C.）。</div><div class="dict-b">• 2. 「 房屋 」。</div><div class="dict-line">指任何大建築物的房屋：οἶκος τοῦ βασιλέως王 宮 （ 撒下11:8 15:35 王上7:31 ） 太11:8 。</div><div class="dict-line">οἶκος ἐμπορίου交易所（見ἐμπόριον－ SG1712 ） 約2:16 下，οἶκος προσευχῆς禱告的 殿 ， 太21:13 可11:17 路19:46 （皆引自 賽56:7 ）。</div><div class="dict-line">尤指神的 家 －οἶκον τοῦ θεοῦ 太12:4 可2:26 路6:4 。</div><div class="dict-line">指在耶路撒冷的 殿 －（ 王上7:31 ὁ οἶκος κυρίου ）ὁ οἶκός μου我的 殿 ， 太21:13 可11:17 路19:46 （皆引自 賽56:7 ）。</div><div class="dict-line">ὁ οἶκ. τοῦ πατρός μου我父的 殿 ， 約2:16 上；</div><div class="dict-line">參 徒7:47,49 （ 賽66:1 ）。</div><div class="dict-line">專指聖殿的建築－μεταξὺ τοῦ θυσιαστη&amp; ρίου καὶ τοῦ οἴκου在壇和 殿 中間， 路11:51 。</div><div class="dict-line">指天上的聖所，是基督在那裡作大祭司的地方－ 來10:21 。</div><div class="dict-line">（有人認為意B.</div><div class="dict-b">• 1.較適合此處）。</div><div class="dict-b">• 3. 廣義之οἶκ.偶而等於 城市 （參 耶22:5 12:7 ） 太23:38 路13:35 。</div><div class="dict-line">B. 喻意：</div><div class="dict-b">• 1. 指基督徒的總和，為神屬靈的殿：ὡς λίθοι ζῶντες οἰκοδομεῖσθε οἶκος πνευματικός你們自己如活石被建造成為靈 宮 ， 彼前2:5 原文。</div><div class="dict-line">以下經文較難加以分類；</div><div class="dict-line">意二亦可能（基督徒是神的家）：ὁ οἶκ. τοῦ θεοῦ神的 家 ， 彼前4:17 ；</div><div class="dict-line">ἐν οἴκῳ θεοῦ ἀναστρέφεσθαι ἥτις ἐστὶν ἐκκλησία θεοῦ ζῶντος在神的 家 中當怎樣行，這 家 就是永生神的教會， 提前3:15 。</div><div class="dict-b">• 2. 「 棲身之處 ， 居所 」。</div><div class="dict-line">指人的身體作污鬼的居所， 太12:44 路11:24 。</div><div class="dict-h"><strong>二、</strong>「 家屬 ， 家庭 」， 路10:5 19:9 徒10:2 11:14 16:31 18:8 。</div><div class="dict-line">ὅλους οἴκους ἀνατρέπειν敗壞全 家 ， 多1:11 （參 創47:12 πᾶς ὁ οἶκος＝全家的 眷屬 ）。</div><div class="dict-line">ὁ Στεφανᾶ οἶκ.司提反和他的 家人 ， 林前1:16 原文。</div><div class="dict-line">ὁ Ὀνησιφόρου οἶκ.阿尼色弗 一家的人 ， 提後1:16 4:19 。</div><div class="dict-line">參 提前3:4,12 。</div><div class="dict-line">來3:2-6 受 民12:7 的影響，將摩西作成員的οἶκος和基督所主管的οἶκος作對比。</div><div class="dict-line">⊙ 來3:6 又加以解釋－οὖ（即Χριστοῦ ）οἶκός ἐσμεν ἡμεῖς我們…（就是）他的 家 ，基督徒是神的 家 ，另見一B.</div><div class="dict-b">• 1.。</div><div class="dict-line">τοῦ ἰδίου οἴκ. προστῆναι 管理自己的 家 ， 提前3:4,5 ;參 提前3:12 和 提前5:4 。</div><div class="dict-h"><strong>三、</strong>由一家庭轉指擁有一共同祖先的宗族或部落＝「 後裔 ， 民族 」。</div><div class="dict-line">ὁ οἶκ. Δαυίδ大衛 家 （ 王上12:19 13:2 ） 路1:27,69 。</div><div class="dict-line">ἐξ οἴκου καὶ πατριᾶς Δ.大衛一族一 家 的人， 路2:4 。</div><div class="dict-line">οἶκ. Ἰσ.以色列 家 ， 太10:6 15:24 徒2:36 7:42 （ 摩5:25 ）; 來8:10 （ 耶31:3 ）。</div><div class="dict-line">οἶκ. Ἰακώβ雅各 家 （ 出19:3 賽2:5 ） 路1:33 徒7:46 。</div><div class="dict-h"><strong>四、</strong>房子及裡面的所有物＝「 財物 ， 財產 」。</div><div class="dict-line">ἐπ᾽ Αἴγυπτον καὶ ὅλον τὸν οἶκον αὐτοῦ埃及和他的全部 財產 ， 徒7:10 ，另譯（參 創41:40 ）。</div><div class="dict-line">*</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] of uncertain affinity;
+a dwelling (more or less extensive, literal or figurative); by implication, a family (more or less related, literally or figuratively)</li><li>1) a house</li><li>1a) an inhabited house, home</li><li>1b) any building whatever</li><li>1b1) of a palace</li><li>1b2) the house of God, the tabernacle</li><li>1c) any dwelling place</li><li>1c1) of the human body as the abode of demons that possess it</li><li>1c2) of tents, and huts, and later, of the nests, stalls, lairs, of animals</li><li>1c3) the place where one has fixed his residence, one's settled abode, domicile</li><li>2) the inmates of a house, all the persons forming one family, a household</li><li>2a) the family of God, of the Christian Church, of the church of the Old and New Testaments</li><li>3) stock, family, descendants of one For Synonyms See entry 5867</li></ul></div>
+</div></details>
+</div></details>
+<nav class="verse-nav nav-bottom"><a href="../../index.html">總目錄</a><a href="44_%E4%BD%BF%E5%BE%92%E8%A1%8C%E5%82%B3_Acts%20act_07_46_%E7%84%A1%E8%81%B2_%E8%87%A8%E6%A8%99.html">上一節</a><span>使徒行傳 第7章47節</span><a href="44_%E4%BD%BF%E5%BE%92%E8%A1%8C%E5%82%B3_Acts%20act_07_48_%E7%84%A1%E8%81%B2_%E8%87%A8%E6%A8%99.html">下一節</a></nav>
+<hr/>
+
+</div>
+</div>
+</details>
+<nav class="footbar">
+<button class="mini" id="toTop">↑ 回頂部</button>
+<a class="mini" download="44_使徒行傳_Acts act_07_47_無聲_臨標.html" href="#" id="dlAll">⬇ 下載本節全部（文字，單一檔）</a>
+</nav>
+
+</div>
+<div id="fabpanel" aria-label="快捷全功能面板">
+  <div class="fsec">字級・行距</div>
+  <div class="frow">
+    <button type="button" id="fpFsM">A−</button><span class="fv" id="fpFsV">15px</span><button type="button" id="fpFsP">A＋</button>
+  </div>
+  <div class="frow">
+    <button type="button" id="fpLhM">行−</button><span class="fv" id="fpLhV">1.9</span><button type="button" id="fpLhP">行＋</button>
+  </div>
+  <div class="fsec">摺層控制（Toggle）</div>
+  <div class="frow">
+    <button type="button" class="fbtn" onclick="setAllToggles(true)">▾ 全展開</button>
+    <button type="button" class="fbtn" onclick="setAllToggles(false)">▸ 全摺起</button>
+  </div>
+  <div class="fsec">頁面變色</div>
+  <div class="frow theme" id="ftheme"></div>
+</div>
+<button id="fab" title="頁面變色">✎</button>
+<button id="topFab" title="回頂部">↑</button>
+<script>
+
+'use strict';
+function el(id){ return document.getElementById(id); }
+var THEME = [
+  ['宣紙', '#efe9dd', '#3a352d'],
+  ['夜書', '#1c1b1f', '#cfcabd'],
+  ['青瓷', '#e4ece7', '#2f3a35'],
+  ['茶褐', '#efe7de', '#4a3f36'],
+  ['藍箋', '#e6ebf1', '#2b3542'],
+  ['暮灰', '#e9e9e9', '#3c3c3c']
+];
+var ti = 0, fs = 15, lh = 1.9;
+function Sv(k, v){ try { localStorage.setItem(k, v); } catch (e) {} }
+function Gv(k, d){ try { var v = localStorage.getItem(k); return (v === null) ? d : v; } catch (e) { return d; } }
+function apply(){
+  var T = THEME[ti];
+  var r = document.documentElement.style;
+  r.setProperty('--bg', T[1]);
+  r.setProperty('--ink', T[2]);
+  r.setProperty('--fs', fs + 'px');
+  r.setProperty('--lh', lh);
+  var fsv = el('fsv'), lhv = el('lhv');
+  if (fsv) fsv.textContent = fs + 'px';
+  if (lhv) lhv.textContent = Number(lh).toFixed(1);
+  // sync theme buttons
+  document.querySelectorAll('#sw .sw, #ftheme .ftsw, #reftheme .rtsw').forEach(function(b){
+    var idx = parseInt(b.getAttribute('data-ti'), 10);
+    var on = (idx === ti);
+    if (b.classList.contains('sw')) b.className = 'sw' + (on ? ' on' : '');
+    if (b.classList.contains('ftsw')) { b.className = 'ftsw' + (on ? ' on' : ''); }
+    if (b.classList.contains('rtsw')) { b.className = 'rtsw' + (on ? ' on' : ''); }
+  });
+}
+function buildThemeButtons(host, cls){
+  if (!host) return;
+  host.innerHTML = '';
+  THEME.forEach(function(T, idx){
+    var b = document.createElement('button');
+    b.className = cls + (idx === ti ? ' on' : '');
+    b.setAttribute('data-ti', String(idx));
+    b.textContent = T[0];
+    b.style.background = T[1];
+    b.style.color = T[2];
+    b.onclick = function(){ ti = idx; Sv('ti', String(idx)); apply(); };
+    host.appendChild(b);
+  });
+}
+function studyPlain(){
+  var box = document.querySelector('.refbody');
+  return box ? box.innerText.trim() + '\n' : '';
+}
+function saveMD(){
+  var blob = new Blob(['\ufeff' + studyPlain()], {type: 'text/markdown;charset=utf-8'});
+  var a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = decodeURIComponent(location.pathname.split('/').pop() || '逐節查經.html').replace(/\.html?$/i,'')+'.md';
+  document.body.appendChild(a); a.click();
+  setTimeout(function(){ if (a.parentNode) a.parentNode.removeChild(a); }, 800);
+}
+function copyAll(){
+  var t = studyPlain();
+  writeCopyText(t);
+}
+function toastLater(){
+  alert('讀稿／語音後補（本版先做靜態查經殼）');
+}
+
+ti = parseInt(Gv('ti', '0'), 10);
+if (!(ti >= 0 && ti < THEME.length)) ti = 0;
+fs = parseFloat(Gv('sscos_fs_v2', '15')) || 15;
+lh = parseFloat(Gv('sscos_lh_v2', '1.9')) || 1.9;
+if (fs < 15) fs = 15; if (fs > 32) fs = 32;
+if (lh < 1.4) lh = 1.4; if (lh > 2.6) lh = 2.6;
+
+buildThemeButtons(el('sw'), 'sw');
+buildThemeButtons(el('ftheme'), 'ftsw');
+buildThemeButtons(el('reftheme'), 'rtsw');
+apply();
+
+var fr = el('fr'), lr = el('lr');
+if (fr) {
+  fr.value = fs;
+  fr.oninput = function(){ fs = parseInt(fr.value, 10); Sv('sscos_fs_v2', String(fs)); apply(); };
+}
+if (lr) {
+  lr.value = lh;
+  lr.oninput = function(){ lh = parseFloat(lr.value); Sv('sscos_lh_v2', String(lh)); apply(); };
+}
+
+['pb','sb','fb','vs0','vs1','rm','rp','rr'].forEach(function(id){
+  var n = el(id);
+  if (!n) return;
+  n.disabled = true;
+  n.classList.add('btn-dis');
+  n.onclick = toastLater;
+});
+document.querySelectorAll('#vbx .vb, #fabpanel button').forEach(function(b){
+  if (b.id === 'topFab') return;
+  if (b.closest && b.closest('#ftheme')) return;
+  if (b.classList.contains('ftsw') || b.classList.contains('rtsw')) return;
+  if (['fplay','fstop','fminus','fplus','fvolm','fvolp','fv1','fv2'].indexOf(b.id) >= 0) {
+    b.disabled = true;
+    b.onclick = toastLater;
+  }
+});
+
+var mb = el('mb'); if (mb) mb.onclick = saveMD;
+var cb = el('cb'); if (cb) cb.onclick = copyAll;
+
+var fab = el('fab'), fabpanel = el('fabpanel');
+if (fab && fabpanel) {
+  fab.title = '頁面變色';
+  fab.textContent = '✎';
+  fab.onclick = function(){
+    fabpanel.classList.toggle('open');
+    fab.classList.toggle('open');
+  };
+}
+var topFab = el('topFab');
+if (topFab) topFab.onclick = function(){ window.scrollTo({top:0, behavior:'auto'}); };
+var tt = el('toTop');
+if (tt) tt.onclick = function(){ window.scrollTo({top:0, behavior:'auto'}); };
+
+// download current page html
+function wireDl(a){
+  if (!a) return;
+  a.onclick = function(ev){
+    ev.preventDefault();
+    var html = '<!doctype html>\n' + document.documentElement.outerHTML;
+    var blob = new Blob([html], {type: 'text/html;charset=utf-8'});
+    var url = URL.createObjectURL(blob);
+    var x = document.createElement('a');
+    x.href = url;
+    x.download = decodeURIComponent(location.pathname.split('/').pop() || '逐節查經.html');
+    document.body.appendChild(x); x.click();
+    setTimeout(function(){ URL.revokeObjectURL(url); if (x.parentNode) x.parentNode.removeChild(x); }, 800);
+  };
+}
+wireDl(el('dlAllBar'));
+wireDl(el('dlAll'));
+
+// open study by default on mobile-friendly: keep closed like gold (user expands)
+
+</script>
+
+</div><script>
+function writeCopyText(t){
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).catch(function(){legacyCopyText(t);});}
+  else{legacyCopyText(t);}
+}
+function legacyCopyText(t){
+  var x=document.createElement('textarea');x.value=t;x.style.position='fixed';x.style.opacity='0';document.body.appendChild(x);x.focus();x.select();document.execCommand('copy');x.remove();
+}
+async function copyText(text,button,original){text=text.replace(/\n{3,}/g,'\n\n').trim();try{await navigator.clipboard.writeText(text)}catch(e){const a=document.createElement('textarea');a.value=text;a.style.position='fixed';a.style.left='-9999px';document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}button.textContent='已複製';button.classList.add('copied');setTimeout(()=>{button.textContent=original;button.classList.remove('copied')},1400)}
+function miniButton(host,number,getText){const strong=host.querySelector('strong');if(!strong)return;const b=document.createElement('button');b.type='button';b.className='mini-copy';b.textContent='小複製'+number;strong.appendChild(b);b.addEventListener('click',async e=>{e.preventDefault();e.stopPropagation();await copyText(getText(),b,'小複製'+number)})}
+function bindDetails(){const root=(function(){let a=null;document.querySelectorAll('details.fold').forEach(d=>{const s=d.querySelector(':scope>summary');if(s&&s.textContent.includes('附錄：原文字典與出處'))a=d});return a})();if(!root)return;[root,...root.querySelectorAll('details')].forEach(details=>{const summary=details.querySelector(':scope>summary');if(!summary)return;details.addEventListener('click',e=>{if(!details.open||e.target.closest('summary,button,a,input,select,textarea')||e.target.closest('details')!==details)return;const body=details.querySelector(':scope>.foldbody,:scope>.ntbody');if(body&&body.contains(e.target))details.open=false});const original=details.classList.contains('ntfold')?'全複製':'複製',b=document.createElement('button');b.type='button';b.className='copy-toggle';b.textContent=original;details.appendChild(b);b.addEventListener('click',async e=>{e.preventDefault();e.stopPropagation();const c=details.cloneNode(true);c.querySelectorAll('.copy-toggle,.mini-copy').forEach(x=>x.remove());await copyText(c.innerText,b,original)})});root.querySelectorAll('details.ntfold').forEach(details=>{const body=details.querySelector(':scope>.ntbody');if(!body)return;const s=[...body.querySelectorAll(':scope>.dict-sec')];if(s.length<5)return;const basic=s[0],cbol=s[1],restore=cbol.querySelector('.dict-restore'),englishP=[...cbol.querySelectorAll(':scope>p')].find(p=>p.textContent.includes('英文分類'));miniButton(basic,1,()=>{const b=basic.cloneNode(true),c=cbol.cloneNode(true);b.querySelectorAll('.mini-copy').forEach(x=>x.remove());c.querySelectorAll('.dict-restore,.mini-copy').forEach(x=>x.remove());c.querySelectorAll(':scope>p').forEach(p=>{if(p.textContent.includes('英文分類')){if(p.nextElementSibling)p.nextElementSibling.remove();p.remove()}});return details.querySelector(':scope>summary').textContent+'\n'+b.innerText+'\n'+c.innerText});if(restore)miniButton(restore,2,()=>{const c=restore.cloneNode(true);c.querySelectorAll('.mini-copy').forEach(x=>x.remove());return c.innerText});if(englishP)miniButton(englishP,3,()=>{const c=englishP.cloneNode(true);c.querySelectorAll('.mini-copy').forEach(x=>x.remove());return c.innerText+'\n'+(englishP.nextElementSibling?englishP.nextElementSibling.innerText:'')});[3,4,5].forEach((n,i)=>{const section=s[i+2];miniButton(section,n+1,()=>{const c=section.cloneNode(true);c.querySelectorAll('.mini-copy').forEach(x=>x.remove());return c.innerText})})})}
+bindDetails();
+</script>
+<script>
+(function(){
+  function copyTextBtn(btn, txt){
+    if(!txt) return;
+    var orig = btn.textContent;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(function(){
+        btn.textContent = '✓ 已複製';
+        setTimeout(function(){ btn.textContent = orig; }, 1200);
+      }).catch(function(){});
+    }
+  }
+  window.cpSec = function(btn, ev){
+    if(ev){ ev.stopPropagation(); ev.preventDefault(); }
+    var sec = btn.closest('.dict-sec');
+    if(!sec) return;
+    var clone = sec.cloneNode(true);
+    clone.querySelectorAll('button').forEach(function(b){ b.remove(); });
+    copyTextBtn(btn, clone.innerText.trim());
+  };
+  document.querySelectorAll('details').forEach(function(d){
+    var sum = d.querySelector(':scope > summary');
+    if(sum && !sum.querySelector('.mini-cp')){
+      var cp = document.createElement('button');
+      cp.type = 'button'; cp.className = 'mini-cp'; cp.textContent = '⧉ 複製';
+      cp.onclick = function(ev){
+        ev.stopPropagation(); ev.preventDefault();
+        var clone = d.cloneNode(true);
+        clone.querySelectorAll('.toggle-foot, .mini-cp, .mini-fold').forEach(function(x){ x.remove(); });
+        copyTextBtn(cp, clone.innerText.trim());
+      };
+      sum.appendChild(cp);
+    }
+    var body = d.querySelector(':scope > .foldbody, :scope > .ntbody, :scope > .refbody');
+    if(body && !body.querySelector(':scope > .toggle-foot')){
+      var tf = document.createElement('div'); tf.className = 'toggle-foot';
+      var cp2 = document.createElement('button'); cp2.type = 'button'; cp2.className = 'mini-cp'; cp2.textContent = '⧉ 複製本欄';
+      cp2.onclick = function(ev){
+        ev.stopPropagation();
+        var clone = body.cloneNode(true);
+        clone.querySelectorAll('.toggle-foot, .mini-cp, .mini-fold').forEach(function(x){ x.remove(); });
+        copyTextBtn(cp2, clone.innerText.trim());
+      };
+      var cl = document.createElement('button'); cl.type = 'button'; cl.className = 'mini-fold'; cl.textContent = '▲ 收起此欄';
+      cl.onclick = function(ev){ ev.stopPropagation(); d.open = false; d.scrollIntoView({behavior:'smooth', block:'nearest'}); };
+      tf.appendChild(cp2); tf.appendChild(cl); body.appendChild(tf);
+    }
+  });
+  document.querySelectorAll('.gcard').forEach(function(card){
+    var h = card.querySelector('.gcard-h');
+    if(!h || h.querySelector('.mini-cp')) return;
+    var left = document.createElement('span'); left.className = 'gcard-hl';
+    while(h.firstChild) left.appendChild(h.firstChild);
+    h.appendChild(left);
+    var cp = document.createElement('button'); cp.type = 'button'; cp.className = 'mini-cp'; cp.textContent = '⧉ 複製';
+    cp.onclick = function(ev){
+      ev.stopPropagation();
+      var clone = card.cloneNode(true);
+      clone.querySelectorAll('button').forEach(function(b){ b.remove(); });
+      copyTextBtn(cp, clone.innerText.trim());
+    };
+    h.appendChild(cp);
+  });
+  window.setAllToggles = function(openState){
+    document.querySelectorAll('details').forEach(function(d){ d.open = !!openState; });
+  };
+  function syncTypoPanel(){
+    var fr = document.getElementById('fr'), lr = document.getElementById('lr');
+    var fpFsV = document.getElementById('fpFsV'), fpLhV = document.getElementById('fpLhV');
+    if(fr && fpFsV) fpFsV.textContent = fr.value + 'px';
+    if(lr && fpLhV) fpLhV.textContent = Number(lr.value).toFixed(1);
+  }
+  function stepSlider(id, delta, minV, maxV, fixed){
+    var inp = document.getElementById(id);
+    if(!inp) return;
+    var nxt = Math.max(minV, Math.min(maxV, parseFloat(inp.value) + delta));
+    inp.value = fixed ? nxt.toFixed(1) : String(Math.round(nxt));
+    inp.dispatchEvent(new Event('input'));
+    syncTypoPanel();
+  }
+  var bFsM = document.getElementById('fpFsM'), bFsP = document.getElementById('fpFsP');
+  var bLhM = document.getElementById('fpLhM'), bLhP = document.getElementById('fpLhP');
+  if(bFsM) bFsM.onclick = function(){ stepSlider('fr', -1, 15, 32, false); };
+  if(bFsP) bFsP.onclick = function(){ stepSlider('fr', +1, 15, 32, false); };
+  if(bLhM) bLhM.onclick = function(){ stepSlider('lr', -0.1, 1.4, 2.6, true); };
+  if(bLhP) bLhP.onclick = function(){ stepSlider('lr', +0.1, 1.4, 2.6, true); };
+  var frEl = document.getElementById('fr'), lrEl = document.getElementById('lr');
+  if(frEl) frEl.addEventListener('input', syncTypoPanel);
+  if(lrEl) lrEl.addEventListener('input', syncTypoPanel);
+  var fab = document.getElementById('fab');
+  if(fab){ fab.textContent = '⚙'; fab.title = '全功能控制面板'; }
+  syncTypoPanel();
+})();
+</script>
+</body>
+</html>

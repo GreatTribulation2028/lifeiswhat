@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/>
+<title>使徒行傳 27:28 原文逐節查經（離線備用樣本）</title>
+<style>
+:root{--bg:#efe9dd;--ink:#3a352d;--fs:15px;--lh:1.9;}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-size:var(--fs);line-height:var(--lh);}
+body{font-family:"Noto Sans HK","Microsoft JhengHei","PingFang HK","Heiti TC",sans-serif;
+     transition:background .18s ease,color .18s ease;}
+#bar{position:sticky;top:0;z-index:9;padding:8px 12px;border-bottom:1px solid rgba(128,128,128,.28);
+     background:var(--bg);}
+#bar .row{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin:3px 0;}
+button{font:inherit;cursor:pointer;border:1px solid rgba(128,128,128,.45);border-radius:7px;
+       padding:5px 11px;background:transparent;color:inherit;}
+button:hover{border-color:rgba(128,128,128,.85);}
+.pri{border-width:2px;font-weight:700;}
+.alt{opacity:.85;}
+.tg.on{border-width:2px;font-weight:700;}
+.mini{font-size:.86em;opacity:.9;}
+.sw{padding:3px 9px;font-size:.84em;}
+.sw.on{border-width:2px;font-weight:700;}
+.vb{padding:3px 8px;font-size:.82em;}
+.vb.on{border-width:2px;font-weight:700;}
+.lbl{font-size:.82em;opacity:.72;margin-left:4px;}
+b{font-variant-numeric:tabular-nums;font-size:.86em;min-width:2.4em;display:inline-block;}
+#meta{font-size:.88em;opacity:.8;min-width:7.5em;font-variant-numeric:tabular-nums;}
+.hint{font-size:.78em;opacity:.6;margin-left:6px;}
+input[type=range]{width:110px;accent-color:currentColor;}
+#wrap{max-width:46em;margin:0 auto;padding:16px 18px 120px;font-size:var(--fs);line-height:var(--lh);}
+#wrap,#doc,article{font-size:var(--fs);line-height:var(--lh);}
+#doc{font-size:var(--fs);line-height:var(--lh);}
+#doc p{margin:0 0 .55em;padding:2px 6px;border-radius:6px;cursor:pointer;transition:background .15s ease;}
+#doc p:hover{background:rgba(128,128,128,.14);}
+#doc p.on{background:rgba(128,128,128,.26);}
+.foot{margin-top:26px;padding-top:12px;border-top:1px solid rgba(128,128,128,.28);font-size:.82em;opacity:.75;}
+.foot a{color:inherit;}
+
+/* ===== 2026-10-25 UI 增強 ===== */
+/* 🔴 「預設：活潑男聲（撳掣切換，會記住）」提示要開新一行，唔好擠爆控制列
+   （Ollie 2026-10-25 20:37 實測）*/
+.hint2{display:block;margin-left:0;margin-top:3px;white-space:normal;line-height:1.4;}
+/* 🔴 #bar 唔做 sticky：模板原樣係 position:sticky，而 bar 內有 4 行掣，
+   手機版約佔半個屏；bar 隨頁面捲走，靠右邊浮球做隨時控制 + 右下「回頂部」浮標。*/
+#bar{position:relative;}
+.vgroup{display:inline-block;white-space:nowrap;vertical-align:middle;}
+.vgroup .mini{margin-left:4px;padding:2px 8px;font-size:13px;line-height:1.5;}
+.vgroup .mini.on{outline:2px solid var(--ac);font-weight:700;}
+#doc p{margin:0 0 .95em;padding-bottom:.85em;border-bottom:1px solid rgba(128,128,128,.22);}
+#doc p:last-child{border-bottom:none;}
+.hint2{font-size:12px;opacity:.72;margin-left:8px;white-space:nowrap;}
+/* 載入遮罩 */
+#loadbox{position:fixed;left:0;right:0;top:0;z-index:999;pointer-events:none;
+  background:rgba(20,18,16,.92);color:#fff;padding:9px 12px;
+  display:flex;flex-direction:column;align-items:center;gap:6px;}
+#loadbox .lbar{width:min(78vw,420px);height:10px;border-radius:999px;background:rgba(255,255,255,.18);overflow:hidden;}
+#loadbar{height:100%;width:0;background:linear-gradient(90deg,#c9a227,#e8d9a0);transition:width .12s linear;}
+#loadtxt{font-size:16px;letter-spacing:.02em;}
+#loadbox .lhint{font-size:13px;opacity:.75;}
+/* 右邊虛浮控制球 */
+#fab{position:fixed;right:10px;top:42%;z-index:98;width:44px;height:44px;border-radius:50%;
+  border:1px solid rgba(128,128,128,.45);background:rgba(60,58,55,.42);color:#fff;font-size:19px;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;backdrop-filter:blur(6px);
+  box-shadow:0 2px 8px rgba(0,0,0,.16);opacity:.62;transition:opacity .18s, transform .18s;}
+/* 🔴 2026-10-25（Ollie：「浮標和回頂部不見了」）—— 實測（Chromium 實機）：
+   浮標用 transform/opacity/backdrop-filter 會變「合成層」→ 一撳開面板就令成頁淨畫得晒頭一段、
+   浮標亦消失（繪製崩潰）。⇒ 改成最樸素寫法：
+     · 唔用 transform / opacity / backdrop-filter（全部會提升成合成層）
+     · 用實色背景（唔用 rgba 透明）＋ 唔用 transition
+     · 用 bottom 定位（唔用 top:%，避免網址欄改變 viewport 高度）
+     · 「滾動淡少少」改用換背景色（唔用 opacity 淡出） */
+#fab{position:fixed;right:12px;bottom:86px;top:auto;z-index:98;width:48px;height:48px;border-radius:50%;
+  border:2px solid #d8d2c6;background:#3a3530;color:#fff;font-size:21px;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;
+  box-shadow:0 2px 8px rgba(0,0,0,.45);
+  /* 🔴 必須顯式清走模板殘留嘅 backdrop-filter／opacity／transition：
+     模板 #fab 規則有 backdrop-filter:blur(6px) → Android Chrome 遇到 fixed + backdrop-filter
+     會成粒唔畫（Ollie 2026-10-25 手機實測：浮標同回頂部同時消失） */
+  backdrop-filter:none;-webkit-backdrop-filter:none;opacity:1;transition:none;}
+#fab.mini{background:#7b746b;}
+#fab.open{background:#1f1c19;}
+#fabpanel{position:fixed;right:70px;bottom:86px;top:auto;z-index:97;display:none;
+  flex-direction:column;gap:7px;padding:12px;border-radius:14px;
+  background:#1c1b19;color:#fff;border:1px solid #55504a;
+  backdrop-filter:none;-webkit-backdrop-filter:none;}
+#fabpanel.open{display:flex;}
+#fabpanel .frow{display:flex;gap:6px;align-items:center;justify-content:center;}
+#fabpanel button{background:#33302c;border:1px solid #5c5751;color:#fff;
+  border-radius:9px;padding:7px 11px;font-size:14px;cursor:pointer;min-width:38px;}
+#fabpanel button:active{background:#4a453f;}
+#fabpanel .fv{font-size:12px;opacity:.8;min-width:44px;text-align:center;}
+/* 男女聲上方嘅聲線標題（字大少少）*/
+#fabpanel .ftitle{font-size:16px;font-weight:700;letter-spacing:.02em;text-align:center;
+  opacity:.95;margin:2px 0 0;padding:0 4px;}
+/* 男女聲下方嘅頁面變色選擇 */
+#fabpanel .frow.theme{flex-wrap:wrap;max-width:200px;gap:5px;}
+#fabpanel .ftsw{min-width:0;padding:5px 8px;font-size:12px;border-radius:7px;border:1px solid #5c5751;}
+#fabpanel .ftsw.on{outline:2px solid #fff;outline-offset:1px;font-weight:700;}
+/* 右下角回頂部浮標 */
+#topFab{position:fixed;right:12px;bottom:24px;z-index:98;width:48px;height:48px;border-radius:50%;
+  border:2px solid #d8d2c6;background:#3a3530;color:#fff;font-size:21px;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;
+  box-shadow:0 2px 8px rgba(0,0,0,.45);
+  backdrop-filter:none;-webkit-backdrop-filter:none;opacity:1;transition:none;}
+#topFab:active{background:#1f1c19;}
+/* 底部逐節查經區 */
+.sepBig{margin:2.6em auto 1.2em;max-width:1000px;border:0;border-top:2px solid rgba(128,128,128,.4);}
+.refhead{max-width:1000px;margin:0 auto .6em;font-size:1.15em;font-weight:700;}
+.refbox{max-width:1000px;margin:0 auto 1em;border:1px solid rgba(128,128,128,.35);border-radius:10px;
+  background:rgba(128,128,128,.06);}
+.refbox>summary{cursor:pointer;padding:.85em 1em;font-size:1.05em;list-style:none;}
+.refbox>summary::-webkit-details-marker{display:none;}
+.refbox>summary::before{content:"▸ ";opacity:.6;}
+.refbox[open]>summary::before{content:"▾ ";}
+.refbody{padding:.2em 1.4em 1.4em;font-size:inherit;line-height:inherit;}
+/* ===== Notion 原色資料層（.ntx）→ 完全唔影響上方讀稿 =====
+   🔴 2026-10-25（Ollie：「逐節查經裡能否同樣轉頁色？太白，我眼痛」）
+   → .ntx 改用**頁面主題變數**（--bg/--ink），6 款主題全部跟；色塊用半透明灰，深色主題都睇得清 */
+.ntx{background:var(--bg);color:var(--ink);border-radius:12px;padding:1.1em 1.25em;
+  border:1px solid rgba(128,128,128,.35);font-size:inherit;line-height:inherit;}
+.ntx h1{font-size:1.7em;color:var(--ink);margin:.9em 0 .45em;font-weight:700;line-height:1.3;}
+.ntx h2{font-size:1.4em;color:var(--ink);margin:1.15em 0 .5em;font-weight:700;line-height:1.35;}
+.ntx h3{font-size:1.16em;color:var(--ink);margin:.9em 0 .4em;font-weight:600;line-height:1.4;}
+.ntx h4{font-size:1.02em;color:var(--ink);margin:.8em 0 .3em;font-weight:600;}
+.ntx p{margin:.25em 0 .6em;color:var(--ink);}
+.ntx a{color:var(--ink);text-decoration:underline;text-underline-offset:2px;}
+.ntx strong{font-weight:700;}
+.ntx em{font-style:italic;}
+.ntx ul,.ntx ol{margin:.3em 0 .7em;padding-left:1.45em;}
+.ntx li{margin:.22em 0;}
+.ntx blockquote{margin:.55em 0;padding:.1em 0 .1em .9em;border-left:3px solid var(--ink);color:var(--ink);}
+.ntx code{background:rgba(128,128,128,.16);color:var(--ink);border-radius:3px;padding:.12em .35em;
+  font-family:Consolas,Menlo,monospace;font-size:.9em;}
+.ntx pre.ntcode{background:rgba(128,128,128,.16);color:var(--ink);border-radius:4px;padding:.9em 1em;
+  overflow-x:auto;font-size:.9em;line-height:1.6;white-space:pre-wrap;}
+.ntx hr{border:0;border-top:1px solid rgba(128,128,128,.3);margin:1.25em 0;}
+.ntx .ntcallout{display:flex;gap:.6em;background:rgba(128,128,128,.16);border-radius:4px;
+  padding:.85em 1em;margin:.75em 0;}
+.ntx .nticon{font-size:1.15em;line-height:1.55;flex:0 0 auto;}
+.ntx .ntbody{flex:1 1 auto;min-width:0;}
+.ntx .ntbody p{margin:.22em 0;}
+.ntx .ntbody>ul{margin:.25em 0 .5em;}
+.ntx details.ntfold{margin:.55em 0;border:0;padding:0;}
+.ntx details.ntfold>summary{cursor:pointer;font-weight:600;padding:.42em .25em;color:var(--ink);list-style:none;}
+.ntx details.ntfold>summary::-webkit-details-marker{display:none;}
+.ntx details.ntfold>summary::before{content:"▸ ";opacity:.55;}
+.ntx details.ntfold[open]>summary::before{content:"▾ ";}
+.ntx details.ntfold>summary:hover{background:rgba(128,128,128,.12);}
+/* 摺起嘅分節（fold）*/
+.ntx details.fold{margin:.7em 0;border:1px solid rgba(128,128,128,.3);border-radius:8px;
+  background:rgba(128,128,128,.07);padding:0;}
+.ntx details.fold>summary{cursor:pointer;font-weight:700;font-size:1.06em;padding:.7em .9em;
+  list-style:none;color:var(--ink);}
+.ntx details.fold>summary::-webkit-details-marker{display:none;}
+.ntx details.fold>summary::before{content:"▸ ";opacity:.55;}
+.ntx details.fold[open]>summary::before{content:"▾ ";}
+.ntx .foldbody{padding:.1em .95em .95em;border-top:1px solid rgba(128,128,128,.2);}
+/* Gematria：大小標題 ＋ 點列（唔用表格）*/
+.gcards{display:flex;flex-direction:column;gap:.75em;}
+.gcard{border:1px solid rgba(128,128,128,.3);border-radius:9px;padding:.75em .95em;background:rgba(128,128,128,.07);}
+.gcard-h{display:flex;align-items:baseline;gap:.55em;flex-wrap:wrap;margin-bottom:.4em;}
+.gcard-h .gw{font-size:1.3em;font-weight:700;color:var(--ink);line-height:1.3;}
+.gcard-h .gid{font-size:.8em;background:rgba(128,128,128,.2);border-radius:999px;padding:.16em .65em;color:var(--ink);}
+.gcard ul{margin:.15em 0 0;padding-left:1.25em;}
+.gcard li{margin:.24em 0;}
+.gcard li b{color:var(--ink);}
+.gcard .gsub{margin:.25em 0 .15em;font-weight:600;opacity:.8;}
+.ntx .subpage{opacity:.75;font-size:.92em;}
+.sn{color:#c62828;font-weight:600;}
+.gcard-h .gid{color:#c62828;font-weight:600;background:rgba(198,40,40,.12);}
+.ntx details.ntfold .dict-sec{margin:.45em 0 .55em;}
+.ntx details.ntfold .dict-sec>strong{display:block;margin-bottom:.25em;color:var(--ink);}
+.ntx details.ntfold ol.dict-ol{margin:.2em 0 .4em;padding-left:1.35em;}
+.ntx details.ntfold ol.dict-ol ol{margin:.15em 0;padding-left:1.2em;list-style-type:lower-alpha;}
+.ntx details.ntfold ol.dict-ol ol ol{list-style-type:lower-roman;}
+.ntx details.ntfold ul.dict-meta{margin:.2em 0 .5em;padding-left:1.2em;}
+.ntx details.ntfold .dict-blob{white-space:pre-wrap;font-size:.92em;line-height:1.65;margin:.3em 0;}
+.ntx details.ntfold>summary .heb{font-size:1.12em;}
+.ntx details.ntfold ul.dict-meta{margin:.25em 0 .4em;padding-left:1.2em;}
+.ntx details.ntfold ul.dict-meta li{margin:.18em 0;}
+
+/* 逐節查經區嘅頁面變色掣 */
+.refthemewrap{margin-left:12px;font-size:13px;font-weight:400;opacity:.85;
+  display:inline-flex;align-items:center;gap:5px;vertical-align:middle;white-space:nowrap;}
+.rtsw{padding:3px 8px;font-size:12px;border-radius:6px;border:1px solid rgba(128,128,128,.45);
+  cursor:pointer;line-height:1.5;}
+.rtsw.on{outline:2px solid currentColor;font-weight:700;}
+/* 底部導航 ＋「完成，只是草稿」*/
+.footbar{max-width:1000px;margin:1.2em auto 1em;display:flex;flex-wrap:wrap;gap:8px;align-items:center;}
+.footbar .mini{padding:6px 12px;font-size:14px;}
+.donebar{max-width:1000px;margin:.4em auto 3.2em;padding:1em 1.2em;border-radius:12px;
+  border:2px dashed rgba(128,128,128,.45);background:rgba(128,128,128,.07);text-align:center;}
+.donebar .dt{font-size:1.25em;font-weight:700;letter-spacing:.04em;margin-bottom:.35em;}
+.donebar .ds{font-size:.95em;opacity:.78;line-height:inherit;}
+
+button:disabled,.btn-dis{opacity:.45;cursor:not-allowed;}
+.audio-later{font-size:.84em;opacity:.72;margin-left:6px;}
+#loadbox{display:none!important;}
+
+
+/* ntfold：打開後 summary 黏頂，長字典唔使搵返三角形先摺得 */
+.ntx details.ntfold[open]>summary{
+  position:sticky;top:0;z-index:3;
+  background:var(--bg,#efe9dd);
+  border-bottom:1px solid rgba(128,128,128,.28);
+}
+.ntx details.ntfold>summary::after{
+  content:"";
+}
+.ntx details.ntfold[open]>summary::after{
+  content:" · 點內容可摺回";
+  font-weight:400;font-size:.82em;opacity:.55;
+}
+.ntx details.ntfold .dict-line{display:block;margin:.18em 0;line-height:1.65;}
+.ntx details.ntfold ul.dict-plain{margin:.2em 0 .5em;padding-left:1.2em;}
+.ntx details.ntfold ul.dict-plain>li{margin:.2em 0;}
+
+
+.orig-lit{margin:.4em 0 1em;}
+.orig-lit .orig-ref{margin:0 0 .55em;font-weight:700;}
+.orig-lit .orig-he{direction:rtl;text-align:right;font-size:1.25em;line-height:1.8;margin:.1em 0 .05em;unicode-bidi:isolate;}
+.orig-lit .orig-el{direction:ltr;text-align:left;font-size:1.15em;line-height:1.8;margin:.1em 0 .05em;}
+.orig-lit .orig-zh{margin:0 0 .7em;line-height:1.7;}
+.orig-lit .orig-note{margin:.15em 0 .7em;font-size:.92em;opacity:.8;}
+
+
+.gmean{margin-top:.65em;padding-top:.55em;border-top:1px solid rgba(128,128,128,.25);}
+.gmean p{margin:.4em 0;line-height:1.85;}
+.gmean .gl{font-weight:700;}
+.gkey{margin:.2em 0 .9em;}
+
+/* 年歲線表 */
+p.yr-method {margin:0.3em 0 0.7em;}
+
+.verse-nav{display:flex;flex-wrap:wrap;gap:.4em .8em;align-items:center;margin:8px 0 10px;font-size:.92em;}
+.verse-nav span,.verse-nav a{color:inherit;text-decoration:none;border:1px solid rgba(128,128,128,.35);border-radius:6px;padding:3px 10px;}
+.verse-nav.nav-bottom{margin-top:1.2em;margin-bottom:.2em;}
+.orig-gr{font-size:1.15em;line-height:1.8;margin:.2em 0 .6em;font-family:"Noto Serif","Times New Roman","Noto Sans HK",serif;}
+.orig-zh{margin:0 0 .7em;line-height:1.7;}
+.wlist{margin:.3em 0 .8em;padding-left:1.25em;}
+.wlist li{margin:.18em 0;}
+.wlist a{color:inherit;}
+.sem-blank{opacity:.8;}
+.sn a, a.snlink{color:inherit;text-decoration:underline;}
+
+.dict-restore{margin:.45em 0 .6em;padding:.4em .6em .5em;border-left:3px solid var(--ink);background:rgba(127,127,127,.06);}.dict-restore>p{margin:.25em 0;}
+
+.il-wrap{margin:.3em 0 1em;}
+.il{display:flex;flex-wrap:wrap;gap:.35em .45em;margin:.2em 0 .7em;align-items:stretch;}
+.ilw{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;min-width:3.4em;max-width:8.5em;text-align:center;padding:.2em .28em .25em;border:1px solid rgba(127,127,127,.28);border-radius:4px;}
+.il-g{font-size:1.12em;line-height:1.35;font-family:"Noto Serif","Times New Roman","Noto Sans HK",serif;text-decoration:none;color:inherit;}
+.il-t{font-size:.82em;opacity:.8;line-height:1.25;margin-top:.08em;}
+.il-z{font-size:.95em;line-height:1.3;margin-top:.12em;}
+.il-e{font-size:.78em;opacity:.75;line-height:1.25;margin-top:.08em;}
+.il-run{margin:.15em 0 .7em;line-height:1.95;}
+.dict-restore .en-src{display:block;font-size:.92em;opacity:.82;margin:.1em 0 .15em;padding-left:.2em;}
+
+/* ===== 2026-12-27 Post 10-Point Gold Master CSS ===== */
+#stickyTopNav{position:sticky;top:0;z-index:120;background:var(--bg);color:var(--ink);border-bottom:1px solid rgba(128,128,128,.32);padding:7px 10px;}
+#stickyTopNav .srow{max-width:1000px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;}
+#stickyTopNav .sgrp{display:flex;flex-wrap:wrap;align-items:center;gap:6px;}
+#stickyTopNav a,#stickyTopNav button{font:inherit;font-size:13px;padding:4px 10px;border-radius:7px;border:1px solid rgba(128,128,128,.45);background:transparent;color:inherit;text-decoration:none;cursor:pointer;line-height:1.4;}
+#stickyTopNav .stitle{font-weight:700;font-size:14px;padding:0 4px;}
+.ntx details.ntfold[open]>summary,.ntx details.fold[open]>summary{position:sticky;top:44px;z-index:20;background:var(--bg,#efe9dd);border-bottom:1px solid rgba(128,128,128,.28);}
+.ntx details.ntfold[open]>summary::after{content:"";}
+.mini-cp,.mini-fold{font:inherit;font-size:12px;line-height:1.3;padding:2px 8px;border-radius:6px;margin-left:8px;border:1px solid rgba(128,128,128,.45);background:rgba(128,128,128,.12);color:var(--ink);cursor:pointer;vertical-align:middle;}
+.mini-cp:hover,.mini-fold:hover{background:rgba(128,128,128,.24);}
+.toggle-foot{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;margin-top:12px;padding-top:10px;border-top:1px dashed rgba(128,128,128,.32);}
+.gcard-h{justify-content:space-between;}
+.gcard-hl{display:flex;align-items:baseline;gap:.55em;flex-wrap:wrap;}
+.orig-zh-list{margin:.4em 0 .8em;padding-left:1.35em;line-height:1.75;}
+.orig-zh-list li{margin:.2em 0;}
+.dict-h{margin:.75em 0 .25em;font-weight:700;color:var(--ink);}
+.dict-b{margin:.22em 0 .22em .6em;line-height:1.75;}
+.ntx .dict-line{margin:.2em 0;line-height:1.75;}
+.sem-ul{margin:.35em 0 .75em;padding-left:1.35em;}
+.sem-ul li{margin:.35em 0;line-height:1.85;}
+.sem-h{font-weight:700;margin:.9em 0 .3em;color:var(--ink);font-size:1.03em;}
+.sem-h:first-child{margin-top:.1em;}
+#dlAll{display:inline-block;font-size:16px !important;font-weight:700 !important;padding:12px 22px !important;border-radius:10px !important;background:#f2f2f0 !important;color:#1f1f1f !important;border:1.5px solid #bcbcb8 !important;text-decoration:none !important;box-shadow:0 2px 6px rgba(0,0,0,.08);}
+#dlAll:hover{background:#e7e7e4 !important;}
+#fabpanel{width:min(82vw,268px);max-height:76vh;overflow-y:auto;right:66px;bottom:24px;gap:8px;padding:12px 13px;}
+#fabpanel .fsec{font-size:11.5px;opacity:.72;margin-top:3px;border-top:1px solid #3c3833;padding-top:6px;text-align:left;}
+#fabpanel .fsec:first-child{border-top:none;padding-top:0;margin-top:0;}
+#fabpanel .frow{justify-content:space-between;flex-wrap:wrap;}
+#fabpanel .fbtn{flex:1 1 auto;padding:6px 8px;font-size:13px;}
+#fabpanel .fbtn.on{outline:2px solid #e8d9a0;font-weight:700;}
+
+</style>
+<style>
+details.fold:has(details.ntfold),details.ntfold{position:relative}details.fold:has(details.ntfold)>summary,details.ntfold>summary{padding-right:70px!important}.copy-toggle{position:absolute;right:6px;top:6px;z-index:4;border:1px solid #7776;border-radius:6px;background:var(--bg);color:var(--ink);font:11px/1.2 sans-serif;padding:5px 7px;cursor:pointer}.copied{background:#385b42!important;color:#fff!important}.mini-copy{float:right;margin-left:7px;padding:2px 5px;font:11px/1.4 sans-serif;border:1px solid #7776;border-radius:5px;background:var(--bg);color:var(--ink);cursor:pointer}
+</style>
+</head>
+<body>
+<nav id="stickyTopNav" aria-label="置頂導覽列">
+  <div class="srow">
+    <div class="sgrp">
+      <a href="../../index.html">🏠 首頁目錄</a>
+      <a href="act_27_27.html">‹ 上一節</a>
+      <span class="stitle">ACT 27 28</span>
+      <a href="act_27_33.html">下一節 ›</a>
+    </div>
+    <div class="sgrp">
+      <button type="button" onclick="setAllToggles(true)">▾ 全展</button>
+      <button type="button" onclick="setAllToggles(false)">▸ 全摺</button>
+    </div>
+  </div>
+</nav>
+<div id="bar">
+<div class="row">
+<span id="sw"></span>
+<span class="lbl">字</span><input id="fr" max="32" min="15" step="1" type="range" value="15"/><b id="fsv">15px</b>
+<span class="lbl">行距</span><input id="lr" max="2.6" min="1.4" step="0.1" type="range" value="1.9"/><b id="lhv">1.9</b>
+</div>
+<div class="row">
+<a class="mini" download="44_使徒行傳_Acts act_27_28_無聲_臨標.html" href="#" id="dlAllBar">⬇ 下載離線html</a>
+<button class="mini" id="mb">⬇ 下載 .md</button>
+<button class="mini" id="cb">⧉ 複製全文</button>
+<span class="hint">主題／字號可用 ｜ 無聲讀稿版（語音已剝） ｜ 點 ▸ 展開查經</span>
+</div>
+</div>
+<div id="wrap">
+<article id="doc">
+<p>使徒行傳 第27章28節<br/>就探深淺，探得有十二丈；稍往前行，又探深淺，探得有九丈。</p>
+</article>
+<hr class="sepBig"/>
+<div class="refhead">逐節查經<span class="refthemewrap">頁面變色 <span id="reftheme"></span></span></div>
+<details class="refbox" id="refbox" open="">
+<summary>▸ 撳一下展開／收起</summary>
+<div class="refbody">
+<div class="ntx">
+<h2 class="ntitle">使徒行傳 第27章28節</h2>
+<nav class="verse-nav"><a href="../../index.html">總目錄</a><a href="44_%E4%BD%BF%E5%BE%92%E8%A1%8C%E5%82%B3_Acts%20act_27_27_%E7%84%A1%E8%81%B2_%E8%87%A8%E6%A8%99.html">上一節</a><span>使徒行傳 第27章28節</span><a href="44_%E4%BD%BF%E5%BE%92%E8%A1%8C%E5%82%B3_Acts%20act_27_29_%E7%84%A1%E8%81%B2_%E8%87%A8%E6%A8%99.html">下一節</a></nav>
+<h2>一、經文。原文對照</h2>
+<p><strong>和合本（新標點）</strong></p>
+<p>就探深淺，探得有十二丈；稍往前行，又探深淺，探得有九丈。</p>
+<p><strong>WEB</strong></p>
+<p>They took soundings and found twenty fathoms.</p>
+<p class="orig-ref">&lt; 使徒行傳 第27章28節 &gt;</p>
+<p><strong>原文直譯</strong></p>
+<p class="orig-gr">καὶ (kai) βολίσαντες (bolisantes) εὗρον (heuron) ὀργυιὰς (orguias) εἴκοσι, (eikosi) βραχὺ (brachu) δὲ (de) διαστήσαντες (diastēsantes) καὶ (kai) πάλιν (palin) βολίσαντες (bolisantes) εὗρον (heuron) ὀργυιὰς (orguias) δεκαπέντε· (dekapente)</p>
+<blockquote>καὶ βολίσαντες εὗρον ὀργυιὰς εἴκοσι,
+就拋下測深錘，量得有二十噚；
+βραχὺ δὲ διαστήσαντες
+隔了一會，
+καὶ πάλιν βολίσαντες εὗρον ὀργυιὰς δεκαπέντε·
+再量，得十五噚。</blockquote>
+<details class="fold" open><summary>詞表（含形態標記）</summary><div class="foldbody">
+<p class="orig-gr">καὶ (kai) βολίσαντες (bolisantes) εὗρον (heuron) ὀργυιὰς (orguias) εἴκοσι, (eikosi) βραχὺ (brachu) δὲ (de) διαστήσαντες (diastēsantes) καὶ (kai) πάλιν (palin) βολίσαντες (bolisantes) εὗρον (heuron) ὀργυιὰς (orguias) δεκαπέντε· (dekapente)</p>
+<ul class="orig-zh-list"><li>並且、然後、和</li><li>探測水深</li><li>發現、得到、找到</li><li>噚 (長度單位)</li><li>二十</li><li>短暫、少量</li><li>然後、但是、而</li><li>繼續上路、經過、分開</li><li>並且、然後、和</li><li>又、再、另一方面</li><li>探測水深</li><li>發現、得到、找到</li><li>噚 (長度單位)</li><li>十五</li></ul>
+<div class="il-wrap">
+<div class="il">
+<span class="ilw"><a class="il-g snlink" href="#G02532">καὶ</a><span class="il-t">kai</span><span class="il-z">並且、然後、和</span><span class="il-e">And</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G01001">βολίσαντες</a><span class="il-t">bolisantes</span><span class="il-z">探測水深</span><span class="il-e">having taken soundings</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G02147">εὗρον</a><span class="il-t">heuron</span><span class="il-z">發現、得到、找到</span><span class="il-e">they found</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G03712">ὀργυιὰς</a><span class="il-t">orguias</span><span class="il-z">噚 (長度單位)</span><span class="il-e">fathoms</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G01501">εἴκοσι,</a><span class="il-t">eikosi</span><span class="il-z">二十</span><span class="il-e">twenty,</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G01024">βραχὺ</a><span class="il-t">brachu</span><span class="il-z">短暫、少量</span><span class="il-e">A little</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G01161">δὲ</a><span class="il-t">de</span><span class="il-z">然後、但是、而</span><span class="il-e">then</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G01339">διαστήσαντες</a><span class="il-t">diastēsantes</span><span class="il-z">繼續上路、經過、分開</span><span class="il-e">having gone farther</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G02532">καὶ</a><span class="il-t">kai</span><span class="il-z">並且、然後、和</span><span class="il-e">and</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G03825">πάλιν</a><span class="il-t">palin</span><span class="il-z">又、再、另一方面</span><span class="il-e">again</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G01001">βολίσαντες</a><span class="il-t">bolisantes</span><span class="il-z">探測水深</span><span class="il-e">having taken soundings</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G02147">εὗρον</a><span class="il-t">heuron</span><span class="il-z">發現、得到、找到</span><span class="il-e">they found</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G03712">ὀργυιὰς</a><span class="il-t">orguias</span><span class="il-z">噚 (長度單位)</span><span class="il-e">fathoms</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G01178">δεκαπέντε·</a><span class="il-t">dekapente</span><span class="il-z">十五</span><span class="il-e">fifteen;</span></span>
+</div>
+</div>
+<ul class="wlist"><li><a class="snlink" href="#G02532">καὶ</a> (kai)　And　並且、然後、和　<code>G2532=CONJ</code></li><li><a class="snlink" href="#G01001">βολίσαντες</a> (bolisantes)　having taken soundings　探測水深　<code>G1001=V-AAP-NPM</code></li><li><a class="snlink" href="#G02147">εὗρον</a> (heuron)　they found　發現、得到、找到　<code>G2147=V-2AAI-3P</code></li><li><a class="snlink" href="#G03712">ὀργυιὰς</a> (orguias)　fathoms　噚 (長度單位)　<code>G3712=N-APF</code></li><li><a class="snlink" href="#G01501">εἴκοσι,</a> (eikosi)　twenty,　二十　<code>G1501=A-NUI</code></li><li><a class="snlink" href="#G01024">βραχὺ</a> (brachu)　A little　短暫、少量　<code>G1024=A-ASN</code></li><li><a class="snlink" href="#G01161">δὲ</a> (de)　then　然後、但是、而　<code>G1161=CONJ</code></li><li><a class="snlink" href="#G01339">διαστήσαντες</a> (diastēsantes)　having gone farther　繼續上路、經過、分開　<code>G1339=V-AAP-NPM</code></li><li><a class="snlink" href="#G02532">καὶ</a> (kai)　and　並且、然後、和　<code>G2532=CONJ</code></li><li><a class="snlink" href="#G03825">πάλιν</a> (palin)　again　又、再、另一方面　<code>G3825=ADV</code></li><li><a class="snlink" href="#G01001">βολίσαντες</a> (bolisantes)　having taken soundings　探測水深　<code>G1001=V-AAP-NPM</code></li><li><a class="snlink" href="#G02147">εὗρον</a> (heuron)　they found　發現、得到、找到　<code>G2147=V-2AAI-3P</code></li><li><a class="snlink" href="#G03712">ὀργυιὰς</a> (orguias)　fathoms　噚 (長度單位)　<code>G3712=N-APF</code></li><li><a class="snlink" href="#G01178">δεκαπέντε·</a> (dekapente)　fifteen;　十五　<code>G1178=A-NUI</code></li></ul></div></details>
+<h2>二、逐句剖析</h2>
+<div class="sem-h">1. <code>καὶ βολίσαντες εὗρον ὀργυιὰς εἴκοσι</code></div>
+<p><strong>就探深淺，探得有十二丈</strong></p>
+<p>動詞 <code>βολίζω</code>（拋出鉛錘探測水深，<a class="snlink" href="#G01001"><code class="sn">G01001</code></a>，主值 919、序數 67）與名詞 <code>ὀργυιά</code>（噚，兩臂伸直兩中指間的寬度，約一點八三公尺，<a class="snlink" href="#G03712"><code class="sn">G03712</code></a>，主值 584、序數 65）全都是全本新約只在本節出現兩次的航海專用詞。</p>
+<p>水手第一次拋錘，量得（<code>εὑρίσκω</code>，發現探得，<a class="snlink" href="#G02147"><code class="sn">G02147</code></a>，主值 1535、序數 103）<code>εἴκοσι</code>（二十，<a class="snlink" href="#G01501"><code class="sn">G01501</code></a>，主值 315、序數 66）噚，約三十六公尺深。</p>
+<div class="sem-h">2. <code>βραχὺ δὲ διαστήσαντες καὶ πάλιν βολίσαντες εὗρον ὀργυιὰς δεκαπέντε</code></div>
+<p><strong>稍往前行，又探深淺，探得有九丈</strong></p>
+<p>船只往前挪動了 <code>βραχύς</code>（短暫一小段，<a class="snlink" href="#G01024"><code class="sn">G01024</code></a>，主值 1303、序數 80；<code>διΐστημι</code>，繼續前行間隔，<a class="snlink" href="#G01339"><code class="sn">G01339</code></a>，主值 582、序數 87）。</p>
+<p>水手再次（<code>πάλιν</code>，<a class="snlink" href="#G03825"><code class="sn">G03825</code></a>，主值 171、序數 50）拋錘探測，水深竟然驟降到 <code>δεκαπέντε</code>（十五，<a class="snlink" href="#G01178"><code class="sn">G01178</code></a>，主值 470、序數 78）噚，約二十七公尺。</p>
+<p>令人稱奇的是，現代航海圖實測馬耳他島「聖保羅灣」東側卡烏拉角外海的水深梯度。</p>
+<p>由東向西進入海灣時，正好先經過二十噚深水線，再短距離內驟降至十五噚。</p>
+<p>從二十噚到十五噚，短短一段航距內水深驟減五噚。</p>
+<p>冷靜精準的兩次鉛錘測深既證實前方確有陸地，也敲響了隨時觸礁的緊迫警鐘。</p>
+<p>這組與現代馬耳他聖保羅灣實測完全吻合的數據，見證了路加航海日誌無可置疑的真實性。</p>
+<p>短短兩次鉛錘測深，把水深從十二丈驟降至九丈的驚險變化攤在眼前。</p>
+<p>在無星暗夜裏，水手靠著冷靜實測摸清了海底迅速抬升的險情，為下一節果斷拋錨爭取了關鍵時間。</p>
+<div class="sem-h">淺白總結</div>
+<p>水手立刻拋下鉛錘探測水深，第一次量得二十噚（十二丈），船稍往前行一點再次探測，水深已驟降到十五噚（九丈），證實陸地近在咫尺。</p>
+<hr/>
+<details class="fold"><summary>三、數值備考</summary><div class="foldbody"><div class="gcards"><div class="gcard"><div class="gcard-h"><span class="gw">καί</span><span class="gid">G02532</span></div><ul><li><b>主數值</b> 31</li><li><b>G_iso</b> 31</li><li><b>G序數</b> 20</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">βολίζω</span><span class="gid">G01001</span></div><ul><li><b>主數值</b> 919</li><li><b>G_iso</b> 919</li><li><b>G序數</b> 67</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">εὑρίσκω</span><span class="gid">G02147</span></div><ul><li><b>主數值</b> 1535</li><li><b>G_iso</b> 1535</li><li><b>G序數</b> 103</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">ὀργυιά</span><span class="gid">G03712</span></div><ul><li><b>主數值</b> 584</li><li><b>G_iso</b> 584</li><li><b>G序數</b> 65</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">εἴκοσι</span><span class="gid">G01501</span></div><ul><li><b>主數值</b> 315</li><li><b>G_iso</b> 315</li><li><b>G序數</b> 66</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">βραχύς</span><span class="gid">G01024</span></div><ul><li><b>主數值</b> 1303</li><li><b>G_iso</b> 1303</li><li><b>G序數</b> 80</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">δέ</span><span class="gid">G01161</span></div><ul><li><b>主數值</b> 9</li><li><b>G_iso</b> 9</li><li><b>G序數</b> 9</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">διΐστημι</span><span class="gid">G01339</span></div><ul><li><b>主數值</b> 582</li><li><b>G_iso</b> 582</li><li><b>G序數</b> 87</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">πάλιν</span><span class="gid">G03825</span></div><ul><li><b>主數值</b> 171</li><li><b>G_iso</b> 171</li><li><b>G序數</b> 50</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">δεκαπέντε</span><span class="gid">G01178</span></div><ul><li><b>主數值</b> 470</li><li><b>G_iso</b> 470</li><li><b>G序數</b> 78</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div></div></div></details>
+<h2>四、對照經文</h2>
+<div class="ntcallout"><div class="nticon">📖</div><div class="ntbody">
+<div class="sem-h">1. 靠主應許不懼水深淺變幻：詩篇 107篇28至29節</div>
+<ul class="sem-ul"><li>在漆黑深夜水深驟變的危機下，人的測深錘只能量出危險，唯有　神能托住性命。</li></ul>
+<ul class="sem-ul"><li>經文記載：「於是，他們在苦難中哀求耶和華， 他從他們的禍患中領出他們來。」「他使狂風止息， 波浪就平靜。」</li></ul>
+<ul class="sem-ul"><li>測出危機的同時，也看見拯救的岸邊近了。</li></ul>
+<div class="sem-h">2. 隨即從船尾拋錨防撞石頭：使徒行傳 27章29節</div>
+<ul class="sem-ul"><li>兩次測深得到的精確數據，立刻促成了下一節果斷的拋錨行動。</li></ul>
+<ul class="sem-ul"><li>和合本寫道：「恐怕撞在石頭上，就從船尾拋下四個錨，盼望天亮。」</li></ul>
+<ul class="sem-ul"><li>清醒測度眼前的危機，才能採取合宜的止步與等候。</li></ul>
+<div class="sem-h">3. 謹慎省察腳下所行的路：箴言 4章26節</div>
+<ul class="sem-ul"><li>航海需要拋錘探測水深，人生行走同樣需要時時省察前路深淺。</li></ul>
+<ul class="sem-ul"><li>經文說：「要修平你腳下的路， 堅定你一切的道。」</li></ul>
+<ul class="sem-ul"><li>不憑感覺盲目狂奔，而是謙卑探明實情，是古今共通的智慧。</li></ul>
+</div></div>
+<h2>五、語意</h2>
+<div class="ntcallout"><div class="nticon">💧</div><div class="ntbody">
+<div class="sem-h">1. Peshat（經文直意與原文字典鑰匙）</div>
+<p>這節堪稱新約歷史精確度的黃金標本，用兩組實測水深數字把暗夜危機具象化。</p>
+<p>三個原文字極為專業：</p>
+<ul class="sem-ul"><li><strong>拋錘測深（<code>βολίζω</code>，<a class="snlink" href="#G01001"><code class="sn">G01001</code></a>）</strong>：新約僅見於本節兩次，指水手在無星黑夜中以鉛錘探明海底深淺的實務操作。</li></ul>
+<ul class="sem-ul"><li><strong>噚（<code>ὀργυιά</code>，<a class="snlink" href="#G03712"><code class="sn">G03712</code></a>）</strong>：新約僅見於本節兩次，以人體雙臂張開的跨距作為海底測量單位。</li></ul>
+<ul class="sem-ul"><li><strong>短距離前行（<code>βραχύς</code>，<a class="snlink" href="#G01024"><code class="sn">G01024</code></a>；<code>διΐστημι</code>，<a class="snlink" href="#G01339"><code class="sn">G01339</code></a>）</strong>：凸顯水深變化之急促，暗礁就在不遠前方。</li></ul>
+<div class="sem-h">2. Remez（語法與詞形線索）</div>
+<p>整節對稱得像水手口頭回報的實況節奏：「拋錘、得二十噚；稍進、再拋錘、得十五噚」。</p>
+<p>沒有多餘形容詞，單靠「二十」跌到「十五」這組急劇縮小的數字，就把甲板上那種心跳加速、分秒必爭的緊張感推到了頂點。</p>
+<p>若想細查 <code>βολίζω</code> 與 <code>ὀργυιά</code> 的原典條目，可參閱文末附錄的原文字典。</p>
+<div class="sem-h">3. Derash（同詞跨經暗門）</div>
+<p><code>διΐστημι</code>（間隔、繼續上路）在路加福音 22章59節指「約過了一小時」，在路加福音 24章51節指主耶穌「離開」門徒被帶到天上。</p>
+<p>在這裏，短短一段距離的推進就叫水深從二十噚跌到十五噚。</p>
+<p>在生命裏也是如此，有時我們離觸礁或離轉機，其實都只隔著「稍往前行」的短短一小步。</p>
+<div class="sem-h">4. Sod（全卷與聖經結構對折）</div>
+<p>十九世紀航海學者史密斯（James Smith）曾親自駕船重訪馬耳他聖保羅灣。</p>
+<p>實測當地海底地形，發現由東向西正好呈現二十噚接十五噚的精準水深落差。</p>
+<p>路加這些看似瑣碎的「十二丈、九丈」，成了歷代印證使徒行傳歷史可信度最無可辯駁的鐵證之一。</p>
+<div class="sem-h">5. Spirit（深意默想）</div>
+<p>我們在人生的暗夜裏前行時，常害怕面對真實的「測深結果」，總覺得不量就不會害怕。</p>
+<p>但水手沒有選擇矇眼撞過去，反而一再拋錘把二十噚、十五噚量個清清楚楚。</p>
+<p>誠實面對眼前越來越淺的水深與逼近的風險，並不是沒有信心，而是為著在撞上暗礁之前及時停住、安靜等候天亮。</p>
+<div class="sem-h">常見問難回應</div>
+<ul class="sem-ul"><li><strong>問難</strong>：水手兩次拋下鉛錘測深，從十二丈（二十噚）驟降到九丈（十五噚），路加為何連這樣細碎的測量數字都如實寫進聖經裏？</li><li><strong>回應</strong>：[定論] 這組精確數字兼具歷史實證與屬靈張力雙重意義。近代航海學者實地勘測馬耳他聖保羅灣東側古拉角一帶外海，發現從外海逼近海灣時，水深確會在極短航程內由二十噚急降至十五噚，與路加兩千年前的現場記錄嚴絲合縫，印證使徒行傳是可靠的親歷實錄；同時，驟降的水深也把全船推向撞礁危機的臨界點，促使水手果斷下錨靜候天明。</li></ul>
+</div></div>
+<h2>六、總意</h2>
+<p>暗夜裏隱約聽見前方傳來拍岸巨響，水手沒有憑著猜測硬闖，也沒有因恐慌手足無措，而是立刻拿起沾著油脂的鉛錘拋入海中探測深淺。第一次收繩量出二十噚，合和合本的十二丈；船順著浪勢稍微往前行了短短一段距離，水手隨即第二次拋錘，一量之下，水深竟已急遽下降到十五噚，也就是九丈。原文「拋錘測深」與雙臂張開的長度單位「噚」，全本新約只出現在這一節裏各兩次，簡潔精準地定格了無星黑夜裏驚心動魄的實務操作。</p>
+<p>短短一段距離內，海底驟然淺了五噚，這組冷峻的數字清清楚楚證實了水手的直覺：陸地與暗礁就在觸手可及的前方，只要再往前衝一點，整艘大船便會在黑夜裏撞個粉碎。水手沒有因為害怕面對壞消息就乾脆不量，反而一測再測，把逼近的危險量得一清二楚，緊接著便在下一節從船尾拋下四個錨，安靜祈盼天亮。在信靠　神的應許與善用清醒務實的判斷之間，這節經文展現出極為健康的平衡。</p>
+<p>身處人生的暗夜航程時，人常有一種逃避心理，害怕面對真實的「測深結果」，總覺得不盤點財務、不檢查身體、不直視關係裂痕，危險就彷彿不存在。然而誠實量出二十噚、十五噚的逼近風險，絕非對　神失去信心，而是智慧地看見界線，好在撞上暗礁之前及時拋錨停住、安靜仰望主等候天明。願　神賜給我們不自欺的勇氣與清醒，在黑夜裏穩穩下錨，靜候清晨的恩光來到。</p>
+<details class="fold"><summary>附錄：原文字典與出處</summary><div class="foldbody">
+<p class="subpage">本機中文原條保留；只有判定需補譯的條目，才按已審主庫加入中文補譯及英文原句。英文原文完整保留；已知來源缺項不猜填。</p>
+<details class="ntfold" id="G02532"><summary>G02532 — καί「和」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G02532｜καί｜kaí｜連接詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 和, 並且, 即使, 事實上, 但是, 也, 甚至於</li></ul><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) and, also, even, indeed, but</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【2532】καί</li>
+<li>＜音譯＞ kaí</li>
+<li>＜讀音＞ kahee</li>
+<li>＜詞性＞ 連接詞</li>
+<li>＜字源＞ [字源] apparently, a primary particle, having a copulative and sometimes also a cumulative force; and, also, even, so then, too, etc.; often used in connection (or composition) with other particles or small words</li>
+<li>＜欽定本用法＞ and 8182, also 515, even 108, both 43, then 20, so 18, likewise 13, not tr. 354, misc 46, vr and 1; 9280</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>02532 καί 連接詞 是新約所有希臘文中最常出現的質詞；</div><div class="dict-line">它不僅比希臘文的其它文獻用得更普遍，而且常帶不同的意思，或情況，故它對新約的風格提供了不少特殊的色彩。</div><div class="dict-line">甲、連接詞：「 和 」。</div><div class="dict-line">用以：</div><div class="dict-h"><strong>一、</strong>連接單字： A. 一般用法：Ἰάκωβος καὶ Ἰωσὴφ καὶ Σίμων καὶ Ἰούδας雅各，約瑟，西門 和 猶太，⊙ 太13:55 。</div><div class="dict-line">χρυσὸν καὶ λίβανον καὶ σμύρναν黃金，乳香 和 沒藥， 太2:11 。</div><div class="dict-line">ἡ ἐντολὴ ἁγία καὶ δικαία καὶ ἀγαθή 誡命也是聖潔的，公義 和 良善的，⊙ 羅7:12 。</div><div class="dict-line">πολυμερῶς καὶ πολυτρόπως多次 和 多方， 來1:1 。</div><div class="dict-line">ὁ θεὸς καὶ Πατήρ神，也是父， 林前15:24 原文;參 林後1:3 11:31 弗1:3 雅1:27 3:9 等。</div><div class="dict-line">B. 帶數字，以數目大的在先：δέκα καὶ ὀκτώ十八， 路13:16 。</div><div class="dict-line">τεσσεράκοντα κ. ἔξ四十六， 約2:20 。</div><div class="dict-line">τετρακόσιοι κ. πεντήκοντα四百五十， 徒13:20 。</div><div class="dict-line">καί 在 林後13:1 ，ἐπὶ στόματος δύο μαρτύρων καὶ τριῶν σταθήσεται πᾶν ῥῆμα 憑著兩個 和 （＝「或」〔 太18:16 的異版有讀作ἣ τριῶν〕；</div><div class="dict-line">參 雅4:13 公認經文。</div><div class="dict-line">σήμερον καὶ αὔριον＝「今天或明天」）三個人的口作證，句句都要定準（引述 申19:15 ）。</div><div class="dict-line">C. 把整體加進部份裡： 和一般的 。</div><div class="dict-line">Πέτρος καὶ οἱ ἀπόστολοι 彼得 和 其餘的使徒們， 徒5:29 。</div><div class="dict-line">οἱ δὲ ἀρχιερεῖς κ. τὸ συνέδριον ὅλον 祭司長 和 公會所有其餘的人， 太26:59 原文。</div><div class="dict-line">或把一（特別重要的）部份加進整個裡： 並特別的 （πᾶς Ιουδα καὶ Ιερουσαλημ 所有猶大 和 耶路撒冷人， 代下35:24 ;參 代下35:32,33 ）τοῖς μαθηταῖς κ. τῷ Πέτρῳ 其餘的門徒 和 彼得， 可16:7 原文。</div><div class="dict-line">σὺν γυναιξὶ καὶ Μαριὰμ同著幾個婦人 和 …馬利亞， 徒1:14 。</div><div class="dict-line">D. 由καί所連接的措辭可以合併成為重名法的形式：ἐξίσταντο ἐπὶ τῇ συνέσει καὶ ταῖς ἀποκρίσεσιν αὐτοῦ 他們都驚奇他聰明的對答，⊙ 路2:47 。</div><div class="dict-line">δώσω ὑμῖν στόμα κ. σοφίαν我必賜你們智慧的口才， 路21:15 。</div><div class="dict-line">τροφὴ κ. εὐφροσύνη 對（你們的）食物滿心歡喜， 徒14:17 原文。</div><div class="dict-line">ἐλπὶς κ. ἀνάστασις 復活的盼望， 徒23:6 原文。</div><div class="dict-line">E. 用作一種通俗語的特徵就是連接兩個對等的動詞，其中之一必須是分詞：ἀποτολμᾷ κ. λέγει＝ἀποτολμῶν λέγει 他如此的放膽以致說， 羅10:20 原文。</div><div class="dict-line">ἔσκαψεν κ. ἐβάθυνεν（＝βαθύνας）挖深了地，⊙ 路6:48 。</div><div class="dict-line">ἐκρύβη κ. ἐξῆλθεν（＝ἐξελθών）躲起來…出去了⊙ 約8:59 。</div><div class="dict-line">相類似者－χαίρων κ. βλέπων我歡喜看見， 西2:5 原文。</div><div class="dict-h"><strong>二、</strong>連接子句和句子： A. 一般用法：ἐν γαστρὶ ἕξει κ. τέξεται υἱόν 懷孕生子， 太1:23 （ 賽7:14 ）。</div><div class="dict-line">εἰσῆλθον … κ. ἐδίδασκον進到…施教，⊙ 徒5:21 。</div><div class="dict-line">διακαθαριεῖ τὴν ἅλωνα αὐτοῦ καὶ συνάξει τὸν σῖτον要揚淨他的場，把麥子收在倉裡， 太3:12 及其他多處。</div><div class="dict-line">連接兩個問句： 太21:23 。</div><div class="dict-line">或引句（ 徒1:20 ）和對話（ 路21:8 ），或另一個可能性（ 路13:18 ）。</div><div class="dict-line">B. 另一普遍的特徵（引自希伯來文或日常之談話的習慣），是以κ.用作連接詞，取代其他更清楚的質詞：καὶ εἶδον καὶ（代替ὅτι）σεισμὸς ἐγένετο我看見發生地震， 啟6:12 原文。</div><div class="dict-line">καὶ ἤκουσεν ὁ βασιλεύς…καὶ（代替ὅτι）ἔλεγον王聽見他們說， 可6:14 原文。</div><div class="dict-line">τέξεται υἱὸν καὶ καλέσεις τὸ ὄνομα αὐτοῦ（代替οὗ τὸ ὄνομα καλ.）他將要生一個兒子，他的名字你要稱， 太1:21 原文;參 路6:6 11:44 。</div><div class="dict-line">καλόν ἐστιν ἡμᾶς ὧδε εἶναι καὶ ποιήσωμεν σκηνάς在這裡對我們來說是好的，容我們搭棚， 可9:5 原文。</div><div class="dict-line">特別常用在歷史敘述的慣用語中－καὶ ἐγένετο (ἐγένετο δέ)…καὶ（像ὤ…ψηιψ.ὤ）事情是這樣發生的…就是， 太9:10 可2:15 路5:1,12,17 6:12 14:1 17:11 等。</div><div class="dict-line">正如在通俗的談話中，κ.是頻密的出現， 太14:9 下; 可1:12 下; 路18:32 下; 林前12:5,6 啟6:12 下; 啟9:1 下。</div><div class="dict-line">在這種通俗的談話中，它將獨立子句而非附屬子句與另一句子連接。</div><div class="dict-line">C. 當κ.將一時間辭句與當時所發生的事連接時，它亦是表示對等而非附屬：ἤγγικεν ἡ ὥρα κ. παραδίδοται時候到了，當他要被交， 太26:45 。</div><div class="dict-line">κ. ἐσταύρωσαν αὐτόν他們釘他十字架的時候，⊙ 可15:25 。</div><div class="dict-line">κ. ἀνέβη εἰς Ἱεροσόλυμα當他上耶路撒冷的時候， 約2:13 原文。</div><div class="dict-line">κ. συντελέσω我要立定的時候， 來8:8 原文（參 耶31:31 ）；</div><div class="dict-line">參 約4:35 7:33 路19:43 23:44 徒5:7 。</div><div class="dict-line">D. 用καί導出結果子句的用法是受希伯來文的影響：καὶ ὅτε ἐπλήσθησαν ἡμέραι ὀκτὼ…, κ. ἐκλήθη τὸ ὅνομα αὐτοῦ並且當滿了八天… 同時 給他起名， 路2:21 原文。</div><div class="dict-line">參 啟3:20 異版。</div><div class="dict-line">κ. ἰδού在結果子句中， 路7:12 徒1:10 。</div><div class="dict-line">E. 用以連接否定與肯定子句： 路3:14 。</div><div class="dict-line">οὔτε ἄντλημα ἔχεις κ. τὸ φρέαρ ἐστὶ βαθύ 你沒有打水的器具， 而且 井又深， 約4:11 原文;參 約三1:10 。</div><div class="dict-line">在一個影響子句之否定子句之後，以καί來開始：μήποτε καταπατήσουσιν…κ. στραφέντες ῥήξωσιν ὑμᾶς免得他們踐踏， 並且 轉過咬你們， 太7:6 原文;參 太5:25 10:38 13:15 （ 賽6:10 ）; 太27:64 路12:58 21:34 約6:53 12:40 （ 賽6:10 ）; 徒28:27 （ 賽6:10 ）; 帖前3:5 來12:15 啟16:15 。</div><div class="dict-line">F. 導出從前文而致的結果：「 然後 ， 所以 」， 太5:15 23:32 林後11:9 來3:19 約一3:19 。</div><div class="dict-line">καὶ ἔχομεν 所以 我們有， 彼後1:19 原文。</div><div class="dict-line">特別在命令語氣，或具有命令性質的辭句之後－δεῦτε ὀπίσω μου καὶ ποιήσω 然後 我要使， 太4:19 原文。</div><div class="dict-line">εἰπὲ Λόγῳ, κ. ἰαθήσεται ὁ παῖς μου說一句話，然後我的僕人必得醫治， 太8:8 原文; 路7:7 ;參 太7:7 可6:22 路10:28 約14:16 雅4:7,10 啟4:1 。</div><div class="dict-line">καὶ導出一短子句以確定某物應如此存在：ἵνα τέκνα θεοῦ κληθῶμεν, καὶ ἐσμέν使我們得稱為神的兒女， 這樣 我們真的是（καλέω－ SG2564 一A.</div><div class="dict-b">• 4.） 約一3:1 原文。</div><div class="dict-line">G. 強調一個令人驚訝的事實，在意料之外的或是值得注意的：「 然而 ， 卻 ， 儘管 」。</div><div class="dict-line">κ. σὺ ἔρχῃ πρὸς μέ；</div><div class="dict-line">你 卻 到我這裡來麼？⊙ 太3:14 ;參 太6:26 10:29 可12:12 約1:5,10 3:11,32 5:40 6:70 7:28 林前5:2 林後6:9 來3:9 （ 詩95:9 ）; 啟3:1 。</div><div class="dict-line">亦連接那意料之外的事或具某種企圖而值得注意之事： 但 ， 卻 。</div><div class="dict-line">ζητεῖ κ. οὐχ εὑρίσκει他 卻 尋不著， 太12:43 。</div><div class="dict-line">ἐπεθύμησαν ἰδεῖν κ. οὐκ εἶδαν 卻 沒有看見（它） 太13:17 ;參 太26:60 路13:7 帖前2:18 。</div><div class="dict-line">或 可5:20 。</div><div class="dict-line">H. 導出一個常表達驚訝，敵意，不信等的突發問句：κ. πόθεν μοι τοῦτο；</div><div class="dict-line">怎樣 使我配得這事呢？ 路1:43 原文。</div><div class="dict-line">κ. τίς；</div><div class="dict-line">難道 誰呢？ 可10:26 原文; 路10:29 約9:36 。</div><div class="dict-line">καὶ τί γέγονεν ὅτι…；</div><div class="dict-line">它 如何 發生以致？ 約14:22 原文。</div><div class="dict-line">帶一假定子句－εἰ γὰρ ἐγὼ λυπῶ ὑμᾶς, κ. τίς ὁ εὐφραίνων με；</div><div class="dict-line">如果我使你們憂愁， 難道 誰還能使我快樂呢？ 林後2:2 原文。</div><div class="dict-line">因此 腓1:22 可能要加標點符號如下：εἰ δὲ τὸ ζῆν ἐν σαρκί, τοῦτό μοι καρπὸς ἔργου, καὶ τί αἱρήσομαι︰οὐ γνωρίζω那麼我該選那一樣呢？ I. 用以導入插句：καὶ ἐκωλύθην ἄχρι τοῦ δεῦρο 可是 直到現在我還有阻礙，⊙ 羅1:13 。</div><div class="dict-h"><strong>三、</strong>它常是解釋詞；</div><div class="dict-line">即一個字或子句藉著καί與另一字或子句連接，為了要解釋前者的意義：「 因此 ， 就是 」。</div><div class="dict-line">χάριν καὶ ἀποστολὴν恩典， 就是 使徒的職份， 羅1:5 原文。</div><div class="dict-line">ἀπήγγειλαν πάντα καὶ τὰ τῶν δαιμονιζομένων他們報告一切的事情， 就是 被鬼附的人所遭遇的事， 太8:33 原文。</div><div class="dict-line">καὶ χάριν ἀντὶ χάριτος 即是 恩典再加上恩典， 約1:16 原文。</div><div class="dict-line">參 林前3:5 15:38 。</div><div class="dict-line">太21:5 。</div><div class="dict-line">其他解釋詞的用法是－καὶ αὗτος, καὶ τοῦτο, καὶ ταῦτα而且，亦有強調含義， 而且確實地 ， 而且誠然 。</div><div class="dict-line">Ἰ. Χρ. καὶ τοῦτον ἐσταυρωμένον耶穌基督，（ 而且 ）他確實地釘在十字架上， 林前2:2 原文。</div><div class="dict-line">καὶ τοῦτο 而且 在那， 羅13:11 林前6:6,8 弗2:8 。</div><div class="dict-line">καὶ ταῦτα帶分詞－ 而且誠然 ， 來11:12 。</div><div class="dict-line">καί強調之含意亦明顯見於Ῥωμαῖον καὶ ἀκατάκριτον是羅馬人，又沒有定罪， 徒22:25 。</div><div class="dict-line">ἔρχεται ὥρα καὶ νῦν ἐστιν時候將到，現在 就是 了， 約5:25 。</div><div class="dict-h"><strong>四、</strong>在πολύς之後並在第二個形容詞之前，從現代語文的觀點看，καί是冗言用法：πολλὰ … κ. ἄλλα σημεῖα 另外…許多神蹟， 約20:30 。</div><div class="dict-line">πολλὰ κ. βαρέα αἰτιώματα許多嚴重的控告，⊙ 徒25:7 。</div><div class="dict-line">πολλὰ…κ. ἕτερα 許多別的話， 路3:18 。</div><div class="dict-line">許多不受約束的（人），⊙ 多1:10 異版。</div><div class="dict-h"><strong>五、</strong>導出新而關係不大的事情： 太4:23 8:14,23,28 9:1,9,27,35 10:1 12:27 可5:1,21 路8:26 約1:19 及其他多處。</div><div class="dict-h"><strong>六、</strong>καὶ…καί 「 不但 … 而且 ， 不僅 … 但也 」。</div><div class="dict-line">連接單一辭句： 太10:28 羅11:33 腓2:13 4:12 。</div><div class="dict-line">κ. ἐν ὀλίγῳ κ. ἐν μεγάλῳ 不但 是少數 而且 更是多處， 徒26:29 原文。</div><div class="dict-line">κ. ἄπαξ κ. δίς（見ἄπαξ－ SG530 一）一而再的，⊙ 腓4:16 帖前2:18 。</div><div class="dict-line">連接整個子句或句子： 可9:13 約7:28 9:37 12:28 林前1:22 。</div><div class="dict-line">引介出對比： 雖然 … 可是 。</div><div class="dict-line">約15:24 徒23:3 。</div><div class="dict-line">καὶ…κ. οὐ 而且 …卻不， 路5:36 約6:36 。</div><div class="dict-line">καὶ οὐ … καί 雖然 不… 卻 ， 約17:25 ；</div><div class="dict-line">κ.…κ.如今…現在， 可9:22 。</div><div class="dict-line">有關τὲ…καί見τέ－ SG5037 。</div><div class="dict-line">乙、近似於副詞：「 也 ， 亦 ， 同此 」。</div><div class="dict-h"><strong>一、</strong>簡單用法：κ. τὴν ἄλλην 連 另一面也， 太5:39 ;參 太5:40 6:21 12:45 可1:38 2:26 8:7 及其他多處。</div><div class="dict-line">常與代名詞並用：κἀγώ（另見）καὶ σύ你也， 太26:73 。</div><div class="dict-line">κ. ὑμεῖς你們 也 ， 太20:4,7 路21:31 約7:47 及其他多處。</div><div class="dict-line">κ. αὐτός（見αὐτος－ SG846 一G.）。</div><div class="dict-h"><strong>二、</strong>強調的：「 甚至 」。</div><div class="dict-line">太5:46,47 10:30 可1:27 4:41 路10:17 徒5:39 22:28 林前2:10 林後1:8 加2:17 弗5:12 門1:21 來7:25 彼前4:19 猶1:23 。</div><div class="dict-line">用以表達意願的慣用語： ὄφελον καὶ 若能 ， 但願 ， 加5:12 。</div><div class="dict-line">與比較級連接：κ. περισσότερον προφήτου他 甚至 比先知更大， 太11:9 原文。</div><div class="dict-line">καὶ μείζονα ποιήσει他 甚至 要作比…更大的， 約14:12 原文。</div><div class="dict-h"><strong>三、</strong>在表示對比的一些句子中，καί以不同的方式出現，有時它出現在比較的雙方中，在我們看來，常是冗言用法：καθάπερ…οὕτως καὶ 既… 照樣也 ， 林後8:11 。</div><div class="dict-line">ὥσπερ…οὔτως καί正如…照樣 也 ， 羅5:19 11:30,31 林前11:12 15:22 加4:29 。</div><div class="dict-line">ὡς…，οὕτως καί既然…照樣 也 ， 羅5:15,18 。</div><div class="dict-line">ὃν τρόπον …，οὕτως καί 用甚麼方法… 也 這樣，※ 提後3:8 。</div><div class="dict-line">οὕτως καὶ 也 這樣，⊙ 羅6:11 。</div><div class="dict-line">ὡσαύτως καί也照樣， 林前11:25 。</div><div class="dict-line">ὁμοίως καί 也是 這樣， 約6:11 猶1:8 。</div><div class="dict-line">ὡς καί像… 一樣 ， 徒11:17 林前7:7 9:5 。</div><div class="dict-line">καθὼς καί如同… 一樣 ， 羅15:7 林前13:12 林後1:14 弗4:17 。</div><div class="dict-line">καθάπερ καί正如…也，※ 羅4:6 林後1:14 。</div><div class="dict-line">καὶ亦可單獨置於第二部份而具也同樣之意義。</div><div class="dict-line">ὡς…καί如… 也同樣 ， 太6:10 徒7:51 加1:9 腓1:20 。</div><div class="dict-line">καθὼς…καί怎樣… 照樣 ， 路6:31 異版; 約6:57 13:15 林前15:49 。</div><div class="dict-line">οἷος …, τοιοῦτος καὶ 怎樣… 也 怎樣， 林前15:48 。</div><div class="dict-line">在比較級之後，ὅσῳ καί 也 以如此之多， 來8:6 原文。</div><div class="dict-line">καί同時在比較的雙方中－ 羅1:13 帖前2:14 。</div><div class="dict-line">καθὼς καὶ…οὕτως καί怎樣… 也 照樣，⊙ 西3:13 。</div><div class="dict-h"><strong>四、</strong>帶導出原因或結果的辭句，此處亦為相當程度之冗言用法：διὰ τοῦτο καί為這緣故（ 也 ） 路11:49 約12:18 。</div><div class="dict-line">διὸ καί因此 也 ， 路1:35 徒10:29 羅4:22 來13:12 。</div><div class="dict-line">εἰς τοῦτο καί為此也， 林後2:9 。</div><div class="dict-line">ὥστε καί所以， 彼前4:19 。</div><div class="dict-line">ὅθεν καί為此， 來7:25 11:19 。</div><div class="dict-h"><strong>五、</strong>在疑問句之後：「 全然 ， 還要 」。</div><div class="dict-line">ἱνατί καὶ τ. γῆν καταργεῖ；</div><div class="dict-line">何必 還要 讓它白佔地土呢？ 路13:7 。</div><div class="dict-line">τί καί為何 仍然 ？ －τίς καὶ ἐλπίζει；</div><div class="dict-line">他為何 仍舊 盼望呢？ 羅8:24 原文。</div><div class="dict-line">τὶ καὶ βαπτίζονται，為什麼 還要 替他們受洗呢？ 林前15:29 原文；</div><div class="dict-line">參 林前15:30 。</div><div class="dict-h"><strong>六、</strong>與關係詞同用時，它常加強後置關係子句的獨立性： 路10:30 徒1:3,11 7:45 10:39 11:30 12:4 13:22 28:10 羅9:24 林前11:23 加2:10 西1:29 等。</div><div class="dict-h"><strong>七、</strong>與介系詞並用的冗言用法：帶μετά， 腓4:3 。</div><div class="dict-h"><strong>八、</strong>帶雙重的名字：ὁ καί 也 稱為…。</div><div class="dict-line">Σαῦλος ὁ καὶ Παῦλος掃羅 又 名保羅， 徒13:9 。</div><div class="dict-line">有關κ.…γάρ, καί γε, κ.…δέ, δὲ καί見γάρ, γέ, δέ。</div><div class="dict-line">有關ἀλλὰ κ., ἐὰν κ., εἰ κ., ἢ κ.見ἀλλά, ἐάν, εἰ, ἡ.。</div><div class="dict-line"></p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] apparently, a primary particle, having a copulative and sometimes also a cumulative force;
+and, also, even, so then, too, etc.; often used in connection (or composition) with other particles or small words</li><li>1) and, also, even, indeed, but</li></ul></div>
+</div></details> <details class="ntfold" id="G01001"><summary>G01001 — βολίζω「拋出測深錘」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G01001｜βολίζω｜bolízō｜動詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 拋出測深錘, 探測水深 ( 徒27:28 )</li></ul><div class="dict-restore"><p><strong>按英文補譯（完整沒刪，不是本機中文原條）</strong></p><ul class="dict-plain"><li>1a) 水手用來測量海深的繩與鉛錘。<span class="en-src">a line and plummet with which mariners sound the depth of the sea</span></li></ul></div><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) to heave the lead, take a sounding</li><li>1a) a line and plummet with which mariners sound the depth of the sea</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【1001】βολίζω</li>
+<li>＜音譯＞ bolízō</li>
+<li>＜讀音＞ bol-id'-zo</li>
+<li>＜詞性＞ 動詞</li>
+<li>＜字源＞ 源自 1002 ; 動詞</li>
+<li>＜欽定本用法＞ sound 2; 2</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>01001 βολίζω 動詞 1不定式ἐβόλισα。</div><div class="dict-line">以測錘（βολίς） 探深淺 。</div><div class="dict-line">徒27:28 。</div><div class="dict-line">*</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] from ;
+to heave the lead</li><li>1) to heave the lead, take a sounding</li><li>1a) a line and plummet with which mariners sound the depth of the sea</li></ul></div>
+</div></details> <details class="ntfold" id="G02147"><summary>G02147 — εὑρίσκω「發現」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G02147｜εὑρίσκω｜heurískō｜動詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 發現, 找到</li><li>1a) 刻意尋找</li><li>1b) 無意間發現, 偶遇</li><li>2) 經詢問, 思考, 試驗, 檢視, 觀察而發現</li><li>3) 給自己找到, 獲取, 得到 (達到某種狀況 )</li></ul><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) to come upon, hit upon, to meet with</li><li>1a) after searching, to find a thing sought</li><li>1b) without previous search, to find (by chance), to fall in with</li><li>1c) those who come or return to a place</li><li>2) to find by enquiry, thought, examination, scrutiny, observation, to find out by practice and experience</li><li>2a) to see, learn, discover, understand</li><li>2b) to be found i.e. to be seen, be present</li><li>2c) to be discovered, recognised, detected, to show one's self out, of one's character or state as found out by others (men, God, or both)</li><li>2d) to get knowledge of, come to know, God</li><li>3) to find out for one's self, to acquire, get, obtain, procure</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【2147】εὑρίσκω</li>
+<li>＜音譯＞ heurískō</li>
+<li>＜讀音＞ hyoo-ris'-ko</li>
+<li>＜詞性＞ 動詞</li>
+<li>＜字源＞ [字源] a prolonged form of a primary , which (together with another cognate form) is used for it in all the tenses except the present and imperfect; to find (literally or figuratively)</li>
+<li>＜欽定本用法＞ find 174, misc 4; 178</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>02147 εὑρίσκω 動詞 不完εὕρισκον, ηὕρισκον（ 可14:55 ） ；</div><div class="dict-line">未εὑρήσω；</div><div class="dict-line">完εὕρηκα；</div><div class="dict-line">2不定式εὗρον，1複εὕραμεν 路23:2 ，關εὑράμην 來9:12 ，被εὑρίσκομαι；</div><div class="dict-line">不完3單ηὑρίσκετο；</div><div class="dict-line">1不定式εὑρέθην；</div><div class="dict-line">1未εὑρεθήσομαι。</div><div class="dict-h"><strong>一、</strong>「 尋找 」。</div><div class="dict-line">A. 尋找後的「 獲得 ， 發現 ， 遇見 」。</div><div class="dict-line">獨立用法：（反於ζητεῖν找） 太7:7,8 路11:9,10 。</div><div class="dict-line">τινὰ ζητεῖν κ. εὑ.找某人並且 找著 （ 王上1:3 ） 提後1:17 。</div><div class="dict-line">τινὰ或τὶ ζητεῖν κ. οὐκ εὑ.找某人或某物而沒有 找著 （ 王下2:17 尼7:64 詩10:15 箴1:28 歌5:6 結22:30 ） 太12:43 26:60 可14:55 路11:24 13:6,7 約7:34,36 啟9:6 。</div><div class="dict-line">εὑ. τινά 找到 某人， 可1:37 路2:45 林後2:13 。</div><div class="dict-line">τὶ某物： 太7:14 13:46 18:13 路24:3 。</div><div class="dict-line">νομήν草， 約10:9 （參 哀1:6 ）。</div><div class="dict-line">徒7:11 。</div><div class="dict-line">受詞直受格可由上下文得知： 太2:8 徒11:26 。</div><div class="dict-line">帶明確地點：ἐν τῇ φυλακῆ在監裡， 徒5:22 。</div><div class="dict-line">πέραν τῆς θαλάσσης 在海邊， 約6:25 。</div><div class="dict-line">被動，帶否定詞：εἴ τις οὐχ εὑρέθη ἐν τῇ βίβλῳ τῆς ζωῆς γεγραμμένος 若 有人不 見 （其名）記在生命冊上， 啟20:15 原文（參 尼8:14 ）。</div><div class="dict-line">被動，帶否定詞亦可作：經全面搜尋仍舊沒有發現，即「 消失 」。</div><div class="dict-line">用於以諾－οὐχ ηὐρίσκετο 找 不 著 他， 來11:5 （ 創5:24 ）。</div><div class="dict-line">ὄρη οὐχ εὑρέθησαν 眾山也不 見 了， 啟16:20 ;參 啟18:21 。</div><div class="dict-line">在沙依狄克譯本中， 彼後3:10 加有否定詞，可解決解釋上的困難：καὶ γῆ καὶ τὰ ἐν αὐτῇ ἔργα εὑρεθήσεται 地和地上被造之物就不 見 了，※ 彼後3:10 。</div><div class="dict-line">B. 未經尋找而意外地 遇見 τινά某人：（ 創4:14,15 18:28 以下; 撒上10:2 王上19:19 ） 太18:28 27:32 約1:41 上， 約1:43,45 5:14 9:35 徒13:6 18:2 19:1 28:14 。</div><div class="dict-line">後接ἐν帶間接受格以指明地點（ 王上11:29 ） 約2:14 ；</div><div class="dict-line">帶τὶ某事（ 創11:2 26:19 士15:15 王下4:39 等） 太13:44 17:27 路4:17 約12:14 徒17:23 。</div><div class="dict-line">或後接ἐν和間接受格以表示地點（ 代下21:17 ） 太8:10 路7:9 。</div><div class="dict-line">被動：被「 遇見 」，置身於，在（ 申20:11 王下14:14 ）Φ. εὑρέθη εἰς Ἄζωτον腓利 出現 或 被遇見 在亞鎖都， 徒8:40 （參 斯1:5 τοῖς ἔθνεσιν τοῖς εὑρεθεῖσιν εἰς τὴν πόλιν 在城中 所找到的 外邦人）。</div><div class="dict-line">οὐδὲ τόπος εὑρέθη αὐτῶν ἔτι ἐν τῷ οὐρανῷ 在天上再也 找 不 著 他們的地位了，※ 啟12:8 ;參 啟18:22,24 。</div><div class="dict-line">οὐδὲ εὑρέθη δόλος ἐν τῷ στόματι αὐτοῦ他口裡也 找 不 到 詭詐， 彼前2:22 （ 賽53:9 ）;參 啟14:5 （參 番3:13 ）。</div><div class="dict-line">ἵνα εὑρεθῶ ἐν αὐτᾡ（Χριστῷ） 得以在 他（基督）裡面， 腓3:9 。</div><div class="dict-line">C. 帶表示某人或某物所在之狀況或行動的直接受格和分詞，或形容詞。</div><div class="dict-b">• 1. 帶分詞：（ 民15:32 ）εὑρίσκει σχολάζοντα 看見 裡面空閒， 太12:44 。</div><div class="dict-line">εὗρεν ἄλλους ἑστῶτας 看見 還有人站在那裡， 太20:6 ;參 太21:2 24:46 26:40,43 可11:2 13:36 14:37,40 路2:12 7:10 8:35 11:25 12:37,43 19:30 徒5:23 9:2 10:27 27:6 等。</div><div class="dict-line">或略去分詞：εὑρέθη μόνος（要意會ὥν）只 見 一人， 路9:36 。</div><div class="dict-line">οὐδὲν εὑρίσκω αἴτιον（ὅν） 查 不 出 …罪， 路23:4 ;參 路23:22 。</div><div class="dict-b">• 2. 帶形容詞：εὗρον αὐτὴν νεκράν 見 他已經死了， 徒5:10 。</div><div class="dict-line">εὕρωσιν ὑμᾶς ἀπαρασκευάστους 見 你們沒有預備， 林後9:4 。</div><div class="dict-b">• 3. 略去整個子句：οὐχ οἵους θέλω εὕρω ὑμᾶς見你們不合我所想望， 林後12:20 。</div><div class="dict-line">有幾次後接καθώς：εὗρον καθὼς εἶπεν αὐτοῖς 所遇見的 …正像他告訴他們的， 可14:16 路19:32 ;參 路22:13 。</div><div class="dict-line">ἵνα εὑρεθῶσιν καθὼς καὶ ἡμεῖς使人 看出 他們（生活方式）和我們一樣， 林後11:12 。</div><div class="dict-h"><strong>二、</strong>喻意：指藉著反省，觀察，察驗或研究而得心智方面的「 發現 」。</div><div class="dict-line">帶τὶ某物－我覺得有個律， 羅7:21 。</div><div class="dict-line">τινά後接分詞－發現某人正做某事， 路23:2 徒23:29 。</div><div class="dict-line">或τὶ後接分詞， 啟3:2 。</div><div class="dict-line">τινά後接形容詞， 啟2:2 。</div><div class="dict-line">指法庭調查的結果：εὑ. αἰτίαν θανάτου 查出 他有當死的罪， 徒13:28 。</div><div class="dict-line">εὑ. αἰτίαν, κακόν, ἀδίκημα ἔν τινι 查出 某人有罪，壞，惡， 約18:38 19:4,6 徒23:9 。</div><div class="dict-line">εἰπάτωσαν τί εὗρον ἀδίκημα 讓他們說明他們 發現 了什麼， 徒24:20 原文。</div><div class="dict-line">彼後3:10 修訂後之εὐρ或具此義：καὶ γῆ κατὰ τὰ （代替καὶ γῆ καὶ τὰ）ἐν αὐτῇ ἔργα εὑρεθήσεται 世界要按其上的事 受審判 。</div><div class="dict-line">帶計算過的價格或度量的直接受格－εὗρον 他們尋得 ， 徒19:19 27:28 。</div><div class="dict-line">後接間接問句， 路5:19 ，加上冠詞可成為對象直接受格－εὑ. τὸ τί ποιήσωσιν 尋…出 所可行的，※ 路19:48 。</div><div class="dict-line">τὸ πῶς κολάσωνται αὐτούς找不出怎樣來刑罰他們， 徒4:21 原文。</div><div class="dict-line">後接不定詞－ ἵνα εὕρωσιν κατηγορεῖν αὐτοῦ要 得 （權柄）去告他， 路6:7 11:54 異版。</div><div class="dict-line">指尋求並遇見神（ 賽55:6 ） 徒17:27 。</div><div class="dict-line">被動： εὑρέθην τοῖς ἐμὲ μὴ ζητοῦσιν 沒有尋找我的，我 叫 他們 遇見 ， 羅10:20 （ 賽65:1 ）。</div><div class="dict-line">同נִמְצָא，指被「 發現 ， 顯出 ， 證明 ， 顯明 」。</div><div class="dict-line">εὑρέθη ἐν γαστρὶ ἔχουσα馬利亞被 發現 自己已經…懷了孕， 太1:18 。</div><div class="dict-line">εὑρέθη μοι ἡ ἐντολὴ εἰς θάνατον （要意會οὗσα）誡命我 見得 倒是叫人死的，※ 羅7:10 。</div><div class="dict-line">οὐχ εὑρέθησαν ὑποστρέψαντες ；</div><div class="dict-line">不 見 有別人回來，※ 路17:18 ;參 徒5:39 林前4:2 15:15 林後5:3 加2:17 彼前1:7 啟5:4 等。</div><div class="dict-line">ἄσπιλοι αὐτῷ εὑρεθῆναι 讓 他 看 為無玷污，※ 彼後3:14 。</div><div class="dict-line">σχήματι εὑρεθεὶς ὡς ἄνθρωπος 現 為人的樣子，※ 腓2:8 。</div><div class="dict-h"><strong>三、</strong>「（ 為自己 ） 尋得 ， 獲得 」。</div><div class="dict-line">新約中只有 來9:12 為具此意的關身語態，其餘皆主動。</div><div class="dict-line">τὴν ψυχὴν 得著 生命， 太10:39 16:25 。</div><div class="dict-line">ἀνάπαυσιν ταῖς ψυχαῖς ὑμῶν你們心裡就必 得享 ， 太11:29 。</div><div class="dict-line">μετανοίας τόπον 改變心意之餘地，※ 來12:17 。</div><div class="dict-line">σκήνωμα τῷ θεῷ Ἰακώβ為雅各的神找尋居所， 徒7:46 下異版（ 詩132:5 ）。</div><div class="dict-line">χάριν恩典， 來4:16 。</div><div class="dict-line">χάριν παρὰ τῷ θεῷ 在神面前已經 蒙 恩了， 路1:30 ；</div><div class="dict-line">或ἐνώπιον τοῦ θεοῦ 徒7:46 上。</div><div class="dict-line">ἔλεος παρὰ κυρίου 得 主的憐憫， 提後1:18 （參 創19:19 但3:38 ）。</div><div class="dict-line"></p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] a prolonged form of a primary , which (together with another cognate form) is used for it in all the tenses except the present and imperfect;
+to find (literally or figuratively)</li><li>1) to come upon, hit upon, to meet with</li><li>1a) after searching, to find a thing sought</li><li>1b) without previous search, to find (by chance), to fall in with</li><li>1c) those who come or return to a place</li><li>2) to find by enquiry, thought, examination, scrutiny, observation, to find out by practice and experience</li><li>2a) to see, learn, discover, understand</li><li>2b) to be found i.e. to be seen, be present</li><li>2c) to be discovered, recognised, detected, to show one's self out, of one's character or state as found out by others (men, God, or both)</li><li>2d) to get knowledge of, come to know, God</li><li>3) to find out for one's self, to acquire, get, obtain, procure</li></ul></div>
+</div></details> <details class="ntfold" id="G03712"><summary>G03712 — ὀργυιά「噚 (長度單位) (合六英呎 (1.83 公尺))」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G03712｜ὀργυιά｜orguiá｜名詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 噚 (長度單位) (合六英呎 (1.83 公尺)) ,一般用來測量深度 當兩手臂往外伸直, 兩手中指指尖距離所測得的長度 ( 徒 27:28 )</li></ul><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) fathom, the distance across the breast from the tip of one middle finger to the tip of the other when the arms are outstretched, 5 to 6 feet (2 m)</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【3712】ὀργυιά</li>
+<li>＜音譯＞ orguiá</li>
+<li>＜讀音＞ org-wee-ah'</li>
+<li>＜詞性＞ 名詞</li>
+<li>＜字源＞ 源自 3713 ; 陰性名詞</li>
+<li>＜欽定本用法＞ fathom 2; 2</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>03712 ὀργυιά, ᾶς, ἡ 名詞 （或ὄργυια，但複數可能是ὀργυιαί）「 尋 」。</div><div class="dict-line">量度名，等於六呎（可能是人的雙手以水平式伸展開來的距離，計算為六呎＝</div><div class="dict-b">• 1.85公尺）是航海術語，用以度量水的深度， 徒27:28 上，下。</div><div class="dict-line">*</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] from ;
+a stretch of the arms, i.e. a fathom</li><li>1) fathom, the distance across the breast from the tip of one middle finger to the tip of the other when the arms are outstretched, 5 to 6 feet (2 m)</li></ul></div>
+</div></details> <details class="ntfold" id="G01501"><summary>G01501 — εἴκοσι「二十」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G01501｜εἴκοσι｜eíkosi｜數詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 二十</li></ul><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) twenty</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【1501】εἴκοσι</li>
+<li>＜音譯＞ eíkosi</li>
+<li>＜讀音＞ i'-kos-ee</li>
+<li>＜詞性＞ 數詞</li>
+<li>＜字源＞ [字源] of uncertain affinity; a score</li>
+<li>＜欽定本用法＞ twenty 12; 12</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>01501 εἴκοσι 無變格 「 二十 」， 路14:31 徒1:15 27:28 ；</div><div class="dict-line">μόγις εἴ. ἐκύλιον 路23:53 異版；</div><div class="dict-line">εἴ. τρεῖς 二十 三， 林前10:8 ；</div><div class="dict-line">εἴ. τέσσαρες 二十 四， 啟4:4,10 5:8 11:16 19:4 ；</div><div class="dict-line">εἴ. πέντε 二十 五， 約6:19 。</div><div class="dict-line">*</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] of uncertain affinity;
+a score</li><li>1) twenty</li></ul></div>
+</div></details> <details class="ntfold" id="G01024"><summary>G01024 — βραχύς「短的」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G01024｜βραχύς｜brachýs｜形容詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 短的, 小的, 少量的</li><li>1a) (指量度) 少的, 小的</li><li>1b) (指時間) 短暫, 一會兒</li></ul><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) short, small, little</li><li>1a) of place, a short distance, a little</li><li>1b) of time, a short time, for a little while</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【1024】βραχύς</li>
+<li>＜音譯＞ brachýs</li>
+<li>＜讀音＞ brakh-ooce'</li>
+<li>＜詞性＞ 形容詞</li>
+<li>＜字源＞ [字源] of uncertain affinity; short (of time, place, quantity, or number)</li>
+<li>＜欽定本用法＞ a little 4, a little space 1, a little while 1, few words 1; 7</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>01024 βραχύς, εῖα, ύ 形容詞 「 短的 ， 小的 」。</div><div class="dict-h"><strong>一、</strong>指空間：βραχύ διαστήσαντες（ 撒下16:1 ）稍往前行， 徒27:28 。</div><div class="dict-h"><strong>二、</strong>指時間：β. (τι) 暫且 ， 徒5:34 來2:7 （引自 詩8:5 ，通常認為是指等級：在 賽57:17 β. τι 指時間）；</div><div class="dict-line">來2:9 ；</div><div class="dict-line">μετὰ β.過了不多時候， 路22:58 。</div><div class="dict-h"><strong>三、</strong>指數量：（ 撒上14:29,43 ）「 少量 」。</div><div class="dict-line">β. τι 一點 ， 約6:7 。</div><div class="dict-line">διὰ βραχέων 簡短的 ， 來13:22 。</div><div class="dict-line">彼前5:12 異版。</div><div class="dict-line">*</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] of uncertain affinity;
+short (of time, place, quantity, or number)</li><li>1) short, small, little</li><li>1a) of place, a short distance, a little</li><li>1b) of time, a short time, for a little while</li></ul></div>
+</div></details> <details class="ntfold" id="G01161"><summary>G01161 — δέ「(連接相關敘事) 並且」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G01161｜δέ｜dé｜連接詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) (連接相關敘事) 並且, 至於</li><li>2) (連接敘事段落) 那麼, 現在, 並且, 所以, 亦即</li><li>3) (表達額外的事情,或有對照之意) 同時 ( 多1:1 )</li><li>4) (表達對比) 然而, 另一方面</li><li>5) (強調) 而且</li></ul><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) but, moreover, and, etc. Frequency count based on Scrivener's 1894 Greek New Testament. J.B. Smith listed no count.</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【1161】δέ</li>
+<li>＜音譯＞ dé</li>
+<li>＜讀音＞ deh</li>
+<li>＜詞性＞ 連接詞</li>
+<li>＜字源＞ [字源] a primary particle (adversative or continuative); but, and, etc.</li>
+<li>＜欽定本用法＞ but 1237, and 935, now 166, then 132, also 18, yet 16, yea 13, so 13, moreover 13, nevertheless 11, for 4, even 3, misc 9, not tr 300; 2870</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>01161 δέ 質詞 希臘文最常用的質詞之一，用以連接兩個有具相對意味的子句（但其相對意味有時無法辨出）。</div><div class="dict-line">最普遍的翻譯為：明顯相對時譯但；</div><div class="dict-line">只用以連接，無明顯相對時譯「 和 、 且 」；</div><div class="dict-line">亦常無法譯出。</div><div class="dict-h"><strong>一、</strong>強調一個對比： A. 一般用法： 太6:1,6,15,17 8:20 9:17 23:25 可2:21,22 路5:36,37 10:6 12:9,10 13:9 林前2:15 及其他多處。</div><div class="dict-line">B. 表示關聯性用μέν…δέ見μέν－ SG3303 。</div><div class="dict-line">C. 用於一組相似事物中，用以更清楚地區別其間的差異： 太1:2-16 彼後1:5-8 ；</div><div class="dict-line">將兩個教訓連起來－ 太5:31 6:16 羅14:1 林前7:1 8:1 12:1 15:1 16:1 。</div><div class="dict-line">D. 用於否定詞之後：「 然而 」。</div><div class="dict-line">太6:33 路10:20 徒12:9,14 羅3:4 弗4:15 來4:13,15 6:12 9:12 ；</div><div class="dict-line">加強用法－δὲ μᾶλλον 來12:13 太10:6,28 。</div><div class="dict-line">E. 用於－假設或時間條件子句之後，以導入歸結子句，且表明前後者間的對比關係： 徒11:17 公認經文; 彼後1:5 （條件子句為3,4節）; 西1:22 （條件子句為21節之分詞結構）。</div><div class="dict-h"><strong>二、</strong>經常只單純作為轉換質詞，不具相對意味：「 如此 ， 於是 」。</div><div class="dict-line">太1:18,24 2:19 3:1 8:30 可5:11 7:24 16:9 路3:21 12:2,11,13,15,16,50 13:1,6,10 15:1,11 等; 徒4:5 6:1,8 9:10 12:10,17,20 23:10 24:17 羅8:28 林前16:12,17 林後4:7 8:1 加3:23 。</div><div class="dict-line">尤用以插入一個解釋－ 即 。</div><div class="dict-line">羅3:22 9:30 林前10:11 15:56 弗5:32 腓2:8 。</div><div class="dict-line">亦用以補述－ἦσαν δὲ ἡμέραι τῷν ἀζύμων而那是除酵的日子， 徒12:3 原文。</div><div class="dict-h"><strong>三、</strong>用以重新開始一個被打斷的話題： 太3:4 路4:1 羅5:8 林後10:2 。</div><div class="dict-h"><strong>四、</strong>與其他質詞同用： A. δὲ και「 但…也 ， 但連… 」， 太3:10 公認經文; 太10:30 18:17 可14:31 路11:18 16:22 約2:2 3:23 18:2,5 徒22:28 林前15:15 。</div><div class="dict-line">而且甚至 ， 路14:26 異版; 徒2:26 （ 詩16:9 ）。</div><div class="dict-line">B. καὶ…δέ 且…也 ， 但…也 ， 太10:18 16:18 約6:51 8:16,17 15:27 徒3:24 22:29 提前3:10 提後3:12 約一1:3 。</div><div class="dict-line">通常δέ在子句中出列在第二，有時第三， 太10:11 18:25 可4:34 路10:31 徒17:6 28:6 等，偶而第四， 太10:18 約6:51 8:16 林前4:18 約一1:3 。</div><div class="dict-line">甚至第五， 約8:17 約一2:2 。</div><div class="dict-line"></p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] a primary particle (adversative or continuative);
+but, and, etc.</li><li>1) but, moreover, and, etc. Frequency count based on Scrivener's 1894 Greek New Testament. J.B. Smith listed no count.</li></ul></div>
+</div></details> <details class="ntfold" id="G01339"><summary>G01339 — διΐστημι「離去」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G01339｜διΐστημι｜diḯstēmi｜動詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 離去, 分開 ( 路24:51 )</li><li>2) 繼續上路 ( 徒27:28 )</li><li>3) (時間) 經過 ( 路22:59 )</li></ul><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) to place separately, put asunder, disjoin</li><li>2) to stand apart, to part, depart</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【1339】διΐστημι</li>
+<li>＜音譯＞ diḯstēmi</li>
+<li>＜讀音＞ dee-is'-tay-mee</li>
+<li>＜詞性＞ 動詞</li>
+<li>＜字源＞ 源自 1223 和 2476 ; 動詞</li>
+<li>＜欽定本用法＞ the space of ... after 1, go further 1, be parted 1; 3</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>01339 διΐστημι 動詞 1不定式（διέστησα），分διαστήσας；</div><div class="dict-line">2不定式διέστην，分διαστάς。</div><div class="dict-h"><strong>一、</strong>不及物（2不定式）：「 離去 ， 分開 」ἀπό τινος某人， 路24:51 。</div><div class="dict-line">用於時間一過去。</div><div class="dict-line">διαστάσης ὡσεὶ ὥρας μιᾶς 約 過了 一小時， 路22:59 。</div><div class="dict-h"><strong>二、</strong>及物（1不定式）：βραχὺ διαστήσαντες （要意會τὴν ναῦν 船）稍 往前行 ， 徒 27:28 。</div><div class="dict-line">*</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] from and ;
+to stand apart, i.e. (reflexively) to remove, intervene</li><li>1) to place separately, put asunder, disjoin</li><li>2) to stand apart, to part, depart</li></ul></div>
+</div></details> <details class="ntfold" id="G03825"><summary>G03825 — πάλιν「回到」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G03825｜πάλιν｜pálin｜副詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 回到, 重回</li><li>2) 再次, 重新</li><li>3) 也, 又, 再者,</li><li>4) 另一方面, 反過來</li></ul><div class="dict-restore"><p><strong>按英文補譯（完整沒刪，不是本機中文原條）</strong></p><ul class="dict-plain"><li>1) 重新、再次。<span class="en-src">anew, again</span></li><li>1a) 動作的重複或更新。<span class="en-src">renewal or repetition of the action</span></li></ul></div><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) anew, again</li><li>1a) renewal or repetition of the action</li><li>1b) again, anew</li><li>2) again, i.e. further, moreover</li><li>3) in turn, on the other hand</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【3825】πάλιν</li>
+<li>＜音譯＞ pálin</li>
+<li>＜讀音＞ pal'-in</li>
+<li>＜詞性＞ 副詞</li>
+<li>＜字源＞ [字源] probably from the same as (through the idea of oscillatory repetition); (adverbially) anew, i.e. (of place) back, (of time) once more, or (conjunctionally) furthermore or on the other hand</li>
+<li>＜欽定本用法＞ again 142; 142</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>03825 πάλιν 副詞</div><div class="dict-h"><strong>一、</strong>「 回 」（或「 又 」）： A. 帶去，差遣，轉，叫等動詞：πάλιν ἄγειν到 回 ，歸 回 （原文）， 約11:7 。</div><div class="dict-line">ἀναβαίνειν 又 上， 加2:1 。</div><div class="dict-line">ἀναχωρεῖν 退到， 約6:15 。</div><div class="dict-line">ἀποστέλλειν送 回 （原文）， 可11:3 。</div><div class="dict-line">διαπερᾶν渡到， 可5:21 。</div><div class="dict-line">ἔρχεσθαι來去， 太26:43 可11:27 約4:46 林後1:16 。</div><div class="dict-line">ἀπέρχεσθαι 又 去， 可14:39 約4:3 。</div><div class="dict-line">εἰσέρχεσθαι進來， 可2:1 。</div><div class="dict-line">ἐξέρχεσθαι 出來， 可7:31 。</div><div class="dict-line">ἐπιστρέφειν 轉 回 （原文）， 加4:9 上。</div><div class="dict-line">παραγίνεσθαι 回 到， 約8:2 等。</div><div class="dict-line">πάλιν λαβεῖν取 回 ， 約10:17,18 。</div><div class="dict-line">παραλαβὼν πάλιν τοὺς δώδεκα 領 回 十二個門徒（當祂離開他們一段時候之後，同時祂已在他們之前）（原文）， 可10:32 。</div><div class="dict-line">ἀνεσπάσθη πάλιν ἅπαντα εἰς τ. οὐρανόν 所有的東西就都收 回 天上去了（原文）， 徒11:10 。</div><div class="dict-line">ἡ ἐμὴ Παρουσία πάλιν πρὸς ὑμᾶς 我 回 到你們那裡， 腓1:26 。</div><div class="dict-line">亦重複用法帶那些已經具有「 回 」的概念的動詞：πάλιν ἀνακάμπτειν 還要 回 到， 徒18:21 。</div><div class="dict-line">πάλιν ὑποστρέφειν（又） 轉回 （原文）， 加1:17 。</div><div class="dict-line">B. 在那些指示往後退回過去的光景或轉回到過去所作的事情的措詞中。</div><div class="dict-line">在中文多數是「 又 」或「 再 」，但仍以上下文來決定：εἰ ἃ κατέλυσα ταῦτα πάλιν οἰκοδομῶ 我若 重 建我所拆毀的，⊙ 加2:18 。</div><div class="dict-line">ἵνα πάλιν ἐπὶ τὸ αὐτὸ ἦτε（好叫你們）以後 仍 要同房， 林前7:5 。</div><div class="dict-line">διψήσει πάλιν還要 再 渴， 約4:13 。</div><div class="dict-line">πάλιν εἰς φόβον 重 陷於害怕，※ 羅8:15 。</div><div class="dict-line">參 羅11:23 加5:1 腓2:26 來5:12 6:6 彼後2:20 。</div><div class="dict-h"><strong>二、</strong>「 再 ， 又 ， 再一次 ， 重新 」。</div><div class="dict-line">當某人重覆他已經所作的，或一事件的發生的方式和過去一樣，或以前同樣情況（或近乎同樣）的形態再 重新 發生：πάλιν παραλαμβάνει αὐτὸν ὁ διάβολος εἰς ὄρος魔鬼 又 帶祂上了一座…山， 太4:8 （參 太4:5 節）。</div><div class="dict-line">πάλιν ἐξελθών 又 出去， 太20:5 （參 太20:3 節）。</div><div class="dict-line">太21:36 （參 太21:34 節）；</div><div class="dict-line">太26:44 （參 太26:42 節）， 太26:72 27:50 可2:13 3:1 4:1 。</div><div class="dict-line">πάλιν πολλοῦ ὄχλου ὄντος 又 有一大群人聚集，⊙ 可8:1 （參 可6:34 ）。</div><div class="dict-line">可8:25 10:1,24 路23:20 （參 路23:13 節）；</div><div class="dict-line">約1:35 （參 約1:29 節）; 約8:8 20:26 徒17:32 加1:9 腓4:4 雅5:18 等。</div><div class="dict-line">有時在某一程度上，帶所另加上的詞會使πάλιν的定義更正確：πάλ. δεύτερον第二次 又 ， 約21:16 。</div><div class="dict-line">πάλ. ἐκ δευτέρου第二次 又 ， 太26:42 徒10:15 。</div><div class="dict-line">亦重覆用法：πάλ. ἄνωθεν再， 加4:9 下（見ἄνωθεν－ SG509 三）。</div><div class="dict-line">εἰς τὸ πάλιν＝πάλιν 再 ， 林後13:2 。</div><div class="dict-h"><strong>三、</strong>更進一步，「 隨後 」。</div><div class="dict-line">連接相似的事物： 常在一系列從舊約所引述的經文中出現： 約12:39 19:37 羅15:10-12 林前3:20 來1:5 2:13 上，下; 來4:5 10:30 。</div><div class="dict-line">並且常在一系列的比喻中： 路13:20 （參 路13:18 節）。</div><div class="dict-line">亦是當一講員拿起他先前用過的慣用語而繼續講下去時的一偏愛措詞：πάλιν ἠκούσατε你們 又 聽見， 太5:33 （參 太5:27 節）。</div><div class="dict-line">πάλιν ὁμοία ἐστὶν ἡ βασιλεία天國 又 好像， 太13:45 （參 太13:44 節）， 太13:47 18:19 （參 太18:18 節）; 太19:24 （參 太19:23 節）。</div><div class="dict-h"><strong>四、</strong>「 另一方面 ， 依次 」：πάλιν γέγραπται 另一方面 ，有寫著（原文）， 太4:7 。</div><div class="dict-line">πάλ. Ἀνδρέας 依次 安得烈（原文）， 約12:22 （公認經文）。</div><div class="dict-line">林前12:21 。</div><div class="dict-line">τοῦτο λογιζέσθω πάλιν ἐφ᾽ ἑαυτοῦ 另一方面 ，讓他提醒他自己，（原文）， 林後10:7 ；</div><div class="dict-line">另一方面， 路6:43 約一2:8 。</div><div class="dict-h"><strong>五、</strong> 可15:13 特別不好懂，該處，群眾第一次的喊叫是由這些字句οἱ δὲ πάλιν ἔκραξεν所帶出。</div><div class="dict-line">它是否祇是一個連接詞？是否因為不同的出處用在此？或它的意思是「他們回以叫喊或以喊叫回報」？參一A.。</div><div class="dict-line">或這的確是第二次的喊叫，而第一次的喊叫是隱藏在第11節中？根據 太27:21,22 的平行經文，這些經文事實上提到多次的喊叫，一個接一個，而頭一個可能是：τὸν Βαραββᾶν巴拿巴。</div><div class="dict-line">同時 約18:40 的πάλιν也是很難給予解釋的。</div><div class="dict-line">此處介於馬可福音和約翰福音之間是否可能有關聯？另一可能性是把 可15:13 和 約18:40 歸類於上文四，而帶「依次」的意思。</div><div class="dict-line"></p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] probably from the same as (through the idea of oscillatory repetition);
+(adverbially) anew, i.e. (of place) back, (of time) once more, or (conjunctionally) furthermore or on the other hand</li><li>1) anew, again</li><li>1a) renewal or repetition of the action</li><li>1b) again, anew</li><li>2) again, i.e. further, moreover</li><li>3) in turn, on the other hand</li></ul></div>
+</div></details> <details class="ntfold" id="G01178"><summary>G01178 — δεκαπέντε「十五 (
+約11:18
+徒27:5
+加1:18
+)」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G01178｜δεκαπέντε｜dekapénte｜數詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 十五 ( 約11:18 徒27:5 加1:18 )</li></ul><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) fifteen</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【1178】δεκαπέντε</li>
+<li>＜音譯＞ dekapénte</li>
+<li>＜讀音＞ dek-ap-en'-teh</li>
+<li>＜詞性＞ 數詞</li>
+<li>＜字源＞ 源自 1176 與 4002 ; 無詞形變化名詞</li>
+<li>＜欽定本用法＞ fifteen 3; 3</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>01178 δεκαπέντε 見δέκα－ SG1176</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] from and ;
+ten and five, i.e. fifteen</li><li>1) fifteen</li></ul></div>
+</div></details>
+</div></details>
+<nav class="verse-nav nav-bottom"><a href="../../index.html">總目錄</a><a href="44_%E4%BD%BF%E5%BE%92%E8%A1%8C%E5%82%B3_Acts%20act_27_27_%E7%84%A1%E8%81%B2_%E8%87%A8%E6%A8%99.html">上一節</a><span>使徒行傳 第27章28節</span><a href="44_%E4%BD%BF%E5%BE%92%E8%A1%8C%E5%82%B3_Acts%20act_27_29_%E7%84%A1%E8%81%B2_%E8%87%A8%E6%A8%99.html">下一節</a></nav>
+<hr/>
+
+</div>
+</div>
+</details>
+<nav class="footbar">
+<button class="mini" id="toTop">↑ 回頂部</button>
+<a class="mini" download="44_使徒行傳_Acts act_27_28_無聲_臨標.html" href="#" id="dlAll">⬇ 下載本節全部（文字，單一檔）</a>
+</nav>
+
+</div>
+<div id="fabpanel" aria-label="快捷全功能面板">
+  <div class="fsec">字級・行距</div>
+  <div class="frow">
+    <button type="button" id="fpFsM">A−</button><span class="fv" id="fpFsV">15px</span><button type="button" id="fpFsP">A＋</button>
+  </div>
+  <div class="frow">
+    <button type="button" id="fpLhM">行−</button><span class="fv" id="fpLhV">1.9</span><button type="button" id="fpLhP">行＋</button>
+  </div>
+  <div class="fsec">摺層控制（Toggle）</div>
+  <div class="frow">
+    <button type="button" class="fbtn" onclick="setAllToggles(true)">▾ 全展開</button>
+    <button type="button" class="fbtn" onclick="setAllToggles(false)">▸ 全摺起</button>
+  </div>
+  <div class="fsec">頁面變色</div>
+  <div class="frow theme" id="ftheme"></div>
+</div>
+<button id="fab" title="頁面變色">✎</button>
+<button id="topFab" title="回頂部">↑</button>
+<script>
+
+'use strict';
+function el(id){ return document.getElementById(id); }
+var THEME = [
+  ['宣紙', '#efe9dd', '#3a352d'],
+  ['夜書', '#1c1b1f', '#cfcabd'],
+  ['青瓷', '#e4ece7', '#2f3a35'],
+  ['茶褐', '#efe7de', '#4a3f36'],
+  ['藍箋', '#e6ebf1', '#2b3542'],
+  ['暮灰', '#e9e9e9', '#3c3c3c']
+];
+var ti = 0, fs = 15, lh = 1.9;
+function Sv(k, v){ try { localStorage.setItem(k, v); } catch (e) {} }
+function Gv(k, d){ try { var v = localStorage.getItem(k); return (v === null) ? d : v; } catch (e) { return d; } }
+function apply(){
+  var T = THEME[ti];
+  var r = document.documentElement.style;
+  r.setProperty('--bg', T[1]);
+  r.setProperty('--ink', T[2]);
+  r.setProperty('--fs', fs + 'px');
+  r.setProperty('--lh', lh);
+  var fsv = el('fsv'), lhv = el('lhv');
+  if (fsv) fsv.textContent = fs + 'px';
+  if (lhv) lhv.textContent = Number(lh).toFixed(1);
+  // sync theme buttons
+  document.querySelectorAll('#sw .sw, #ftheme .ftsw, #reftheme .rtsw').forEach(function(b){
+    var idx = parseInt(b.getAttribute('data-ti'), 10);
+    var on = (idx === ti);
+    if (b.classList.contains('sw')) b.className = 'sw' + (on ? ' on' : '');
+    if (b.classList.contains('ftsw')) { b.className = 'ftsw' + (on ? ' on' : ''); }
+    if (b.classList.contains('rtsw')) { b.className = 'rtsw' + (on ? ' on' : ''); }
+  });
+}
+function buildThemeButtons(host, cls){
+  if (!host) return;
+  host.innerHTML = '';
+  THEME.forEach(function(T, idx){
+    var b = document.createElement('button');
+    b.className = cls + (idx === ti ? ' on' : '');
+    b.setAttribute('data-ti', String(idx));
+    b.textContent = T[0];
+    b.style.background = T[1];
+    b.style.color = T[2];
+    b.onclick = function(){ ti = idx; Sv('ti', String(idx)); apply(); };
+    host.appendChild(b);
+  });
+}
+function studyPlain(){
+  var box = document.querySelector('.refbody');
+  return box ? box.innerText.trim() + '\n' : '';
+}
+function saveMD(){
+  var blob = new Blob(['\ufeff' + studyPlain()], {type: 'text/markdown;charset=utf-8'});
+  var a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = decodeURIComponent(location.pathname.split('/').pop() || '逐節查經.html').replace(/\.html?$/i,'')+'.md';
+  document.body.appendChild(a); a.click();
+  setTimeout(function(){ if (a.parentNode) a.parentNode.removeChild(a); }, 800);
+}
+function copyAll(){
+  var t = studyPlain();
+  writeCopyText(t);
+}
+function toastLater(){
+  alert('讀稿／語音後補（本版先做靜態查經殼）');
+}
+
+ti = parseInt(Gv('ti', '0'), 10);
+if (!(ti >= 0 && ti < THEME.length)) ti = 0;
+fs = parseFloat(Gv('sscos_fs_v2', '15')) || 15;
+lh = parseFloat(Gv('sscos_lh_v2', '1.9')) || 1.9;
+if (fs < 15) fs = 15; if (fs > 32) fs = 32;
+if (lh < 1.4) lh = 1.4; if (lh > 2.6) lh = 2.6;
+
+buildThemeButtons(el('sw'), 'sw');
+buildThemeButtons(el('ftheme'), 'ftsw');
+buildThemeButtons(el('reftheme'), 'rtsw');
+apply();
+
+var fr = el('fr'), lr = el('lr');
+if (fr) {
+  fr.value = fs;
+  fr.oninput = function(){ fs = parseInt(fr.value, 10); Sv('sscos_fs_v2', String(fs)); apply(); };
+}
+if (lr) {
+  lr.value = lh;
+  lr.oninput = function(){ lh = parseFloat(lr.value); Sv('sscos_lh_v2', String(lh)); apply(); };
+}
+
+['pb','sb','fb','vs0','vs1','rm','rp','rr'].forEach(function(id){
+  var n = el(id);
+  if (!n) return;
+  n.disabled = true;
+  n.classList.add('btn-dis');
+  n.onclick = toastLater;
+});
+document.querySelectorAll('#vbx .vb, #fabpanel button').forEach(function(b){
+  if (b.id === 'topFab') return;
+  if (b.closest && b.closest('#ftheme')) return;
+  if (b.classList.contains('ftsw') || b.classList.contains('rtsw')) return;
+  if (['fplay','fstop','fminus','fplus','fvolm','fvolp','fv1','fv2'].indexOf(b.id) >= 0) {
+    b.disabled = true;
+    b.onclick = toastLater;
+  }
+});
+
+var mb = el('mb'); if (mb) mb.onclick = saveMD;
+var cb = el('cb'); if (cb) cb.onclick = copyAll;
+
+var fab = el('fab'), fabpanel = el('fabpanel');
+if (fab && fabpanel) {
+  fab.title = '頁面變色';
+  fab.textContent = '✎';
+  fab.onclick = function(){
+    fabpanel.classList.toggle('open');
+    fab.classList.toggle('open');
+  };
+}
+var topFab = el('topFab');
+if (topFab) topFab.onclick = function(){ window.scrollTo({top:0, behavior:'auto'}); };
+var tt = el('toTop');
+if (tt) tt.onclick = function(){ window.scrollTo({top:0, behavior:'auto'}); };
+
+// download current page html
+function wireDl(a){
+  if (!a) return;
+  a.onclick = function(ev){
+    ev.preventDefault();
+    var html = '<!doctype html>\n' + document.documentElement.outerHTML;
+    var blob = new Blob([html], {type: 'text/html;charset=utf-8'});
+    var url = URL.createObjectURL(blob);
+    var x = document.createElement('a');
+    x.href = url;
+    x.download = decodeURIComponent(location.pathname.split('/').pop() || '逐節查經.html');
+    document.body.appendChild(x); x.click();
+    setTimeout(function(){ URL.revokeObjectURL(url); if (x.parentNode) x.parentNode.removeChild(x); }, 800);
+  };
+}
+wireDl(el('dlAllBar'));
+wireDl(el('dlAll'));
+
+// open study by default on mobile-friendly: keep closed like gold (user expands)
+
+</script>
+
+<p class="mech-source-note" id="mech-source-note-t2506">備註（機械標明，不猜填）：本頁字典字源有「from ;」，屬本機原字典缺字源號，不猜填。</p>
+</div><script>
+function writeCopyText(t){
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).catch(function(){legacyCopyText(t);});}
+  else{legacyCopyText(t);}
+}
+function legacyCopyText(t){
+  var x=document.createElement('textarea');x.value=t;x.style.position='fixed';x.style.opacity='0';document.body.appendChild(x);x.focus();x.select();document.execCommand('copy');x.remove();
+}
+async function copyText(text,button,original){text=text.replace(/\n{3,}/g,'\n\n').trim();try{await navigator.clipboard.writeText(text)}catch(e){const a=document.createElement('textarea');a.value=text;a.style.position='fixed';a.style.left='-9999px';document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}button.textContent='已複製';button.classList.add('copied');setTimeout(()=>{button.textContent=original;button.classList.remove('copied')},1400)}
+function miniButton(host,number,getText){const strong=host.querySelector('strong');if(!strong)return;const b=document.createElement('button');b.type='button';b.className='mini-copy';b.textContent='小複製'+number;strong.appendChild(b);b.addEventListener('click',async e=>{e.preventDefault();e.stopPropagation();await copyText(getText(),b,'小複製'+number)})}
+function bindDetails(){const root=(function(){let a=null;document.querySelectorAll('details.fold').forEach(d=>{const s=d.querySelector(':scope>summary');if(s&&s.textContent.includes('附錄：原文字典與出處'))a=d});return a})();if(!root)return;[root,...root.querySelectorAll('details')].forEach(details=>{const summary=details.querySelector(':scope>summary');if(!summary)return;details.addEventListener('click',e=>{if(!details.open||e.target.closest('summary,button,a,input,select,textarea')||e.target.closest('details')!==details)return;const body=details.querySelector(':scope>.foldbody,:scope>.ntbody');if(body&&body.contains(e.target))details.open=false});const original=details.classList.contains('ntfold')?'全複製':'複製',b=document.createElement('button');b.type='button';b.className='copy-toggle';b.textContent=original;details.appendChild(b);b.addEventListener('click',async e=>{e.preventDefault();e.stopPropagation();const c=details.cloneNode(true);c.querySelectorAll('.copy-toggle,.mini-copy').forEach(x=>x.remove());await copyText(c.innerText,b,original)})});root.querySelectorAll('details.ntfold').forEach(details=>{const body=details.querySelector(':scope>.ntbody');if(!body)return;const s=[...body.querySelectorAll(':scope>.dict-sec')];if(s.length<5)return;const basic=s[0],cbol=s[1],restore=cbol.querySelector('.dict-restore'),englishP=[...cbol.querySelectorAll(':scope>p')].find(p=>p.textContent.includes('英文分類'));miniButton(basic,1,()=>{const b=basic.cloneNode(true),c=cbol.cloneNode(true);b.querySelectorAll('.mini-copy').forEach(x=>x.remove());c.querySelectorAll('.dict-restore,.mini-copy').forEach(x=>x.remove());c.querySelectorAll(':scope>p').forEach(p=>{if(p.textContent.includes('英文分類')){if(p.nextElementSibling)p.nextElementSibling.remove();p.remove()}});return details.querySelector(':scope>summary').textContent+'\n'+b.innerText+'\n'+c.innerText});if(restore)miniButton(restore,2,()=>{const c=restore.cloneNode(true);c.querySelectorAll('.mini-copy').forEach(x=>x.remove());return c.innerText});if(englishP)miniButton(englishP,3,()=>{const c=englishP.cloneNode(true);c.querySelectorAll('.mini-copy').forEach(x=>x.remove());return c.innerText+'\n'+(englishP.nextElementSibling?englishP.nextElementSibling.innerText:'')});[3,4,5].forEach((n,i)=>{const section=s[i+2];miniButton(section,n+1,()=>{const c=section.cloneNode(true);c.querySelectorAll('.mini-copy').forEach(x=>x.remove());return c.innerText})})})}
+bindDetails();
+</script>
+<script>
+(function(){
+  function copyTextBtn(btn, txt){
+    if(!txt) return;
+    var orig = btn.textContent;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(function(){
+        btn.textContent = '✓ 已複製';
+        setTimeout(function(){ btn.textContent = orig; }, 1200);
+      }).catch(function(){});
+    }
+  }
+  window.cpSec = function(btn, ev){
+    if(ev){ ev.stopPropagation(); ev.preventDefault(); }
+    var sec = btn.closest('.dict-sec');
+    if(!sec) return;
+    var clone = sec.cloneNode(true);
+    clone.querySelectorAll('button').forEach(function(b){ b.remove(); });
+    copyTextBtn(btn, clone.innerText.trim());
+  };
+  document.querySelectorAll('details').forEach(function(d){
+    var sum = d.querySelector(':scope > summary');
+    if(sum && !sum.querySelector('.mini-cp')){
+      var cp = document.createElement('button');
+      cp.type = 'button'; cp.className = 'mini-cp'; cp.textContent = '⧉ 複製';
+      cp.onclick = function(ev){
+        ev.stopPropagation(); ev.preventDefault();
+        var clone = d.cloneNode(true);
+        clone.querySelectorAll('.toggle-foot, .mini-cp, .mini-fold').forEach(function(x){ x.remove(); });
+        copyTextBtn(cp, clone.innerText.trim());
+      };
+      sum.appendChild(cp);
+    }
+    var body = d.querySelector(':scope > .foldbody, :scope > .ntbody, :scope > .refbody');
+    if(body && !body.querySelector(':scope > .toggle-foot')){
+      var tf = document.createElement('div'); tf.className = 'toggle-foot';
+      var cp2 = document.createElement('button'); cp2.type = 'button'; cp2.className = 'mini-cp'; cp2.textContent = '⧉ 複製本欄';
+      cp2.onclick = function(ev){
+        ev.stopPropagation();
+        var clone = body.cloneNode(true);
+        clone.querySelectorAll('.toggle-foot, .mini-cp, .mini-fold').forEach(function(x){ x.remove(); });
+        copyTextBtn(cp2, clone.innerText.trim());
+      };
+      var cl = document.createElement('button'); cl.type = 'button'; cl.className = 'mini-fold'; cl.textContent = '▲ 收起此欄';
+      cl.onclick = function(ev){ ev.stopPropagation(); d.open = false; d.scrollIntoView({behavior:'smooth', block:'nearest'}); };
+      tf.appendChild(cp2); tf.appendChild(cl); body.appendChild(tf);
+    }
+  });
+  document.querySelectorAll('.gcard').forEach(function(card){
+    var h = card.querySelector('.gcard-h');
+    if(!h || h.querySelector('.mini-cp')) return;
+    var left = document.createElement('span'); left.className = 'gcard-hl';
+    while(h.firstChild) left.appendChild(h.firstChild);
+    h.appendChild(left);
+    var cp = document.createElement('button'); cp.type = 'button'; cp.className = 'mini-cp'; cp.textContent = '⧉ 複製';
+    cp.onclick = function(ev){
+      ev.stopPropagation();
+      var clone = card.cloneNode(true);
+      clone.querySelectorAll('button').forEach(function(b){ b.remove(); });
+      copyTextBtn(cp, clone.innerText.trim());
+    };
+    h.appendChild(cp);
+  });
+  window.setAllToggles = function(openState){
+    document.querySelectorAll('details').forEach(function(d){ d.open = !!openState; });
+  };
+  function syncTypoPanel(){
+    var fr = document.getElementById('fr'), lr = document.getElementById('lr');
+    var fpFsV = document.getElementById('fpFsV'), fpLhV = document.getElementById('fpLhV');
+    if(fr && fpFsV) fpFsV.textContent = fr.value + 'px';
+    if(lr && fpLhV) fpLhV.textContent = Number(lr.value).toFixed(1);
+  }
+  function stepSlider(id, delta, minV, maxV, fixed){
+    var inp = document.getElementById(id);
+    if(!inp) return;
+    var nxt = Math.max(minV, Math.min(maxV, parseFloat(inp.value) + delta));
+    inp.value = fixed ? nxt.toFixed(1) : String(Math.round(nxt));
+    inp.dispatchEvent(new Event('input'));
+    syncTypoPanel();
+  }
+  var bFsM = document.getElementById('fpFsM'), bFsP = document.getElementById('fpFsP');
+  var bLhM = document.getElementById('fpLhM'), bLhP = document.getElementById('fpLhP');
+  if(bFsM) bFsM.onclick = function(){ stepSlider('fr', -1, 15, 32, false); };
+  if(bFsP) bFsP.onclick = function(){ stepSlider('fr', +1, 15, 32, false); };
+  if(bLhM) bLhM.onclick = function(){ stepSlider('lr', -0.1, 1.4, 2.6, true); };
+  if(bLhP) bLhP.onclick = function(){ stepSlider('lr', +0.1, 1.4, 2.6, true); };
+  var frEl = document.getElementById('fr'), lrEl = document.getElementById('lr');
+  if(frEl) frEl.addEventListener('input', syncTypoPanel);
+  if(lrEl) lrEl.addEventListener('input', syncTypoPanel);
+  var fab = document.getElementById('fab');
+  if(fab){ fab.textContent = '⚙'; fab.title = '全功能控制面板'; }
+  syncTypoPanel();
+})();
+</script>
+</body>
+</html>

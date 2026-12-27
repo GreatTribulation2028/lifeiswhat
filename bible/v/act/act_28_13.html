@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/>
+<title>使徒行傳 28:13 原文逐節查經（離線備用樣本）</title>
+<style>
+:root{--bg:#efe9dd;--ink:#3a352d;--fs:15px;--lh:1.9;}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-size:var(--fs);line-height:var(--lh);}
+body{font-family:"Noto Sans HK","Microsoft JhengHei","PingFang HK","Heiti TC",sans-serif;
+     transition:background .18s ease,color .18s ease;}
+#bar{position:sticky;top:0;z-index:9;padding:8px 12px;border-bottom:1px solid rgba(128,128,128,.28);
+     background:var(--bg);}
+#bar .row{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin:3px 0;}
+button{font:inherit;cursor:pointer;border:1px solid rgba(128,128,128,.45);border-radius:7px;
+       padding:5px 11px;background:transparent;color:inherit;}
+button:hover{border-color:rgba(128,128,128,.85);}
+.pri{border-width:2px;font-weight:700;}
+.alt{opacity:.85;}
+.tg.on{border-width:2px;font-weight:700;}
+.mini{font-size:.86em;opacity:.9;}
+.sw{padding:3px 9px;font-size:.84em;}
+.sw.on{border-width:2px;font-weight:700;}
+.vb{padding:3px 8px;font-size:.82em;}
+.vb.on{border-width:2px;font-weight:700;}
+.lbl{font-size:.82em;opacity:.72;margin-left:4px;}
+b{font-variant-numeric:tabular-nums;font-size:.86em;min-width:2.4em;display:inline-block;}
+#meta{font-size:.88em;opacity:.8;min-width:7.5em;font-variant-numeric:tabular-nums;}
+.hint{font-size:.78em;opacity:.6;margin-left:6px;}
+input[type=range]{width:110px;accent-color:currentColor;}
+#wrap{max-width:46em;margin:0 auto;padding:16px 18px 120px;font-size:var(--fs);line-height:var(--lh);}
+#wrap,#doc,article{font-size:var(--fs);line-height:var(--lh);}
+#doc{font-size:var(--fs);line-height:var(--lh);}
+#doc p{margin:0 0 .55em;padding:2px 6px;border-radius:6px;cursor:pointer;transition:background .15s ease;}
+#doc p:hover{background:rgba(128,128,128,.14);}
+#doc p.on{background:rgba(128,128,128,.26);}
+.foot{margin-top:26px;padding-top:12px;border-top:1px solid rgba(128,128,128,.28);font-size:.82em;opacity:.75;}
+.foot a{color:inherit;}
+
+/* ===== 2026-10-25 UI 增強 ===== */
+/* 🔴 「預設：活潑男聲（撳掣切換，會記住）」提示要開新一行，唔好擠爆控制列
+   （Ollie 2026-10-25 20:37 實測）*/
+.hint2{display:block;margin-left:0;margin-top:3px;white-space:normal;line-height:1.4;}
+/* 🔴 #bar 唔做 sticky：模板原樣係 position:sticky，而 bar 內有 4 行掣，
+   手機版約佔半個屏；bar 隨頁面捲走，靠右邊浮球做隨時控制 + 右下「回頂部」浮標。*/
+#bar{position:relative;}
+.vgroup{display:inline-block;white-space:nowrap;vertical-align:middle;}
+.vgroup .mini{margin-left:4px;padding:2px 8px;font-size:13px;line-height:1.5;}
+.vgroup .mini.on{outline:2px solid var(--ac);font-weight:700;}
+#doc p{margin:0 0 .95em;padding-bottom:.85em;border-bottom:1px solid rgba(128,128,128,.22);}
+#doc p:last-child{border-bottom:none;}
+.hint2{font-size:12px;opacity:.72;margin-left:8px;white-space:nowrap;}
+/* 載入遮罩 */
+#loadbox{position:fixed;left:0;right:0;top:0;z-index:999;pointer-events:none;
+  background:rgba(20,18,16,.92);color:#fff;padding:9px 12px;
+  display:flex;flex-direction:column;align-items:center;gap:6px;}
+#loadbox .lbar{width:min(78vw,420px);height:10px;border-radius:999px;background:rgba(255,255,255,.18);overflow:hidden;}
+#loadbar{height:100%;width:0;background:linear-gradient(90deg,#c9a227,#e8d9a0);transition:width .12s linear;}
+#loadtxt{font-size:16px;letter-spacing:.02em;}
+#loadbox .lhint{font-size:13px;opacity:.75;}
+/* 右邊虛浮控制球 */
+#fab{position:fixed;right:10px;top:42%;z-index:98;width:44px;height:44px;border-radius:50%;
+  border:1px solid rgba(128,128,128,.45);background:rgba(60,58,55,.42);color:#fff;font-size:19px;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;backdrop-filter:blur(6px);
+  box-shadow:0 2px 8px rgba(0,0,0,.16);opacity:.62;transition:opacity .18s, transform .18s;}
+/* 🔴 2026-10-25（Ollie：「浮標和回頂部不見了」）—— 實測（Chromium 實機）：
+   浮標用 transform/opacity/backdrop-filter 會變「合成層」→ 一撳開面板就令成頁淨畫得晒頭一段、
+   浮標亦消失（繪製崩潰）。⇒ 改成最樸素寫法：
+     · 唔用 transform / opacity / backdrop-filter（全部會提升成合成層）
+     · 用實色背景（唔用 rgba 透明）＋ 唔用 transition
+     · 用 bottom 定位（唔用 top:%，避免網址欄改變 viewport 高度）
+     · 「滾動淡少少」改用換背景色（唔用 opacity 淡出） */
+#fab{position:fixed;right:12px;bottom:86px;top:auto;z-index:98;width:48px;height:48px;border-radius:50%;
+  border:2px solid #d8d2c6;background:#3a3530;color:#fff;font-size:21px;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;
+  box-shadow:0 2px 8px rgba(0,0,0,.45);
+  /* 🔴 必須顯式清走模板殘留嘅 backdrop-filter／opacity／transition：
+     模板 #fab 規則有 backdrop-filter:blur(6px) → Android Chrome 遇到 fixed + backdrop-filter
+     會成粒唔畫（Ollie 2026-10-25 手機實測：浮標同回頂部同時消失） */
+  backdrop-filter:none;-webkit-backdrop-filter:none;opacity:1;transition:none;}
+#fab.mini{background:#7b746b;}
+#fab.open{background:#1f1c19;}
+#fabpanel{position:fixed;right:70px;bottom:86px;top:auto;z-index:97;display:none;
+  flex-direction:column;gap:7px;padding:12px;border-radius:14px;
+  background:#1c1b19;color:#fff;border:1px solid #55504a;
+  backdrop-filter:none;-webkit-backdrop-filter:none;}
+#fabpanel.open{display:flex;}
+#fabpanel .frow{display:flex;gap:6px;align-items:center;justify-content:center;}
+#fabpanel button{background:#33302c;border:1px solid #5c5751;color:#fff;
+  border-radius:9px;padding:7px 11px;font-size:14px;cursor:pointer;min-width:38px;}
+#fabpanel button:active{background:#4a453f;}
+#fabpanel .fv{font-size:12px;opacity:.8;min-width:44px;text-align:center;}
+/* 男女聲上方嘅聲線標題（字大少少）*/
+#fabpanel .ftitle{font-size:16px;font-weight:700;letter-spacing:.02em;text-align:center;
+  opacity:.95;margin:2px 0 0;padding:0 4px;}
+/* 男女聲下方嘅頁面變色選擇 */
+#fabpanel .frow.theme{flex-wrap:wrap;max-width:200px;gap:5px;}
+#fabpanel .ftsw{min-width:0;padding:5px 8px;font-size:12px;border-radius:7px;border:1px solid #5c5751;}
+#fabpanel .ftsw.on{outline:2px solid #fff;outline-offset:1px;font-weight:700;}
+/* 右下角回頂部浮標 */
+#topFab{position:fixed;right:12px;bottom:24px;z-index:98;width:48px;height:48px;border-radius:50%;
+  border:2px solid #d8d2c6;background:#3a3530;color:#fff;font-size:21px;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;
+  box-shadow:0 2px 8px rgba(0,0,0,.45);
+  backdrop-filter:none;-webkit-backdrop-filter:none;opacity:1;transition:none;}
+#topFab:active{background:#1f1c19;}
+/* 底部逐節查經區 */
+.sepBig{margin:2.6em auto 1.2em;max-width:1000px;border:0;border-top:2px solid rgba(128,128,128,.4);}
+.refhead{max-width:1000px;margin:0 auto .6em;font-size:1.15em;font-weight:700;}
+.refbox{max-width:1000px;margin:0 auto 1em;border:1px solid rgba(128,128,128,.35);border-radius:10px;
+  background:rgba(128,128,128,.06);}
+.refbox>summary{cursor:pointer;padding:.85em 1em;font-size:1.05em;list-style:none;}
+.refbox>summary::-webkit-details-marker{display:none;}
+.refbox>summary::before{content:"▸ ";opacity:.6;}
+.refbox[open]>summary::before{content:"▾ ";}
+.refbody{padding:.2em 1.4em 1.4em;font-size:inherit;line-height:inherit;}
+/* ===== Notion 原色資料層（.ntx）→ 完全唔影響上方讀稿 =====
+   🔴 2026-10-25（Ollie：「逐節查經裡能否同樣轉頁色？太白，我眼痛」）
+   → .ntx 改用**頁面主題變數**（--bg/--ink），6 款主題全部跟；色塊用半透明灰，深色主題都睇得清 */
+.ntx{background:var(--bg);color:var(--ink);border-radius:12px;padding:1.1em 1.25em;
+  border:1px solid rgba(128,128,128,.35);font-size:inherit;line-height:inherit;}
+.ntx h1{font-size:1.7em;color:var(--ink);margin:.9em 0 .45em;font-weight:700;line-height:1.3;}
+.ntx h2{font-size:1.4em;color:var(--ink);margin:1.15em 0 .5em;font-weight:700;line-height:1.35;}
+.ntx h3{font-size:1.16em;color:var(--ink);margin:.9em 0 .4em;font-weight:600;line-height:1.4;}
+.ntx h4{font-size:1.02em;color:var(--ink);margin:.8em 0 .3em;font-weight:600;}
+.ntx p{margin:.25em 0 .6em;color:var(--ink);}
+.ntx a{color:var(--ink);text-decoration:underline;text-underline-offset:2px;}
+.ntx strong{font-weight:700;}
+.ntx em{font-style:italic;}
+.ntx ul,.ntx ol{margin:.3em 0 .7em;padding-left:1.45em;}
+.ntx li{margin:.22em 0;}
+.ntx blockquote{margin:.55em 0;padding:.1em 0 .1em .9em;border-left:3px solid var(--ink);color:var(--ink);}
+.ntx code{background:rgba(128,128,128,.16);color:var(--ink);border-radius:3px;padding:.12em .35em;
+  font-family:Consolas,Menlo,monospace;font-size:.9em;}
+.ntx pre.ntcode{background:rgba(128,128,128,.16);color:var(--ink);border-radius:4px;padding:.9em 1em;
+  overflow-x:auto;font-size:.9em;line-height:1.6;white-space:pre-wrap;}
+.ntx hr{border:0;border-top:1px solid rgba(128,128,128,.3);margin:1.25em 0;}
+.ntx .ntcallout{display:flex;gap:.6em;background:rgba(128,128,128,.16);border-radius:4px;
+  padding:.85em 1em;margin:.75em 0;}
+.ntx .nticon{font-size:1.15em;line-height:1.55;flex:0 0 auto;}
+.ntx .ntbody{flex:1 1 auto;min-width:0;}
+.ntx .ntbody p{margin:.22em 0;}
+.ntx .ntbody>ul{margin:.25em 0 .5em;}
+.ntx details.ntfold{margin:.55em 0;border:0;padding:0;}
+.ntx details.ntfold>summary{cursor:pointer;font-weight:600;padding:.42em .25em;color:var(--ink);list-style:none;}
+.ntx details.ntfold>summary::-webkit-details-marker{display:none;}
+.ntx details.ntfold>summary::before{content:"▸ ";opacity:.55;}
+.ntx details.ntfold[open]>summary::before{content:"▾ ";}
+.ntx details.ntfold>summary:hover{background:rgba(128,128,128,.12);}
+/* 摺起嘅分節（fold）*/
+.ntx details.fold{margin:.7em 0;border:1px solid rgba(128,128,128,.3);border-radius:8px;
+  background:rgba(128,128,128,.07);padding:0;}
+.ntx details.fold>summary{cursor:pointer;font-weight:700;font-size:1.06em;padding:.7em .9em;
+  list-style:none;color:var(--ink);}
+.ntx details.fold>summary::-webkit-details-marker{display:none;}
+.ntx details.fold>summary::before{content:"▸ ";opacity:.55;}
+.ntx details.fold[open]>summary::before{content:"▾ ";}
+.ntx .foldbody{padding:.1em .95em .95em;border-top:1px solid rgba(128,128,128,.2);}
+/* Gematria：大小標題 ＋ 點列（唔用表格）*/
+.gcards{display:flex;flex-direction:column;gap:.75em;}
+.gcard{border:1px solid rgba(128,128,128,.3);border-radius:9px;padding:.75em .95em;background:rgba(128,128,128,.07);}
+.gcard-h{display:flex;align-items:baseline;gap:.55em;flex-wrap:wrap;margin-bottom:.4em;}
+.gcard-h .gw{font-size:1.3em;font-weight:700;color:var(--ink);line-height:1.3;}
+.gcard-h .gid{font-size:.8em;background:rgba(128,128,128,.2);border-radius:999px;padding:.16em .65em;color:var(--ink);}
+.gcard ul{margin:.15em 0 0;padding-left:1.25em;}
+.gcard li{margin:.24em 0;}
+.gcard li b{color:var(--ink);}
+.gcard .gsub{margin:.25em 0 .15em;font-weight:600;opacity:.8;}
+.ntx .subpage{opacity:.75;font-size:.92em;}
+.sn{color:#c62828;font-weight:600;}
+.gcard-h .gid{color:#c62828;font-weight:600;background:rgba(198,40,40,.12);}
+.ntx details.ntfold .dict-sec{margin:.45em 0 .55em;}
+.ntx details.ntfold .dict-sec>strong{display:block;margin-bottom:.25em;color:var(--ink);}
+.ntx details.ntfold ol.dict-ol{margin:.2em 0 .4em;padding-left:1.35em;}
+.ntx details.ntfold ol.dict-ol ol{margin:.15em 0;padding-left:1.2em;list-style-type:lower-alpha;}
+.ntx details.ntfold ol.dict-ol ol ol{list-style-type:lower-roman;}
+.ntx details.ntfold ul.dict-meta{margin:.2em 0 .5em;padding-left:1.2em;}
+.ntx details.ntfold .dict-blob{white-space:pre-wrap;font-size:.92em;line-height:1.65;margin:.3em 0;}
+.ntx details.ntfold>summary .heb{font-size:1.12em;}
+.ntx details.ntfold ul.dict-meta{margin:.25em 0 .4em;padding-left:1.2em;}
+.ntx details.ntfold ul.dict-meta li{margin:.18em 0;}
+
+/* 逐節查經區嘅頁面變色掣 */
+.refthemewrap{margin-left:12px;font-size:13px;font-weight:400;opacity:.85;
+  display:inline-flex;align-items:center;gap:5px;vertical-align:middle;white-space:nowrap;}
+.rtsw{padding:3px 8px;font-size:12px;border-radius:6px;border:1px solid rgba(128,128,128,.45);
+  cursor:pointer;line-height:1.5;}
+.rtsw.on{outline:2px solid currentColor;font-weight:700;}
+/* 底部導航 ＋「完成，只是草稿」*/
+.footbar{max-width:1000px;margin:1.2em auto 1em;display:flex;flex-wrap:wrap;gap:8px;align-items:center;}
+.footbar .mini{padding:6px 12px;font-size:14px;}
+.donebar{max-width:1000px;margin:.4em auto 3.2em;padding:1em 1.2em;border-radius:12px;
+  border:2px dashed rgba(128,128,128,.45);background:rgba(128,128,128,.07);text-align:center;}
+.donebar .dt{font-size:1.25em;font-weight:700;letter-spacing:.04em;margin-bottom:.35em;}
+.donebar .ds{font-size:.95em;opacity:.78;line-height:inherit;}
+
+button:disabled,.btn-dis{opacity:.45;cursor:not-allowed;}
+.audio-later{font-size:.84em;opacity:.72;margin-left:6px;}
+#loadbox{display:none!important;}
+
+
+/* ntfold：打開後 summary 黏頂，長字典唔使搵返三角形先摺得 */
+.ntx details.ntfold[open]>summary{
+  position:sticky;top:0;z-index:3;
+  background:var(--bg,#efe9dd);
+  border-bottom:1px solid rgba(128,128,128,.28);
+}
+.ntx details.ntfold>summary::after{
+  content:"";
+}
+.ntx details.ntfold[open]>summary::after{
+  content:" · 點內容可摺回";
+  font-weight:400;font-size:.82em;opacity:.55;
+}
+.ntx details.ntfold .dict-line{display:block;margin:.18em 0;line-height:1.65;}
+.ntx details.ntfold ul.dict-plain{margin:.2em 0 .5em;padding-left:1.2em;}
+.ntx details.ntfold ul.dict-plain>li{margin:.2em 0;}
+
+
+.orig-lit{margin:.4em 0 1em;}
+.orig-lit .orig-ref{margin:0 0 .55em;font-weight:700;}
+.orig-lit .orig-he{direction:rtl;text-align:right;font-size:1.25em;line-height:1.8;margin:.1em 0 .05em;unicode-bidi:isolate;}
+.orig-lit .orig-el{direction:ltr;text-align:left;font-size:1.15em;line-height:1.8;margin:.1em 0 .05em;}
+.orig-lit .orig-zh{margin:0 0 .7em;line-height:1.7;}
+.orig-lit .orig-note{margin:.15em 0 .7em;font-size:.92em;opacity:.8;}
+
+
+.gmean{margin-top:.65em;padding-top:.55em;border-top:1px solid rgba(128,128,128,.25);}
+.gmean p{margin:.4em 0;line-height:1.85;}
+.gmean .gl{font-weight:700;}
+.gkey{margin:.2em 0 .9em;}
+
+/* 年歲線表 */
+p.yr-method {margin:0.3em 0 0.7em;}
+
+.verse-nav{display:flex;flex-wrap:wrap;gap:.4em .8em;align-items:center;margin:8px 0 10px;font-size:.92em;}
+.verse-nav span,.verse-nav a{color:inherit;text-decoration:none;border:1px solid rgba(128,128,128,.35);border-radius:6px;padding:3px 10px;}
+.verse-nav.nav-bottom{margin-top:1.2em;margin-bottom:.2em;}
+.orig-gr{font-size:1.15em;line-height:1.8;margin:.2em 0 .6em;font-family:"Noto Serif","Times New Roman","Noto Sans HK",serif;}
+.orig-zh{margin:0 0 .7em;line-height:1.7;}
+.wlist{margin:.3em 0 .8em;padding-left:1.25em;}
+.wlist li{margin:.18em 0;}
+.wlist a{color:inherit;}
+.sem-blank{opacity:.8;}
+.sn a, a.snlink{color:inherit;text-decoration:underline;}
+
+.dict-restore{margin:.45em 0 .6em;padding:.4em .6em .5em;border-left:3px solid var(--ink);background:rgba(127,127,127,.06);}.dict-restore>p{margin:.25em 0;}
+
+.il-wrap{margin:.3em 0 1em;}
+.il{display:flex;flex-wrap:wrap;gap:.35em .45em;margin:.2em 0 .7em;align-items:stretch;}
+.ilw{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;min-width:3.4em;max-width:8.5em;text-align:center;padding:.2em .28em .25em;border:1px solid rgba(127,127,127,.28);border-radius:4px;}
+.il-g{font-size:1.12em;line-height:1.35;font-family:"Noto Serif","Times New Roman","Noto Sans HK",serif;text-decoration:none;color:inherit;}
+.il-t{font-size:.82em;opacity:.8;line-height:1.25;margin-top:.08em;}
+.il-z{font-size:.95em;line-height:1.3;margin-top:.12em;}
+.il-e{font-size:.78em;opacity:.75;line-height:1.25;margin-top:.08em;}
+.il-run{margin:.15em 0 .7em;line-height:1.95;}
+.dict-restore .en-src{display:block;font-size:.92em;opacity:.82;margin:.1em 0 .15em;padding-left:.2em;}
+
+/* ===== 2026-12-27 Post 10-Point Gold Master CSS ===== */
+#stickyTopNav{position:sticky;top:0;z-index:120;background:var(--bg);color:var(--ink);border-bottom:1px solid rgba(128,128,128,.32);padding:7px 10px;}
+#stickyTopNav .srow{max-width:1000px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;}
+#stickyTopNav .sgrp{display:flex;flex-wrap:wrap;align-items:center;gap:6px;}
+#stickyTopNav a,#stickyTopNav button{font:inherit;font-size:13px;padding:4px 10px;border-radius:7px;border:1px solid rgba(128,128,128,.45);background:transparent;color:inherit;text-decoration:none;cursor:pointer;line-height:1.4;}
+#stickyTopNav .stitle{font-weight:700;font-size:14px;padding:0 4px;}
+.ntx details.ntfold[open]>summary,.ntx details.fold[open]>summary{position:sticky;top:44px;z-index:20;background:var(--bg,#efe9dd);border-bottom:1px solid rgba(128,128,128,.28);}
+.ntx details.ntfold[open]>summary::after{content:"";}
+.mini-cp,.mini-fold{font:inherit;font-size:12px;line-height:1.3;padding:2px 8px;border-radius:6px;margin-left:8px;border:1px solid rgba(128,128,128,.45);background:rgba(128,128,128,.12);color:var(--ink);cursor:pointer;vertical-align:middle;}
+.mini-cp:hover,.mini-fold:hover{background:rgba(128,128,128,.24);}
+.toggle-foot{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;margin-top:12px;padding-top:10px;border-top:1px dashed rgba(128,128,128,.32);}
+.gcard-h{justify-content:space-between;}
+.gcard-hl{display:flex;align-items:baseline;gap:.55em;flex-wrap:wrap;}
+.orig-zh-list{margin:.4em 0 .8em;padding-left:1.35em;line-height:1.75;}
+.orig-zh-list li{margin:.2em 0;}
+.dict-h{margin:.75em 0 .25em;font-weight:700;color:var(--ink);}
+.dict-b{margin:.22em 0 .22em .6em;line-height:1.75;}
+.ntx .dict-line{margin:.2em 0;line-height:1.75;}
+.sem-ul{margin:.35em 0 .75em;padding-left:1.35em;}
+.sem-ul li{margin:.35em 0;line-height:1.85;}
+.sem-h{font-weight:700;margin:.9em 0 .3em;color:var(--ink);font-size:1.03em;}
+.sem-h:first-child{margin-top:.1em;}
+#dlAll{display:inline-block;font-size:16px !important;font-weight:700 !important;padding:12px 22px !important;border-radius:10px !important;background:#f2f2f0 !important;color:#1f1f1f !important;border:1.5px solid #bcbcb8 !important;text-decoration:none !important;box-shadow:0 2px 6px rgba(0,0,0,.08);}
+#dlAll:hover{background:#e7e7e4 !important;}
+#fabpanel{width:min(82vw,268px);max-height:76vh;overflow-y:auto;right:66px;bottom:24px;gap:8px;padding:12px 13px;}
+#fabpanel .fsec{font-size:11.5px;opacity:.72;margin-top:3px;border-top:1px solid #3c3833;padding-top:6px;text-align:left;}
+#fabpanel .fsec:first-child{border-top:none;padding-top:0;margin-top:0;}
+#fabpanel .frow{justify-content:space-between;flex-wrap:wrap;}
+#fabpanel .fbtn{flex:1 1 auto;padding:6px 8px;font-size:13px;}
+#fabpanel .fbtn.on{outline:2px solid #e8d9a0;font-weight:700;}
+
+</style>
+<style>
+details.fold:has(details.ntfold),details.ntfold{position:relative}details.fold:has(details.ntfold)>summary,details.ntfold>summary{padding-right:70px!important}.copy-toggle{position:absolute;right:6px;top:6px;z-index:4;border:1px solid #7776;border-radius:6px;background:var(--bg);color:var(--ink);font:11px/1.2 sans-serif;padding:5px 7px;cursor:pointer}.copied{background:#385b42!important;color:#fff!important}.mini-copy{float:right;margin-left:7px;padding:2px 5px;font:11px/1.4 sans-serif;border:1px solid #7776;border-radius:5px;background:var(--bg);color:var(--ink);cursor:pointer}
+</style>
+</head>
+<body>
+<nav id="stickyTopNav" aria-label="置頂導覽列">
+  <div class="srow">
+    <div class="sgrp">
+      <a href="../../index.html">🏠 首頁目錄</a>
+      <a href="act_28_10.html">‹ 上一節</a>
+      <span class="stitle">ACT 28 13</span>
+      <a href="act_28_14.html">下一節 ›</a>
+    </div>
+    <div class="sgrp">
+      <button type="button" onclick="setAllToggles(true)">▾ 全展</button>
+      <button type="button" onclick="setAllToggles(false)">▸ 全摺</button>
+    </div>
+  </div>
+</nav>
+<div id="bar">
+<div class="row">
+<span id="sw"></span>
+<span class="lbl">字</span><input id="fr" max="32" min="15" step="1" type="range" value="15"/><b id="fsv">15px</b>
+<span class="lbl">行距</span><input id="lr" max="2.6" min="1.4" step="0.1" type="range" value="1.9"/><b id="lhv">1.9</b>
+</div>
+<div class="row">
+<a class="mini" download="44_使徒行傳_Acts act_28_13_無聲_臨標.html" href="#" id="dlAllBar">⬇ 下載離線html</a>
+<button class="mini" id="mb">⬇ 下載 .md</button>
+<button class="mini" id="cb">⧉ 複製全文</button>
+<span class="hint">主題／字號可用 ｜ 無聲讀稿版（語音已剝） ｜ 點 ▸ 展開查經</span>
+</div>
+</div>
+<div id="wrap">
+<article id="doc">
+<p>使徒行傳 第28章13節<br/>又從那裏繞行，來到利基翁。過了一天，起了南風，第二天就來到部丟利。</p>
+</article>
+<hr class="sepBig"/>
+<div class="refhead">逐節查經<span class="refthemewrap">頁面變色 <span id="reftheme"></span></span></div>
+<details class="refbox" id="refbox" open="">
+<summary>▸ 撳一下展開／收起</summary>
+<div class="refbody">
+<div class="ntx">
+<h2 class="ntitle">使徒行傳 第28章13節</h2>
+<nav class="verse-nav"><a href="../../index.html">總目錄</a><a href="44_%E4%BD%BF%E5%BE%92%E8%A1%8C%E5%82%B3_Acts%20act_28_12_%E7%84%A1%E8%81%B2_%E8%87%A8%E6%A8%99.html">上一節</a><span>使徒行傳 第28章13節</span><a href="44_%E4%BD%BF%E5%BE%92%E8%A1%8C%E5%82%B3_Acts%20act_28_14_%E7%84%A1%E8%81%B2_%E8%87%A8%E6%A8%99.html">下一節</a></nav>
+<h2>一、經文。原文對照</h2>
+<p><strong>和合本（新標點）</strong></p>
+<p>又從那裏繞行，來到利基翁。過了一天，起了南風，第二天就來到部丟利。</p>
+<p><strong>WEB</strong></p>
+<p>From there we circled around and arrived at Rhegium. After one day, a south wind sprang up, and on the second day we came to Puteoli,</p>
+<p class="orig-ref">&lt; 使徒行傳 第28章13節 &gt;</p>
+<p><strong>原文直譯</strong></p>
+<p class="orig-gr">ὅθεν (hothen) περιελόντες (perielontes) κατηντήσαμεν (katēntēsamen) εἰς (eis) Ῥήγιον (Rhēgion) καὶ (kai) μετὰ (meta) μίαν (mian) ἡμέραν (hēmeran) ἐπιγενομένου (epigenomenou) νότου (notou) δευτεραῖοι (deuteraioi) ἤλθομεν (ēlthomen) εἰς (eis) Ποτιόλους· (Potiolous)</p>
+<blockquote>ὅθεν περιελόντες κατηντήσαμεν εἰς Ῥήγιον
+從那裏繞行，
+καὶ μετὰ μίαν ἡμέραν ἐπιγενομένου νότου
+來到利基翁；過了一天，
+δευτεραῖοι ἤλθομεν εἰς Ποτιόλους·
+起了南風，第二天就來到部丟利。</blockquote>
+<details class="fold" open><summary>詞表（含形態標記）</summary><div class="foldbody">
+<p class="orig-gr">ὅθεν (hothen) περιελόντες (perielontes) κατηντήσαμεν (katēntēsamen) εἰς (eis) Ῥήγιον (Rhēgion) καὶ (kai) μετὰ (meta) μίαν (mian) ἡμέραν (hēmeran) ἐπιγενομένου (epigenomenou) νότου (notou) δευτεραῖοι (deuteraioi) ἤλθομεν (ēlthomen) εἰς (eis) Ποτιόλους· (Potiolous)</p>
+<ul class="orig-zh-list"><li>源於、因而、從那裡</li><li>繞一圈、四處遊走</li><li>得到、來到、到達</li><li>後接直接受格，意思是「到、進入、為了」</li><li>專有名詞，地名：利基翁</li><li>並且、然後、和</li><li>後接直接受格時意思是「在...之後」</li><li>第一個、一個</li><li>天、日子、時間</li><li>發生</li><li>南風</li><li>隔天</li><li>來、去</li><li>後接直接受格，意思是「到、進入、為了」</li><li>專有名詞，地名：部丟利</li></ul>
+<div class="il-wrap">
+<div class="il">
+<span class="ilw"><a class="il-g snlink" href="#G03606">ὅθεν</a><span class="il-t">hothen</span><span class="il-z">源於、因而、從那裡</span><span class="il-e">from where</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G04014">περιελόντες</a><span class="il-t">perielontes</span><span class="il-z">繞一圈、四處遊走</span><span class="il-e">having taken off</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G02658">κατηντήσαμεν</a><span class="il-t">katēntēsamen</span><span class="il-z">得到、來到、到達</span><span class="il-e">we arrived</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G01519">εἰς</a><span class="il-t">eis</span><span class="il-z">後接直接受格，意思是「到、進入、為了」</span><span class="il-e">at</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G04484">Ῥήγιον</a><span class="il-t">Rhēgion</span><span class="il-z">專有名詞，地名：利基翁</span><span class="il-e">Rhegium</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G02532">καὶ</a><span class="il-t">kai</span><span class="il-z">並且、然後、和</span><span class="il-e">And</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G03326">μετὰ</a><span class="il-t">meta</span><span class="il-z">後接直接受格時意思是「在...之後」</span><span class="il-e">after</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G01520">μίαν</a><span class="il-t">mian</span><span class="il-z">第一個、一個</span><span class="il-e">one</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G02250">ἡμέραν</a><span class="il-t">hēmeran</span><span class="il-z">天、日子、時間</span><span class="il-e">day</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G01920">ἐπιγενομένου</a><span class="il-t">epigenomenou</span><span class="il-z">發生</span><span class="il-e">when was comong on</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G03558">νότου</a><span class="il-t">notou</span><span class="il-z">南風</span><span class="il-e">a south wind</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G01206">δευτεραῖοι</a><span class="il-t">deuteraioi</span><span class="il-z">隔天</span><span class="il-e">on the second day</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G02064">ἤλθομεν</a><span class="il-t">ēlthomen</span><span class="il-z">來、去</span><span class="il-e">we came</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G01519">εἰς</a><span class="il-t">eis</span><span class="il-z">後接直接受格，意思是「到、進入、為了」</span><span class="il-e">to</span></span>
+<span class="ilw"><a class="il-g snlink" href="#G04223">Ποτιόλους·</a><span class="il-t">Potiolous</span><span class="il-z">專有名詞，地名：部丟利</span><span class="il-e">Puteoli;</span></span>
+</div>
+</div>
+<ul class="wlist"><li><a class="snlink" href="#G03606">ὅθεν</a> (hothen)　from where　源於、因而、從那裡　<code>G3606=PREP</code></li><li><a class="snlink" href="#G04014">περιελόντες</a> (perielontes)　having taken off　繞一圈、四處遊走　<code>G4014=V-2AAP-NPM</code></li><li><a class="snlink" href="#G02658">κατηντήσαμεν</a> (katēntēsamen)　we arrived　得到、來到、到達　<code>G2658=V-AAI-1P</code></li><li><a class="snlink" href="#G01519">εἰς</a> (eis)　at　後接直接受格，意思是「到、進入、為了」　<code>G1519=PREP</code></li><li><a class="snlink" href="#G04484">Ῥήγιον</a> (Rhēgion)　Rhegium　專有名詞，地名：利基翁　<code>G4484=N-ASN-L</code></li><li><a class="snlink" href="#G02532">καὶ</a> (kai)　And　並且、然後、和　<code>G2532=CONJ</code></li><li><a class="snlink" href="#G03326">μετὰ</a> (meta)　after　後接直接受格時意思是「在...之後」　<code>G3326=PREP</code></li><li><a class="snlink" href="#G01520">μίαν</a> (mian)　one　第一個、一個　<code>G1520=A-ASF</code></li><li><a class="snlink" href="#G02250">ἡμέραν</a> (hēmeran)　day　天、日子、時間　<code>G2250=N-ASF</code></li><li><a class="snlink" href="#G01920">ἐπιγενομένου</a> (epigenomenou)　when was comong on　發生　<code>G1920=V-2ADP-GSM</code></li><li><a class="snlink" href="#G03558">νότου</a> (notou)　a south wind　南風　<code>G3558G=N-GSM</code></li><li><a class="snlink" href="#G01206">δευτεραῖοι</a> (deuteraioi)　on the second day　隔天　<code>G1206=A-NPM</code></li><li><a class="snlink" href="#G02064">ἤλθομεν</a> (ēlthomen)　we came　來、去　<code>G2064=V-2AAI-1P</code></li><li><a class="snlink" href="#G01519">εἰς</a> (eis)　to　後接直接受格，意思是「到、進入、為了」　<code>G1519=PREP</code></li><li><a class="snlink" href="#G04223">Ποτιόλους·</a> (Potiolous)　Puteoli;　專有名詞，地名：部丟利　<code>G4223=N-APM-L</code></li></ul></div></details>
+<h2>二、逐句剖析</h2>
+<div class="sem-h">1. <code>ὅθεν περιελόντες κατηντήσαμεν εἰς Ῥήγιον</code></div>
+<p><strong>又從那裏繞行，來到利基翁</strong></p>
+<p><code>ὅθεν</code>（從那裏，<a class="snlink" href="#G03606"><code class="sn">G03606</code></a>，主值 134、序數 41）承接敘拉古港。</p>
+<p>動詞 <code>περιελόντες</code>（源自 <code>περιαιρέω</code>，解纜起錨／迂迴繞行，<a class="snlink" href="#G04014"><code class="sn">G04014</code></a>，主值 1111、序數 103）寫出船隻因逆向側風採「之字形」搶風繞行，</p>
+<p>順利到達（<code>καταντάω</code>，到達，<a class="snlink" href="#G02658"><code class="sn">G02658</code></a>，主值 1473、序數 88）位於意大利最南端卡拉布里亞岸邊的 <code>Ῥήγιον</code>（利基翁，<a class="snlink" href="#G04484"><code class="sn">G04484</code></a>，主值 241、序數 64，新約獨見，今雷焦卡拉布里亞）。</p>
+<p>雙腳離意大利半島的陸地已經只有一步之遙。</p>
+<div class="sem-h">2. <code>καὶ μετὰ μίαν ἡμέραν ἐπιγενομένου νότου</code></div>
+<p><strong>過了一天，起了南風</strong></p>
+<p>只停留了短短 <code>εἷς</code>（一，<a class="snlink" href="#G01520"><code class="sn">G01520</code></a>，主值 215、序數 32）天（<code>ἡμέρα</code>，<a class="snlink" href="#G02250"><code class="sn">G02250</code></a>，主值 154、序數 42），合宜的 <code>νότος</code>（南風，<a class="snlink" href="#G03558"><code class="sn">G03558</code></a>，主值 690、序數 80）就及時出現吹起（<code>ἐπιγίνομαι</code>，忽然發生吹起，<a class="snlink" href="#G01920"><code class="sn">G01920</code></a>，主值 279、序數 92，新約獨見詞）。</p>
+<p>穿過以漩渦聞名的墨西拿海峽最怕北風頂頭，這陣恰到好處的南風彷彿是天父親手替使徒推了一把。</p>
+<div class="sem-h">3. <code>δευτεραῖοι ἤλθομεν εἰς Ποτιόλους</code></div>
+<p><strong>第二天就來到部丟利</strong></p>
+<p>形容詞 <code>δευτεραῖος</code>（第二天即抵達、隔天，<a class="snlink" href="#G01206"><code class="sn">G01206</code></a>，主值 1095、序數 113，新約獨見詞）描寫航速驚人。</p>
+<p>在順風助力下，大船兩天內飛馳了約三百三十公里，穩穩抵達那不勒斯灣北岸的重要商港部丟利（今波佐利），</p>
+<p>這裏正是埃及亞歷山大運糧船卸貨的帝國專用大港，距離羅馬城只剩約二百公里的陸路。</p>
+<p>船隻繞行至利基翁，隔天便遇上期盼已久的南風，短短兩天就順風抵達義大利重要商港部丟利。</p>
+<p>先前逆風狂吹的阻礙，如今化為推著船隻前行的順風，讓保羅一步步靠近夢寐以求的羅馬城。</p>
+<div class="sem-h">淺白總結</div>
+<p>船隻從敘拉古繞行北上抵達意大利南端的利基翁，僅等候一天便迎來合宜的南風，</p>
+<p>借著順風飛快航行，第二天便順利抵達羅馬帝國的運糧大港部丟利。</p>
+<hr/>
+<details class="fold"><summary>三、數值備考</summary><div class="foldbody"><div class="gcards"><div class="gcard"><div class="gcard-h"><span class="gw">ὅθεν</span><span class="gid">G03606</span></div><ul><li><b>主數值</b> 134</li><li><b>G_iso</b> 134</li><li><b>G序數</b> 41</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">περιαιρέω</span><span class="gid">G04014</span></div><ul><li><b>主數值</b> 1111</li><li><b>G_iso</b> 1111</li><li><b>G序數</b> 103</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">καταντάω</span><span class="gid">G02658</span></div><ul><li><b>主數值</b> 1473</li><li><b>G_iso</b> 1473</li><li><b>G序數</b> 88</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">εἰς</span><span class="gid">G01519</span></div><ul><li><b>主數值</b> 215</li><li><b>G_iso</b> 215</li><li><b>G序數</b> 32</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">Ῥήγιον</span><span class="gid">G04484</span></div><ul><li><b>主數值</b> 241</li><li><b>G_iso</b> 241</li><li><b>G序數</b> 64</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">καί</span><span class="gid">G02532</span></div><ul><li><b>主數值</b> 31</li><li><b>G_iso</b> 31</li><li><b>G序數</b> 20</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">μετά</span><span class="gid">G03326</span></div><ul><li><b>主數值</b> 346</li><li><b>G_iso</b> 346</li><li><b>G序數</b> 37</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">εἷς</span><span class="gid">G01520</span></div><ul><li><b>主數值</b> 215</li><li><b>G_iso</b> 215</li><li><b>G序數</b> 32</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">ἡμέρα</span><span class="gid">G02250</span></div><ul><li><b>主數值</b> 154</li><li><b>G_iso</b> 154</li><li><b>G序數</b> 42</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">ἐπιγίνομαι</span><span class="gid">G01920</span></div><ul><li><b>主數值</b> 279</li><li><b>G_iso</b> 279</li><li><b>G序數</b> 92</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">δευτεραῖος</span><span class="gid">G01206</span></div><ul><li><b>主數值</b> 1095</li><li><b>G_iso</b> 1095</li><li><b>G序數</b> 113</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">ἔρχομαι</span><span class="gid">G02064</span></div><ul><li><b>主數值</b> 826</li><li><b>G_iso</b> 826</li><li><b>G序數</b> 81</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">Ποτίολοι</span><span class="gid">G04223</span></div><ul><li><b>主數值</b> 640</li><li><b>G_iso</b> 640</li><li><b>G序數</b> 109</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">περιέρχομαι</span><span class="gid">G04022</span></div><ul><li><b>主數值</b> 1021</li><li><b>G_iso</b> 1021</li><li><b>G序數</b> 128</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">νότος</span><span class="gid">G03558</span></div><ul><li><b>主數值</b> 690</li><li><b>G_iso</b> 690</li><li><b>G序數</b> 80</li><li>語言：希臘文（lemma.value_status=ok）</li></ul></div></div></div></details>
+<h2>四、對照經文</h2>
+<div class="ntcallout"><div class="nticon">📖</div><div class="ntbody">
+<div class="sem-h">1. 對比去年秋天的欺騙南風：使徒行傳 27章13節</div>
+<ul class="sem-ul"><li>同樣是南風（<code>νότος</code>），在錯誤的季節是陷阱，在主預備的開春季節卻是蒙福的順風。</li></ul>
+<ul class="sem-ul"><li>經文記載：「這時，微微起了南風，他們以為得意，就起了錨，貼近 克里特行去。」</li></ul>
+<ul class="sem-ul"><li>時機對了、季節到了，同一陣南風便把人穩穩送進目的港口。</li></ul>
+<div class="sem-h">2. 部丟利港遇見弟兄的溫暖：使徒行傳 28章14節</div>
+<ul class="sem-ul"><li>剛剛平安踩上意大利土地，意想不到的弟兄情誼立刻在港口等著他們。</li></ul>
+<ul class="sem-ul"><li>和合本寫道：「在那裏遇見弟兄們，請我們與他們同住了七天。這樣，我們來到 羅馬。」</li></ul>
+<ul class="sem-ul"><li>歷經千山萬水，教會的溫暖早已在羅馬帝國的門戶敞開迎接。</li></ul>
+<div class="sem-h">3. 凡事都有定期與合適時候：傳道書 3章1節</div>
+<ul class="sem-ul"><li>去年秋天強行趕路招來十四天災難，如今開春順時而行卻兩天直抵大港。</li></ul>
+<ul class="sem-ul"><li>經文說：「凡事都有定期， 天下萬務都有定時。」</li></ul>
+<ul class="sem-ul"><li>順服　神的時間表，往往比人憑血氣硬拚走得更穩更快。</li></ul>
+</div></div>
+<h2>五、語意</h2>
+<div class="ntcallout"><div class="nticon">💧</div><div class="ntbody">
+<div class="sem-h">1. Peshat（經文直意與原文字典鑰匙）</div>
+<p>這節節奏明快輕盈，用三個新約獨見詞精準記下進入意大利本土的最後一段海路。</p>
+<p>三個原文字十分傳　神：</p>
+<ul class="sem-ul"><li><strong>利基翁（<code>Ῥήγιον</code>，<a class="snlink" href="#G04484"><code class="sn">G04484</code></a>）</strong>：新約獨見地名，位居墨西拿海峽南端，是北上意大利西岸的咽喉。</li></ul>
+<ul class="sem-ul"><li><strong>適時吹起（<code>ἐπιγίνομαι</code>，<a class="snlink" href="#G01920"><code class="sn">G01920</code></a>）</strong>：新約獨見動詞，形容南風恰好在等候僅一天後準時降臨。</li></ul>
+<ul class="sem-ul"><li><strong>隔天即達（<code>δευτεραῖος</code>，<a class="snlink" href="#G01206"><code class="sn">G01206</code></a>）</strong>：新約獨見形容詞，烘托出順風滿帆、一日千里的暢快感。</li></ul>
+<div class="sem-h">2. Remez（語法與詞形線索）</div>
+<p>對比第 27 章第 7 節的「一連多日，船行得慢，僅僅來到」與本節的「過了一天，起了南風，第二天就來到」，</p>
+<p>文字節奏本身就像海風一樣驟然加速。</p>
+<p>從利基翁到部丟利足足三百多公里，隔天就到，這在古羅馬帆船時代已是極速順風。</p>
+<p>若想細查 <code>ἐπιγίνομαι</code> 與 <code>δευτεραῖος</code> 的原典條目，可參閱文末附錄的原文字典。</p>
+<div class="sem-h">3. Derash（同詞跨經暗門）</div>
+<p><code>καταντάω</code>（到達）在腓立比書 3章11節與以弗所書 4章13節用來指「得以達到」復活與滿有基督長成的身量。</p>
+<p>保羅歷經無數次風浪與耽擱，如今終於「到達」意大利本土，海路正式圓滿結束，陸路直指帝國首都羅馬。</p>
+<div class="sem-h">4. Sod（全卷與聖經結構對折）</div>
+<p>部丟利港既是全羅馬帝國埃及糧船的主要卸貨口岸，也是繁華的多元文化商港。</p>
+<p>保羅踏上這座港口的石階時，漫長而驚險的地中海航程徹底結束，他一生夢寐以求的意大利土地終於實實在在踩在了腳下。</p>
+<div class="sem-h">5. Spirit（深意默想）</div>
+<p>很多時候我們在冬天裏焦急掙扎，覺得神國的進度怎麼這麼慢、處處遇逆風。</p>
+<p>但等到真正合宜的春天來到，　神只吹起一陣合時的南風，兩天走完的路，就勝過冬天裏苦撐十四天的掙扎。</p>
+<p>學會忍耐過冬，耐心等主吹起他預定的那陣順風，比甚麼盲目催逼都更有力量。</p>
+<div class="sem-h">常見問難回應</div>
+<p>問：本節「繞行」（<code>περιελόντες</code>）在古抄本中有異文 <code>περιελθόντες</code>（繞道航行），兩者差異會影響歷史理解嗎？帆船兩天航行三百多公里是否合乎常理？</p>
+<ul class="sem-ul"><li>答：[並呈] 抄本異文 <code>περιελόντες</code> 偏指解纜起錨，而 <code>περιελθόντες</code> 則描寫船隻遇側風採迂迴路線北上，學界各有支持，但兩者皆吻合從敘拉古前往利基翁的真實航務操作。</li><li>至於過了一天遇上南風，隔天便抵達約三百三十公里外的部丟利，按古羅馬順風糧船平均航速約五至六節計算，兩日直達完全符合地中海航海實況。</li></ul>
+</div></div>
+<h2>六、總意</h2>
+<p>第十三節節奏輕快明亮，記下保羅一行人踏入意大利本土前的最後一段海路。路加在此連用三個新約獨見字詞，精準勾勒出航程驟然加速的暢快：船隻從西西里島的敘拉古港解纜繞行北上，抵達位於意大利最南端、扼守墨西拿海峽咽喉的利基翁，只等候了短短一天，期盼已久的南風便適時吹起，托著這艘亞歷山大運糧大船順利穿過以急流漩渦聞名的海峽，第二天便穩穩駛進那不勒斯灣北岸的帝國商港部丟利。細讀這裏的風向，不禁令人想起去年深秋在克里特岸邊那陣誘使船長與水手冒險起錨、結果招來十四天狂風巨浪與海難的欺騙南風；相比之下，今日這陣開春後的南風顯得格外溫厚可靠。同樣是南風，在人憑血氣急於趕路的錯誤季節裏成了陷阱，在　神所預備的合宜時機裏，卻化作推著大船一日千里的順風。從先前一連多日船行遲緩、在怒海中苦撐求生，到如今兩天飛馳三百三十公里直抵距離羅馬城僅約兩百公里的運糧大港，海風的轉向悄悄印證了傳道書所言天下萬務皆有定時。人若在漫長冬天裏焦急掙扎、勉強催逼，往往徒勞無功；學會在主容許的停泊期裏安靜過冬、忍耐守候，待春天與合適的季節來到，　神只需吹起一陣合時的南風，就能把忠心的僕人穩妥送達他早已預定的港口。</p>
+<details class="fold"><summary>附錄：原文字典與出處</summary><div class="foldbody">
+<p class="subpage">本機中文原條保留；只有判定需補譯的條目，才按已審主庫加入中文補譯及英文原句。英文原文完整保留；已知來源缺項不猜填。</p>
+<details class="ntfold" id="G03606"><summary>G03606 — ὅθεν「源於」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G03606｜ὅθεν｜hóthen｜副詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 源於, 因而</li><li>1a) 指所起源的地方</li><li>1b) 指某事物的起源, 藉以, 故此</li><li>1c) 指因由, 原因, 何以, 因為</li></ul><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) from which, whence</li><li>1a) of the place from which</li><li>1b) of the source from which a thing is known, from which, whereby</li><li>1c) of the cause from which, for which reason, wherefore, on which account</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【3606】ὅθεν</li>
+<li>＜音譯＞ hóthen</li>
+<li>＜讀音＞ hoth'-en</li>
+<li>＜詞性＞ 副詞</li>
+<li>＜字源＞ [字源] from with the directive enclitic of source; from which place or source or cause (adverb or conjunction)</li>
+<li>＜欽定本用法＞ wherefore 4, from whence 3, whereupon 3, where 2, whence 1, from thence 1, whereby 1; 15</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>03606 ὅθεν 副詞 「 從那裡 ， 從何處 ， 由此 」。</div><div class="dict-h"><strong>一、</strong>指地方：ὅθ. ἐξῆλθον我「 所出 」來之處， 太12:44 路11:24 。</div><div class="dict-line">εἰς Ἀντιόχειαν ὅθεν ἦσαν παραδεδομένοι 往安提阿，從前眾人就是 在這地方 交託，⊙ 徒14:26 。</div><div class="dict-line">εἰς Συρακούσας… ὅθ. περιελθόντες κατηντήσαμεν到了敘拉古，我們又 從那裡 繞行來到… 徒28:12-13 。</div><div class="dict-line">有受牽引的情況－συνάγων ὅθ.（＝ἐκείθεν ὅπού）οὐ διεσκόρπισας 你沒有撒種的地方， 從那裡 要收聚， 太25:24,26 原文。</div><div class="dict-h"><strong>二、</strong>「 由此事實 」， 約一2:18 。</div><div class="dict-h"><strong>三、</strong>「 為此原因 」。</div><div class="dict-line">用於子句之始：「 所以 ， 因此 」， 太14:7 徒26:19 來2:17 3:1 7:25 8:3 9:18 11:19 （或是 從 … 中間 ）。</div><div class="dict-line">*</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] from with the directive enclitic of source;
+from which place or source or cause (adverb or conjunction)</li><li>1) from which, whence</li><li>1a) of the place from which</li><li>1b) of the source from which a thing is known, from which, whereby</li><li>1c) of the cause from which, for which reason, wherefore, on which account</li></ul></div>
+</div></details> <details class="ntfold" id="G04014"><summary>G04014 — περιαιρέω「(從某件東西) 拿走」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G04014｜περιαιρέω｜periairéō｜動詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) (從某件東西) 拿走, 移除</li><li>2) (廢除,消除) 除去, 移去</li></ul><div class="dict-restore"><p><strong>按英文補譯（完整沒刪，不是本機中文原條）</strong></p><ul class="dict-plain"><li>1) 除去包圍或遮蓋某物的東西。<span class="en-src">to take away that which surrounds or envelopes a thing</span></li><li>2a) 完全除去罪咎、徹底贖罪。<span class="en-src">the guilt of sin, to expiate perfectly</span></li></ul></div><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) to take away that which surrounds or envelopes a thing</li><li>2) metaph. to take away altogether or entirely</li><li>2a) the guilt of sin, to expiate perfectly</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【4014】περιαιρέω</li>
+<li>＜音譯＞ periairéō</li>
+<li>＜讀音＞ per-ee-ahee-reh'-o</li>
+<li>＜詞性＞ 動詞</li>
+<li>＜字源＞ [字源] from and (including its alternate); to remove all around, i.e. unveil, cast off (anchor); figuratively, to expiate</li>
+<li>＜欽定本用法＞ take away 3, take up 1; 4</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>04014 περιαιρέω 動詞 2不定式不定περιελεῖν，分詞περιελών；</div><div class="dict-line">不完被動3單περιῃρεῖτο。</div><div class="dict-h"><strong>一、</strong>字義：將附在某物上的東西除掉。</div><div class="dict-line">περιαιρεῖται τὸ κάλυμμα帕子就 除去 ， 林後3:16 （參 出34:34 ）。</div><div class="dict-line">τὰς ἀγκύρας περιελόντες 棄 錨， 徒27:40 。</div><div class="dict-line">在 徒28:13 περιελόντες的獨立用法是異版，但這解釋法不正確，甚至加上τὰς ἀγκύρας錨，也不通順。</div><div class="dict-h"><strong>二、</strong>「 除去 ， 挪開 」（ 出8:4,27 ）。</div><div class="dict-line">ἁμαρτίας 罪， 來10:11 （神除去罪的動作： 代上21:8 番3:11,15 ）。</div><div class="dict-line">被動περιῃρεῖτο ἐλπὶς πᾶσα指望都 絕 了（不完成動詞）， 徒27:20 。</div><div class="dict-line">*</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] from and (including its alternate);
+to remove all around, i.e. unveil, cast off (anchor); figuratively, to expiate</li><li>1) to take away that which surrounds or envelopes a thing</li><li>2) metaph. to take away altogether or entirely</li><li>2a) the guilt of sin, to expiate perfectly</li></ul></div>
+</div></details> <details class="ntfold" id="G02658"><summary>G02658 — καταντάω「來到」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G02658｜καταντάω｜katantáō｜動詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 來到, 到達</li><li>2) 完成, 得到</li></ul><div class="dict-restore"><p><strong>按英文補譯（完整沒刪，不是本機中文原條）</strong></p><ul class="dict-plain"><li>1a) 來到與另一地相對的地方。<span class="en-src">to come to a place over against, opposite another</span></li></ul></div><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) to come to, arrive</li><li>1a) to come to a place over against, opposite another</li><li>1b) metaph. to attain to a thing</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【2658】καταντάω</li>
+<li>＜音譯＞ katantáō</li>
+<li>＜讀音＞ kat-an-tah'-o</li>
+<li>＜詞性＞ 動詞</li>
+<li>＜字源＞ 源自 2596 和 473 的衍生字; TDNT - 3:623,419; 動詞</li>
+<li>＜欽定本用法＞ come 11, attain 2; 13</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>02658 καταντάω 動詞 1不定式κατήντησα；</div><div class="dict-line">完κατήντηκα 林前10:11 。</div><div class="dict-line">「 來 ， 到達 」。</div><div class="dict-h"><strong>一、</strong>字義，帶εἰς以及地點直接受格：εἰς Ἰκόνιον到以哥念， 徒13:51 異版。</div><div class="dict-line">εἰς Δέρβην到特庇， 徒16:1 。</div><div class="dict-line">參 徒18:19,24 21:7 25:13 27:12 28:13 。</div><div class="dict-line">ἄντικρυς Χίου基阿的對面， 徒20:15 。</div><div class="dict-h"><strong>二、</strong>喻意： A. 「 獲得結果 ， 達到目的 」：μέχρι καταντήσωμεν εἰς τ. ἑνότητα τ. πίστεως 直等到 我們…在真道上同歸於一， 弗4:13 。</div><div class="dict-line">亦帶εἴς τι， 徒26:7 腓3:11 。</div><div class="dict-line">B. 人並未要求某事，而某事卻臨到他（參 撒下3:29 ）。</div><div class="dict-line">用於神的道： ἢ εἰς ὑμᾶς μόνους κατήντησεν，豈是單 臨到 你們， 林前14:36 。</div><div class="dict-line">εἰς οὓς τὰ τέλη τῶν αἰώνων κατήντηκεν我們這些萬世之終局所 達到 的人，※ 林前10:11 ，參αἰών－ SG165 二B.末。</div><div class="dict-line">*</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] from and a derivative of ;
+to meet against, i.e. arrive at (literally or figuratively)</li><li>1) to come to, arrive</li><li>1a) to come to a place over against, opposite another</li><li>1b) metaph. to attain to a thing</li></ul></div>
+</div></details> <details class="ntfold" id="G01519"><summary>G01519 — εἰς「後加直接受格
+進去」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G01519｜εἰς｜eis｜介系詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 後加直接受格 進去, 去, 朝向, 為, 在....裡, 在...地方, 在...之上, 在旁邊 在附近, 在...當中, 對於, 逆於, 反對, 關於,</li><li>2) eis to + 不定詞 表目的, 有時亦指結果 Wigram 計算的次數是 1770 ,而非 1773.</li></ul><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) into, unto, to, towards, for, among Wigram's frequency count is 1770 not 1773.</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【1519】εἰς</li>
+<li>＜音譯＞ eis</li>
+<li>＜讀音＞ ice</li>
+<li>＜詞性＞ 介系詞</li>
+<li>＜字源＞ [字源] a primary preposition; to or into (indicating the point reached or entered), of place, time, or (figuratively) purpose (result, etc.); also in adverbial phrases</li>
+<li>＜欽定本用法＞ into 573, to 281, unto 207, for 140, in 138, on 58, toward 29, against 26, misc 321; 1773</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>01519 εἰς 介系詞 帶直接受格，表示進入某事物內部或接近其近鄰之方向。</div><div class="dict-h"><strong>一、</strong>指地點，「 進入 ， 往…去 ， 向著 ， 直到 ， 對著 ， 向…來 」。</div><div class="dict-line">A. 「 進入 ， 向著 ， 到 」。</div><div class="dict-b">• 1. 在行走或其他表示往某處運動之動詞後：在ἄγω, ἀκολουθέω, ἀναβαίνω, ἀνάγω, ἀναχωρέω, ἀνέρχομαι, ἄπειμι, ἀπέρχομαι, ἀποδημέω, ἀποπλέω, γίνομαι δεῦρο, διαβαίνω, διαπεράω, διασῴζω, διέρχομαι, διώκω, εἰσάγω, εἴσειμι, εἰσερχομαι, εἰσπορεύομαι, ἐκπηδάω, ἐκπλέω, ἐκπορεύομαι, ἐμβαίνω, ἐνδύνω, ἐξέρχομαι, ἐπανάγω, ἐπιβαίνω, ἐπιστρέφω, ἔρχομαι, εὐθυδρομέω, ἤκω, καθίζω, καταβαίνω, κατάγομαι, καταντάω, καταπλέω, καταφεύγω, κατέρχομαι, μεταβαίνω, ὁρμάω, παραβάλλω, παραγίνομαι, πέτομαι, πλέω, πορείαν, ποιοῦμαι, πορεύομαι, προάγω, συμβάλλω, συνάγομαι, συναναβαίνω, συνέρχομαι, ὑπάγω, ὑποστρέφω, ὑποχωρέω, φεύγω, χωρέω等之後，各見該字。</div><div class="dict-line">後接名詞，表示抵達之處－εἰς τὴν πόλιν 進 城 去 ， 太26:18 等；</div><div class="dict-line">εἰς τὸν οἶκον 進 屋 去 ， 太9:7 ；</div><div class="dict-line">會堂， 徒17:10 ；</div><div class="dict-line">船， 太8:23 約6:17 ；</div><div class="dict-line">世上， 約1:9 ；</div><div class="dict-line">天上， 路2:15 ；</div><div class="dict-line">無底坑， 路8:31 。</div><div class="dict-line">φεύγειν εἰς τὰ ὅρη逃 到 山上， 可13:14 ；</div><div class="dict-line">εἰς τ. ναόν 進入 殿， 帖後2:4 ；</div><div class="dict-line">εἰς (τὸ) μέσον：ἔστη εἰς τὸ μέσον他（來且） 走到 當中， 約20:19,26 ；</div><div class="dict-line">參 可14:60 路6:8 ，或ἔγειρε εἰς τὸ μ.起來站 到 當中去， 可3:3 。</div><div class="dict-line">帶地方及國家名字，到士班雅（西班牙）， 羅15:23,28 。</div><div class="dict-line">εἰς Ἰερουσαλήμ 到 耶路撒冷， 羅15:25 節等。</div><div class="dict-line">也作 在…上 ：εἰς (τὰς) ὁδούς 在 路 上 ， 路14:23 太10:5,10 可6:8 10:17 。</div><div class="dict-line">εἰς ἀγρόν 到 鄉下， 可16:12 。</div><div class="dict-line">具另一意義：ἀναβαίνει εἰς τὸ ὄρος 上了 山， 可3:13 太15:29 。</div><div class="dict-b">• 2. 在差遣，移動等動詞之後，表導致行動，或包括身體之動作：「 到 ， 入 ， 在…中 」。</div><div class="dict-line">即在ἀπολύω, ἀποστέλλω, βάλλω, βαπτίζω, δίδωμι, ἐγκεντρίζω, ἐκβάλλω, ἐκπέμπω, ἐκχέω, ἐμβάπτω, ἐξαποστέλλω, καθίημι, μεταπέμομαι, παρακύπτω, πέμπω, χαλάω之後；</div><div class="dict-line">各見該字。</div><div class="dict-line">ἐμπίπτειν εἰς τοὺς λῃστάς 落 在 強盜手 中 ， 路10:36 。</div><div class="dict-line">εἰς τὰς ἀκάνθας 在 荊棘 裡 ， 可4:7 ；</div><div class="dict-line">εἰς τ. λαόν 在 民 間 ， 徒4:17 等，其翻譯必須根據相關動詞而定。</div><div class="dict-b">• 3. δέχεσθαι εἰς τὰς ἀγκάλας用手接過他來， 路2:28 。</div><div class="dict-line">B. 「 將近… ， 往…去 ， 到 」εἰς (τὴν) θάλασσαν 到 海（邊）， 可7:31 3:7 異版; 太17:27 。</div><div class="dict-line">εἰς πόλιν 到了 城（旁）， 約4:5 （參 約4:28 節）。</div><div class="dict-line">εἰς τό μνημεῖον 到 墳墓（旁）， 約11:31,38 20:1,3,4 （參6節）。</div><div class="dict-line">ἐγγίζειν εἰς 將近 ， 太21:1 可11:1 路18:35 19:29 。</div><div class="dict-line">εἰς τοὺς φραγμούς 到 籬笆 那裡 ， 路14:23 。</div><div class="dict-line">κλίνειν τὸ πρόσωπον εἰς τ. γῆν 到 （向）地上， 路24:5 。</div><div class="dict-line">C. 由「接近」變為「實際觸及」： 在…上 。</div><div class="dict-line">指擊打－τύπτειν εἰς τ. κεφαλήν 打他的頭， 太27:30 。</div><div class="dict-line">ῥαπίζειν εἰς τὴν σιαγόνα 打 臉頰， 太5:39 。</div><div class="dict-line">εἰς τ. ὄμματα 到 眼睛上， 可8:23 ；</div><div class="dict-line">εἰς τ. ὁδόν 在 路上， 可11:8 ；</div><div class="dict-line">ἀναπίπτειν εἰς τ. ἔσχατον τόπον 坐 在 末位 上 ， 路14:10 ；</div><div class="dict-line">參 路14:8 節。</div><div class="dict-line">εἰς τὴν χεῖρα, τοὺς πόδας 在 他指頭 上 ， 在 他腳 上 ， 路15:22 。</div><div class="dict-line">D. 亦可單指往某對象之方向：</div><div class="dict-b">• 1. 帶「看」之動詞：ἀναβλέπειν εἴς τι 往上望 …， 可6:41 路9:16 徒22:13 ；</div><div class="dict-line">參ἀτενίζω, βλέπω, ἐμβλέπω, ἐπαίρειν τοὺς ὀφθαλμοὺς εἴς tina 舉目看著 某人， 路6:20 。</div><div class="dict-b">• 2. 在「說，教導，宣揚，傳講」等動詞之後λαλεῖν εἰς τ. κόσμον傳 給 世人， 約8:26 。</div><div class="dict-line">τὸ εὐαγγέλιον εἰς ὄλον τ. κόσμον 在 普天下傳福音， 可14:9 。</div><div class="dict-line">或εἰς πάντα τὰ ἔθνη 可13:10 路24:47 。</div><div class="dict-line">εἰς ὑμᾶς給你們， 帖前2:9 。</div><div class="dict-line">εὐαγγελίζεσθαι εἴς τινα將福音傳 到 某處， 林後10:16 彼前1:25 ；</div><div class="dict-line">或γνωρίζειν顯明， 羅16:26 。</div><div class="dict-line">ἀπαγγέλλειν τι εἴς τινα將某事傳給某人， 可5:14 路8:34 。</div><div class="dict-line">διαμαρτύρεσθαι εἰς Ἰερουσαλήμ, μαρτυρεῖν εἰς Ῥώμην 在 耶路撒冷，羅馬作見證， 徒23:11 。</div><div class="dict-line">在這些及類似的例子中，εἰς之意義近於ἐν，可互換；</div><div class="dict-line">見九。</div><div class="dict-b">• 3. βαπτίζεσθαι εἰς τὸν Ἰορδάνην 在 約但河受洗， 可1:9 及νίπτεσθαι εἰς τὴν κολυμβήθραν 在 池子裡洗， 約9:7 ，此看似εἰς和ἐν的互換用法，實有「進入」的意味。</div><div class="dict-h"><strong>二、</strong>用於時間： A. 確切時刻：</div><div class="dict-b">• 1. 指延續到某事之時：εἰς τέλος 到 底， 太10:22 24:13 可13:13 。</div><div class="dict-line">εἰς ἐκείνην τὴν ἡμέραν 直到 那日， 提後1:12 。</div><div class="dict-line">εἰς ἡμέραν Χριστοῦ 直到 基督的日子， 腓1:10 。</div><div class="dict-line">εἰς Χριστόν 引到 基督， 加3:24 。</div><div class="dict-b">• 2. 對 或 在 某事發生之時：μεριμνᾶν εἰς τὴν αὔριον 為 明天憂慮， 太6:34 ；</div><div class="dict-line">εἰς τὸ μέλλον 預備 將來， 提前6:19 。</div><div class="dict-line">εἰς τὸ μεταξύ σάββατον， 在 下安息日， 徒13:42 。</div><div class="dict-line">εἰς ἡμέραν 在 …日子， 腓2:16 ;參 弗4:30 啟9:15 。</div><div class="dict-b">• 3. 在某事完成之時：εἰς τὸν καιρὸν αὐτῶν 直到 它們成就的時候， 路1:20 ；</div><div class="dict-line">εἰς τὸ μέλλον 在 將來， 路13:9 。</div><div class="dict-line">εἰς τέλος最後， 路18:5 。</div><div class="dict-line">εἰς τὸ πάλιν＝πάλιν再次， 林後13:2 。</div><div class="dict-line">B. 標示所持續之時間：「 達…之久 ， 到…將來某時刻之久 ， 經過…之久 」。</div><div class="dict-line">εἰς ἔτη πολλά 作 多年， 路12:19 。</div><div class="dict-line">εἰς τὸν αἰῶνα, εἰς τούς αἰῶνας（αἰών－ SG165 一B.） 到 永遠， 太21:19 可3:29 11:14 路1:33 約8:35 多處。</div><div class="dict-line">εἰς ἡμέραν αἰῶνος 直到 永遠之日， 彼後3:18 。</div><div class="dict-line">εἰς γενεὰς καὶ γενεὰς 直到 世世代代， 路1:50 。</div><div class="dict-line">εἰς τὸ διηνεκές永遠， 來7:3 10:1,12,14 。</div><div class="dict-h"><strong>三、</strong>除用於表示地點及時間外，亦可用來標示程度：εἰς τέλος 「 完全 ， 充分 ， 絕對 」（見τέλος－ SG5056 一D.</div><div class="dict-b">• 3.） 帖前2:16 。</div><div class="dict-line">約13:1 εἰς τέλος之意義包含了「 到底 」（見二A.</div><div class="dict-b">• 1.）及「 完全 」的雙重意義， 到 完全（成）之時。</div><div class="dict-line">εἰς τὰ ἄμετρα 到 界限， 林後10:13,15 。</div><div class="dict-line">或εἰς περισσείαν 林後10:15 。</div><div class="dict-line">εἰς ὑπερβολὴν 極度， 林後4:17 。</div><div class="dict-line">εἰς τὸ παντελές（見 SG3838 ）全然， 路13:11 來7:25 。</div><div class="dict-h"><strong>四、</strong>指出目標： A. 當此目標是一種狀況時，與表示「去，來，引導」等意思之動詞的同用，指喻：ἀπέρχεσθαι εἰς κόλασιν αἰώνιον 往 永刑裡去， 太25:46 。</div><div class="dict-line">εἰσφέρειν εἰς πειρασμόν 進入 試探， 太6:13 。</div><div class="dict-line">πορεύεσθαι εἰς θάνατον 受 死， 路22:33 。</div><div class="dict-line">ὑπάγειν εἰς ἀπώλειαν 歸於 沉淪， 啟17:8,11 。</div><div class="dict-line">βάλλειν εἰς θλῖψιν 丟 在 大苦難 中 ， 啟2:22 。</div><div class="dict-line">παραδιδόναι εἰς θλῖψιν陷 在 患難 裡 ， 太24:9 ；</div><div class="dict-line">參 林後4:11 路24:20 。</div><div class="dict-line">συγκλείειν εἰς ἀπείθειαν圈 在 不順服 之中 ， 羅11:32 。</div><div class="dict-line">ἐμπίπτειν εἰς κρίμα 落 在 審判 中 ， 提前3:6,7 ；</div><div class="dict-line">參 提前6:9 。</div><div class="dict-line">μετατίθεσθαι εἰς 轉去從…， 加1:6 。</div><div class="dict-line">ἄγειν εἰς μετάνοιαν 領 到 悔改， 羅2:4 ；</div><div class="dict-line">參 來2:10 。</div><div class="dict-line">αἰχμαλωτίζειν εἰς ὑπακοήν奪回 以致 順服， 林後10:5 。</div><div class="dict-line">ἀνακαινίζειν εἰς μετάνοιαν從新 而 悔改， 來6:6 ；</div><div class="dict-line">參 來2:10 。</div><div class="dict-line">相類似ἀπάγω, ἀποβαίνω, εἰσέρχομαι, εἰσφέρω, ἐκβάλλω, ἐλευθερόω, ἐπιστρέφω, κατευθύνω, μεταβαίνω, ὁδηγέω等；</div><div class="dict-line">各見該字項。</div><div class="dict-line">B. 與表示「改變，改換」之動詞合用： στρέφειν（ 斯4:17 異版）－μεταστρέφειν τι εἴς τι 某物改變 為 某物， 啟11:6 徒2:20 （ 珥3:4 ）; 雅4:9 。</div><div class="dict-line">μεταλλάσσειν 羅1:26 。</div><div class="dict-line">或μετασχηματίζεσθαι（見 SG3345 ） 林後11:13,14 。</div><div class="dict-line">C. 具有敵對或友好之意義：</div><div class="dict-b">• 1. 敵對之意義：ἁμαρτάνειν εἴς τινα 得罪… ， 路15:18,21 。</div><div class="dict-line">βλασφημεῖν εἴς τινα 褻瀆某人 （原為罵某人）， 可3:29 路12:10 22:65 ；</div><div class="dict-line">θαρρεῖν εἴς τινα 向 某人勇敢， 林後10:1 。</div><div class="dict-line">ψεύδεσθαι εἴς τινα 對 某人說謊， 西3:9 。</div><div class="dict-line">亦帶名詞及形容詞， 徒6:11 23:30 羅8:7 。</div><div class="dict-b">• 2. 友好之意義：μακροθυμεῖν寬容， 彼後3:9 。</div><div class="dict-line">τὸ αὐτὸ φρονεῖν同心， 羅12:16 。</div><div class="dict-line">另有πιστεύειν εἴς τινα 「 信靠 （ 信任 ）」或「 相信某人 」， 太18:6 可9:42 及多處（見πιστεύω－ SG4100 ）。</div><div class="dict-line">也用於名詞之旁－ἀγάπη 愛， 羅5:8 林後2:4,8 西1:4 帖前3:12 。</div><div class="dict-line">διακονία捐項， 羅15:31 林後8:4 。</div><div class="dict-line">ἐλπίς盼望， 徒24:15 。</div><div class="dict-line">κοινωνία交通， 腓1:5 。</div><div class="dict-line">πεποίθησις 熱心， 林後8:22 。</div><div class="dict-line">μέγεθος 浩大， 弗1:19 。</div><div class="dict-line">πίστις信心， 徒20:21 24:24 26:18 西2:5 ；</div><div class="dict-line">及形容詞φιλόξενος款待的， 彼前4:9 。</div><div class="dict-line">χρηστός恩慈的， 弗4:32 。</div><div class="dict-line">D. 敘述職份，功用及目標：「 為… ， 作… 」。</div><div class="dict-line">αἱρέομαι εἴς τι揀選 以達成 某事， 帖後2:13 或ἀφορίζω 羅1:1 徒13:2 。</div><div class="dict-line">προγράφω寫， 羅15:4 猶1:4 。</div><div class="dict-line">ἀποστέλλω差遣， 來1:14 。</div><div class="dict-line">或πέμπω， 腓4:16 帖前3:2,5 。</div><div class="dict-line">ποιῶ τι εἰς作某事 為了… ， 林前10:31 11:24 。</div><div class="dict-line">參κεῖμαι, προορίζω, τάσσω, τίθημι。</div><div class="dict-line">εἰμὶ εἴς τι 是為… （見εἰμί－ SG1510 丙二） 林前14:22 ；</div><div class="dict-line">致於 敗壞， 西2:22 ；</div><div class="dict-line">要證明， 雅5:3 。</div><div class="dict-line">與一名詞併用－σκεῦος εἰς τιμήν, ἀτιμίαν 器皿 作 貴重之用，或作卑賤之用， 羅9:21 ;參22,23節; 提後2:20,21 ；</div><div class="dict-line">φύλλα τοῦ ξύλου εἰς θεραπείαν 樹上的葉子乃 為 醫治， 啟22:2 。</div><div class="dict-line">φῶς εἰς ἀποκάλυψιν光 作為 照亮…（啟示） 路2:32 。</div><div class="dict-line">θεράπων εἰς μαρτύριον τῶν λαληθησομένων為僕人… 為 要見證將來必傳說的事， 來3:5 。</div><div class="dict-line">帶人稱直接受格－ἡ εἰς ὑμᾶς χάρις預定要你們 得 的恩典， 彼前1:10 。</div><div class="dict-line">διδόναι εἴς τι 付款買了… ，付田價， 太27:10 。</div><div class="dict-line">E. 行動或狀況的結果：「 成為 ， 以致 」。</div><div class="dict-line">αὐξάνειν εἰς ναόν 成為 聖殿， 弗2:21 。</div><div class="dict-line">πληροῦσθαι εἴς τι 被充滿 得著 某事， 弗3:19 。</div><div class="dict-line">λυπηθῆναι εἰς μετάνοιαν 憂愁 以致 生出懊悔來， 林後7:9 。</div><div class="dict-line">指祈禱ἀναβαίνειν εἰς μνημόσυνον 達到 而蒙 紀念， 徒10:4 。</div><div class="dict-line">ὀμολογεῖν εἰς σωτηρίαν承認 以至 得救＝就可以得到救恩， 羅10:10 ；</div><div class="dict-line">參 羅1:16 彼前2:2 ；</div><div class="dict-line">εἰς ἔπαινον κτλ. 得著 讚美…等， 彼前1:7 ；</div><div class="dict-line">εἰς βοήθειαν 為要作 幫助（ 代上12:17 ） 來4:16 ;參 來10:39 啟13:3 羅6:16 8:15 13:4,14 林前11:34 林後2:16 等；</div><div class="dict-line">εἰς κενόν 歸於 徒然（見κενός－ SG2756 二A.</div><div class="dict-b">• 2.） 林後6:1 加2:2 腓2:16 帖前3:5 。</div><div class="dict-line">σχίζειν εἰς δύο 裂成 兩半， 太27:51 可15:38 （ 撒上15:29 ）。</div><div class="dict-line">帶實名詞之不定詞： 以致 。</div><div class="dict-line">羅1:20 3:26 4:18 6:12 7:4 帖前3:13 帖後2:10,11 來11:3 等。</div><div class="dict-line">F. 標示目的：「 為了 ， 為要 」。</div><div class="dict-line">εἰς ἄγραν 為要 打（魚）， 路5:4 。</div><div class="dict-line">εἰς ἀπάντησιν, συνάντησιν, ὑπάντησίν τινι（見該字）「 出來 」，為「 迎見某人 」，「 迎向某人 」， 太8:34 25:1 約12:13 。</div><div class="dict-line">εἰς μαρτύριον αὐτοῖς對他們 作 見證（即證據）， 太8:4 10:18 24:14 等。</div><div class="dict-line">εἰς ἄφεσιν ἁμαρτιῶν 使 罪 得 赦， 太26:28 ;參 可1:4 路3:3 徒2:38 。</div><div class="dict-line">εἰς μνημόσυνόν τινος 作個 紀念（為紀念某人）， 太26:13 可14:9 ;參 路22:19 等；</div><div class="dict-line">εἰς ὅ為…目的， 西1:29 ;但 帖後1:11 指「 因此 ， 有關於 ， 顧及 」。</div><div class="dict-line">εἰς τί 為 何？ 太14:31 可14:4 15:34 。</div><div class="dict-line">εἰς τοῦτο 為此理由 或 目的 ， 可1:38 路4:43 約18:37 徒9:21 26:16 羅9:17 14:9 林後2:9 約一3:8 。</div><div class="dict-line">εἰς αὐτὸ τοῦτο正 為 此， 林後5:5 弗6:22 西4:8 。</div><div class="dict-line">帶實名詞和不定詞－ 為要 （七十士常見；</div><div class="dict-line">否定μή： 為了不 ） 太20:19 26:2 27:31 可14:55及多處 。</div><div class="dict-line">εἰς ὁδόν 為 行路， 可6:8 。</div><div class="dict-line">G. 代替間接受格，特別是利益間接受格，但也指一般的「 對… ， 為… 」。</div><div class="dict-line">εἰς πάντα τ. λαόν 為 這所有百姓， 路9:13 ;參 約三1:5 。</div><div class="dict-line">εἰς ἡμᾶς 向 我們， 弗1:19 ;參 西1:25 帖前4:10 羅10:12 。</div><div class="dict-line">χρείαν ἔχειν εἰς τ. ἑορτήν 為 過節而有需要， 約13:29 原文;參 可8:19,20 加2:8 帖前2:9 5:15 ；</div><div class="dict-line">等，εἰς通常喜歡用來指明受款者， 林前16:1 林後8:4 9:1,13 羅15:26 徒24:17 。</div><div class="dict-line">εἰς λόγον τινός 歸在 …的帳上， 腓4:15 ；</div><div class="dict-line">參17節。</div><div class="dict-line">εἰς Χριστόν 門1:6 ，可能指 為 基督的榮耀。</div><div class="dict-line">H. 可代替所有格：τὰ εἰς Χριστὸν παθήματα 關於 基督受苦的事， 彼前1:11 （意四C.</div><div class="dict-b">• 2.亦可能）。</div><div class="dict-h"><strong>五、</strong>標示和人或事物的關係：「 對… ， 顧及… ， 關於… 」。</div><div class="dict-line">εὔθετος εἴς τι對…合適， 路14:35 。</div><div class="dict-line">關於此尚有εὔχρηστος 提後4:11 。</div><div class="dict-line">ἡτοιμασμένος 預備… ， 提後2:21 。</div><div class="dict-line">εὐκαιρέω εἴς τι有工夫 做 某事， 徒17:21 。</div><div class="dict-line">ἱκανόω能， 西1:12 。</div><div class="dict-line">或ἰσχύω 太5:13 。</div><div class="dict-line">或περισσεύω 林後9:8 。</div><div class="dict-line">συνεργέω互相效力， 羅8:28 。</div><div class="dict-line">在動詞ἀπορέομαι, διακρίνομαι, καυχάομαι, παρρησίαν ἔχω之後，各見該字。</div><div class="dict-line">在形容詞ἄκαρπος, ἀκέραιος, βραδύς, σοφός, συνεργός, ὑπήκοος, φρόνιμος之後，各見該字。</div><div class="dict-line">帶人稱直接受格－ἀσθενεῖν εἴς τινα 對（某人）軟弱， 林後13:3 。</div><div class="dict-line">εὐδοκεῖν 彼後1:17 。</div><div class="dict-line">λέγειν εἴς τινα 指著… 說， 徒2:25 。</div><div class="dict-line">δέχομαί τινα εἰς ὄνομά τινος 因為 某人的名接待某人， 太10:41,42 ；</div><div class="dict-line">見ὄνομα－ SG3686 乙。</div><div class="dict-h"><strong>六、</strong>εἰς之其他用法： A. 「 因著… 」：μετανοεῖν εἰς τὸ κήρυγμα 因著… 所傳的悔改， 太12:41 路11:32 ;參 羅4:20 ， 太3:11 或亦為此意。</div><div class="dict-line">B. ὀμνύναι εἴς τι 指著… 起誓， 太5:35 。</div><div class="dict-line">C. 帶數目字：εἰς為分配詞「倍」之意， 可4:8 。</div><div class="dict-line">D. 關於βαπτίζω εἰς見βαπτίζω－ SG907 二B.</div><div class="dict-b">• 2.。</div><div class="dict-line">E. μένειν εἰς存 到 ， 約6:27 或為此意。</div><div class="dict-h"><strong>七、</strong>用於簡潔說法中：σῴζειν εἰς救… 進 …， 提後4:18 。</div><div class="dict-line">或διασώζειν 彼前3:20 （參 創19:19 ）。</div><div class="dict-line">μισθοῦσθαι ἐργάτας εἰς τ. ἀμπελῶνα僱人 進 葡萄園作工， 太20:1 。</div><div class="dict-line">ἐλευθεροῦσθαι εἰς 脫離 … 入 …， 羅8:21 。</div><div class="dict-line">ἀποδιδόναι τινὰ εἰς Αἴγυπτον 把某人賣 到 埃及， 徒7:9 （參 創37:28 ）。</div><div class="dict-line">ἔνοχος εἰς τ. γέενναν 難免 入 地獄， 太5:22 ;參 太10:9 可6:8 約20:7 。</div><div class="dict-h"><strong>八、</strong>由於閃語影響，述語主格及述語直接受格有時以εἰς帶直接受格代之，這種用法加強了希臘文用法的方向性。</div><div class="dict-line">A. 述語主格：</div><div class="dict-b">• 1. 帶γίνεσθαι成為， 太21:42 （ 詩118:22 ）。</div><div class="dict-line">ἐγένετο εἰς δένδρον 長大 成 樹， 路13:19 ;參 約16:20 徒5:36 啟8:11 16:19 。</div><div class="dict-b">• 2. 帶εἶναι： 太19:5 （ 創2:24 ）; 路3:5 （ 賽40:4 ）; 林後6:18 來1:5 8:10 （此三處皆引自舊約）。</div><div class="dict-line">非引自舊約者： 約一5:8 。</div><div class="dict-b">• 3. λογίζεσθαι εἰς 算為 無物， 羅4:3 （ 創15:6 ）;參 羅2:26 9:8 。</div><div class="dict-line">λ. εἰς οὐθέν 算為 無物（ 賽40:17 ），※ 徒19:27 。</div><div class="dict-line">B. 述語直接受格：ἐγείρειν τινὰ εἰς βασιλέα興起某人 作 王， 徒13:22 （參 撒上13:14 ）。</div><div class="dict-line">ἀνατρέφεσθαί τινα εἰς υἱόν 養某人 為 兒子， 徒7:21 （參 出2:10 ）。</div><div class="dict-line">τέθεικά σε εἰς φῶς ἐθνῶν我已經立你 作 外邦人的光， 徒13:47 （參 賽49:6 ）。</div><div class="dict-line">參 太21:46 。</div><div class="dict-h"><strong>九、</strong>εἰς常用於本應出現ἐν之處： A. 指地方：εἰς τ. κοίτην εἶναι 在 床上， 路11:7 。</div><div class="dict-line">εἰς τὴν οἰκίαν 在 家裡， 可10:10 。</div><div class="dict-line">οἱ εἰς τ. οἶκόν μου (ὄντες) 我家 裡 的人， 路9:61 。</div><div class="dict-line">οἱ εἰς μακρὰν 在 遠方的人，(ὄντες) 徒2:39 。</div><div class="dict-line">καθημένου εἰς τὸ ὄρος 在 山 上 坐著， 可13:3 。</div><div class="dict-line">ὁ εἰς τὸν ἀγρὸν (ὤν) 在 田 裡 的人， 可13:16 。</div><div class="dict-line">γίνεσθαι εἰς τὴν Καφαρναούμ 於 迦百農所發生的事（神蹟）， 路4:23 。</div><div class="dict-line">εἰς συναγωγὰς δαρήσεσθε 在 會堂 裡 受鞭打， 可13:9 。</div><div class="dict-line">εὐρέθη εἰς Ἄζωτον 在 亞鎖都遇見， 徒8:40 （參 斯1:5 τοῖς ἔθνεσιν τοῖς εὑρεθεῖσιν εἰς τ. πόλιν；</div><div class="dict-line">所見 於 城 中 的各族人， 創37:17 異版）。</div><div class="dict-line">ἀποθανεῖν εἰς Ἰερ.放 在 耶路撒冷， 徒21:13 。</div><div class="dict-line">或κατοικεῖν εἰς Ἰερ. 徒2:5 ;參 太2:23 4:13 徒7:4 來11:9 （參 民35:33 代下19:4 ）。</div><div class="dict-line">χάριν, εἰς ἥν ἑστήκατε你們所站立得住的恩， 彼前5:12 異版。</div><div class="dict-line">ὁ ὢν εἰς τ. κόλπον τ. πατρός 在 父懷 裡 的， 約1:18 。</div><div class="dict-line">（末二處之εἰς亦可指「 朝向 」）。</div><div class="dict-line">B. 喻意，是表媒介或方法的副詞用法：εἰς διαταγὰς ἀγγέλων天使所傳的， 徒7:53 （＝ἐν διαταγαῖς）。</div><div class="dict-line">類似者－ὕπαγε εἰς εἰρήνην 平平安安的回去（ 撒上1:17 ）， 可5:34 路7:50 8:48 （ἐν εἰρήνῃ）。</div><div class="dict-line"></p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] a primary preposition;
+to or into (indicating the point reached or entered), of place, time, or (figuratively) purpose (result, etc.); also in adverbial phrases</li><li>1) into, unto, to, towards, for, among Wigram's frequency count is 1770 not 1773.</li></ul></div>
+</div></details> <details class="ntfold" id="G04484"><summary>G04484 — Ῥήγιον「位於卡拉布里亞 (Bruttian)海岸邊」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G04484｜Ῥήγιον｜Rhḗgion｜專有名詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 位於卡拉布里亞 (Bruttian)海岸邊, 墨西拿 (Messina)海峽的南入口處, 一個義大利小鎮 ( 徒 28:13 )</li></ul><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) an Italian town situated on the Bruttian coast, just at the southern entrance of the Straits of Messina</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【4484】Ῥήγιον</li>
+<li>＜音譯＞ Rhḗgion</li>
+<li>＜讀音＞ hrayg'-ee-on</li>
+<li>＜詞性＞ 專有名詞</li>
+<li>＜字源＞ 源自拉丁文; 專有地名</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>04484 Ῥήγιον, ου, τό 名詞 「 利基翁 」。</div><div class="dict-line">在布魯田的一個城巿和海岬，在義大利的前端，與西西里的米西拿相對， 徒28:13 。</div><div class="dict-line">*</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] of Latin origin;
+Rhegium, a place in Italy</li><li>1) an Italian town situated on the Bruttian coast, just at the southern entrance of the Straits of Messina</li></ul></div>
+</div></details> <details class="ntfold" id="G02532"><summary>G02532 — καί「和」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G02532｜καί｜kaí｜連接詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 和, 並且, 即使, 事實上, 但是, 也, 甚至於</li></ul><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) and, also, even, indeed, but</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【2532】καί</li>
+<li>＜音譯＞ kaí</li>
+<li>＜讀音＞ kahee</li>
+<li>＜詞性＞ 連接詞</li>
+<li>＜字源＞ [字源] apparently, a primary particle, having a copulative and sometimes also a cumulative force; and, also, even, so then, too, etc.; often used in connection (or composition) with other particles or small words</li>
+<li>＜欽定本用法＞ and 8182, also 515, even 108, both 43, then 20, so 18, likewise 13, not tr. 354, misc 46, vr and 1; 9280</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>02532 καί 連接詞 是新約所有希臘文中最常出現的質詞；</div><div class="dict-line">它不僅比希臘文的其它文獻用得更普遍，而且常帶不同的意思，或情況，故它對新約的風格提供了不少特殊的色彩。</div><div class="dict-line">甲、連接詞：「 和 」。</div><div class="dict-line">用以：</div><div class="dict-h"><strong>一、</strong>連接單字： A. 一般用法：Ἰάκωβος καὶ Ἰωσὴφ καὶ Σίμων καὶ Ἰούδας雅各，約瑟，西門 和 猶太，⊙ 太13:55 。</div><div class="dict-line">χρυσὸν καὶ λίβανον καὶ σμύρναν黃金，乳香 和 沒藥， 太2:11 。</div><div class="dict-line">ἡ ἐντολὴ ἁγία καὶ δικαία καὶ ἀγαθή 誡命也是聖潔的，公義 和 良善的，⊙ 羅7:12 。</div><div class="dict-line">πολυμερῶς καὶ πολυτρόπως多次 和 多方， 來1:1 。</div><div class="dict-line">ὁ θεὸς καὶ Πατήρ神，也是父， 林前15:24 原文;參 林後1:3 11:31 弗1:3 雅1:27 3:9 等。</div><div class="dict-line">B. 帶數字，以數目大的在先：δέκα καὶ ὀκτώ十八， 路13:16 。</div><div class="dict-line">τεσσεράκοντα κ. ἔξ四十六， 約2:20 。</div><div class="dict-line">τετρακόσιοι κ. πεντήκοντα四百五十， 徒13:20 。</div><div class="dict-line">καί 在 林後13:1 ，ἐπὶ στόματος δύο μαρτύρων καὶ τριῶν σταθήσεται πᾶν ῥῆμα 憑著兩個 和 （＝「或」〔 太18:16 的異版有讀作ἣ τριῶν〕；</div><div class="dict-line">參 雅4:13 公認經文。</div><div class="dict-line">σήμερον καὶ αὔριον＝「今天或明天」）三個人的口作證，句句都要定準（引述 申19:15 ）。</div><div class="dict-line">C. 把整體加進部份裡： 和一般的 。</div><div class="dict-line">Πέτρος καὶ οἱ ἀπόστολοι 彼得 和 其餘的使徒們， 徒5:29 。</div><div class="dict-line">οἱ δὲ ἀρχιερεῖς κ. τὸ συνέδριον ὅλον 祭司長 和 公會所有其餘的人， 太26:59 原文。</div><div class="dict-line">或把一（特別重要的）部份加進整個裡： 並特別的 （πᾶς Ιουδα καὶ Ιερουσαλημ 所有猶大 和 耶路撒冷人， 代下35:24 ;參 代下35:32,33 ）τοῖς μαθηταῖς κ. τῷ Πέτρῳ 其餘的門徒 和 彼得， 可16:7 原文。</div><div class="dict-line">σὺν γυναιξὶ καὶ Μαριὰμ同著幾個婦人 和 …馬利亞， 徒1:14 。</div><div class="dict-line">D. 由καί所連接的措辭可以合併成為重名法的形式：ἐξίσταντο ἐπὶ τῇ συνέσει καὶ ταῖς ἀποκρίσεσιν αὐτοῦ 他們都驚奇他聰明的對答，⊙ 路2:47 。</div><div class="dict-line">δώσω ὑμῖν στόμα κ. σοφίαν我必賜你們智慧的口才， 路21:15 。</div><div class="dict-line">τροφὴ κ. εὐφροσύνη 對（你們的）食物滿心歡喜， 徒14:17 原文。</div><div class="dict-line">ἐλπὶς κ. ἀνάστασις 復活的盼望， 徒23:6 原文。</div><div class="dict-line">E. 用作一種通俗語的特徵就是連接兩個對等的動詞，其中之一必須是分詞：ἀποτολμᾷ κ. λέγει＝ἀποτολμῶν λέγει 他如此的放膽以致說， 羅10:20 原文。</div><div class="dict-line">ἔσκαψεν κ. ἐβάθυνεν（＝βαθύνας）挖深了地，⊙ 路6:48 。</div><div class="dict-line">ἐκρύβη κ. ἐξῆλθεν（＝ἐξελθών）躲起來…出去了⊙ 約8:59 。</div><div class="dict-line">相類似者－χαίρων κ. βλέπων我歡喜看見， 西2:5 原文。</div><div class="dict-h"><strong>二、</strong>連接子句和句子： A. 一般用法：ἐν γαστρὶ ἕξει κ. τέξεται υἱόν 懷孕生子， 太1:23 （ 賽7:14 ）。</div><div class="dict-line">εἰσῆλθον … κ. ἐδίδασκον進到…施教，⊙ 徒5:21 。</div><div class="dict-line">διακαθαριεῖ τὴν ἅλωνα αὐτοῦ καὶ συνάξει τὸν σῖτον要揚淨他的場，把麥子收在倉裡， 太3:12 及其他多處。</div><div class="dict-line">連接兩個問句： 太21:23 。</div><div class="dict-line">或引句（ 徒1:20 ）和對話（ 路21:8 ），或另一個可能性（ 路13:18 ）。</div><div class="dict-line">B. 另一普遍的特徵（引自希伯來文或日常之談話的習慣），是以κ.用作連接詞，取代其他更清楚的質詞：καὶ εἶδον καὶ（代替ὅτι）σεισμὸς ἐγένετο我看見發生地震， 啟6:12 原文。</div><div class="dict-line">καὶ ἤκουσεν ὁ βασιλεύς…καὶ（代替ὅτι）ἔλεγον王聽見他們說， 可6:14 原文。</div><div class="dict-line">τέξεται υἱὸν καὶ καλέσεις τὸ ὄνομα αὐτοῦ（代替οὗ τὸ ὄνομα καλ.）他將要生一個兒子，他的名字你要稱， 太1:21 原文;參 路6:6 11:44 。</div><div class="dict-line">καλόν ἐστιν ἡμᾶς ὧδε εἶναι καὶ ποιήσωμεν σκηνάς在這裡對我們來說是好的，容我們搭棚， 可9:5 原文。</div><div class="dict-line">特別常用在歷史敘述的慣用語中－καὶ ἐγένετο (ἐγένετο δέ)…καὶ（像ὤ…ψηιψ.ὤ）事情是這樣發生的…就是， 太9:10 可2:15 路5:1,12,17 6:12 14:1 17:11 等。</div><div class="dict-line">正如在通俗的談話中，κ.是頻密的出現， 太14:9 下; 可1:12 下; 路18:32 下; 林前12:5,6 啟6:12 下; 啟9:1 下。</div><div class="dict-line">在這種通俗的談話中，它將獨立子句而非附屬子句與另一句子連接。</div><div class="dict-line">C. 當κ.將一時間辭句與當時所發生的事連接時，它亦是表示對等而非附屬：ἤγγικεν ἡ ὥρα κ. παραδίδοται時候到了，當他要被交， 太26:45 。</div><div class="dict-line">κ. ἐσταύρωσαν αὐτόν他們釘他十字架的時候，⊙ 可15:25 。</div><div class="dict-line">κ. ἀνέβη εἰς Ἱεροσόλυμα當他上耶路撒冷的時候， 約2:13 原文。</div><div class="dict-line">κ. συντελέσω我要立定的時候， 來8:8 原文（參 耶31:31 ）；</div><div class="dict-line">參 約4:35 7:33 路19:43 23:44 徒5:7 。</div><div class="dict-line">D. 用καί導出結果子句的用法是受希伯來文的影響：καὶ ὅτε ἐπλήσθησαν ἡμέραι ὀκτὼ…, κ. ἐκλήθη τὸ ὅνομα αὐτοῦ並且當滿了八天… 同時 給他起名， 路2:21 原文。</div><div class="dict-line">參 啟3:20 異版。</div><div class="dict-line">κ. ἰδού在結果子句中， 路7:12 徒1:10 。</div><div class="dict-line">E. 用以連接否定與肯定子句： 路3:14 。</div><div class="dict-line">οὔτε ἄντλημα ἔχεις κ. τὸ φρέαρ ἐστὶ βαθύ 你沒有打水的器具， 而且 井又深， 約4:11 原文;參 約三1:10 。</div><div class="dict-line">在一個影響子句之否定子句之後，以καί來開始：μήποτε καταπατήσουσιν…κ. στραφέντες ῥήξωσιν ὑμᾶς免得他們踐踏， 並且 轉過咬你們， 太7:6 原文;參 太5:25 10:38 13:15 （ 賽6:10 ）; 太27:64 路12:58 21:34 約6:53 12:40 （ 賽6:10 ）; 徒28:27 （ 賽6:10 ）; 帖前3:5 來12:15 啟16:15 。</div><div class="dict-line">F. 導出從前文而致的結果：「 然後 ， 所以 」， 太5:15 23:32 林後11:9 來3:19 約一3:19 。</div><div class="dict-line">καὶ ἔχομεν 所以 我們有， 彼後1:19 原文。</div><div class="dict-line">特別在命令語氣，或具有命令性質的辭句之後－δεῦτε ὀπίσω μου καὶ ποιήσω 然後 我要使， 太4:19 原文。</div><div class="dict-line">εἰπὲ Λόγῳ, κ. ἰαθήσεται ὁ παῖς μου說一句話，然後我的僕人必得醫治， 太8:8 原文; 路7:7 ;參 太7:7 可6:22 路10:28 約14:16 雅4:7,10 啟4:1 。</div><div class="dict-line">καὶ導出一短子句以確定某物應如此存在：ἵνα τέκνα θεοῦ κληθῶμεν, καὶ ἐσμέν使我們得稱為神的兒女， 這樣 我們真的是（καλέω－ SG2564 一A.</div><div class="dict-b">• 4.） 約一3:1 原文。</div><div class="dict-line">G. 強調一個令人驚訝的事實，在意料之外的或是值得注意的：「 然而 ， 卻 ， 儘管 」。</div><div class="dict-line">κ. σὺ ἔρχῃ πρὸς μέ；</div><div class="dict-line">你 卻 到我這裡來麼？⊙ 太3:14 ;參 太6:26 10:29 可12:12 約1:5,10 3:11,32 5:40 6:70 7:28 林前5:2 林後6:9 來3:9 （ 詩95:9 ）; 啟3:1 。</div><div class="dict-line">亦連接那意料之外的事或具某種企圖而值得注意之事： 但 ， 卻 。</div><div class="dict-line">ζητεῖ κ. οὐχ εὑρίσκει他 卻 尋不著， 太12:43 。</div><div class="dict-line">ἐπεθύμησαν ἰδεῖν κ. οὐκ εἶδαν 卻 沒有看見（它） 太13:17 ;參 太26:60 路13:7 帖前2:18 。</div><div class="dict-line">或 可5:20 。</div><div class="dict-line">H. 導出一個常表達驚訝，敵意，不信等的突發問句：κ. πόθεν μοι τοῦτο；</div><div class="dict-line">怎樣 使我配得這事呢？ 路1:43 原文。</div><div class="dict-line">κ. τίς；</div><div class="dict-line">難道 誰呢？ 可10:26 原文; 路10:29 約9:36 。</div><div class="dict-line">καὶ τί γέγονεν ὅτι…；</div><div class="dict-line">它 如何 發生以致？ 約14:22 原文。</div><div class="dict-line">帶一假定子句－εἰ γὰρ ἐγὼ λυπῶ ὑμᾶς, κ. τίς ὁ εὐφραίνων με；</div><div class="dict-line">如果我使你們憂愁， 難道 誰還能使我快樂呢？ 林後2:2 原文。</div><div class="dict-line">因此 腓1:22 可能要加標點符號如下：εἰ δὲ τὸ ζῆν ἐν σαρκί, τοῦτό μοι καρπὸς ἔργου, καὶ τί αἱρήσομαι︰οὐ γνωρίζω那麼我該選那一樣呢？ I. 用以導入插句：καὶ ἐκωλύθην ἄχρι τοῦ δεῦρο 可是 直到現在我還有阻礙，⊙ 羅1:13 。</div><div class="dict-h"><strong>三、</strong>它常是解釋詞；</div><div class="dict-line">即一個字或子句藉著καί與另一字或子句連接，為了要解釋前者的意義：「 因此 ， 就是 」。</div><div class="dict-line">χάριν καὶ ἀποστολὴν恩典， 就是 使徒的職份， 羅1:5 原文。</div><div class="dict-line">ἀπήγγειλαν πάντα καὶ τὰ τῶν δαιμονιζομένων他們報告一切的事情， 就是 被鬼附的人所遭遇的事， 太8:33 原文。</div><div class="dict-line">καὶ χάριν ἀντὶ χάριτος 即是 恩典再加上恩典， 約1:16 原文。</div><div class="dict-line">參 林前3:5 15:38 。</div><div class="dict-line">太21:5 。</div><div class="dict-line">其他解釋詞的用法是－καὶ αὗτος, καὶ τοῦτο, καὶ ταῦτα而且，亦有強調含義， 而且確實地 ， 而且誠然 。</div><div class="dict-line">Ἰ. Χρ. καὶ τοῦτον ἐσταυρωμένον耶穌基督，（ 而且 ）他確實地釘在十字架上， 林前2:2 原文。</div><div class="dict-line">καὶ τοῦτο 而且 在那， 羅13:11 林前6:6,8 弗2:8 。</div><div class="dict-line">καὶ ταῦτα帶分詞－ 而且誠然 ， 來11:12 。</div><div class="dict-line">καί強調之含意亦明顯見於Ῥωμαῖον καὶ ἀκατάκριτον是羅馬人，又沒有定罪， 徒22:25 。</div><div class="dict-line">ἔρχεται ὥρα καὶ νῦν ἐστιν時候將到，現在 就是 了， 約5:25 。</div><div class="dict-h"><strong>四、</strong>在πολύς之後並在第二個形容詞之前，從現代語文的觀點看，καί是冗言用法：πολλὰ … κ. ἄλλα σημεῖα 另外…許多神蹟， 約20:30 。</div><div class="dict-line">πολλὰ κ. βαρέα αἰτιώματα許多嚴重的控告，⊙ 徒25:7 。</div><div class="dict-line">πολλὰ…κ. ἕτερα 許多別的話， 路3:18 。</div><div class="dict-line">許多不受約束的（人），⊙ 多1:10 異版。</div><div class="dict-h"><strong>五、</strong>導出新而關係不大的事情： 太4:23 8:14,23,28 9:1,9,27,35 10:1 12:27 可5:1,21 路8:26 約1:19 及其他多處。</div><div class="dict-h"><strong>六、</strong>καὶ…καί 「 不但 … 而且 ， 不僅 … 但也 」。</div><div class="dict-line">連接單一辭句： 太10:28 羅11:33 腓2:13 4:12 。</div><div class="dict-line">κ. ἐν ὀλίγῳ κ. ἐν μεγάλῳ 不但 是少數 而且 更是多處， 徒26:29 原文。</div><div class="dict-line">κ. ἄπαξ κ. δίς（見ἄπαξ－ SG530 一）一而再的，⊙ 腓4:16 帖前2:18 。</div><div class="dict-line">連接整個子句或句子： 可9:13 約7:28 9:37 12:28 林前1:22 。</div><div class="dict-line">引介出對比： 雖然 … 可是 。</div><div class="dict-line">約15:24 徒23:3 。</div><div class="dict-line">καὶ…κ. οὐ 而且 …卻不， 路5:36 約6:36 。</div><div class="dict-line">καὶ οὐ … καί 雖然 不… 卻 ， 約17:25 ；</div><div class="dict-line">κ.…κ.如今…現在， 可9:22 。</div><div class="dict-line">有關τὲ…καί見τέ－ SG5037 。</div><div class="dict-line">乙、近似於副詞：「 也 ， 亦 ， 同此 」。</div><div class="dict-h"><strong>一、</strong>簡單用法：κ. τὴν ἄλλην 連 另一面也， 太5:39 ;參 太5:40 6:21 12:45 可1:38 2:26 8:7 及其他多處。</div><div class="dict-line">常與代名詞並用：κἀγώ（另見）καὶ σύ你也， 太26:73 。</div><div class="dict-line">κ. ὑμεῖς你們 也 ， 太20:4,7 路21:31 約7:47 及其他多處。</div><div class="dict-line">κ. αὐτός（見αὐτος－ SG846 一G.）。</div><div class="dict-h"><strong>二、</strong>強調的：「 甚至 」。</div><div class="dict-line">太5:46,47 10:30 可1:27 4:41 路10:17 徒5:39 22:28 林前2:10 林後1:8 加2:17 弗5:12 門1:21 來7:25 彼前4:19 猶1:23 。</div><div class="dict-line">用以表達意願的慣用語： ὄφελον καὶ 若能 ， 但願 ， 加5:12 。</div><div class="dict-line">與比較級連接：κ. περισσότερον προφήτου他 甚至 比先知更大， 太11:9 原文。</div><div class="dict-line">καὶ μείζονα ποιήσει他 甚至 要作比…更大的， 約14:12 原文。</div><div class="dict-h"><strong>三、</strong>在表示對比的一些句子中，καί以不同的方式出現，有時它出現在比較的雙方中，在我們看來，常是冗言用法：καθάπερ…οὕτως καὶ 既… 照樣也 ， 林後8:11 。</div><div class="dict-line">ὥσπερ…οὔτως καί正如…照樣 也 ， 羅5:19 11:30,31 林前11:12 15:22 加4:29 。</div><div class="dict-line">ὡς…，οὕτως καί既然…照樣 也 ， 羅5:15,18 。</div><div class="dict-line">ὃν τρόπον …，οὕτως καί 用甚麼方法… 也 這樣，※ 提後3:8 。</div><div class="dict-line">οὕτως καὶ 也 這樣，⊙ 羅6:11 。</div><div class="dict-line">ὡσαύτως καί也照樣， 林前11:25 。</div><div class="dict-line">ὁμοίως καί 也是 這樣， 約6:11 猶1:8 。</div><div class="dict-line">ὡς καί像… 一樣 ， 徒11:17 林前7:7 9:5 。</div><div class="dict-line">καθὼς καί如同… 一樣 ， 羅15:7 林前13:12 林後1:14 弗4:17 。</div><div class="dict-line">καθάπερ καί正如…也，※ 羅4:6 林後1:14 。</div><div class="dict-line">καὶ亦可單獨置於第二部份而具也同樣之意義。</div><div class="dict-line">ὡς…καί如… 也同樣 ， 太6:10 徒7:51 加1:9 腓1:20 。</div><div class="dict-line">καθὼς…καί怎樣… 照樣 ， 路6:31 異版; 約6:57 13:15 林前15:49 。</div><div class="dict-line">οἷος …, τοιοῦτος καὶ 怎樣… 也 怎樣， 林前15:48 。</div><div class="dict-line">在比較級之後，ὅσῳ καί 也 以如此之多， 來8:6 原文。</div><div class="dict-line">καί同時在比較的雙方中－ 羅1:13 帖前2:14 。</div><div class="dict-line">καθὼς καὶ…οὕτως καί怎樣… 也 照樣，⊙ 西3:13 。</div><div class="dict-h"><strong>四、</strong>帶導出原因或結果的辭句，此處亦為相當程度之冗言用法：διὰ τοῦτο καί為這緣故（ 也 ） 路11:49 約12:18 。</div><div class="dict-line">διὸ καί因此 也 ， 路1:35 徒10:29 羅4:22 來13:12 。</div><div class="dict-line">εἰς τοῦτο καί為此也， 林後2:9 。</div><div class="dict-line">ὥστε καί所以， 彼前4:19 。</div><div class="dict-line">ὅθεν καί為此， 來7:25 11:19 。</div><div class="dict-h"><strong>五、</strong>在疑問句之後：「 全然 ， 還要 」。</div><div class="dict-line">ἱνατί καὶ τ. γῆν καταργεῖ；</div><div class="dict-line">何必 還要 讓它白佔地土呢？ 路13:7 。</div><div class="dict-line">τί καί為何 仍然 ？ －τίς καὶ ἐλπίζει；</div><div class="dict-line">他為何 仍舊 盼望呢？ 羅8:24 原文。</div><div class="dict-line">τὶ καὶ βαπτίζονται，為什麼 還要 替他們受洗呢？ 林前15:29 原文；</div><div class="dict-line">參 林前15:30 。</div><div class="dict-h"><strong>六、</strong>與關係詞同用時，它常加強後置關係子句的獨立性： 路10:30 徒1:3,11 7:45 10:39 11:30 12:4 13:22 28:10 羅9:24 林前11:23 加2:10 西1:29 等。</div><div class="dict-h"><strong>七、</strong>與介系詞並用的冗言用法：帶μετά， 腓4:3 。</div><div class="dict-h"><strong>八、</strong>帶雙重的名字：ὁ καί 也 稱為…。</div><div class="dict-line">Σαῦλος ὁ καὶ Παῦλος掃羅 又 名保羅， 徒13:9 。</div><div class="dict-line">有關κ.…γάρ, καί γε, κ.…δέ, δὲ καί見γάρ, γέ, δέ。</div><div class="dict-line">有關ἀλλὰ κ., ἐὰν κ., εἰ κ., ἢ κ.見ἀλλά, ἐάν, εἰ, ἡ.。</div><div class="dict-line"></p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] apparently, a primary particle, having a copulative and sometimes also a cumulative force;
+and, also, even, so then, too, etc.; often used in connection (or composition) with other particles or small words</li><li>1) and, also, even, indeed, but</li></ul></div>
+</div></details> <details class="ntfold" id="G03326"><summary>G03326 — μετά「與」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G03326｜μετά｜metá｜介系詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 與，在後面，在...之後</li></ul><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) with, after, behind</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【3326】μετά</li>
+<li>＜音譯＞ metá</li>
+<li>＜讀音＞ met-ah'</li>
+<li>＜詞性＞ 介系詞</li>
+<li>＜字源＞ [字源] a primary preposition (often used adverbially); properly, denoting accompaniment; "amid" (local or causal); modified variously according to the case (genitive association, or accusative succession) with which it is joined; occupying an intermediate position between or and or ; less intimate than and less close than )</li>
+<li>＜欽定本用法＞ with 345, after 88, among 5, hereafter + 5023 4, afterward + 5023 4, against 4, not tr 1, misc 32; 473</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>03326 μετά 介系詞 介系詞帶所有格和直接受格，在新約中不帶間接受詞。</div><div class="dict-line">壹、帶所有格： 甲、用於地點，「 和 ， 在 … 中間 」，與某人「 在一起 」（ 創42:5 ）或「 在 事物 中 」。</div><div class="dict-line">ἦν μετὰ τῶν θηρίων與野獸 同在 一處， 可1:13 。</div><div class="dict-line">ἦν συγκαθήμενος μετὰ τῶν ὑπηρετῶν和差役 一同 坐， 可14:54 。</div><div class="dict-line">μετὰ ἀνόμων ἐλογίσθη被列 在 罪犯 之中 ， 可15:28 路22:37 。</div><div class="dict-line">τὸ μέρος αὐτοῦ μ. τῶν ἀπίστων θήσει 和 不忠心（不信者〔？〕之）者 同 罪， 路12:46 ;參 太24:51 。</div><div class="dict-line">ζητεῖν τὸν ζῶντα μ. τῶν νεκρῶν 在 死人 中 找活人， 路24:5 。</div><div class="dict-line">μὴ γογγύζετε μετ᾽ ἀλλήλων你們不要 在 你們 中間 議論（原文）， 約6:43 。</div><div class="dict-line">εἱστήκει Ἰούδας μετ᾽ αὐτῶν猶大也 同 他們， 約18:5 。</div><div class="dict-line">ἡ σκηνὴ τοῦ θεοῦ μετὰ τ. ἀνθρώπων神的帳幕 在 人 間 ， 啟21:3 上。</div><div class="dict-line">μετὰ τῶν νεφελῶν 在 雲的 中間 （原文）， 啟1:7 。</div><div class="dict-line">乙、表示某夥伴，「 在 其 中 」發生了某事。</div><div class="dict-h"><strong>一、</strong>帶人的所有格，與發生某事的人為伴： A. 帶動詞去，停留等。</div><div class="dict-line">προσέρχεσθαι μ. τινος和某人一起來， 太20:20 ;參 太5:41 可1:29 3:7 5:24,37 11:11 14:17 路2:51 6:17 9:49 14:31 約3:22 11:54 徒24:1 加2:1 。</div><div class="dict-line">彌賽亞 同著 眾天使， 太25:31 ;參 太16:27 可8:38 帖前3:13 帖後1:7 。</div><div class="dict-line">περιπάτεῖν μ. τινος不再 和 他 同 行， 約6:66 。</div><div class="dict-line">γινεσθαι μ. τινος與某人 同在 ， 徒7:38 9:19 20:18 。</div><div class="dict-line">οἱ μ. αὐτοῦ γενόμενοι 和 他 在一起 的人， 可16:10 。</div><div class="dict-line">μένειν μ. τινος與某人 同 在， 約一2:19 。</div><div class="dict-line">ζήσασα μ. ἀνδρός 同 丈夫住， 路2:36 。</div><div class="dict-line">ἀκολουθεῖν μ. τινος隨著某人， 啟6:8 14:13 。</div><div class="dict-line">（見ἀκολουθέω－ SG190 二）。</div><div class="dict-line">B. 帶及物動詞：ἄγειν τινὰ μ. ἑαυτοῦ帶某人來（參ἄγω－ SG71 一B.） 提後4:11 。</div><div class="dict-line">παραλαμβάνειν τινὰ Μεθ᾽ ἑαυτοῦ帶某人來（做伴）（ 創22:3 ） 太12:45 18:16 可14:33 。</div><div class="dict-line">ἔχειν τι μ. ἑαυτοῦ 某人有什麼：麵包， 可8:14 ；</div><div class="dict-line">τινά某人；</div><div class="dict-line">瘸子， 太15:30 ；</div><div class="dict-line">窮人， 可14:7 太26:11 約12:8 ；</div><div class="dict-line">新郎， 可2:19 。</div><div class="dict-line">被動：συγκατεψηφίσθη μετὰ τῶν ἕνδεκα ἀποστόλων他 和 十一個使徒 同 列， 徒1:26 。</div><div class="dict-line">C. 尤εἶανι μ. τινος 與 某人 一起 ， 和 某人 為伴 。</div><div class="dict-b">• 1. 字義：用於密切的交往：使徒們 和 耶穌， 太26:69,71 可3:14 14:67 路22:59 約15:27 17:24 。</div><div class="dict-line">也指暫時的陪伴， 太5:25 約3:26 9:40 12:17 20:24,26 。</div><div class="dict-line">指耶穌與門徒的交往， 約13:33 14:9 16:4 17:12 。</div><div class="dict-line">οἱ μ. τινος 某人的朋友，同伴（ 創24:59 ） 太12:3,4 26:51 可1:36 2:25 路6:3,4 。</div><div class="dict-line">指事物：ἄλλα πλοῖα ἦν μ. αὐτοῦ別的船 和 他 同 行， 可4:36 。</div><div class="dict-line">ὁ μισθός μου μετ᾽ ἐμοῦ （見ἐστιν） 啟22:12 。</div><div class="dict-b">• 2. 喻意：指「 協助 」或「 幫忙 」，與某人「 在一起 ， 幫助 ，協助」某人。</div><div class="dict-line">指神的 幫助 （ 創21:20 26:3 28:20 等） 約3:2 8:29 16:32 徒7:9 （參 創39:2,21 ）; 徒10:38 ;參 太1:23 （ 賽8:8 ）; 路1:28 羅15:33 。</div><div class="dict-line">指神的幫助（ 代上4:10 ） 路1:66 徒11:21 。</div><div class="dict-line">指基督： 太28:20 徒18:10 。</div><div class="dict-b">• 3. 常用於書信結尾的措辭，ὁ θεὸς τῆς ἀγάπης καὶ εἰρήνης ἔσται μεθ᾽ ὑμῶν仁愛和平的神必常 與 你們同在， 林後13:11 ;參 腓4:9 ；</div><div class="dict-line">ὁ κύριος κτλ.主常 與 你們， 帖後3:16 （見 得2:4 ）; 提後4:22 。</div><div class="dict-line">ἡ χάρις τοῦ κυρίου Ἰησοῦ μεθ᾽ ὑμῶν （要意會ἔσται） 林前16:23 ;參 帖前5:28 。</div><div class="dict-line">μ. τοῦ πνεύματος ὑμῶν 與你們的靈 同在 ，※ 加6:18 腓4:23 門1:25 。</div><div class="dict-line">μ. πάντῶν ὑμῶν 與 你們眾人， 帖後3:18 ;參 弗6:24 。</div><div class="dict-line">簡短且觸及要點： ἡ χάρις μεθ᾽ ὑμῶν恩惠常 與 你們， 西4:18 提前6:21 ；</div><div class="dict-line">參 多3:15 來13:25 。</div><div class="dict-line">ἔσται μεθ᾽ ἡμῶν χάρις ἔλεος εἰρήνη 恩惠，憐憫必常 與 我們 同在 ， 約二1:3 。</div><div class="dict-line">ἡ ἀγάπη μου μετὰ πάντων ὑμῶν ἐν Χριστῷ Ἰησοῦ我在基督耶穌裡的愛 與 你們眾人 同在 ， 林前16:24 。</div><div class="dict-line">ἡ χάρις τοῦ κυρίου Ἰησοῦ Χριστοῦ καὶ ἡ ἀγάπη τοῦ θεοῦ καὶ ἡ κοινωνία τοῦ ἁγίου πνεύματος μετὰ πάντων ὑμῶν主耶穌基督的恩惠，神的慈愛，聖靈的感動， 與 你們眾人 同在 ， 林後13:14 。</div><div class="dict-line">在措辭ὅσα ἐποίησεν ὁ θεὸς μετ᾽ αὐτῶν 神 藉 他們所行， 徒14:27 15:4 ，ὤν可以用來代替神所 幫助 他們的事；</div><div class="dict-line">但ποιεῖν僅能帶μ. αὐτῶν為他們所做的；</div><div class="dict-line">在此也屬於ποιεῖν ἔλεος μ. τινος 向 某人施憐憫，⊙（ 創24:12 撒下3:8 ）， 路1:72 10:37 。</div><div class="dict-line">ἐμεγάλυνεν κύριος τὸ ἔλεος αὐτοῦ μετ᾽ αὐτῆς主 向 她大施憐憫， 路1:58 （見 撒上12:24 詩126:2,3 。</div><div class="dict-line">在πληρώσεις με εὐφροσύνης μετὰ τοῦ προσώπου σου 使我 在 你面前充滿喜樂，⊙ 徒2:28 ＝ 詩16:11 ；</div><div class="dict-line">七十士譯本按字面翻，אֶת-פָּנֶיךָ它的意思是在你的面前。</div><div class="dict-b">• 4. 成對比εἶναι κατά τινος與某人反對是εἴναι μ. τινος與某人 在一起 ，站在某人的一邊， 太12:30 上; 路11:23 上。</div><div class="dict-h"><strong>二、</strong>表示同伴，而在其中發生了一個行動或經驗：ἀνακεῖσθαι μ. τινος與某人 同 桌（吃飯）， 太26:20 。</div><div class="dict-line">ἀνακλιθῆναι 與 … 一同 坐席， 太8:11 ；</div><div class="dict-line">參 路24:30 。</div><div class="dict-line">βασιλεύειν作王， 啟20:4,6 。</div><div class="dict-line">γρηγορεῖν 儆醒， 太26:38,40 。</div><div class="dict-line">δειπνεῖν 坐席， 啟3:20 。</div><div class="dict-line">δουλεύειν為奴， 加4:25 。</div><div class="dict-line">ἐμπαίζειν戲弄， 太27:41 。</div><div class="dict-line">ἐσθίειν吃飯， 太9:11 24:49 可2:16 上，下; 可14:14,18 路5:30 。</div><div class="dict-line">ἠρώτα…ἵνα φάγῃ μ. αὐτοῦ請他 和 他吃飯， 路7:36 。</div><div class="dict-line">εὐφραίνεσθαι快樂， 路15:29 羅15:10 （ 申32:43 ）。</div><div class="dict-line">κλαίειν 哭， 羅12:15 下。</div><div class="dict-line">κληρονομεῖν承受產業， 加4:30 （ 創21:10 ）。</div><div class="dict-line">πίνειν喝， 太26:29 。</div><div class="dict-line">ποιεῖν τὸ πάσχα守逾越節（與某人） 太26:18 。</div><div class="dict-line">συνάγειν收聚， 太12:30 下; 路11:23 下。</div><div class="dict-line">συνεσθίειν 一同 吃飯， 加2:12 。</div><div class="dict-line">ταράττεσθαι 同 他一樣，※ 太2:3 。</div><div class="dict-line">τρώγειν吃飯， 約13:18 異版。</div><div class="dict-line">χαίρειν 同 樂， 羅12:15 上。</div><div class="dict-h"><strong>三、</strong>在相對的團體發生的行動或經驗的事實，得到結果，即得到一致。</div><div class="dict-line">A. 敵對的關係：在戰爭，爭吵等動詞之後，指人正在與某人爭吵。</div><div class="dict-line">πολεμεῖν μ. τινος 與 某人戰鬥＝反對某人（ נִלְחַם עִם פּ 撒上17:33 王上12:24 ） 啟2:16 12:7 13:4 17:14 。</div><div class="dict-line">並πόλεμον ποιεῖν交戰，（ 創14:2 代上5:19 ） 啟11:7 12:17 13:7 19:19 。</div><div class="dict-line">ζητεῖν μ. τινος 彼此 相問， 約16:19 ;參 約3:25 。</div><div class="dict-line">κρίνεσθαι 與 某人訴諸法律， 林前6:6 。</div><div class="dict-line">κρίματα ἔχειν μ. τινος 與 某人有爭訟，7節。</div><div class="dict-line">B. 「 友善地 」，至少不是敵對的作用：εἰρηνεύειν和睦（ 王上22:45 ） 羅12:18 ;參 提後2:22 來12:14 。</div><div class="dict-line">κοινωνίαν ἔχειν相交， 約一1:3 上， 約一1:7 。</div><div class="dict-line">λαλεῖν μετά τινος（見 創31:24,29 ） 與 某人說， 可6:50 約4:27 上，下。</div><div class="dict-line">συλλαλεῖν μ. τινος 同 某人說話， 太17:3 徒25:12 。</div><div class="dict-line">συμβούλιον διδόναι 商議， 可3:6 。</div><div class="dict-line">συνάγεσθαι聚集商議， 太28:12 約18:2 。</div><div class="dict-line">συνᾶραι λόγον算帳， 太18:23 25:19 。</div><div class="dict-line">ἐγένοντο φίλοι ὅ τε Ἡρῴδης καὶ ὁ Πιλᾶτος μετ᾽ ἀλλήλων 希律和彼拉多 彼此 成了朋友， 路23:12 。</div><div class="dict-line">οἱ μοιχεύοντες μετ᾽ αὐτῆς 與 他行淫的人， 啟2:22 。</div><div class="dict-line">πορνεύειν行淫（參 結16:34 ） 啟17:2 18:3,9 。</div><div class="dict-line">μολύνεσθαι沾染， 啟14:4 。</div><div class="dict-h"><strong>四、</strong>用於人之間的其他關係，不論是存在的或以某方式發生的，εἶδον τὸ παιδίον μετὰ Μαρίας看見小孩子 和 瑪利亞， 太2:11 。</div><div class="dict-line">ἀνταποδοῦναι ὑμῖν ἄνεσιν μ. ἡμῶν 你們這受患難的人 與 我們同得平安， 帖後1:7 。</div><div class="dict-line">ἐκδέχομαι αὐτὸν μ. τῶν ἀδελφῶν他 和 弟兄們 同來 ， 林前16:11 。</div><div class="dict-line">用於由幾個單位所組成的代表團， 太22:16 林後8:18 。</div><div class="dict-line">συμφωνεῖν講定， 太20:2 。</div><div class="dict-h"><strong>五、</strong>指事物：ὧν τὸ αἷμα ἔμιξεν μετὰ τῶν θυσιῶν αὐτῶν血攙雜 在 他們的祭物 中 ， 路13:1 。</div><div class="dict-line">被動：πιεῖν οἶνον μετὰ χολῆς μεμιγμένον苦膽調和的酒， 太27:34 。</div><div class="dict-h"><strong>六、</strong>表示兩個名詞間有一個很密切的關係，而主要的強調在第一個名詞上面。</div><div class="dict-line">ἀγάπη μ. πίστεως愛 同 信，※ 弗6:23 。</div><div class="dict-line">πίστις μ. σωφροσύνης信心 兼有 克己，※ 提前2:15 。</div><div class="dict-line">εὐσέβεια μ. αὐταρκείας敬虔 加上 知足，※ 提前6:6 ;參 弗4:2 下; 西1:11 提前1:14 。</div><div class="dict-line">丙、表示發生某事的附隨狀況。</div><div class="dict-h"><strong>一、</strong>用於心情，情緒，希望，感覺，興奮，以及心理及身體的狀況。</div><div class="dict-line">μ. αἰδοῦς 以 端正，⊙ 提前2:9 。</div><div class="dict-line">μ. αἰοχύνης以慚愧（原文）（見αἰσχύνη－ SG152 二） 路14:9 。</div><div class="dict-line">μ. εὐνοίας 用 善意，※ 弗6:7 。</div><div class="dict-line">μ. εὐχαριστίας 帶著 感恩的心，⊙ 腓4:6 提前4:3,4 ;參 徒24:3 。</div><div class="dict-line">μετά χαρᾶς 帶著 喜樂，⊙ 帖前1:6 來10:34 13:17 ;參 腓2:29 。</div><div class="dict-line">μ. φόβου καὶ τρόμου 用 恐懼戰兢的心，⊙ 林後7:15 弗6:5 腓2:12 。</div><div class="dict-line">μ. φόβου καὶ χαρᾶς又害怕又大大歡喜， 太28:8 。</div><div class="dict-line">μ. πραΰτητος καὶ φόβου 用 溫柔敬畏的心，⊙ 彼前3:15 。</div><div class="dict-line">μ. παρρησίας 放膽地（原文）（ 利26:13 見παρρησία－ SG3954 三A.）， 徒2:29 4:29,31 28:31 來4:16 。</div><div class="dict-line">μ. σπουδῆς 以 急切（原文） 可6:25 路1:39 。</div><div class="dict-line">μ. ταπεινοφροσύνης 以 謙卑，※ 弗4:2 上；</div><div class="dict-line">參 徒20:19 。</div><div class="dict-line">μ. ὁργῆς 以 憤怒（原文） 可3:5 。</div><div class="dict-line">μ. δακρύων流淚的（見δάκρυον－ SG1144 ） 可9:24 異版; 來5:7 12:17 。</div><div class="dict-line">μ. εἰρήνης（見εἰρήνη－ SG1515 一B.） 徒15:33 來11:31 。</div><div class="dict-h"><strong>二、</strong>指其他伴隨的現象，μ. διωγμῶν 附帶著 受逼迫，※ 可10:30 。</div><div class="dict-line">μ. ἐπιθέσεως τῶν χειρῶν 連同 按手， 提前4:14 。</div><div class="dict-line">μ. νηστειῶν 帶 禁食，※ 徒14:23 。</div><div class="dict-line">μ. θορύθου 帶著 鬧亂（原文）， 徒24:18 。</div><div class="dict-line">μ. παρακλήσεως 以 懇請求，※ 林後8:4 。</div><div class="dict-line">μ. παρατηρήσεως以守候窺察，※ 路17:20 。</div><div class="dict-line">μ. ὕβρεως καὶ πολλῆς ζημίας 受到損害 和 大虧損，※ 徒27:10 （見ὕβρεως－ SG5196 三）。</div><div class="dict-line">μ. φαντασίας威風凜凜而來， 徒25:23 。</div><div class="dict-line">μ. δυνάμεως καὶ δόξης πολλῆς 帶著 能力和大榮耀，※ 太24:30 可13:26 路21:27 。</div><div class="dict-line">μ. ἐξουσίας καὶ ἐπιτροπῆς 帶著 權柄和使命， 徒26:12 。</div><div class="dict-line">μ. βραχίονος ὑψηλοῦ ἐξάγειν τινά（參βραχίων－ SG1023 ） 用 大能的手領他們出來， 徒13:17 。</div><div class="dict-line">μ. φωνῆς μεγάλης 以 大聲歸榮耀與神， 路17:15 原文。</div><div class="dict-line">μ. σάλπιγγος 用 號筒聲， 太24:31 。</div><div class="dict-line">σφραγίσαντες τὸν λίθον μετὰ τῆς κουστωδίας 帶著 看守的兵同去，封了石頭， 太27:66 （見σφραγίζω － SG4972 二B.）。</div><div class="dict-h"><strong>三、</strong>指具體可用做裝備的物件。</div><div class="dict-line">μ. μαχαιρῶν καὶ Ξύλων 帶著 刀棒， 太26:47,55 可14:43,48 路22:52 。</div><div class="dict-line">μ. φανῶν καὶ λαμπάδων καὶ ὅπλων 拿著 燈籠火把， 約18:3 。</div><div class="dict-line">貳、帶直接受格，在新約中，所使用的意義僅有「 在 … 之後 ， 經過 」。</div><div class="dict-line">甲、用於地點：μ. τὸ δεύτερον καταπέτασμα 第二幔子 後 ， 來9:3 。</div><div class="dict-line">乙、用於時間：</div><div class="dict-h"><strong>一、</strong>帶明確的時間：μ. πολὺν χρόνον 過了 不久， 太25:19 。</div><div class="dict-line">μ. τοσοῦτον χρόνον 過了 多年， 來4:7 。</div><div class="dict-line">μ. ἡμέρας ἓξ 過了 六天， 太17:1 可9:2 。</div><div class="dict-line">μ. τρεῖς ἡμέρας三日 後 ， 太27:63 可8:31 10:34 路2:46 ;參 太26:2 可14:1 。</div><div class="dict-line">μ. τινας ἡμέρας 過了 些日子， 徒15:36 24:24 。</div><div class="dict-line">μετ᾽ οὐ πολλὰς ἡμέρας 過了 不多幾日， 路15:13 。</div><div class="dict-line">οὐ μ. πολλὰς ταύτας ἡμέρας 過了 這不多幾日＝在幾日 之內 ，※ 徒1:5 。</div><div class="dict-line">帶所有格，μ. τρεῖς μῆνας 過了 三個月， 徒28:11 。</div><div class="dict-line">μ. τρία ἔτη 過了 三年， 加1:18 。</div><div class="dict-line">ὁ μετὰ τετρακόσια καὶ τριάκοντα ἔτη γεγονὼς νόμος 四百三十年 以後 ， 加3:17 。</div><div class="dict-h"><strong>二、</strong>帶不明確的指定，但包括時間的觀念，μ. τὴν ἄφιξίν μου我去 之後 ， 徒20:29 。</div><div class="dict-line">μ. τὸ πάσχα 在 逾越節 後 ， 徒12:4 。</div><div class="dict-line">μ. τὴν μετοικεσίαν Βαβυλῶνος 遷到巴比倫 之後 ， 太1:12 。</div><div class="dict-h"><strong>三、</strong>一般用法：μ. τὴν θλίψιν災難 以後 ， 可13:24 ；</div><div class="dict-line">參μ. τὴν θλῖψιν τῶν ἡμερῶν ἐκείνων災難一 過去 ， 太24:29 。</div><div class="dict-line">μ. τὴν ἔγερσιν復活 以後 ， 太27:53 。</div><div class="dict-line">μ. τὴν ἀνάγνωσιν宣讀了 以後 ，※ 徒13:15 。</div><div class="dict-line">μ. τὸ βάπτισμα洗禮 以後 ， 徒10:37 。</div><div class="dict-line">μ. μίαν καὶ δευτέραν νουθεσίαν 警戒 過 一兩次， 多3:10 。</div><div class="dict-line">μ. τὸ ψωμίον他吃了 以後 ， 約13:27 。</div><div class="dict-line">相當普通的用法，μ. τοῦτο在這事 以後 ， 以後 （ 創18:5 利14:19 ） 約2:12 11:7,11 19:28 來9:27 啟7:1 。</div><div class="dict-line">μ. ταῦτα在這事 以後 （ 出3:20 11:8 並經常出現）， 可16:12 路5:27 10:1 並經常出現。</div><div class="dict-line">μ. οὐ πολύ 過 不多時，※ 徒27:14 。</div><div class="dict-line">μ. μικρόν 過了 不多的時候， 太26:73 可14:70 。</div><div class="dict-line">並μ. βραχύ 過了 不多的時候， 路22:58 。</div><div class="dict-h"><strong>四、</strong>帶實名詞，不定式不定詞。</div><div class="dict-line">A. 帶直接受格：μ. τὸ ἐγερθῆναί με我復活 以後 ， 太26:32 可14:28 。</div><div class="dict-line">μ. τὸ παραδοθῆναι τὸν Ἰωάννην 約翰下監 以後 ， 可1:14 。</div><div class="dict-line">徒1:3 7:4 10:41 15:13 19:21 20:1 。</div><div class="dict-line">B. 不帶直接受格：μ. τὸ λαλῆσαι αὐτοῖς 向他們講了話 以後 ， 可16:19 。</div><div class="dict-line">路12:5 林前11:25 來10:26 。</div><div class="dict-line">帶完成不定詞， 來10:15 。</div><div class="dict-line"></p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] a primary preposition (often used adverbially);
+properly, denoting accompaniment; "amid" (local or causal); modified variously according to the case (genitive association, or accusative succession) with which it is joined; occupying an intermediate position between or and or ; less intimate than and less close than )</li><li>1) with, after, behind</li></ul></div>
+</div></details> <details class="ntfold" id="G01520"><summary>G01520 — εἷς「一」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G01520｜εἷς｜heîs｜數詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 一, 一個, 有一, 有些, 第一</li></ul><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) one</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【1520】εἷς</li>
+<li>＜音譯＞ heîs</li>
+<li>＜讀音＞ hice</li>
+<li>＜詞性＞ 數詞</li>
+<li>＜字源＞ [字源] a primary numeral; one</li>
+<li>＜欽定本用法＞ one 229, a 9, other 6, some 6, not tr 4, misc 17; 271</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>01520 εἷς, μία, ἕν, 所有格 ἑνός, μιᾶς, ἑνός，數詞，「一」。</div><div class="dict-h"><strong>一、</strong>字義： A. 與多數相對：</div><div class="dict-b">• 1. 形容詞：μίλιον ἕν 一 里， 太5:41 ;參 太20:12 25:15,24 徒21:7 28:13 彼後3:8 。</div><div class="dict-line">反於πάντες 眾， 羅5:12 。</div><div class="dict-b">• 2. 名詞：帶表部份之所有格， 太5:19 6:29 18:6 可9:42 路12:27 17:2,22 23:39 約19:34 。</div><div class="dict-line">或帶ἐκ 太18:12 22:35 26:21 可14:18 約1:40 6:8 徒11:28 等。</div><div class="dict-line">ὁ εἷς τῶν δώδεκα十二（門徒）之中有 一 個， 可14:10 ，此為特別用法。</div><div class="dict-line">B. 與一整體之組成部分相對：ἔσονται οἱ δύο εἰς σάρκα μίαν二人成為 一 體， 太19:5 林前6:16 （均見 創2:24 ）。</div><div class="dict-line">οἱ πολλοὶ ἓν σῶμά ἐσμεν我們雖許多人，在基督裡成為 一 身， 羅12:5 ;參 林前12:12,20 弗2:15 。</div><div class="dict-line">πάντες εἷς ἐστε 你們都成為 一 ， 加3:28 。</div><div class="dict-line">ἕν εἰσιν就是 一 體， 林前3:8 ;參 約10:30 17:11,21-23 。</div><div class="dict-line">或用εἰς τὸ ἕν 約一5:8 。</div><div class="dict-line">或εἰς ἕν 約11:52 。</div><div class="dict-line">ὁ ποιήσας τὰ ἀμφότερα ἓν 將兩下合而為 一 ， 弗2:14 。</div><div class="dict-line">C. 後接否定詞：εἷς…οὐ(μή)，比οὐδείς更強。</div><div class="dict-line">ἓν ἐξ αὐτῶν οὐ πεσεῖται 牠們 一 個也不掉下， 太10:29 ;參 太5:18 可8:14 路11:46 12:6 。</div><div class="dict-line">否定詞很少置於前面， 太5:36 。</div><div class="dict-h"><strong>二、</strong>強調用法： A. 「 同一個 」（ 創11:1 40:5 利22:28 ）ἐν ἑνὶ οἴκῳ 一 家， 路12:52 。</div><div class="dict-line">ἐν ἑνὶ στόματι 一 口， 羅15:6 ；</div><div class="dict-line">τοῦ ἑνὸς ἄρτου 一 個餅， 林前10:17 ；</div><div class="dict-line">εἷς ὁ θεός 神既是 一 位， 羅3:30 ;參 羅9:10 林前6:16,17 12:9,13 。</div><div class="dict-line">εἷς κύριος, μία πίστις, ἓν βάπτισμα· εἷς θεός κτλ. 一 主， 一 信， 一 洗， 一 神等， 弗4:5,6 。</div><div class="dict-line">啟7:13 18:21 徒17:26 。</div><div class="dict-line">ἐν ἑνὶ πνεύματι, μιᾷ ψυχῇ 以 一 靈 一 心， 腓1:27 原文；</div><div class="dict-line">參 徒4:32 。</div><div class="dict-line">τὸ ἓν φρονειν同 一 的意念， 腓2:2 。</div><div class="dict-line">συνάγειν εἰς ἕν聚集歸 一 ， 約11:52 。</div><div class="dict-line">τὸ ἓν καὶ τὸ αὐτὸ 同 一 位， 林前12:11 ；</div><div class="dict-line">參 ἓν καὶ αὐτὸ τινι這就如同某事 一 樣， 林前11:5 。</div><div class="dict-line">εἰς ἕνα τόπον另有 一 處， 約20:7 。</div><div class="dict-line">B. 「 單一的 ， 獨一的 」。</div><div class="dict-line">λόγον ἕνα 一 句話， 太21:24 加5:14 。</div><div class="dict-line">ἕνα ἄρτον 一個 餅， 可8:14 。</div><div class="dict-line">或εἷς ἄρτος 林前10:17 上。</div><div class="dict-line">ἓν ἔργον 一件 工作， 約7:21 。</div><div class="dict-line">εἷς ἐστιν ὁ ἀγαθός只有 一位 是良善的， 太19:17 ；</div><div class="dict-line">ποιῆσαι ἕνα προσήλυτον勾引 一個 人入教， 太23:15 ；</div><div class="dict-line">ἕνα εἶχεν υἱὸν ἀγαπητόν還有 一位 （是他的）愛子， 可12:6 。</div><div class="dict-line">ὁ δὲ θεὸς εἷς ἔστιν神卻是 一位 ， 加3:20 ;參 可12:32 林前8:4,6 （異版在父神及耶穌基督之外加上ἓν πνεῦμα ἄγιον聖靈是 一位 κτλ.）；</div><div class="dict-line">雅2:19 。</div><div class="dict-line">εἷς ἐστιν ὑμῶν ὁ διδάσκαλος只有 一位 是你們的夫子， 太23:8 ；</div><div class="dict-line">參9節。</div><div class="dict-line">μιᾶς γυναικὸς ἀνήρ只作 一個 婦人的丈夫（或作丈夫只結婚一次）， 提前3:2,12 多1:6 。</div><div class="dict-line">相關者ἑνὸς ἀνδρὸς γυνή 一個 丈夫的妻子， 提前5:9 。</div><div class="dict-line">獨立用法： 林前9:24 林後5:14 。</div><div class="dict-line">μεσίτης ἑνός 中保本不是為 一面 ， 加3:20 。</div><div class="dict-line">參 雅4:12 。</div><div class="dict-line">οὐδὲ εἷς 連 一句 話也不說， 太27:14 徒4:32 。</div><div class="dict-line">常見於一句子或句子之末－ 羅3:10 。</div><div class="dict-line">因此 約1:3 也確以在οὐδὲ ἕν之後標點為宜。</div><div class="dict-line">οὐκ ἕστιν ἕως ἑνός連 一個 也沒有， 羅3:12 （ 詩14:3 ）。</div><div class="dict-line">ἕν 只有一事 ： ἔτι ἕν σοι λείπει你只還缺少 一件 ， 路18:22 。</div><div class="dict-line">ἕν σε ὑστερεῖ你還缺少 一 件， 可10:21 ;參 路10:42 。</div><div class="dict-line">ἓν οἶδα至少這 一件 事我知道， 約9:25 。</div><div class="dict-line">ἓν δὲ τοῦτο這 一件 事， 彼後3:8 。</div><div class="dict-line">ἓν δέ作感嘆的短句；</div><div class="dict-line">只有 一件 事！ 腓3:13 。</div><div class="dict-line">C. 「 只有 ， 獨一 」。</div><div class="dict-line">（οὐδεὶς）…εἰ μὴ εἷς ὁ θεός除了 一位 神之外， 可2:7 （ 路5:21 之平行經文用μόνος ὁ θεός）；</div><div class="dict-line">可10:18 12:29 （ 申6:4 ）; 太23:10 路18:19 。</div><div class="dict-h"><strong>三、</strong>「 某人 」。</div><div class="dict-line">即古典之τὶς，於此εἷς正好可以保存不定冠詞的意義。</div><div class="dict-line">A. 「 某人 ， 任何人 」。</div><div class="dict-line">太18:24 19:16 可10:17 ；</div><div class="dict-line">εἷς ὀνόματι Κλεοπᾶς 一個 名叫革流巴， 路24:18 。</div><div class="dict-line">常帶表部份之所有格：ἕνα τῶν προφητῶν先知裡的（某） 一位 ， 太16:14 。</div><div class="dict-line">ἕνα τῶν συνδούλων 一個 同伴， 太18:28 。</div><div class="dict-line">ἐν μιᾷ τῶν πόλεων在 一個 城裡， 路5:12 。</div><div class="dict-line">ἐν μιᾷ τ. ἡμερῶν 有 一天 ， 路5:17 節；</div><div class="dict-line">參 路15:19,26 22:47 。</div><div class="dict-line">B. 作不定冠詞（見義三）：εἷς γραμματεύς 有 一個 文士， 太8:19 。</div><div class="dict-line">συκῆν μίαν（有） 一棵 無花果樹， 太21:19 ;參 太26:69 可12:42 。</div><div class="dict-line">παιδάριον ἕν 一個 孩童， 約6:9 公認經文；</div><div class="dict-line">ἑνὸς ἀετοῦ 一個 鷹， 啟8:13 ;參 啟18:21 19:17 。</div><div class="dict-line">C. 與τὶς連用：εἷς τις νεανίσκος有 一個 少年人， 可14:51 異版。</div><div class="dict-line">隨後跟著部份所有格－εἷς τις τῶν παρεστηκότων旁邊站著的人有 一個 ， 可14:47 。</div><div class="dict-line">同此εἷς τις ἐξ αὐτῶν， 路22:50 約11:49 。</div><div class="dict-h"><strong>四、</strong>或許是希伯來用法（參 民1:1 ἐν μεᾷ τοῦ μηνὸς τ. δευτέρου二月初 一 日；</div><div class="dict-line">拉10:17 斯1:1 上），代替序數，表示確切之時間：第一εἰς μίαν σαββάτων 在七日的頭 一 日， 太28:1 參 路24:1 可16:2 約20:1,19 徒20:7 。</div><div class="dict-line">同此κατὰ μίαν σαββάτου， 林前16:2 。</div><div class="dict-line">非希伯來語用法：εἷς καὶ δεύτερος 一 兩次， 多3:10 。</div><div class="dict-line">另見ἡ Οὐαὶ ἡ μία 第一樣 災禍， 啟9:12 。</div><div class="dict-line">如果 可4:8,20 是寫為ἓν τριάκοντα，則可能是亞蘭文之三十倍。</div><div class="dict-h"><strong>五、</strong>特別複合語： A. εἷς…εἷς（古典用法有εἷς μὲν…δἷς δέ 撒下12:1 εἷς…καὶ εἷς 一個 …另 一個 ；</div><div class="dict-line">斯10:3,4 δύο, ἕνα τῷ λαῷ…καὶ ἕνα τ. ἔθνεσιν 二人， 一 為百姓…， 一 為外邦人） 一個 …另 一個 ， 太20:21 24:40,41 27:38 約20:12 加4:22 。</div><div class="dict-line">εἷς τὸν ἕνα 彼此 （＝ἀλλήλους） 帖前5:11 。</div><div class="dict-line">B. εἷς…εἷς…εἷς 一個 …另 一個 …第三個， 太17:4 （參 撒上10:3 13:17,18 ）。</div><div class="dict-line">C. εἷς ἕκαστος 「 每一 」。</div><div class="dict-line">係加強ἕκαστος，作形容詞， 弗4:16 。</div><div class="dict-line">大部分作實名詞；</div><div class="dict-line">見ἕκαστος－ SG1538 二。</div><div class="dict-line">D. ὁ εἷς…ὁ ἕτερος 一個 … 另一個 （ 斯5:1 上）， 太6:24 路7:41 16:13 17:34,35 18:10 等。</div><div class="dict-line">同此ὁ εἷς…ὁ ἄλλος 一位…另一位 ， 啟17:10 。</div><div class="dict-line">E. καθ᾽ ἕνα, καθ᾽ ἕν 「 一一地 」。</div><div class="dict-line">καθ᾽ ἕνα πάντες 全部， 一個一個的 ， 林前14:31 。</div><div class="dict-line">ὑμεῖς οἱ καθ᾽ ἕνα ἕκαστος 你們 每一個 人， 弗5:33 。</div><div class="dict-line">καθ᾽ ἕν 一一地 ， 約21:25 。</div><div class="dict-line">或καθ᾽ ἓν ἕκαστον， 徒21:19 。</div><div class="dict-line">ἓν καθ᾽ ἕν 各個 ， 啟4:8 。</div><div class="dict-line">此處之第二個ἕν，可作無變格式之主格，如εἷς κατὰ εἷς 一個一個的 ， 可14:19 約8:9 。</div><div class="dict-line">τὸ καθ᾽ εἷς 一個個 ，反於οἱ πολλοί多人， 羅12:5 。</div><div class="dict-line">ἀνὰ εἷς ἕκαστος各是一顆， 啟21:21 。</div><div class="dict-line">F. ἀπὸ μιᾶς見ἀπό－ SG575 己。</div><div class="dict-line"></p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] a primary numeral;
+one</li><li>1) one</li></ul></div>
+</div></details> <details class="ntfold" id="G02250"><summary>G02250 — ἡμέρα「一天」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G02250｜ἡμέρα｜hēméra｜名詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 一天, 一日</li><li>2) 法定的一天</li><li>3) 為特別目的所定的一天 (例:審判的日子)</li><li>4) 時間</li></ul><div class="dict-restore"><p><strong>按英文補譯（完整沒刪，不是本機中文原條）</strong></p><ul class="dict-plain"><li>1) 自然的一天，即日出至日落、有別於黑夜的時段。<span class="en-src">the day, used of the natural day, or the interval between sunrise and sunset, as distinguished from and contrasted with the night</span></li><li>1a) 在白晝。<span class="en-src">in the daytime</span></li><li>1b) 比喻「白晝」是不放縱、不犯罪作惡的時候，因這些行為通常在夜間和黑暗中進行。<span class="en-src">metaph., "the day" is regarded as the time for abstaining from indulgence, vice, crime, because acts of the sort are perpetrated at night and in darkness</span></li><li>2) 民事計算的一天，即二十四小時，包括黑夜。<span class="en-src">of the civil day, or the space of twenty four hours (thus including the night)</span></li><li>2a) 東方計日法不同於西方：一天中的任何部分都可算作一整天，所以「三天三夜」不一定是足足三個晝夜，而可以指至少一個完整日，加上另外兩天的一部分。<span class="en-src">Eastern usage of this term differs from our western usage. Any part of a day is counted as a whole day, hence the expression "three days and three nights" does not mean literally three whole days, but at least one whole day plus part of two other days.</span></li><li>3) 現今世代的最後一日，即基督從天降臨、使死人復活、施行最後審判並完成祂國度的日子。<span class="en-src">of the last day of this present age, the day Christ will return from heaven, raise the dead, hold the final judgment, and perfect his kingdom</span></li><li>4) 泛指時間，例如一生的日子。<span class="en-src">used of time in general, i.e. the days of his life.</span></li></ul></div><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) the day, used of the natural day, or the interval between sunrise and sunset, as distinguished from and contrasted with the night</li><li>1a) in the daytime</li><li>1b) metaph., "the day" is regarded as the time for abstaining from indulgence, vice, crime, because acts of the sort are perpetrated at night and in darkness</li><li>2) of the civil day, or the space of twenty four hours (thus including the night)</li><li>2a) Eastern usage of this term differs from our western usage. Any part of a day is counted as a whole day, hence the expression "three days and three nights" does not mean literally three whole days, but at least one whole day plus part of two other days.</li><li>3) of the last day of this present age, the day Christ will return from heaven, raise the dead, hold the final judgment, and perfect his kingdom</li><li>4) used of time in general, i.e. the days of his life.</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【2250】ἡμέρα</li>
+<li>＜音譯＞ hēméra</li>
+<li>＜讀音＞ hay-mer'-ah</li>
+<li>＜詞性＞ 名詞</li>
+<li>＜字源＞ [字源] feminine (with implied) of a derivative of (to sit; akin to the base of ) meaning tame, i.e. gentle; day, i.e. (literally) the time space between dawn and dark, or the whole 24 hours (but several days were usually reckoned by the Jews as inclusive of the parts of both extremes); figuratively, a period (always defined more or less clearly by the context)</li>
+<li>＜欽定本用法＞ day 355, daily + 2596 15, time 3, not tr 2, misc 14; 389</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>02250 ἡμέρα, ας, ἡ 名詞 「 日 」。</div><div class="dict-h"><strong>一、</strong>指自然的一天，處於日出和日落之間的時刻。</div><div class="dict-line">A. 字義：（反於νύξ夜） 太4:2 （禁食四十晝夜，如 出34:28 ）; 太12:40 ，並經常為ἡμέρας γίνεται 天 亮， 路4:42 6:13 22:66 徒12:18 16:35 27:29,39 。</div><div class="dict-line">ἡμέρα διαυγάζει 天 發亮， 彼後1:19 。</div><div class="dict-line">κλίνει晚了， 路9:12 24:29 。</div><div class="dict-line">φαίνει光照， 啟8:12 。</div><div class="dict-line">在所有格中以示白天的某一段的時間－ἡμέρας μέσης中午， 徒26:13 。</div><div class="dict-line">但如古典作者，也指某事發生的一段時間：ἡμέρας在 白晝 ， 啟21:25 。</div><div class="dict-line">ἡμέρας καὶ νυκτός 晝 和夜（亦在 賽34:10 有相反的次序）， 可5:5 路18:7 徒9:24 帖前2:9 3:10 帖後3:8 。</div><div class="dict-line">時間的直接受格－νύκτα καὶ ἡμέραν（ 斯4:16 ）黑夜和 白晝 ， 可4:27 路2:37 徒20:31 26:7 。</div><div class="dict-line">τὰς ἡμέρας每 日 （反於τὰς νύκτας每夜） 路21:37 ；</div><div class="dict-line">參πᾶσαν ἡμέραν每 日 ， 徒5:42 。</div><div class="dict-line">τὴν ἡμέραν ἐκείνην那 一天 ，⊙ 約1:39 。</div><div class="dict-line">ὅλην τ. ἡ. 整天 ， 太20:6 。</div><div class="dict-line">直接受格，有分配的意義－συμφωνεῖν ἐκ δηναρίου τὴν ἡμέραν講定一 天 一錢銀子， 太20:2 。</div><div class="dict-line">ἡμέρας ὁδός一 天 的路程， 路2:44 。</div><div class="dict-line">白晝持續十二個小時，在其中人走路不會跌倒， 約11:9 上，下。</div><div class="dict-line">ἡ ἐν ἡμέρᾳ τρυφήν在 白晝 縱情作樂， 彼後2:13 。</div><div class="dict-line">B. 喻意：基督徒為υἱοὶ φωτός καὶ υἱοὶ ἡμέρας光明之子， 白晝 之子， 帖前5:5 ;參 帖前5:8 。</div><div class="dict-line">在 約9:4 白晝是指人的壽命;參 羅13:12,13 。</div><div class="dict-h"><strong>二、</strong>法定日，包括夜間： 太6:34 15:32 可6:21 路13:14 。</div><div class="dict-line">反於小時， 太25:13 ；</div><div class="dict-line">小時，月，年， 啟9:15 ;參 加4:10 。</div><div class="dict-line">以所有格回答「多久？」的問題－τεσσεράκοντα ἡμερῶν四十 天 ， 徒1:3 異版。</div><div class="dict-line">以間接受格回答「何時？」的問題（ 斯7:2 ）－τῇ τρίτῃ ἡμέρᾳ 第三 日 ， 太16:21 17:23 路9:22 24:7,46 林前15:4 。</div><div class="dict-line">ᾗ δὲ ἡμέρᾳ 那 日 ， 路17:29 ;參 路17:30 。</div><div class="dict-line">μιᾷ ἡμέρᾳ 一 天 （之內） 林前10:8 。</div><div class="dict-line">以直接受格回答「多久？」的問題－ὅλην τ. ἡμέραν終 日 ， 羅8:36 （ 詩44:22 ）， 羅10:21 （ 賽65:2 ）。</div><div class="dict-line">ἡμέραν μίαν 一 天 ， 徒21:7 。</div><div class="dict-line">ἔμειναν οὐ πολλὰς ἡμέρας 住了不多幾日， 約2:12 ;參 約4:40 11:6 徒9:19 10:48 16:12 20:6 下; 徒21:4,10 加1:18 啟11:3,9 。</div><div class="dict-line">ἡμέραν ἐξ ἡμέρας 天天 （ 創39:10 民30:15 賽58:2 詩96:2 ） 彼後2:8 。</div><div class="dict-line">直接受格很少回答「何時？」的問題：τὴν ἡμέραν τῆς πεντηκοστῆς五旬節的 日子 ，※ 徒20:16 。</div><div class="dict-line">徒27:33 有很特殊的表達－τεσσαρεσκαιδεκάτην σήμερον ἡμέραν προσδοκῶντες你們期待著…第十四 天 了，※ 徒27:33 。</div><div class="dict-line">ἑπτάκις τῆς ἡμέρας 一 天 七次， 路17:4 。</div><div class="dict-line">與介系詞連用：ἀπό帶所有格，從…起， 太22:46 約11:53 徒20:18 。</div><div class="dict-line">ἀφ᾽ ἧς ἡμέρας從…的 日子 ， 西1:6,9 。</div><div class="dict-line">ἀπὸ … ἄχρι… 從…到… 腓1:5 ，或ἀπὸ… μέχρι… 徒10:30 。</div><div class="dict-line">ἄχρι帶所有格，直到， 太24:38 下; 路1:20 17:27 徒1:2 2:29 。</div><div class="dict-line">ἄχρι ἡμερῶν πέντε五 天 後，⊙ 徒20:6 下。</div><div class="dict-line">μέχρι τῆς σήμερον (ἡμέρας) 直到今 日 ， 太28:15 。</div><div class="dict-line">ἕως τ. ἡμέρας直到第三 日 ， 太27:64 徒1:22 羅11:8 （ 申29:3 ）。</div><div class="dict-line">δι᾽ ἡμερῶν過了些 日子 ， 可2:1 。</div><div class="dict-line">διὰ τριῶν ἡμερῶν三 日 內， 太26:61 可14:58 。</div><div class="dict-line">δι᾽ ἡμερῶν τεσσεράκοντα 四十 天 之內， 徒1:3 （見διά－ SG1223 壹乙一A.）。</div><div class="dict-line">διὰ τ. ἡμέρας 一天內 ， 路9:37 異版。</div><div class="dict-line">εἰς τὴν ἡμέραν為…之 日 ， 約12:7 啟9:15 ；</div><div class="dict-line">ἐν τῇ ἡμ. 白日 ， 約11:9 下。</div><div class="dict-line">ἐν μιᾷ τῶν ἡμερῶν 有一 天 ， 路5:17 8:22 20:1 。</div><div class="dict-line">ἐν在，帶間接受格單數－ 太24:50 路1:59 約5:10 來4:4 （參 創2:2 ）；</div><div class="dict-line">內，之內，帶間接受格複數－ἐν τρισὶν ἡμέραις三 天 之內， 太27:40 可15:29 約2:19,20 。</div><div class="dict-line">ἐπί帶直接受格－過了多 日 ： ἐπὶ ἡμέρας πλείους 許多 日子 ，⊙ 徒13:31 ;參 徒27:20 ；</div><div class="dict-line">ἐπὶ πολλὰς ἡ.一連多 日 ， 徒16:18 ;參 來11:30 。</div><div class="dict-line">καθ᾽ ἡμέραν 天天 ， 太26:55 可14:49 路16:19 22:53 徒2:46,47 3:2 16:5 19:9 林前15:31 林後11:28 來7:27 10:11 。</div><div class="dict-line">或τὸ καθ᾽ ἡμ. 天天 ， 路11:3 19:47 徒17:11 ；</div><div class="dict-line">或καθ᾽ ἑκάστην ἡμ.（ 出5:8 斯2:11 伯1:4 ） 來3:13 。</div><div class="dict-line">κατὰ πᾶσαν ἡμ.同此， 徒17:17 。</div><div class="dict-line">μεθ᾽ ἡμέρας ἓξ 過了六 天 ， 太17:1 ;參 太26:2 27:63 可8:31 路1:24 約4:43 20:26 徒1:5 15:36 24:1 28:13 。</div><div class="dict-line">πρὸ ἓξ ἡμερῶν τοῦ πάσχα逾越節前六 天 ， 約12:1 。</div><div class="dict-line">在辭句中發現主詞表示時間是很特別的－ἤδη ἡμέραι τρεῖς προσμένουσίν μοι同我在這裡已經三 天 ， 太15:32 可8:2 ;參 路9:28 。</div><div class="dict-line">指節日：ἡ ἡμέρᾳ τῶν σαββάτων （σάββατον－ SG4521 一B.）或τοῦ σαββάτου （ SG4521 一A.）安息 日 ， 路4:16 13:14 下， 路13:16 約19:31 徒13:14 。</div><div class="dict-line">ἡ ἡμέρα或αἱ ἡμέραι τ. ἀζύμων除酵的 日子 ， 路22:7 徒12:3 20:6 。</div><div class="dict-line">ἡ ἡμέραν τ. πεντηκοστῆς 五旬節的那一 天 ， 徒2:1 20:16 。</div><div class="dict-line">ἡ κυριακὴ ἡμέρα主 日 ， 啟1:10 。</div><div class="dict-line">以下經文是指節日－ ὅς μὲν κρίνει ἡμέραν παρ᾽ ἡμέραν, ὃς δὲ κρίνει πᾶσαν ἡμέραν 有人看這 日 比那 日 強，有人看 日日 都是一樣， 羅14:5 。</div><div class="dict-line">φρονεῖν τὴν ἡμέραν 守 日 ， 羅14:6 。</div><div class="dict-line">ἡμέρας παρατηρεῖσθαι 謹守 日子 ， 加4:10 。</div><div class="dict-line">與所有格連用，以指那天所發生或須要作的事情－ἡμ. τοῦ ἀγνισμοῦ潔淨的 日期 ， 徒21:26 。</div><div class="dict-line">τ. ἐνταφιασμοῦ 安葬之 日 ， 約12:7 。</div><div class="dict-line">ἕως ἡμέρας ἀναδείξεως αὐτοῦ πρὸς τὸν Ἰσραήλ直到他顯明在以色列人面前的 日子 ， 路1:80 （見ἀνάδειξις－ SG323 ）。</div><div class="dict-line">「日子滿了」是舊約的說法（ 出7:25 代上17:11 ；</div><div class="dict-line">參מָלֵא）ἐπλήσθησαν αἱ ἡμέραι τῆς λειτουργίας αὐτοῦ他供職的 日子 已滿， 路1:23 。</div><div class="dict-line">ἐπλήσθησαν ἡμέραι ὀκτὼ τοῦ περιτεμεῖν αὐτὸν滿了八 天 ，就給孩子行割禮， 路2:21 ;參 路2:22 。</div><div class="dict-line">參ἐκπλήρωσις, συμπληρόω, συντελέω, τελειόω。</div><div class="dict-line">ἡμέρᾳ καὶ ἡμέρᾳ「一 日 又一 日 」也是從希伯來文來的（ 斯3:4 יוֹם וָיוֹם即七十士的 καθ᾽ ἑκάστην ἡμέραν；</div><div class="dict-line">詩68:19 יוֹם יוֹם即七十士的 詩67:20 ἡμέραν καθ᾽ ἡμέραν） 林後4:16 。</div><div class="dict-line">ἡμέραν ἐξ ἡμέρας（在舊約中常出現，有不同的希伯來措辭表達） 天天 ， 彼後2:8 。</div><div class="dict-h"><strong>三、</strong>為特殊目的而指定的日子。</div><div class="dict-line">A. τακτῂ ἡμέρᾳ所定的 日子 ， 徒12:21 。</div><div class="dict-line">ἡμέραν τάξασθαι約定的 日子 ， 徒28:23 。</div><div class="dict-line">στῆσαι定， 徒17:31 。</div><div class="dict-line">ὁρίζειν限定， 來4:7 。</div><div class="dict-line">生孩子的日子， 約16:21 異版等。</div><div class="dict-line">B. 特別指判決的日子，由法官來定。</div><div class="dict-b">• 1. ἀνθρωπίνη ἡμ.人間法庭所定的 日子 ， 林前4:3 。</div><div class="dict-line">這句子的意思是根據ἡμ.，下面的意思來決定的。</div><div class="dict-b">• 2. 神最後審判的日子： ᾗ ἡμ. ὁ υἱὸς τοῦ ἀνθρώπου ἀποκαλύπτεται人子顯現的 日子 ， 路17:30 ；</div><div class="dict-line">ἡ τοῦ θεοῦ ἡμ.神的 日子 ， 彼後3:12 。</div><div class="dict-line">ἡ ἡμέρα ἡ μεγάλη τοῦ θεοῦ τοῦ παντοκράτορος神全能者的大 日 ， 啟16:14 。</div><div class="dict-line">ἡμ. κυρίου主的 日子 （ 珥1:15 2:1,11 賽13:6,9 等）在新約中僅引用舊約一次，神，主的日子－πρὶν ἐλθεῖν ἡμέραν κυρίου τὴν μεγάλην καὶ ἐπιφανῆ 在主大而明顯的 日子 未到以前， 徒2:20 （ 珥3:4 ）。</div><div class="dict-line">其他則指耶穌基督為這日之主－ 林前5:5 帖前5:2 帖後2:2 彼後3:10 。</div><div class="dict-line">通常有提祂的名字或另外清楚地指明，比方υἱὸς τ. ἀνθρώπου人子， 路17:24 林前1:8 林後1:14 腓1:6,10 2:16 。</div><div class="dict-line">ἡ ἐσχάτη ἡμ.（這時代的）末 日 （見ἔσχατος－ SG2078 三B.） 約6:39,40,44,54 11:24 12:48 。</div><div class="dict-line">ἡμ. (τῆς) κρίσεως 審判的 日子 （ 箴6:34 ） 太10:15 11:22,24 12:36 彼後2:9 3:7 約一4:17 。</div><div class="dict-line">ᾖ ἡμέρᾳ κρίνει ὁ θεὸς διὰ Χρ. Ἰ.神藉著基督耶穌審判的 日子 ， 羅2:16 。</div><div class="dict-line">ἡμ. ὀργῆς καὶ ἀποκαλύψεως δικαιοκρισίας τοῦ θεοῦ神震怒顯公義審判的 日子 ， 羅2:5 （ἡμ. ὀργῆς 震怒的日子，如 番1:15,18 2:3 結7:19 異版;參 啟6:17 ）。</div><div class="dict-line">ἡ ἡμ. ἡ μεγάλη大 日 （ 耶30:7 瑪3:22 ） 啟6:17 16:14 。</div><div class="dict-line">ἡμ. ἀπολυτρώσεως得贖的 日子 ， 弗4:30 。</div><div class="dict-line">ἡμ. ἐπίσκοπῆς（見ἐπισκοπή－ SG1984 一；</div><div class="dict-line">二）鑒察的 日子 ， 彼前2:12 。</div><div class="dict-line">ἐκείνη ἡ ἡμ.那 日 （ 番1:15 摩9:11 亞12:3,4 賽10:20 耶30:7,8 ） 太7:22 路6:23 10:12 21:34 帖後1:10 提後1:12,18 4:8 。</div><div class="dict-line">或ἡμ. σφαγῆς宰殺的 日子 （參 耶12:3 ） 雅5:5 屬此（見 σφαγής－ SG4967 ）。</div><div class="dict-line">獨立用法：ἡμ. 林前3:13 來10:25 ;參 帖前5:4 。</div><div class="dict-line">ἡμέρα αἰῶνος永恒之 日 ，※ 彼後3:18 亦有末世之意；</div><div class="dict-line">指永恒開始的那一天，或永恒本身的那一天。</div><div class="dict-line">後者乃屬下一段。</div><div class="dict-h"><strong>四、</strong>指較長的一段一時間（如יוֹם，希臘人也知道這點）「 日子 」。</div><div class="dict-line">A. 單數：ἐν τ. ἡμέρᾳ τ. πονηρᾷ磨難的 日子 （除非本節是指最後的審判） 弗6:13 。</div><div class="dict-line">ἐν ἡμ. σωτηρίας 在拯救的 日子 ，對基督徒而言，指那蒙福的一天臨到， 林後6:2 （ 賽49:8 ）。</div><div class="dict-line">指從埃及被拯救出來的時候－ ἐν ἡμέρᾳ ἐπιλαβομένου μου τ. χειρὸς αὐτῶν 我拉著他們…的手… 的時候 ， 來8:9 （ 耶31:32 ）。</div><div class="dict-line">ἐν ἐκείνῃ τ. ἡμέρᾳ那 日 ， 可2:20 下; 約14:20 16:23,26 。</div><div class="dict-line">τ. ἡμέραν τ. ἐμήν我的 日子 （時代） 約8:56 。</div><div class="dict-line">B. 平常是複數：αἱ ἡμέραι指在世的時候，帶人稱所有格－（ 撒下21:1 王上10:21 ）：ἐν ἡμέραις Ἡρῴδου希律王 的時候 ， 太2:1 路1:5 ；</div><div class="dict-line">Νῶε挪亞， 路17:26 上; 彼前3:20 ；</div><div class="dict-line">Ἠλίου以利亞， 路4:25 。</div><div class="dict-line">ἐν ταῖς ἡμ. τοῦ υἱοῦ τ. ἀνθρώπου人子的 日子 ， 路17:26 下；</div><div class="dict-line">參 太23:30 。</div><div class="dict-line">ἀπὸ τ. ἡμερῶν Ἰωάννου 從…約翰的 時候 ， 太11:12 。</div><div class="dict-line">ἕως τ. ἡμερῶν Δαυίδ直到大衛的 日子 ， 徒7:45 ;參 徒13:41 （ 哈1:5 ）。</div><div class="dict-line">帶事物所有格－ἡμέραι ἐκδικήσεως報應的 日子 ， 路21:22 ；</div><div class="dict-line">τ. ἀπογραφῆς戶口登記， 徒5:37 ;參 啟10:7 11:6 。</div><div class="dict-line">ἐν τ. ἡμέραις τῆς σαρκὸς αὐτοῦ 基督在肉體的 時候 ， 來5:7 。</div><div class="dict-line">ἡμέραι πονηραί 邪惡的 時代 ， 弗5:16 。</div><div class="dict-line">ἡμ. ἀγαθαί 好（即快樂的） 日子 ，⊙ 彼前3:10 （ 詩34:12 ）。</div><div class="dict-line">ἀφ᾽ ἡμερῶν ἀρχαίων 從早先的 日子 ，※ 徒15:7 ；</div><div class="dict-line">αἱ πρότερον ἡμ.從前的 日子 ， 來10:32 。</div><div class="dict-line">πάσας τὰς ἡμέρας一切的 日子 （即任何時刻），※ 太28:20 （參 申4:40 5:29 ）。</div><div class="dict-line">ἐν (ταῖς) ἐσχάταις ἡμ. 在末後的 日子 ， 徒2:17 提後3:1 雅5:3 。</div><div class="dict-line">ἐπ᾽ ἐσχάτου τ. ἡμερῶν τούτων 在這些 日期 的末後，※ 來1:2 ；</div><div class="dict-line">參 彼後3:3 。</div><div class="dict-line">ἐν τ. ἡμέραις ἐκείναις 在那 時 ， 太3:1 24:19,38 可1:9 路2:1 4:2 下; 路5:35 下。</div><div class="dict-line">ἐν τ. ἡμ. ταύταις當這些 日子 ， 路1:39 6:12 徒1:15 。</div><div class="dict-line">πρὸ τούτων τ. ἡμερῶν 在這些 日子 以前， 徒5:36 21:38 ；</div><div class="dict-line">πρὸς ὀλίγας ἡμ.短暫的 日子 ， 來12:10 ；</div><div class="dict-line">ἐλεύσονται ἡμ. 日子 將到，後接ὅταν－ 太9:15 可2:20 上; 路5:35 上；</div><div class="dict-line">後接ὅτε－ 路17:22 。</div><div class="dict-line">ἥξουσιν ἡμέραι ἐπί σε καί 日子 必臨到你，※ 路19:43 。</div><div class="dict-line">ἡμ. ἔρχονται καί 日子 將到， 來8:8 （ 耶31:31 ）。</div><div class="dict-line">ἐλεύσονται ἡμ. ἐν αἰς 日子 必到，那時，※ 路21:6 23:29 。</div><div class="dict-line">特別指人生的時間－πάσαις τ. ἡμέραις ἡμῶν 盡我們的 日子 ，※ 路1:75 。</div><div class="dict-line">μήτε ἀρχὴν ἡμερῶν μήτε ζωῆς τέλος ἔχων 日子 也無始，生命也無終，※ 來7:3 。</div><div class="dict-line">προβεβηκὼς ἐν ταῖς ἡμ. 年紀 …老邁了， 路1:7,18 ;參 路2:36 （見 創18:11 24:1 書13:1 23:1 王上1:1 ；</div><div class="dict-line">προβαίνω－ SG4260 二）。</div><div class="dict-line"></p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] feminine (with implied) of a derivative of (to sit; akin to the base of ) meaning tame, i.e. gentle;
+day, i.e. (literally) the time space between dawn and dark, or the whole 24 hours (but several days were usually reckoned by the Jews as inclusive of the parts of both extremes); figuratively, a period (always defined more or less clearly by the context)</li><li>1) the day, used of the natural day, or the interval between sunrise and sunset, as distinguished from and contrasted with the night</li><li>1a) in the daytime</li><li>1b) metaph., "the day" is regarded as the time for abstaining from indulgence, vice, crime, because acts of the sort are perpetrated at night and in darkness</li><li>2) of the civil day, or the space of twenty four hours (thus including the night)</li><li>2a) Eastern usage of this term differs from our western usage. Any part of a day is counted as a whole day, hence the expression "three days and three nights" does not mean literally three whole days, but at least one whole day plus part of two other days.</li><li>3) of the last day of this present age, the day Christ will return from heaven, raise the dead, hold the final judgment, and perfect his kingdom</li><li>4) used of time in general, i.e. the days of his life.</li></ul></div>
+</div></details> <details class="ntfold" id="G01920"><summary>G01920 — ἐπιγίνομαι「發生 (
+徒 28:13
+)」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G01920｜ἐπιγίνομαι｜epigínomai｜動詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 發生 ( 徒 28:13 )</li></ul><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) to become or happen afterwards</li><li>1a) to be born after</li><li>2) to come to, arrive: of time</li><li>3) to arise, spring up, come on</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【1920】ἐπιγίνομαι</li>
+<li>＜音譯＞ epigínomai</li>
+<li>＜讀音＞ ep-ig-in'-om-ahee</li>
+<li>＜詞性＞ 動詞</li>
+<li>＜字源＞ 源自 1909 和 1096 ; 動詞</li>
+<li>＜欽定本用法＞ blow 1; 1</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>01920 ἐπιγίνομαι 動詞 2不定式ἐπεγενόμην。</div><div class="dict-line">指風「 吹起 」， 徒28:13 ，或指夜間「 來臨 」， 徒27:27 異版。</div><div class="dict-line">*</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] from and ;
+to arrive upon, i.e. spring up (as a wind)</li><li>1) to become or happen afterwards</li><li>1a) to be born after</li><li>2) to come to, arrive: of time</li><li>3) to arise, spring up, come on</li></ul></div>
+</div></details> <details class="ntfold" id="G03558"><summary>G03558 — νότος「南風」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G03558｜νότος｜nótos｜名詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 南風</li><li>2) 南方</li></ul><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) the south wind</li><li>2) the south, the southern quarter</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【3558】νότος</li>
+<li>＜音譯＞ nótos</li>
+<li>＜讀音＞ not'-os</li>
+<li>＜詞性＞ 名詞</li>
+<li>＜字源＞ [字源] of uncertain affinity; the south(-west) wind; by extension, the southern quarter itself</li>
+<li>＜欽定本用法＞ south 4, south wind 3; 7</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>03558 νότος, ου, ὁ 名詞</div><div class="dict-h"><strong>一、</strong>「 南風 ， 西南風 」。</div><div class="dict-line">ὑποπνεύσαντος νότου 微微起了 南風 ， 徒27:13 （見ὑποπνέω－ SG5285 ）。</div><div class="dict-line">ἐπιγενομένου νότου起了 南風 ， 徒28:13 。</div><div class="dict-line">帶來燥熱， 路12:55 。</div><div class="dict-h"><strong>二、</strong>「 南 」。</div><div class="dict-line">ἀπὸ βορρᾶ καὶ ν.從北與 南 （見βορρᾶς－ SG1005 ），※ 路13:29 。</div><div class="dict-line">ἀπὸ νότου從 南邊 （ἀπό－ SG575 甲一） 啟21:13 。</div><div class="dict-h"><strong>三、</strong>「 南方的區域 」。</div><div class="dict-line">（ 詩126:4 ἐν τῷ νότῳ在南地）βασίλισσα νότου 南方 的女王（示巴） 太12:42 路11:31 。</div><div class="dict-line">*</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] of uncertain affinity;
+the south(-west) wind; by extension, the southern quarter itself</li><li>1) the south wind</li><li>2) the south, the southern quarter</li></ul></div>
+</div></details> <details class="ntfold" id="G01206"><summary>G01206 — δευτεραῖος「隔天 (
+徒28:13
+)」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G01206｜δευτεραῖος｜deuteraîos｜形容詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 隔天 ( 徒28:13 )</li></ul><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) of or belonging to the second</li><li>2) of one who comes or does a thing, on the second day</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【1206】δευτεραῖος</li>
+<li>＜音譯＞ deuteraîos</li>
+<li>＜讀音＞ dyoo-ter-ah'-yos</li>
+<li>＜詞性＞ 形容詞</li>
+<li>＜字源＞ 源自 1208 ; 形容詞</li>
+<li>＜欽定本用法＞ next day 1; 1</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>01206 δευτεραῖος, αία, ον 形容詞 「 第二天 」。</div><div class="dict-line">δευτεραῖοι ἤλθομεν 我們 第二天 就來到， 徒28:13 。</div><div class="dict-line">*</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] from ;
+secondary, i.e. (specially) on the second day</li><li>1) of or belonging to the second</li><li>2) of one who comes or does a thing, on the second day</li></ul></div>
+</div></details> <details class="ntfold" id="G02064"><summary>G02064 — ἔρχομαι「來」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G02064｜ἔρχομαι｜érchomai｜動詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 來</li><li>2) 去</li><li>3) 被帶著 ( 可 4:21 羅 7:9 )</li><li>4) (發生) 來臨 同義詞見 05818</li></ul><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) to come</li><li>1a) of persons</li><li>1a1) to come from one place to another, and used both of persons arriving</li><li>1a2) to appear, make one's appearance, come before the public</li><li>2) metaph.</li><li>2a) to come into being, arise, come forth, show itself, find place or influence</li><li>2b) be established, become known, to come (fall) into or unto</li><li>3) to go, to follow one For Synonyms See entry 5818</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【2064】ἔρχομαι</li>
+<li>＜音譯＞ érchomai</li>
+<li>＜讀音＞ er'-khom-ahee</li>
+<li>＜詞性＞ 動詞</li>
+<li>＜字源＞ [字源] middle voice of a primary verb (used only in the present and imperfect tenses, the others being supplied by a kindred (middle voice) , or (active) , which do not otherwise occur); to come or go (in a great variety of applications, literally and figuratively)</li>
+<li>＜欽定本用法＞ come 616, go 13, misc 13, vr come 1; 643</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>02064 ἔρχομαι 動詞 令ἔρχου, ἔρχεσθε；</div><div class="dict-line">不完ἠρχόμην；</div><div class="dict-line">未ἐλεύσομαι；</div><div class="dict-line">完ἐλήλυθα；</div><div class="dict-line">2不定式ἦλθον, ἦλθα。</div><div class="dict-line">甲、「 來 」。</div><div class="dict-h"><strong>一、</strong>字義： A. 用於人：</div><div class="dict-b">• 1. 獨立用法：ἔρχου καὶ ἔρχεται說 來 他就 來 ， 太8:9 路7:8 參太22:3 路14:17 約5:7 徒10:29 林前11:34 啟8:3 。</div><div class="dict-line">或如此用－κραυγὴ γέγονεν· ἰδοὺ ὁ νυμφίος ἔρχεται有人喊著說，看哪，新郎 來了 ， 太25:6 公認經文。</div><div class="dict-line">οἱ ἐρχόμενοι καὶ οἱ ὑπάγοντες 來往 的人， 可6:31 。</div><div class="dict-line">又含特殊意義：「 回來 ， 回轉 」。</div><div class="dict-line">約4:27 9:7 羅9:9 。</div><div class="dict-line">含敵意而來， 路11:22 異版等。</div><div class="dict-b">• 2. 帶介系詞：ἀπό帶地點的所有格， 可7:1 15:21 徒18:2 林後11:9 ;帶人的所有格， 可5:35 約3:2 下; 加2:12 。</div><div class="dict-line">ἐκ帶地點的所有格， 路5:17 約3:31 下。</div><div class="dict-line">εἰς帶地點的直接受格－ 進入 。</div><div class="dict-line">太2:11 8:14 9:1 可1:29 5:38 約11:30 ;去，向。</div><div class="dict-line">約11:38 20:3 。</div><div class="dict-line">εἰς τὸ Πέραν到那邊， 太8:28 16:5 ；</div><div class="dict-line">ἐκ…εἰς出…入， 約4:54 ；</div><div class="dict-line">διά帶地點的所有格和εἰς， 可7:31 約10:2 異版；</div><div class="dict-line">εἰς τὴν ἑορτήν上去過節，即慶祝它， 約4:45 下; 約11:56 。</div><div class="dict-line">ἐν帶某人要帶來之物， 羅15:29 。</div><div class="dict-line">ἐν ῥάβδῳ帶著刑杖， 林前4:21 ，亦指某人來時的狀態－ἐν πνεύματι受聖靈感動， 路2:27 ;參 羅15:32 ；</div><div class="dict-line">帶伴隨某人者的間接受格， 猶1:14 。</div><div class="dict-line">ἐπί帶地點的直接受格，走過， 太14:28 ，走到， 路19:5 徒12:10 ；</div><div class="dict-line">帶事物的直接受格，來到， 太3:7 可11:13 下；</div><div class="dict-line">帶人稱的直接受格，來到， 約19:33 徒24:8 異版，敵對， 路14:31 。</div><div class="dict-line">κατά帶地點的直接受格，來到， 路10:33 徒16:7 。</div><div class="dict-line">παρά帶地點的直接受格，來到， 太15:29 ；</div><div class="dict-line">帶人稱的所有格，從， 路8:49 。</div><div class="dict-line">πρός帶人稱直接受格，到， 太3:14 7:15 可9:14 路1:43 約1:29,47 林後13:1 。</div><div class="dict-line">又常見ἀπό τινος（人稱的所有格）πρός τινα 帖前3:6 。</div><div class="dict-b">• 3. 帶地點的副詞：ἄνωθεν ἔ.從天上 來 ， 約3:31 。</div><div class="dict-line">ἐκεῖ 約18:3 。</div><div class="dict-line">ἐνθάδε 約4:16 。</div><div class="dict-line">ὄπισθεν 可5:27 。</div><div class="dict-line">πόθεν 約3:8 8:14 啟7:13 。</div><div class="dict-line">ποῦ 來11:8 。</div><div class="dict-line">ὧδε 太8:29 徒9:21 。</div><div class="dict-line">副詞帶某種格作為介系詞用：ἄχρι τινός 徒11:15 。</div><div class="dict-line">ἕως τινός 路4:42 。</div><div class="dict-b">• 4. 帶某種格，不帶介系詞：帶人稱的間接受格，來到某人， 太21:5 （ 亞9:9 ）; 啟2:5,16 。</div><div class="dict-b">• 5. 以不定詞表示來的目的： 太2:2 12:42 可15:36 路1:59 3:12 等;或用未來分詞表示， 太27:49 徒8:27 ;或用現在分詞表示， 路13:6 ；</div><div class="dict-line">由ἵνα表示， 約10:10 12:9 下；</div><div class="dict-line">由εἰς τοῦτο ἵνα表示， 徒9:21 ；</div><div class="dict-line">由διά τινα表示， 約12:9 上。</div><div class="dict-b">• 6. ἔ.的單數形可和其他動詞連用，表示一個人為做某事而先到某確定地點：動詞並列－ἐρχεται καὶ, ἦλθεν καί等（ 出19:7 撒下13:36 拉5:16 ） 太13:19,25 可2:18 4:15 5:33 6:29 12:9 14:37 路8:12,47 約6:15 11:48 12:22 19:38 20:19,26 21:13 約三1:3 啟5:7 17:1 21:9 。</div><div class="dict-line">ἔρχου καὶ ἴδε你 來 看， 約1:46 11:34 。</div><div class="dict-line">ἔρχεσθε καὶ ὄψεσθε 你們 來 看， 約1:39 。</div><div class="dict-line">ἔ.的分詞帶定動詞：ἐλθών 太2:8 8:7 9:10,18 12:44 14:12 18:31 27:64 28:13 可7:25 12:14,42 14:45 16:1 徒16:37,39 。</div><div class="dict-line">ἐρχόμενος 路13:14 16:21 18:5 。</div><div class="dict-line">其中分詞最好翻為「 來就 」。</div><div class="dict-line">某些地方ἐλθών翻作「 當 （某人） 來了 」， 約16:8 林後12:20 腓1:27 （反於ἀπών）。</div><div class="dict-b">• 7. 有時更具在公眾面前「 顯出 ， 顯現 ， 陳現 」的意義，因此特別指彌賽亞： 路3:16 約4:25 7:27,31 ，所以（基於 詩118:26 哈2:3 但7:13 ）稱之為ὁ ἐρχόμενος 那將要來的 ， 太11:3 路7:19,20 來10:37 （ 哈2:3 ），或ὁ ἐρχόμενος ἐν ὀνόματι κυρίου奉主名 來 的， 太21:9 23:39 可11:9 路13:35 19:38 約12:13 （皆引自 詩118:26 ）；</div><div class="dict-line">約翰福音中亦常見，耶穌奉父差遣，從天降世的思想在約翰著作中相當重要， 約16:28 ：（ὁ προφήτης）ὁ ἐρχόμενος εἰς τ. κόσμον要到世間 來的 先知， 約6:14 11:27 。</div><div class="dict-line">指耶穌在人間的出現， 太11:19 路7:34 約5:43 7:28 8:42 。</div><div class="dict-line">帶表目的的不定詞， 太5:17 10:34,35 路19:10 。</div><div class="dict-line">帶ἵνα；</div><div class="dict-line">約10:10 下。</div><div class="dict-line">帶εἰς τ. κόσμον到世上 來 和ἵνα， 約12:46 18:37 ；</div><div class="dict-line">εἰς κρίμα, ἵνα我為審判… 來 ，叫… 約9:39 ；</div><div class="dict-line">帶不定詞， 提前1:15 。</div><div class="dict-line">ἔ. ἐν σαρκί成了肉身 來 ， 約一4:2 約二1:7 。</div><div class="dict-line">ἐ. δι᾽ ὕδατος καὶ αἵματος 藉著水和血而 來 ， 約一5:6 ，若非ἐν τῷ ὕδατι 緊接在後，使ἔρχεσθαι必須作它的動詞而作「來」，此句可翻作「藉著水和血而去」（見乙）而指基督的受洗和十字架的受死，其上下文要求ἔ.兼具「來」及「去」的意義，語氣不易表達。</div><div class="dict-line">ἔ. ὀπίσω帶所有格：之後 來 ，指基督和祂先鋒的關係， 太3:11 可1:7 約1：15,27,30 。</div><div class="dict-line">人子從天降臨，即耶穌從天家轉回，使「來」的概念更清楚， 太10:23 徒1:11 （反於πορεύεσθαι）；</div><div class="dict-line">林前4:5 11:26 帖後1:10 。</div><div class="dict-line">帶ἐν τῇ δόξῃ在榮耀中， 太16:27 25:31 可8:38 路9:26 。</div><div class="dict-line">ἐπὶ τ. νεφελῶν μετὰ δυνάμεως καὶ δόξης 有能力，有榮耀，駕著天上的雲 降臨 ， 太24:30 。</div><div class="dict-line">ἐν νεφέλαις, νεφέλῃ等， 可13:26 路21:27 。</div><div class="dict-line">ἐν τ. βασιλείᾳ αὐτοῦ 降臨 在他的國裡， 太16:28 路23:42 異版。</div><div class="dict-b">• 8. 「 顯現 」。</div><div class="dict-line">亦指彌賽亞的先鋒：以利亞， 太11:14 17:10,11,12 可9:11,12,13 。</div><div class="dict-line">施洗約翰， 太11:18 路7:33 約1:31 ；</div><div class="dict-line">帶εἰς μαρτυρίαν為要作見證， 約1:7 。</div><div class="dict-line">指假教師，假彌賽亞，以及他自己不同方式出現的敵基督： 太24:5 可13:6 路21:8 （ἐπί τ. ὀνόματί μου稱作我的名）；</div><div class="dict-line">約10:8 林後11:4 彼後3:3 約一2:18 。</div><div class="dict-line">B. 指時間：</div><div class="dict-b">• 1. ἔρχονται ἡμέραι日子要 到 ，指未來意義（ 撒上2:31 摩8:11 ） 路23:29 來8:8 （ 耶31:31 ）；</div><div class="dict-line">或ἐλεύσονται ἡμ. 太9:15 可2:20 路5:35 17:22 21:6 。</div><div class="dict-line">ἦλθεν ἡ ἡμέρα 那一天 到了 ， 路22:7 啟6:17 。</div><div class="dict-line">ἔρχεται ὥρα ὅτε 當…時候將 到 ， 約4:21,23 5:25 16:25 ；</div><div class="dict-line">或ἔ. ὥρα ἐν ᾗ時候到了， 約5:28 ；</div><div class="dict-line">或ἔ. ὥρα ἵνα， 約16:2,32 。</div><div class="dict-line">ἦλθεν ἡ ὥρα 時候 到了 ， 可14:41 下; 約16:4 啟14:7,15 ；</div><div class="dict-line">帶ἵνα， 約13:1 。</div><div class="dict-line">或ἐλήλυθεν ἡ ὥ. ἵνα， 約12:23 16:32 ；</div><div class="dict-line">不帶ἵνα， 約17:1 ；</div><div class="dict-line">參 約7:30 8:20 。</div><div class="dict-line">ἔρχεται νύξ黑夜 將到 ， 約9:4 。</div><div class="dict-line">或ἡμέρα κυρίου主的日子， 帖前5:2 。</div><div class="dict-line">καιροί時候， 徒3:20 。</div><div class="dict-line">τὸ πλήρωμα τ. χρόνου 時候滿足， 加4:4 。</div><div class="dict-b">• 2. 指與某一確定時間相關的事件或情形：ὁ θερισμός收割， 約4:35 。</div><div class="dict-line">ὁ γάμος τ. ἀρνίου羔羊婚娶， 啟19:7 。</div><div class="dict-line">ἡ κρίσις刑罰， 啟18:10 。</div><div class="dict-line">亦用分詞ἐρχόμενος表示「 要來的 ， 未來 ， 將要來的 」：αἰὼν ἐ.（即הַעפוֹלַם הַבַּא）來世， 可10:30 路18:30 ；</div><div class="dict-line">ἑορτὴ ἐ. 要來的 節期， 徒18:21 公認經文；</div><div class="dict-line">σάββατον ἐ. 下 安息日， 徒13:44 ；</div><div class="dict-line">ὀργή ἐ. 將來 要顯出的忿怒（審判時） 帖前1:10 。</div><div class="dict-line">τὰ ἐρχόμενα 將來的事 （ 賽44:7 作τὰ ἐπερχόμενα） 約16:13 。</div><div class="dict-line">在啟示錄中指神，ὁ ὢν κ. ὁ ἧν κ. ὁ ἐρχόμενος昔在今在 將來 永在者， 啟1:4,8 4:8 。</div><div class="dict-line">C. 指物件或事件：</div><div class="dict-b">• 1. 指自然現象：ποταμοί 太7:25,27 。</div><div class="dict-line">κατακλυσμός 洪水， 路17:27 。</div><div class="dict-line">λιμός飢荒， 徒7:11 。</div><div class="dict-line">指雨－ἔ. ἐπὶ τῆς γῆς 下 在地上，※ 來6:7 。</div><div class="dict-line">指鳥從天上飛下， 太13:4,32 可4:4 ；</div><div class="dict-line">指從天上發的聲音－ἦλθεν φωνὴ ἐκ τοῦ οὐρανοῦ有聲音從天上 來 ， 約12:28 。</div><div class="dict-b">• 2. 指被帶來之物：ὁ λύχνος燈， 可4:21 。</div><div class="dict-line">ἐλθούσης τ. ἐντολῆς誡命 來到 ， 羅7:9 。</div><div class="dict-line">此節可指作非字義用法。</div><div class="dict-h"><strong>二、</strong>非字義用法： A. 指屬靈上神的來臨， 約14:23 ;指基督的來臨， 約14:3,18,28 ;指保惠師， 約15:26 16:7,13 。</div><div class="dict-line">B. 指存在的狀況，「 來臨 ， 出現 」。</div><div class="dict-line">τὰ σκάνδαλα 絆倒的事， 太18:7 路17:1 。</div><div class="dict-line">τὰ ἀγαθά 羅3:8 （參 耶17:6 ）。</div><div class="dict-line">τὸ τέλειον完全的， 林前13:10 。</div><div class="dict-line">ἡ πίστις 信心， 加3:23,25 。</div><div class="dict-line">ἡ ἀποστασία 帖後2:3 。</div><div class="dict-line">ἡ βασιλεία τ. θεοῦ神的國， 太6:10 路11:2 17:20 22:18 等。</div><div class="dict-line">C. 與各種介系詞聯用：ἔ. ἐκ τ. θλίψεως在大患難中 出來 ， 啟7:14 。</div><div class="dict-line">ἔ. εἰς τὸ χεῖρον 來到 手中， 可5:26 。</div><div class="dict-line">εἰς πειρασμόν 入了 迷惑， 可14:38 。</div><div class="dict-line">εἰς ἀπελεγμόν 徒19:27 。</div><div class="dict-line">εἰς τὴν ὥραν ταύτην為這時候 來 ， 約12:27 。</div><div class="dict-line">ἔ. εἰς κρίσιν 至於 定罪， 約5:24 。</div><div class="dict-line">εἰς ἐπίγνωσιν直到…認識，※ 提前2:4 提後3:7 。</div><div class="dict-line">εἰς φανερόν露出 來 ， 可4:22 路8:17 。</div><div class="dict-line">εἰς προκοπήν使… 興旺 ， 腓1:12 。</div><div class="dict-line">ἔ. εἴς τι指書信作者 進展 到，即 要題 到（新的主題） 林後12:1 。</div><div class="dict-line">εἰς ε` αυτόν醒悟過來， 路15:17 。</div><div class="dict-line">ἐπί τινα指不幸的事， 臨到 某人。</div><div class="dict-line">（ 申28:15 ） 約18:4 ；</div><div class="dict-line">血歸給兇手， 太23:35 ；</div><div class="dict-line">聖靈降在某人身上（參 結2:2 ） 太3:16 路11:2 異版; 徒19:6 ;平安， 太10:13 ;神的忿怒， 弗5:6 （參 西3:6 ）；</div><div class="dict-line">ἡ βασιλεία國度， 路11:2 異版；</div><div class="dict-line">ἔ. πρὸς τ. Ἰησοῦν 到 耶穌那裡，即作耶穌的門徒， 約5:40 6:35,37,44,45,65 ；</div><div class="dict-line">πρὸς τ. πατέρα到父那裡， 約14:6 。</div><div class="dict-line">ἔρχομαι以現在式作未來意亦頗多見： 路12:54 （相當於καύσων ἔσται 路12:55 ）；</div><div class="dict-line">路19:13；</div><div class="dict-line">太17:11 約14:3 。</div><div class="dict-line">尤其ἕως ἔρχομαι直等到我 來 ， 約21:22,23 提前4:13 。</div><div class="dict-line">見一B.</div><div class="dict-b">• 1.。</div><div class="dict-line">乙、「 走 」。</div><div class="dict-line">ὀπίσω τινός跟著某人。</div><div class="dict-line">喻意：指門徒， 太16:24 可8:34 路9:23 14:27 。</div><div class="dict-line">ἐπί τι 走向 某物， 太21:19 可11:13 上（帶間接問句）。</div><div class="dict-line">或πρός τινα 路15:20 。</div><div class="dict-line">σύν τινι同某人， 約21:3 。</div><div class="dict-line">ἔ. ὁδόν 走 了…路程， 路2:44 。</div><div class="dict-line">見甲一A.</div><div class="dict-b">• 7.。</div><div class="dict-line"></p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] middle voice of a primary verb (used only in the present and imperfect tenses, the others being supplied by a kindred (middle voice) , or (active) , which do not otherwise occur);
+to come or go (in a great variety of applications, literally and figuratively)</li><li>1) to come</li><li>1a) of persons</li><li>1a1) to come from one place to another, and used both of persons arriving</li><li>1a2) to appear, make one's appearance, come before the public</li><li>2) metaph.</li><li>2a) to come into being, arise, come forth, show itself, find place or influence</li><li>2b) be established, become known, to come (fall) into or unto</li><li>3) to go, to follow one For Synonyms See entry 5818</li></ul></div>
+</div></details> <details class="ntfold" id="G04223"><summary>G04223 — Ποτίολοι「義大利甘巴里亞的一個城市」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>G04223｜Ποτίολοι｜Potíoloi｜專有名詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 義大利甘巴里亞的一個城市，位於那不勒斯的海灣旁 （ 徒 28:13 ）</li></ul><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) a city of Campania, in Italy, situated on the Bay of Naples</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【4223】Ποτίολοι</li>
+<li>＜音譯＞ Potíoloi</li>
+<li>＜讀音＞ pot-ee'-ol-oy</li>
+<li>＜詞性＞ 專有名詞</li>
+<li>＜字源＞ 源自拉丁文; 專有名詞 地名</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>04223 Ποτίολοι, ων, οἱ 名詞 「 部丟利 」。</div><div class="dict-line">位於意大利，拿不勒斯灣之城巿。</div><div class="dict-line">保羅到羅馬途中曾停於此一星期，與基督徒同住七天， 徒28:13 。</div><div class="dict-line">*</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] of Latin origin;
+little wells, i.e. mineral springs; Potioli (i.e. Puteoli), a place in Italy</li><li>1) a city of Campania, in Italy, situated on the Bay of Naples</li></ul></div>
+</div></details>
+</div></details>
+<nav class="verse-nav nav-bottom"><a href="../../index.html">總目錄</a><a href="44_%E4%BD%BF%E5%BE%92%E8%A1%8C%E5%82%B3_Acts%20act_28_12_%E7%84%A1%E8%81%B2_%E8%87%A8%E6%A8%99.html">上一節</a><span>使徒行傳 第28章13節</span><a href="44_%E4%BD%BF%E5%BE%92%E8%A1%8C%E5%82%B3_Acts%20act_28_14_%E7%84%A1%E8%81%B2_%E8%87%A8%E6%A8%99.html">下一節</a></nav>
+<hr/>
+
+</div>
+</div>
+</details>
+<nav class="footbar">
+<button class="mini" id="toTop">↑ 回頂部</button>
+<a class="mini" download="44_使徒行傳_Acts act_28_13_無聲_臨標.html" href="#" id="dlAll">⬇ 下載本節全部（文字，單一檔）</a>
+</nav>
+
+</div>
+<div id="fabpanel" aria-label="快捷全功能面板">
+  <div class="fsec">字級・行距</div>
+  <div class="frow">
+    <button type="button" id="fpFsM">A−</button><span class="fv" id="fpFsV">15px</span><button type="button" id="fpFsP">A＋</button>
+  </div>
+  <div class="frow">
+    <button type="button" id="fpLhM">行−</button><span class="fv" id="fpLhV">1.9</span><button type="button" id="fpLhP">行＋</button>
+  </div>
+  <div class="fsec">摺層控制（Toggle）</div>
+  <div class="frow">
+    <button type="button" class="fbtn" onclick="setAllToggles(true)">▾ 全展開</button>
+    <button type="button" class="fbtn" onclick="setAllToggles(false)">▸ 全摺起</button>
+  </div>
+  <div class="fsec">頁面變色</div>
+  <div class="frow theme" id="ftheme"></div>
+</div>
+<button id="fab" title="頁面變色">✎</button>
+<button id="topFab" title="回頂部">↑</button>
+<script>
+
+'use strict';
+function el(id){ return document.getElementById(id); }
+var THEME = [
+  ['宣紙', '#efe9dd', '#3a352d'],
+  ['夜書', '#1c1b1f', '#cfcabd'],
+  ['青瓷', '#e4ece7', '#2f3a35'],
+  ['茶褐', '#efe7de', '#4a3f36'],
+  ['藍箋', '#e6ebf1', '#2b3542'],
+  ['暮灰', '#e9e9e9', '#3c3c3c']
+];
+var ti = 0, fs = 15, lh = 1.9;
+function Sv(k, v){ try { localStorage.setItem(k, v); } catch (e) {} }
+function Gv(k, d){ try { var v = localStorage.getItem(k); return (v === null) ? d : v; } catch (e) { return d; } }
+function apply(){
+  var T = THEME[ti];
+  var r = document.documentElement.style;
+  r.setProperty('--bg', T[1]);
+  r.setProperty('--ink', T[2]);
+  r.setProperty('--fs', fs + 'px');
+  r.setProperty('--lh', lh);
+  var fsv = el('fsv'), lhv = el('lhv');
+  if (fsv) fsv.textContent = fs + 'px';
+  if (lhv) lhv.textContent = Number(lh).toFixed(1);
+  // sync theme buttons
+  document.querySelectorAll('#sw .sw, #ftheme .ftsw, #reftheme .rtsw').forEach(function(b){
+    var idx = parseInt(b.getAttribute('data-ti'), 10);
+    var on = (idx === ti);
+    if (b.classList.contains('sw')) b.className = 'sw' + (on ? ' on' : '');
+    if (b.classList.contains('ftsw')) { b.className = 'ftsw' + (on ? ' on' : ''); }
+    if (b.classList.contains('rtsw')) { b.className = 'rtsw' + (on ? ' on' : ''); }
+  });
+}
+function buildThemeButtons(host, cls){
+  if (!host) return;
+  host.innerHTML = '';
+  THEME.forEach(function(T, idx){
+    var b = document.createElement('button');
+    b.className = cls + (idx === ti ? ' on' : '');
+    b.setAttribute('data-ti', String(idx));
+    b.textContent = T[0];
+    b.style.background = T[1];
+    b.style.color = T[2];
+    b.onclick = function(){ ti = idx; Sv('ti', String(idx)); apply(); };
+    host.appendChild(b);
+  });
+}
+function studyPlain(){
+  var box = document.querySelector('.refbody');
+  return box ? box.innerText.trim() + '\n' : '';
+}
+function saveMD(){
+  var blob = new Blob(['\ufeff' + studyPlain()], {type: 'text/markdown;charset=utf-8'});
+  var a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = decodeURIComponent(location.pathname.split('/').pop() || '逐節查經.html').replace(/\.html?$/i,'')+'.md';
+  document.body.appendChild(a); a.click();
+  setTimeout(function(){ if (a.parentNode) a.parentNode.removeChild(a); }, 800);
+}
+function copyAll(){
+  var t = studyPlain();
+  writeCopyText(t);
+}
+function toastLater(){
+  alert('讀稿／語音後補（本版先做靜態查經殼）');
+}
+
+ti = parseInt(Gv('ti', '0'), 10);
+if (!(ti >= 0 && ti < THEME.length)) ti = 0;
+fs = parseFloat(Gv('sscos_fs_v2', '15')) || 15;
+lh = parseFloat(Gv('sscos_lh_v2', '1.9')) || 1.9;
+if (fs < 15) fs = 15; if (fs > 32) fs = 32;
+if (lh < 1.4) lh = 1.4; if (lh > 2.6) lh = 2.6;
+
+buildThemeButtons(el('sw'), 'sw');
+buildThemeButtons(el('ftheme'), 'ftsw');
+buildThemeButtons(el('reftheme'), 'rtsw');
+apply();
+
+var fr = el('fr'), lr = el('lr');
+if (fr) {
+  fr.value = fs;
+  fr.oninput = function(){ fs = parseInt(fr.value, 10); Sv('sscos_fs_v2', String(fs)); apply(); };
+}
+if (lr) {
+  lr.value = lh;
+  lr.oninput = function(){ lh = parseFloat(lr.value); Sv('sscos_lh_v2', String(lh)); apply(); };
+}
+
+['pb','sb','fb','vs0','vs1','rm','rp','rr'].forEach(function(id){
+  var n = el(id);
+  if (!n) return;
+  n.disabled = true;
+  n.classList.add('btn-dis');
+  n.onclick = toastLater;
+});
+document.querySelectorAll('#vbx .vb, #fabpanel button').forEach(function(b){
+  if (b.id === 'topFab') return;
+  if (b.closest && b.closest('#ftheme')) return;
+  if (b.classList.contains('ftsw') || b.classList.contains('rtsw')) return;
+  if (['fplay','fstop','fminus','fplus','fvolm','fvolp','fv1','fv2'].indexOf(b.id) >= 0) {
+    b.disabled = true;
+    b.onclick = toastLater;
+  }
+});
+
+var mb = el('mb'); if (mb) mb.onclick = saveMD;
+var cb = el('cb'); if (cb) cb.onclick = copyAll;
+
+var fab = el('fab'), fabpanel = el('fabpanel');
+if (fab && fabpanel) {
+  fab.title = '頁面變色';
+  fab.textContent = '✎';
+  fab.onclick = function(){
+    fabpanel.classList.toggle('open');
+    fab.classList.toggle('open');
+  };
+}
+var topFab = el('topFab');
+if (topFab) topFab.onclick = function(){ window.scrollTo({top:0, behavior:'auto'}); };
+var tt = el('toTop');
+if (tt) tt.onclick = function(){ window.scrollTo({top:0, behavior:'auto'}); };
+
+// download current page html
+function wireDl(a){
+  if (!a) return;
+  a.onclick = function(ev){
+    ev.preventDefault();
+    var html = '<!doctype html>\n' + document.documentElement.outerHTML;
+    var blob = new Blob([html], {type: 'text/html;charset=utf-8'});
+    var url = URL.createObjectURL(blob);
+    var x = document.createElement('a');
+    x.href = url;
+    x.download = decodeURIComponent(location.pathname.split('/').pop() || '逐節查經.html');
+    document.body.appendChild(x); x.click();
+    setTimeout(function(){ URL.revokeObjectURL(url); if (x.parentNode) x.parentNode.removeChild(x); }, 800);
+  };
+}
+wireDl(el('dlAllBar'));
+wireDl(el('dlAll'));
+
+// open study by default on mobile-friendly: keep closed like gold (user expands)
+
+</script>
+
+<p class="mech-source-note" id="mech-source-note-t2506">備註（機械標明，不猜填）：本頁字典字源有「from ;」，屬本機原字典缺字源號，不猜填。</p>
+</div><script>
+function writeCopyText(t){
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).catch(function(){legacyCopyText(t);});}
+  else{legacyCopyText(t);}
+}
+function legacyCopyText(t){
+  var x=document.createElement('textarea');x.value=t;x.style.position='fixed';x.style.opacity='0';document.body.appendChild(x);x.focus();x.select();document.execCommand('copy');x.remove();
+}
+async function copyText(text,button,original){text=text.replace(/\n{3,}/g,'\n\n').trim();try{await navigator.clipboard.writeText(text)}catch(e){const a=document.createElement('textarea');a.value=text;a.style.position='fixed';a.style.left='-9999px';document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}button.textContent='已複製';button.classList.add('copied');setTimeout(()=>{button.textContent=original;button.classList.remove('copied')},1400)}
+function miniButton(host,number,getText){const strong=host.querySelector('strong');if(!strong)return;const b=document.createElement('button');b.type='button';b.className='mini-copy';b.textContent='小複製'+number;strong.appendChild(b);b.addEventListener('click',async e=>{e.preventDefault();e.stopPropagation();await copyText(getText(),b,'小複製'+number)})}
+function bindDetails(){const root=(function(){let a=null;document.querySelectorAll('details.fold').forEach(d=>{const s=d.querySelector(':scope>summary');if(s&&s.textContent.includes('附錄：原文字典與出處'))a=d});return a})();if(!root)return;[root,...root.querySelectorAll('details')].forEach(details=>{const summary=details.querySelector(':scope>summary');if(!summary)return;details.addEventListener('click',e=>{if(!details.open||e.target.closest('summary,button,a,input,select,textarea')||e.target.closest('details')!==details)return;const body=details.querySelector(':scope>.foldbody,:scope>.ntbody');if(body&&body.contains(e.target))details.open=false});const original=details.classList.contains('ntfold')?'全複製':'複製',b=document.createElement('button');b.type='button';b.className='copy-toggle';b.textContent=original;details.appendChild(b);b.addEventListener('click',async e=>{e.preventDefault();e.stopPropagation();const c=details.cloneNode(true);c.querySelectorAll('.copy-toggle,.mini-copy').forEach(x=>x.remove());await copyText(c.innerText,b,original)})});root.querySelectorAll('details.ntfold').forEach(details=>{const body=details.querySelector(':scope>.ntbody');if(!body)return;const s=[...body.querySelectorAll(':scope>.dict-sec')];if(s.length<5)return;const basic=s[0],cbol=s[1],restore=cbol.querySelector('.dict-restore'),englishP=[...cbol.querySelectorAll(':scope>p')].find(p=>p.textContent.includes('英文分類'));miniButton(basic,1,()=>{const b=basic.cloneNode(true),c=cbol.cloneNode(true);b.querySelectorAll('.mini-copy').forEach(x=>x.remove());c.querySelectorAll('.dict-restore,.mini-copy').forEach(x=>x.remove());c.querySelectorAll(':scope>p').forEach(p=>{if(p.textContent.includes('英文分類')){if(p.nextElementSibling)p.nextElementSibling.remove();p.remove()}});return details.querySelector(':scope>summary').textContent+'\n'+b.innerText+'\n'+c.innerText});if(restore)miniButton(restore,2,()=>{const c=restore.cloneNode(true);c.querySelectorAll('.mini-copy').forEach(x=>x.remove());return c.innerText});if(englishP)miniButton(englishP,3,()=>{const c=englishP.cloneNode(true);c.querySelectorAll('.mini-copy').forEach(x=>x.remove());return c.innerText+'\n'+(englishP.nextElementSibling?englishP.nextElementSibling.innerText:'')});[3,4,5].forEach((n,i)=>{const section=s[i+2];miniButton(section,n+1,()=>{const c=section.cloneNode(true);c.querySelectorAll('.mini-copy').forEach(x=>x.remove());return c.innerText})})})}
+bindDetails();
+</script>
+<script>
+(function(){
+  function copyTextBtn(btn, txt){
+    if(!txt) return;
+    var orig = btn.textContent;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(function(){
+        btn.textContent = '✓ 已複製';
+        setTimeout(function(){ btn.textContent = orig; }, 1200);
+      }).catch(function(){});
+    }
+  }
+  window.cpSec = function(btn, ev){
+    if(ev){ ev.stopPropagation(); ev.preventDefault(); }
+    var sec = btn.closest('.dict-sec');
+    if(!sec) return;
+    var clone = sec.cloneNode(true);
+    clone.querySelectorAll('button').forEach(function(b){ b.remove(); });
+    copyTextBtn(btn, clone.innerText.trim());
+  };
+  document.querySelectorAll('details').forEach(function(d){
+    var sum = d.querySelector(':scope > summary');
+    if(sum && !sum.querySelector('.mini-cp')){
+      var cp = document.createElement('button');
+      cp.type = 'button'; cp.className = 'mini-cp'; cp.textContent = '⧉ 複製';
+      cp.onclick = function(ev){
+        ev.stopPropagation(); ev.preventDefault();
+        var clone = d.cloneNode(true);
+        clone.querySelectorAll('.toggle-foot, .mini-cp, .mini-fold').forEach(function(x){ x.remove(); });
+        copyTextBtn(cp, clone.innerText.trim());
+      };
+      sum.appendChild(cp);
+    }
+    var body = d.querySelector(':scope > .foldbody, :scope > .ntbody, :scope > .refbody');
+    if(body && !body.querySelector(':scope > .toggle-foot')){
+      var tf = document.createElement('div'); tf.className = 'toggle-foot';
+      var cp2 = document.createElement('button'); cp2.type = 'button'; cp2.className = 'mini-cp'; cp2.textContent = '⧉ 複製本欄';
+      cp2.onclick = function(ev){
+        ev.stopPropagation();
+        var clone = body.cloneNode(true);
+        clone.querySelectorAll('.toggle-foot, .mini-cp, .mini-fold').forEach(function(x){ x.remove(); });
+        copyTextBtn(cp2, clone.innerText.trim());
+      };
+      var cl = document.createElement('button'); cl.type = 'button'; cl.className = 'mini-fold'; cl.textContent = '▲ 收起此欄';
+      cl.onclick = function(ev){ ev.stopPropagation(); d.open = false; d.scrollIntoView({behavior:'smooth', block:'nearest'}); };
+      tf.appendChild(cp2); tf.appendChild(cl); body.appendChild(tf);
+    }
+  });
+  document.querySelectorAll('.gcard').forEach(function(card){
+    var h = card.querySelector('.gcard-h');
+    if(!h || h.querySelector('.mini-cp')) return;
+    var left = document.createElement('span'); left.className = 'gcard-hl';
+    while(h.firstChild) left.appendChild(h.firstChild);
+    h.appendChild(left);
+    var cp = document.createElement('button'); cp.type = 'button'; cp.className = 'mini-cp'; cp.textContent = '⧉ 複製';
+    cp.onclick = function(ev){
+      ev.stopPropagation();
+      var clone = card.cloneNode(true);
+      clone.querySelectorAll('button').forEach(function(b){ b.remove(); });
+      copyTextBtn(cp, clone.innerText.trim());
+    };
+    h.appendChild(cp);
+  });
+  window.setAllToggles = function(openState){
+    document.querySelectorAll('details').forEach(function(d){ d.open = !!openState; });
+  };
+  function syncTypoPanel(){
+    var fr = document.getElementById('fr'), lr = document.getElementById('lr');
+    var fpFsV = document.getElementById('fpFsV'), fpLhV = document.getElementById('fpLhV');
+    if(fr && fpFsV) fpFsV.textContent = fr.value + 'px';
+    if(lr && fpLhV) fpLhV.textContent = Number(lr.value).toFixed(1);
+  }
+  function stepSlider(id, delta, minV, maxV, fixed){
+    var inp = document.getElementById(id);
+    if(!inp) return;
+    var nxt = Math.max(minV, Math.min(maxV, parseFloat(inp.value) + delta));
+    inp.value = fixed ? nxt.toFixed(1) : String(Math.round(nxt));
+    inp.dispatchEvent(new Event('input'));
+    syncTypoPanel();
+  }
+  var bFsM = document.getElementById('fpFsM'), bFsP = document.getElementById('fpFsP');
+  var bLhM = document.getElementById('fpLhM'), bLhP = document.getElementById('fpLhP');
+  if(bFsM) bFsM.onclick = function(){ stepSlider('fr', -1, 15, 32, false); };
+  if(bFsP) bFsP.onclick = function(){ stepSlider('fr', +1, 15, 32, false); };
+  if(bLhM) bLhM.onclick = function(){ stepSlider('lr', -0.1, 1.4, 2.6, true); };
+  if(bLhP) bLhP.onclick = function(){ stepSlider('lr', +0.1, 1.4, 2.6, true); };
+  var frEl = document.getElementById('fr'), lrEl = document.getElementById('lr');
+  if(frEl) frEl.addEventListener('input', syncTypoPanel);
+  if(lrEl) lrEl.addEventListener('input', syncTypoPanel);
+  var fab = document.getElementById('fab');
+  if(fab){ fab.textContent = '⚙'; fab.title = '全功能控制面板'; }
+  syncTypoPanel();
+})();
+</script>
+</body>
+</html>

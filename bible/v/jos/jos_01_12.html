@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/>
+<title>約書亞記 1:12 原文逐節查經（離線備用樣本）</title>
+<style>
+:root{--bg:#efe9dd;--ink:#3a352d;--fs:15px;--lh:1.9;}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-size:var(--fs);line-height:var(--lh);}
+body{font-family:"Noto Sans HK","Microsoft JhengHei","PingFang HK","Heiti TC",sans-serif;
+     transition:background .18s ease,color .18s ease;}
+#bar{position:sticky;top:0;z-index:9;padding:8px 12px;border-bottom:1px solid rgba(128,128,128,.28);
+     background:var(--bg);}
+#bar .row{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin:3px 0;}
+button{font:inherit;cursor:pointer;border:1px solid rgba(128,128,128,.45);border-radius:7px;
+       padding:5px 11px;background:transparent;color:inherit;}
+button:hover{border-color:rgba(128,128,128,.85);}
+.pri{border-width:2px;font-weight:700;}
+.alt{opacity:.85;}
+.tg.on{border-width:2px;font-weight:700;}
+.mini{font-size:.86em;opacity:.9;}
+.sw{padding:3px 9px;font-size:.84em;}
+.sw.on{border-width:2px;font-weight:700;}
+.vb{padding:3px 8px;font-size:.82em;}
+.vb.on{border-width:2px;font-weight:700;}
+.lbl{font-size:.82em;opacity:.72;margin-left:4px;}
+b{font-variant-numeric:tabular-nums;font-size:.86em;min-width:2.4em;display:inline-block;}
+#meta{font-size:.88em;opacity:.8;min-width:7.5em;font-variant-numeric:tabular-nums;}
+.hint{font-size:.78em;opacity:.6;margin-left:6px;}
+input[type=range]{width:110px;accent-color:currentColor;}
+#wrap{max-width:46em;margin:0 auto;padding:16px 18px 120px;font-size:var(--fs);line-height:var(--lh);}
+#wrap,#doc,article{font-size:var(--fs);line-height:var(--lh);}
+#doc{font-size:var(--fs);line-height:var(--lh);}
+#doc p{margin:0 0 .55em;padding:2px 6px;border-radius:6px;cursor:pointer;transition:background .15s ease;}
+#doc p:hover{background:rgba(128,128,128,.14);}
+#doc p.on{background:rgba(128,128,128,.26);}
+.foot{margin-top:26px;padding-top:12px;border-top:1px solid rgba(128,128,128,.28);font-size:.82em;opacity:.75;}
+.foot a{color:inherit;}
+
+/* ===== 2026-10-25 UI 增強 ===== */
+/* 🔴 「預設：活潑男聲（撳掣切換，會記住）」提示要開新一行，唔好擠爆控制列
+   （Ollie 2026-10-25 20:37 實測）*/
+.hint2{display:block;margin-left:0;margin-top:3px;white-space:normal;line-height:1.4;}
+/* 🔴 #bar 唔做 sticky：模板原樣係 position:sticky，而 bar 內有 4 行掣，
+   手機版約佔半個屏；bar 隨頁面捲走，靠右邊浮球做隨時控制 + 右下「回頂部」浮標。*/
+#bar{position:relative;}
+.vgroup{display:inline-block;white-space:nowrap;vertical-align:middle;}
+.vgroup .mini{margin-left:4px;padding:2px 8px;font-size:13px;line-height:1.5;}
+.vgroup .mini.on{outline:2px solid var(--ac);font-weight:700;}
+#doc p{margin:0 0 .95em;padding-bottom:.85em;border-bottom:1px solid rgba(128,128,128,.22);}
+#doc p:last-child{border-bottom:none;}
+.hint2{font-size:12px;opacity:.72;margin-left:8px;white-space:nowrap;}
+/* 載入遮罩 */
+#loadbox{position:fixed;left:0;right:0;top:0;z-index:999;pointer-events:none;
+  background:rgba(20,18,16,.92);color:#fff;padding:9px 12px;
+  display:flex;flex-direction:column;align-items:center;gap:6px;}
+#loadbox .lbar{width:min(78vw,420px);height:10px;border-radius:999px;background:rgba(255,255,255,.18);overflow:hidden;}
+#loadbar{height:100%;width:0;background:linear-gradient(90deg,#c9a227,#e8d9a0);transition:width .12s linear;}
+#loadtxt{font-size:16px;letter-spacing:.02em;}
+#loadbox .lhint{font-size:13px;opacity:.75;}
+/* 右邊虛浮控制球 */
+#fab{position:fixed;right:10px;top:42%;z-index:98;width:44px;height:44px;border-radius:50%;
+  border:1px solid rgba(128,128,128,.45);background:rgba(60,58,55,.42);color:#fff;font-size:19px;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;backdrop-filter:blur(6px);
+  box-shadow:0 2px 8px rgba(0,0,0,.16);opacity:.62;transition:opacity .18s, transform .18s;}
+/* 🔴 2026-10-25（Ollie：「浮標和回頂部不見了」）—— 實測（Chromium 實機）：
+   浮標用 transform/opacity/backdrop-filter 會變「合成層」→ 一撳開面板就令成頁淨畫得晒頭一段、
+   浮標亦消失（繪製崩潰）。⇒ 改成最樸素寫法：
+     · 唔用 transform / opacity / backdrop-filter（全部會提升成合成層）
+     · 用實色背景（唔用 rgba 透明）＋ 唔用 transition
+     · 用 bottom 定位（唔用 top:%，避免網址欄改變 viewport 高度）
+     · 「滾動淡少少」改用換背景色（唔用 opacity 淡出） */
+#fab{position:fixed;right:12px;bottom:86px;top:auto;z-index:98;width:48px;height:48px;border-radius:50%;
+  border:2px solid #d8d2c6;background:#3a3530;color:#fff;font-size:21px;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;
+  box-shadow:0 2px 8px rgba(0,0,0,.45);
+  /* 🔴 必須顯式清走模板殘留嘅 backdrop-filter／opacity／transition：
+     模板 #fab 規則有 backdrop-filter:blur(6px) → Android Chrome 遇到 fixed + backdrop-filter
+     會成粒唔畫（Ollie 2026-10-25 手機實測：浮標同回頂部同時消失） */
+  backdrop-filter:none;-webkit-backdrop-filter:none;opacity:1;transition:none;}
+#fab.mini{background:#7b746b;}
+#fab.open{background:#1f1c19;}
+#fabpanel{position:fixed;right:70px;bottom:86px;top:auto;z-index:97;display:none;
+  flex-direction:column;gap:7px;padding:12px;border-radius:14px;
+  background:#1c1b19;color:#fff;border:1px solid #55504a;
+  backdrop-filter:none;-webkit-backdrop-filter:none;}
+#fabpanel.open{display:flex;}
+#fabpanel .frow{display:flex;gap:6px;align-items:center;justify-content:center;}
+#fabpanel button{background:#33302c;border:1px solid #5c5751;color:#fff;
+  border-radius:9px;padding:7px 11px;font-size:14px;cursor:pointer;min-width:38px;}
+#fabpanel button:active{background:#4a453f;}
+#fabpanel .fv{font-size:12px;opacity:.8;min-width:44px;text-align:center;}
+/* 男女聲上方嘅聲線標題（字大少少）*/
+#fabpanel .ftitle{font-size:16px;font-weight:700;letter-spacing:.02em;text-align:center;
+  opacity:.95;margin:2px 0 0;padding:0 4px;}
+/* 男女聲下方嘅頁面變色選擇 */
+#fabpanel .frow.theme{flex-wrap:wrap;max-width:200px;gap:5px;}
+#fabpanel .ftsw{min-width:0;padding:5px 8px;font-size:12px;border-radius:7px;border:1px solid #5c5751;}
+#fabpanel .ftsw.on{outline:2px solid #fff;outline-offset:1px;font-weight:700;}
+/* 右下角回頂部浮標 */
+#topFab{position:fixed;right:12px;bottom:24px;z-index:98;width:48px;height:48px;border-radius:50%;
+  border:2px solid #d8d2c6;background:#3a3530;color:#fff;font-size:21px;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;
+  box-shadow:0 2px 8px rgba(0,0,0,.45);
+  backdrop-filter:none;-webkit-backdrop-filter:none;opacity:1;transition:none;}
+#topFab:active{background:#1f1c19;}
+/* 底部逐節查經區 */
+.sepBig{margin:2.6em auto 1.2em;max-width:1000px;border:0;border-top:2px solid rgba(128,128,128,.4);}
+.refhead{max-width:1000px;margin:0 auto .6em;font-size:1.15em;font-weight:700;}
+.refbox{max-width:1000px;margin:0 auto 1em;border:1px solid rgba(128,128,128,.35);border-radius:10px;
+  background:rgba(128,128,128,.06);}
+.refbox>summary{cursor:pointer;padding:.85em 1em;font-size:1.05em;list-style:none;}
+.refbox>summary::-webkit-details-marker{display:none;}
+.refbox>summary::before{content:"▸ ";opacity:.6;}
+.refbox[open]>summary::before{content:"▾ ";}
+.refbody{padding:.2em 1.4em 1.4em;font-size:inherit;line-height:inherit;}
+/* ===== Notion 原色資料層（.ntx）→ 完全唔影響上方讀稿 =====
+   🔴 2026-10-25（Ollie：「逐節查經裡能否同樣轉頁色？太白，我眼痛」）
+   → .ntx 改用**頁面主題變數**（--bg/--ink），6 款主題全部跟；色塊用半透明灰，深色主題都睇得清 */
+.ntx{background:var(--bg);color:var(--ink);border-radius:12px;padding:1.1em 1.25em;
+  border:1px solid rgba(128,128,128,.35);font-size:inherit;line-height:inherit;}
+.ntx h1{font-size:1.7em;color:var(--ink);margin:.9em 0 .45em;font-weight:700;line-height:1.3;}
+.ntx h2{font-size:1.4em;color:var(--ink);margin:1.15em 0 .5em;font-weight:700;line-height:1.35;}
+.ntx h3{font-size:1.16em;color:var(--ink);margin:.9em 0 .4em;font-weight:600;line-height:1.4;}
+.ntx h4{font-size:1.02em;color:var(--ink);margin:.8em 0 .3em;font-weight:600;}
+.ntx p{margin:.25em 0 .6em;color:var(--ink);}
+.ntx a{color:var(--ink);text-decoration:underline;text-underline-offset:2px;}
+.ntx strong{font-weight:700;}
+.ntx em{font-style:italic;}
+.ntx ul,.ntx ol{margin:.3em 0 .7em;padding-left:1.45em;}
+.ntx li{margin:.22em 0;}
+.ntx blockquote{margin:.55em 0;padding:.1em 0 .1em .9em;border-left:3px solid var(--ink);color:var(--ink);}
+.ntx code{background:rgba(128,128,128,.16);color:var(--ink);border-radius:3px;padding:.12em .35em;
+  font-family:Consolas,Menlo,monospace;font-size:.9em;}
+.ntx pre.ntcode{background:rgba(128,128,128,.16);color:var(--ink);border-radius:4px;padding:.9em 1em;
+  overflow-x:auto;font-size:.9em;line-height:1.6;white-space:pre-wrap;}
+.ntx hr{border:0;border-top:1px solid rgba(128,128,128,.3);margin:1.25em 0;}
+.ntx .ntcallout{display:flex;gap:.6em;background:rgba(128,128,128,.16);border-radius:4px;
+  padding:.85em 1em;margin:.75em 0;}
+.ntx .nticon{font-size:1.15em;line-height:1.55;flex:0 0 auto;}
+.ntx .ntbody{flex:1 1 auto;min-width:0;}
+.ntx .ntbody p{margin:.22em 0;}
+.ntx .ntbody>ul{margin:.25em 0 .5em;}
+.ntx details.ntfold{margin:.55em 0;border:0;padding:0;}
+.ntx details.ntfold>summary{cursor:pointer;font-weight:600;padding:.42em .25em;color:var(--ink);list-style:none;}
+.ntx details.ntfold>summary::-webkit-details-marker{display:none;}
+.ntx details.ntfold>summary::before{content:"▸ ";opacity:.55;}
+.ntx details.ntfold[open]>summary::before{content:"▾ ";}
+.ntx details.ntfold>summary:hover{background:rgba(128,128,128,.12);}
+/* 摺起嘅分節（fold）*/
+.ntx details.fold{margin:.7em 0;border:1px solid rgba(128,128,128,.3);border-radius:8px;
+  background:rgba(128,128,128,.07);padding:0;}
+.ntx details.fold>summary{cursor:pointer;font-weight:700;font-size:1.06em;padding:.7em .9em;
+  list-style:none;color:var(--ink);}
+.ntx details.fold>summary::-webkit-details-marker{display:none;}
+.ntx details.fold>summary::before{content:"▸ ";opacity:.55;}
+.ntx details.fold[open]>summary::before{content:"▾ ";}
+.ntx .foldbody{padding:.1em .95em .95em;border-top:1px solid rgba(128,128,128,.2);}
+/* Gematria：大小標題 ＋ 點列（唔用表格）*/
+.gcards{display:flex;flex-direction:column;gap:.75em;}
+.gcard{border:1px solid rgba(128,128,128,.3);border-radius:9px;padding:.75em .95em;background:rgba(128,128,128,.07);}
+.gcard-h{display:flex;align-items:baseline;gap:.55em;flex-wrap:wrap;margin-bottom:.4em;}
+.gcard-h .gw{font-size:1.3em;font-weight:700;color:var(--ink);line-height:1.3;}
+.gcard-h .gid{font-size:.8em;background:rgba(128,128,128,.2);border-radius:999px;padding:.16em .65em;color:var(--ink);}
+.gcard ul{margin:.15em 0 0;padding-left:1.25em;}
+.gcard li{margin:.24em 0;}
+.gcard li b{color:var(--ink);}
+.gcard .gsub{margin:.25em 0 .15em;font-weight:600;opacity:.8;}
+.ntx .subpage{opacity:.75;font-size:.92em;}
+.sn{color:#c62828;font-weight:600;}
+.gcard-h .gid{color:#c62828;font-weight:600;background:rgba(198,40,40,.12);}
+.ntx details.ntfold .dict-sec{margin:.45em 0 .55em;}
+.ntx details.ntfold .dict-sec>strong{display:block;margin-bottom:.25em;color:var(--ink);}
+.ntx details.ntfold ol.dict-ol{margin:.2em 0 .4em;padding-left:1.35em;}
+.ntx details.ntfold ol.dict-ol ol{margin:.15em 0;padding-left:1.2em;list-style-type:lower-alpha;}
+.ntx details.ntfold ol.dict-ol ol ol{list-style-type:lower-roman;}
+.ntx details.ntfold ul.dict-meta{margin:.2em 0 .5em;padding-left:1.2em;}
+.ntx details.ntfold .dict-blob{white-space:pre-wrap;font-size:.92em;line-height:1.65;margin:.3em 0;}
+.ntx details.ntfold>summary .heb{font-size:1.12em;}
+.ntx details.ntfold ul.dict-meta{margin:.25em 0 .4em;padding-left:1.2em;}
+.ntx details.ntfold ul.dict-meta li{margin:.18em 0;}
+
+/* 逐節查經區嘅頁面變色掣 */
+.refthemewrap{margin-left:12px;font-size:13px;font-weight:400;opacity:.85;
+  display:inline-flex;align-items:center;gap:5px;vertical-align:middle;white-space:nowrap;}
+.rtsw{padding:3px 8px;font-size:12px;border-radius:6px;border:1px solid rgba(128,128,128,.45);
+  cursor:pointer;line-height:1.5;}
+.rtsw.on{outline:2px solid currentColor;font-weight:700;}
+/* 底部導航 ＋「完成，只是草稿」*/
+.footbar{max-width:1000px;margin:1.2em auto 1em;display:flex;flex-wrap:wrap;gap:8px;align-items:center;}
+.footbar .mini{padding:6px 12px;font-size:14px;}
+.donebar{max-width:1000px;margin:.4em auto 3.2em;padding:1em 1.2em;border-radius:12px;
+  border:2px dashed rgba(128,128,128,.45);background:rgba(128,128,128,.07);text-align:center;}
+.donebar .dt{font-size:1.25em;font-weight:700;letter-spacing:.04em;margin-bottom:.35em;}
+.donebar .ds{font-size:.95em;opacity:.78;line-height:inherit;}
+
+button:disabled,.btn-dis{opacity:.45;cursor:not-allowed;}
+.audio-later{font-size:.84em;opacity:.72;margin-left:6px;}
+#loadbox{display:none!important;}
+
+
+/* ntfold：打開後 summary 黏頂，長字典唔使搵返三角形先摺得 */
+.ntx details.ntfold[open]>summary{
+  position:sticky;top:0;z-index:3;
+  background:var(--bg,#efe9dd);
+  border-bottom:1px solid rgba(128,128,128,.28);
+}
+.ntx details.ntfold>summary::after{
+  content:"";
+}
+.ntx details.ntfold[open]>summary::after{
+  content:" · 點內容可摺回";
+  font-weight:400;font-size:.82em;opacity:.55;
+}
+.ntx details.ntfold .dict-line{display:block;margin:.18em 0;line-height:1.65;}
+.ntx details.ntfold ul.dict-plain{margin:.2em 0 .5em;padding-left:1.2em;}
+.ntx details.ntfold ul.dict-plain>li{margin:.2em 0;}
+
+
+.orig-lit{margin:.4em 0 1em;}
+.orig-lit .orig-ref{margin:0 0 .55em;font-weight:700;}
+.orig-lit .orig-he{direction:rtl;text-align:right;font-size:1.25em;line-height:1.8;margin:.1em 0 .05em;unicode-bidi:isolate;}
+.orig-lit .orig-el{direction:ltr;text-align:left;font-size:1.15em;line-height:1.8;margin:.1em 0 .05em;}
+.orig-lit .orig-zh{margin:0 0 .7em;line-height:1.7;}
+.orig-lit .orig-note{margin:.15em 0 .7em;font-size:.92em;opacity:.8;}
+
+
+.gmean{margin-top:.65em;padding-top:.55em;border-top:1px solid rgba(128,128,128,.25);}
+.gmean p{margin:.4em 0;line-height:1.85;}
+.gmean .gl{font-weight:700;}
+.gkey{margin:.2em 0 .9em;}
+
+/* 年歲線表 */
+p.yr-method {margin:0.3em 0 0.7em;}
+
+.verse-nav{display:flex;flex-wrap:wrap;gap:.4em .8em;align-items:center;margin:8px 0 10px;font-size:.92em;}
+.verse-nav span,.verse-nav a{color:inherit;text-decoration:none;border:1px solid rgba(128,128,128,.35);border-radius:6px;padding:3px 10px;}
+.verse-nav.nav-bottom{margin-top:1.2em;margin-bottom:.2em;}
+.orig-gr{font-size:1.15em;line-height:1.8;margin:.2em 0 .6em;font-family:"Noto Serif","Times New Roman","Noto Sans HK",serif;}
+.orig-zh{margin:0 0 .7em;line-height:1.7;}
+.wlist{margin:.3em 0 .8em;padding-left:1.25em;}
+.wlist li{margin:.18em 0;}
+.wlist a{color:inherit;}
+.sem-blank{opacity:.8;}
+.sn a, a.snlink{color:inherit;text-decoration:underline;}
+
+.dict-restore{margin:.45em 0 .6em;padding:.4em .6em .5em;border-left:3px solid var(--ink);background:rgba(127,127,127,.06);}.dict-restore>p{margin:.25em 0;}
+
+.il-wrap{margin:.3em 0 1em;}
+.il{display:flex;flex-wrap:wrap;gap:.35em .45em;margin:.2em 0 .7em;align-items:stretch;}
+.ilw{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;min-width:3.4em;max-width:8.5em;text-align:center;padding:.2em .28em .25em;border:1px solid rgba(127,127,127,.28);border-radius:4px;}
+.il-g{font-size:1.12em;line-height:1.35;font-family:"Noto Serif","Times New Roman","Noto Sans HK",serif;text-decoration:none;color:inherit;}
+.il-t{font-size:.82em;opacity:.8;line-height:1.25;margin-top:.08em;}
+.il-z{font-size:.95em;line-height:1.3;margin-top:.12em;}
+.il-e{font-size:.78em;opacity:.75;line-height:1.25;margin-top:.08em;}
+.il-run{margin:.15em 0 .7em;line-height:1.95;}
+.dict-restore .en-src{display:block;font-size:.92em;opacity:.82;margin:.1em 0 .15em;padding-left:.2em;}
+
+/* ===== 2026-12-27 Post 10-Point Gold Master CSS ===== */
+#stickyTopNav{position:sticky;top:0;z-index:120;background:var(--bg);color:var(--ink);border-bottom:1px solid rgba(128,128,128,.32);padding:7px 10px;}
+#stickyTopNav .srow{max-width:1000px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;}
+#stickyTopNav .sgrp{display:flex;flex-wrap:wrap;align-items:center;gap:6px;}
+#stickyTopNav a,#stickyTopNav button{font:inherit;font-size:13px;padding:4px 10px;border-radius:7px;border:1px solid rgba(128,128,128,.45);background:transparent;color:inherit;text-decoration:none;cursor:pointer;line-height:1.4;}
+#stickyTopNav .stitle{font-weight:700;font-size:14px;padding:0 4px;}
+.ntx details.ntfold[open]>summary,.ntx details.fold[open]>summary{position:sticky;top:44px;z-index:20;background:var(--bg,#efe9dd);border-bottom:1px solid rgba(128,128,128,.28);}
+.ntx details.ntfold[open]>summary::after{content:"";}
+.mini-cp,.mini-fold{font:inherit;font-size:12px;line-height:1.3;padding:2px 8px;border-radius:6px;margin-left:8px;border:1px solid rgba(128,128,128,.45);background:rgba(128,128,128,.12);color:var(--ink);cursor:pointer;vertical-align:middle;}
+.mini-cp:hover,.mini-fold:hover{background:rgba(128,128,128,.24);}
+.toggle-foot{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;margin-top:12px;padding-top:10px;border-top:1px dashed rgba(128,128,128,.32);}
+.gcard-h{justify-content:space-between;}
+.gcard-hl{display:flex;align-items:baseline;gap:.55em;flex-wrap:wrap;}
+.orig-zh-list{margin:.4em 0 .8em;padding-left:1.35em;line-height:1.75;}
+.orig-zh-list li{margin:.2em 0;}
+.dict-h{margin:.75em 0 .25em;font-weight:700;color:var(--ink);}
+.dict-b{margin:.22em 0 .22em .6em;line-height:1.75;}
+.ntx .dict-line{margin:.2em 0;line-height:1.75;}
+.sem-ul{margin:.35em 0 .75em;padding-left:1.35em;}
+.sem-ul li{margin:.35em 0;line-height:1.85;}
+.sem-h{font-weight:700;margin:.9em 0 .3em;color:var(--ink);font-size:1.03em;}
+.sem-h:first-child{margin-top:.1em;}
+#dlAll{display:inline-block;font-size:16px !important;font-weight:700 !important;padding:12px 22px !important;border-radius:10px !important;background:#f2f2f0 !important;color:#1f1f1f !important;border:1.5px solid #bcbcb8 !important;text-decoration:none !important;box-shadow:0 2px 6px rgba(0,0,0,.08);}
+#dlAll:hover{background:#e7e7e4 !important;}
+#fabpanel{width:min(82vw,268px);max-height:76vh;overflow-y:auto;right:66px;bottom:24px;gap:8px;padding:12px 13px;}
+#fabpanel .fsec{font-size:11.5px;opacity:.72;margin-top:3px;border-top:1px solid #3c3833;padding-top:6px;text-align:left;}
+#fabpanel .fsec:first-child{border-top:none;padding-top:0;margin-top:0;}
+#fabpanel .frow{justify-content:space-between;flex-wrap:wrap;}
+#fabpanel .fbtn{flex:1 1 auto;padding:6px 8px;font-size:13px;}
+#fabpanel .fbtn.on{outline:2px solid #e8d9a0;font-weight:700;}
+
+</style>
+<style>
+details.fold:has(details.ntfold),details.ntfold{position:relative}details.fold:has(details.ntfold)>summary,details.ntfold>summary{padding-right:70px!important}.copy-toggle{position:absolute;right:6px;top:6px;z-index:4;border:1px solid #7776;border-radius:6px;background:var(--bg);color:var(--ink);font:11px/1.2 sans-serif;padding:5px 7px;cursor:pointer}.copied{background:#385b42!important;color:#fff!important}.mini-copy{float:right;margin-left:7px;padding:2px 5px;font:11px/1.4 sans-serif;border:1px solid #7776;border-radius:5px;background:var(--bg);color:var(--ink);cursor:pointer}
+</style>
+</head>
+<body>
+<nav id="stickyTopNav" aria-label="置頂導覽列">
+  <div class="srow">
+    <div class="sgrp">
+      <a href="../../index.html">🏠 首頁目錄</a>
+      <a href="jos_01_11.html">‹ 上一節</a>
+      <span class="stitle">JOS 01 12</span>
+      <a href="jos_01_13.html">下一節 ›</a>
+    </div>
+    <div class="sgrp">
+      <button type="button" onclick="setAllToggles(true)">▾ 全展</button>
+      <button type="button" onclick="setAllToggles(false)">▸ 全摺</button>
+    </div>
+  </div>
+</nav>
+<div id="bar">
+<div class="row">
+<span id="sw"></span>
+<span class="lbl">字</span><input id="fr" max="32" min="15" step="1" type="range" value="15"/><b id="fsv">15px</b>
+<span class="lbl">行距</span><input id="lr" max="2.6" min="1.4" step="0.1" type="range" value="1.9"/><b id="lhv">1.9</b>
+</div>
+<div class="row">
+<a class="mini" download="06_約書亞記_Joshua jos_01_12_無聲_臨標.html" href="#" id="dlAllBar">⬇ 下載離線html</a>
+<button class="mini" id="mb">⬇ 下載 .md</button>
+<button class="mini" id="cb">⧉ 複製全文</button>
+<span class="hint">主題／字號可用 ｜ 無聲讀稿版（語音已剝） ｜ 點 ▸ 展開查經</span>
+</div>
+</div>
+<div id="wrap">
+<article id="doc">
+<p>約書亞記 第1章12節<br/>約書亞對呂便人、 迦得人，和瑪拿西半支派的人說：</p>
+</article>
+<hr class="sepBig"/>
+<div class="refhead">逐節查經<span class="refthemewrap">頁面變色 <span id="reftheme"></span></span></div>
+<details class="refbox" id="refbox" open="">
+<summary>▸ 撳一下展開／收起</summary>
+<div class="refbody">
+<div class="ntx">
+<h2 class="ntitle">約書亞記 第1章12節</h2>
+<nav class="verse-nav"><a href="../../index.html">總目錄</a><a href="06_%E7%B4%84%E6%9B%B8%E4%BA%9E%E8%A8%98_Joshua%20jos_01_11_%E7%84%A1%E8%81%B2_%E8%87%A8%E6%A8%99.html">上一節</a><span>約書亞記 第1章12節</span><a href="06_%E7%B4%84%E6%9B%B8%E4%BA%9E%E8%A8%98_Joshua%20jos_01_13_%E7%84%A1%E8%81%B2_%E8%87%A8%E6%A8%99.html">下一節</a></nav>
+<h2>一、經文。原文對照</h2>
+<p><strong>和合本（新標點）</strong></p>
+<p>約書亞對呂便人、 迦得人，和瑪拿西半支派的人說：</p>
+<p><strong>WEB</strong></p>
+<p>Joshua spoke to the Reubenites, and to the Gadites, and to the half-tribe of Manasseh, saying,</p>
+<p class="orig-ref">&lt; 約書亞記 第1章12節 &gt;</p>
+<p><strong>原文直譯</strong></p>
+<p class="orig-gr">וְ/לָ/רֽאוּבֵנִי֙ וְ/לַ/גָּדִ֔י וְ/לַ/חֲצִ֖י שֵׁ֣בֶט הַֽ/מְנַשֶּׁ֑ה אָמַ֥ר יְהוֹשֻׁ֖עַ לֵ/אמֹֽר ׃</p>
+<blockquote>וְלָראוּבֵנִי וְלַגָּדִי וְלַחֲצִי שֵׁבֶט הַמְנַשֶּׁה אָמַר יְהוֹשֻׁעַ
+並且約書亞對那呂便人，和對那迦得人，和對瑪拿西支派的一半，說，（...處填入下一行）
+לֵאמֹר
+說：</blockquote>
+<details class="fold" open><summary>詞表（含形態標記）</summary><div class="foldbody">
+<p class="orig-gr">וְ/לָ/רֽאוּבֵנִי֙ וְ/לַ/גָּדִ֔י וְ/לַ/חֲצִ֖י שֵׁ֣בֶט הַֽ/מְנַשֶּׁ֑ה אָמַ֥ר יְהוֹשֻׁ֖עַ לֵ/אמֹֽר ׃</p>
+<ul class="orig-zh-list"><li>呂便人</li><li>迦得人</li><li>一半</li><li>棍、杖、支派、分支</li><li>瑪拿西</li><li>說、回答、承諾、吩咐</li><li>約書亞</li><li>說、回答、承諾、吩咐</li></ul>
+<div class="il-wrap">
+<div class="il">
+<span class="ilw"><a class="il-g snlink" href="#H07206">וְ/לָ/רֽאוּבֵנִי֙</a><span class="il-t">ve./la./r.'u.ve.Ni</span><span class="il-z">呂便人</span><span class="il-e">and/ to the/ Reubenite[s]</span></span>
+<span class="ilw"><a class="il-g snlink" href="#H01425">וְ/לַ/גָּדִ֔י</a><span class="il-t">ve./la./ga.Di</span><span class="il-z">迦得人</span><span class="il-e">and/ to the/ Gadite[s]</span></span>
+<span class="ilw"><a class="il-g snlink" href="#H02677">וְ/לַ/חֲצִ֖י</a><span class="il-t">ve./la./cha.Tzi</span><span class="il-z">一半</span><span class="il-e">and/ to/ [the] half of</span></span>
+<span class="ilw"><a class="il-g snlink" href="#H07626">שֵׁ֣בֶט</a><span class="il-t">She.vet</span><span class="il-z">棍、杖、支派、分支</span><span class="il-e">[the] tribe of</span></span>
+<span class="ilw"><a class="il-g snlink" href="#H04519">הַֽ/מְנַשֶּׁ֑ה</a><span class="il-t">ha/m.na.Sheh</span><span class="il-z">瑪拿西</span><span class="il-e">&lt;the&gt;/ Manasseh</span></span>
+<span class="ilw"><a class="il-g snlink" href="#H00559">אָמַ֥ר</a><span class="il-t">'a.Mar</span><span class="il-z">說、回答、承諾、吩咐</span><span class="il-e">he said</span></span>
+<span class="ilw"><a class="il-g snlink" href="#H03091">יְהוֹשֻׁ֖עַ</a><span class="il-t">ye.ho.Shu.a'</span><span class="il-z">約書亞</span><span class="il-e">Joshua</span></span>
+<span class="ilw"><a class="il-g snlink" href="#H00559">לֵ/אמֹֽר ׃</a><span class="il-t">le./Mor</span><span class="il-z">說、回答、承諾、吩咐</span><span class="il-e">&lt;to&gt;/ saying</span></span>
+</div>
+</div>
+<ul class="wlist"><li><a class="snlink" href="#H07206">וְ/לָ/רֽאוּבֵנִי֙</a> (ve./la./r.'u.ve.Ni)　and/ to the/ Reubenite[s]　呂便人　<code>HC/Rd/Ngmsa</code></li><li><a class="snlink" href="#H01425">וְ/לַ/גָּדִ֔י</a> (ve./la./ga.Di)　and/ to the/ Gadite[s]　迦得人　<code>HC/Rd/Ngmsa</code></li><li><a class="snlink" href="#H02677">וְ/לַ/חֲצִ֖י</a> (ve./la./cha.Tzi)　and/ to/ [the] half of　一半　<code>HC/R/Ncmsc</code></li><li><a class="snlink" href="#H07626">שֵׁ֣בֶט</a> (She.vet)　[the] tribe of　棍、杖、支派、分支　<code>HNcmsc</code></li><li><a class="snlink" href="#H04519">הַֽ/מְנַשֶּׁ֑ה</a> (ha/m.na.Sheh)　&lt;the&gt;/ Manasseh　瑪拿西　<code>HTd/Ngbsa</code></li><li><a class="snlink" href="#H00559">אָמַ֥ר</a> ('a.Mar)　he said　說、回答、承諾、吩咐　<code>HVqp3ms</code></li><li><a class="snlink" href="#H03091">יְהוֹשֻׁ֖עַ</a> (ye.ho.Shu.a')　Joshua　約書亞　<code>HNpm</code></li><li><a class="snlink" href="#H00559">לֵ/אמֹֽר ׃</a> (le./Mor)　&lt;to&gt;/ saying　說、回答、承諾、吩咐　<code>HR/Vqcc</code></li></ul></div></details>
+<h2>二、逐句剖析</h2>
+<div class="sem-h">1. <code>וְ/לָ/רֽאוּבֵנִי֙ וְ/לַ/גָּדִ֔י וְ/לַ/חֲצִ֖י שֵׁ֣בֶט הַֽ/מְנַשֶּׁ֑ה אָמַ֥ר יְהוֹשֻׁ֖עַ לֵ/אמֹֽר ׃</code></div>
+<p><strong>呂便人</strong></p>
+<ul class="sem-ul"><li>רְאוּבֵנִי（<a class="snlink" href="#H07206"><code class="sn">H07206</code></a>）的主值是 269、序數 53，此值歸 רְאוּבֵנִי 本身；數據包字典題解作看哪！一個兒子。</li><li>數據包字典詳解指明這是雅各之子流便的後裔的稱號。</li><li>本節 וְלָרְאוּבֵנִי 帶介詞 לְ，作「對呂便人」，是三個受話群體的第一個。</li><li>רְאוּבֵנִי 的數據包字典詳解作雅各之子流便的後裔：族名本身就是出身的記錄。</li></ul>
+<p><strong>迦得人</strong></p>
+<ul class="sem-ul"><li>גָּדִי（<a class="snlink" href="#H01425"><code class="sn">H01425</code></a>）的主值是 17、序數 17，此值歸 גָּדִי 本身；數據包字典題解作軍隊。</li><li>數據包字典詳解指明這是迦得的後裔的稱號。</li><li>גָּדִי 的數據包字典詳解作迦得的後裔，取自父名：同 רְאוּבֵנִי 一樣，是由族名派生的稱呼。</li></ul>
+<p><strong>瑪拿西半支派</strong></p>
+<ul class="sem-ul"><li>חֵצִי（<a class="snlink" href="#H02677"><code class="sn">H02677</code></a>）的主值是 108、序數 36，此值歸 חֵצִי 本身；數據包字典題解作一半或中間。</li><li>שֵׁבֶט（<a class="snlink" href="#H07626"><code class="sn">H07626</code></a>）的主值是 311、序數 32，此值歸 שֵׁבֶט 本身；數據包字典題解作分支、子孫、杖。</li><li>本節 חֲצִי שֵׁבֶט 是附屬結構「支派的一半」，和合本作「半支派」。</li><li>מְנַשֶּׁה（<a class="snlink" href="#H04519"><code class="sn">H04519</code></a>）的主值是 395、序數 53，此值歸 מְנַשֶּׁה 本身；數據包字典題解作致使遺忘。</li><li>חֲצִי 的數據包字典詳解列一半，也列中間：本節取一半，量的是支派的人數。</li><li>מְנַשֶּׁה 的數據包字典詳解列約瑟的長子，也列瑪拿西的後裔種族同他們佔有的領土：本節指的是後裔種族。</li></ul>
+<p><strong>半支派的人說</strong></p>
+<ul class="sem-ul"><li>אָמַר（<a class="snlink" href="#H00559"><code class="sn">H00559</code></a>）的主值是 241、序數 34，此值歸 אָמַר 本身；數據包字典題解作說、談話、命令、應許、囑咐、呼召、思想。</li><li>本節 אָמַר 出現兩個詞形單位：一個是過去式「說」，一個是引出下文的 לֵאמֹר。</li><li>יְהוֹשׁוּעַ（<a class="snlink" href="#H03091"><code class="sn">H03091</code></a>）的主值是 397、序數 64，此值歸 יְהוֹשׁוּעַ 本身；數據包字典題解作耶和華已拯救。</li></ul>
+<div class="sem-h">淺白總結</div>
+<p>一句話可以這樣記住：</p>
+<p>約書亞逐個點名：呂便人、迦得人、瑪拿西半支派，話是專對這三個群體說的。</p>
+<hr/>
+<details class="fold"><summary>三、數值備考</summary><div class="foldbody"><div class="gcards"><div class="gcard"><div class="gcard-h"><span class="gw">רְאוּבֵנִי</span><span class="gid">H07206</span></div><ul><li><b>主數值</b> 269</li><li><b>H小數</b> 17</li><li><b>H標準</b> 269</li><li><b>H序數</b> 53</li><li><b>H_Atbash</b> 832</li><li><b>H_Sofit擴展</b> 269</li><li>語言：希伯來文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">גָּדִי</span><span class="gid">H01425</span></div><ul><li><b>主數值</b> 17</li><li><b>H小數</b> 8</li><li><b>H標準</b> 17</li><li><b>H序數</b> 17</li><li><b>H_Atbash</b> 340</li><li><b>H_Sofit擴展</b> 17</li><li>語言：希伯來文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">חֵצִי</span><span class="gid">H02677</span></div><ul><li><b>主數值</b> 108</li><li><b>H小數</b> 18</li><li><b>H標準</b> 108</li><li><b>H序數</b> 36</li><li><b>H_Atbash</b> 105</li><li><b>H_Sofit擴展</b> 108</li><li>語言：希伯來文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">שֵׁבֶט</span><span class="gid">H07626</span></div><ul><li><b>主數值</b> 311</li><li><b>H小數</b> 14</li><li><b>H標準</b> 311</li><li><b>H序數</b> 32</li><li><b>H_Atbash</b> 352</li><li><b>H_Sofit擴展</b> 311</li><li>語言：希伯來文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">מְנַשֶּׁה</span><span class="gid">H04519</span></div><ul><li><b>主數值</b> 395</li><li><b>H小數</b> 17</li><li><b>H標準</b> 395</li><li><b>H序數</b> 53</li><li><b>H_Atbash</b> 111</li><li><b>H_Sofit擴展</b> 395</li><li>語言：希伯來文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">אָמַר</span><span class="gid">H00559</span></div><ul><li><b>主數值</b> 241</li><li><b>H小數</b> 7</li><li><b>H標準</b> 241</li><li><b>H序數</b> 34</li><li><b>H_Atbash</b> 413</li><li><b>H_Sofit擴展</b> 241</li><li>語言：希伯來文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">יְהוֹשׁוּעַ</span><span class="gid">H03091</span></div><ul><li><b>主數值</b> 397</li><li><b>H小數</b> 28</li><li><b>H標準</b> 397</li><li><b>H序數</b> 64</li><li><b>H_Atbash</b> 299</li><li><b>H_Sofit擴展</b> 397</li><li>語言：希伯來文（lemma.value_status=ok）</li></ul></div></div></div></details>
+<h2>四、對照經文</h2>
+<div class="ntcallout"><div class="nticon">📖</div><div class="ntbody">
+<div class="sem-h">1. 牲畜眾多的兩支派：民數記 32章1節</div>
+<ul class="sem-ul"><li>呂便子孫和 迦得子孫的牲畜極其眾多；他們看見 雅謝地和 基列地是可牧放牲畜之地，</li><li>那邊記呂便子孫同迦得子孫看見雅謝地同基列地可牧放牲畜。</li><li>這邊被點名的，正是當日求河東之地的群體。</li></ul>
+<div class="sem-h">2. 瑪拿西半支派得地：民數記 32章33節</div>
+<ul class="sem-ul"><li>摩西將 亞摩利王 西宏的國和 巴珊王 噩的國，連那地和周圍的城邑，都給了 迦得子孫和 呂便子孫，並 約瑟的兒子 瑪拿西半個支派。</li><li>那邊摩西把兩王的地給了迦得、呂便同瑪拿西半個支派。</li><li>這邊的「半支派」同那邊的「半個支派」是同一班人。</li></ul>
+<div class="sem-h">3. 迦得的祝福：創世記 49章19節</div>
+<ul class="sem-ul"><li>迦得必被敵軍追逼， 他卻要追逼他們的腳跟。</li><li>那邊雅各講迦得要被追逼，也要追逼敵軍的腳跟。</li><li>這邊迦得人被吩咐的，正是出去幫助弟兄打仗，內容在第 14 節。</li></ul>
+</div></div>
+<h2>五、語意</h2>
+<div class="ntcallout"><div class="nticon">💧</div><div class="ntbody">
+<div class="sem-h">1. Peshat（原文字典實義：和合本字面以外的本義）</div>
+<ul class="sem-ul"><li><strong>「半支派」原文是「支派的一半」</strong></li></ul>
+<ul class="sem-ul"><li>חֲצִי שֵׁבֶט 是附屬結構，先講一半，再講支派。</li><li>和合本倒過來作「半支派」，指的仍是瑪拿西支派的一半人。</li><li>「瑪拿西」在數據包字典的題解作致使遺忘，本節是這個名字在本章唯一出現的位置。</li></ul>
+<div class="sem-h">2. Remez（語法與詞形鑰匙：中譯難以直出的張力）</div>
+<ul class="sem-ul"><li><strong>主詞放在三個群體之後</strong></li></ul>
+<ul class="sem-ul"><li>原文先列三個帶 לְ 的受話群體，最後才出現 אָמַר יְהוֹשֻׁעַ「約書亞說」。</li><li>三個群體各有一個 וְ 連接，點名逐個分開，沒有合併成一個總稱。</li><li>本節各詞目的完整詞頻與原典釋義，見數據包原文字典詳解。</li></ul>
+<div class="sem-h">3. Derash（詞典跨經索引：同詞打開的暗門）</div>
+<ul class="sem-ul"><li><strong>שֵׁבֶט 的本義是杖</strong></li></ul>
+<ul class="sem-ul"><li>שֵׁבֶט 的字典題解先列杖、棍子、權杖，再列支派。</li><li>本節的支派是按家族分出來的單位，半個支派在原文要用「一半」先量出來。</li><li>那邊迦得的預言同本節的點名排在一起看：名字在本節先出現，任務在下一節才派。</li></ul>
+<div class="sem-h">4. Sod（隱藏的深意：同席的祭）</div>
+<p>點名在本節佔了大半篇幅：話未出口，先把對象逐個講明。</p>
+<p>三個受話群體的名字排成一列，半個支派排在最後：名單本身就是他們已分得河東之地的記錄。</p>
+<div class="sem-h">5. Spirit（深意默想）</div>
+<p>對領受的一邊來說，被逐個點名的是已經得地的一群，他們的名字排在吩咐之前。</p>
+<p>名字先到，要求後到：這一節先把受話的群體逐個點名，要求隨後才講。</p>
+<p>名字被逐個叫出來，要求未講，本節先把受話的是誰逐個講明。</p>
+<div class="sem-h">常見問難回應</div>
+<ul class="sem-ul"><li>問：約書亞在第十至十一節已經吩咐官長向全營宣告過河，為何第十二節又要另外點名對呂便人、迦得人和瑪拿西半支派說話？</li><li>[定論] 這兩個半支派早在摩西時期便已獲分約旦河東的基列與巴珊地（民三十二33），身分處境與尚未得地的河西九個半支派截然不同，因此約書亞必須單獨向他們重申當日過河助戰的承諾。</li><li>[定論] 原文將三個受話群體排在「約書亞說」之前，逐一以連接詞並列點名，既尊重他們已得的合法產業，也清楚提醒他們仍是十二支派不可分割的一部分。</li></ul>
+</div></div>
+<h2>六、總意</h2>
+<p>處理完對全營的整體動員後，約書亞隨即轉身面向一群處境特殊的聽眾。原文特意將三個受話群體置於全句最前，依次為「呂便人」、「迦得人」與「瑪拿西半支派」（חֲצִי שֵׁבֶט הַמְנַשֶּׁה，原意瑪拿西支派的一半），每個名字前都加上獨立的連接詞，直到句尾才出現主詞「約書亞說」，並以引出詞 לֵאמֹר 停頓，把正式叮囑留到下一節。整節二十個字全用在鄭重其事地逐一點名，展現出清晰的分寸與禮敬。</p>
+<p>這份名單本身就是一段鮮明的歷史記憶。早在民數記三十二章，呂便與迦得子孫因牲畜極多，請求分得水草豐美的河東之地，摩西連同瑪拿西半支派一併應允，條件是他們將來必須與弟兄同渡約旦河爭戰。如今大軍開拔在即，河東支派最容易面臨的試探，便是安於已得的牧場而與大隊疏離。約書亞沒有含糊帶過，也沒有將他們排除在外，而是公開叫出每一族的名字，在全體過河前先穩固十二支派休戚與共的盟約紐帶。</p>
+<p>在一個同行已久的群體裏，當部分人已經先一步抵達安穩之處，另一部分人卻仍要面對風浪，彼此之間很容易悄然拉開距離。約書亞先點名、後說話的細緻舉動，流露出一份既體恤又坦誠的牧養智慧：承認每個人不同的處境，同時珍惜彼此同屬一家的身分。唯有在清楚看見對方的位置與價值之後，接下來的提醒與攜手同行才能真正走進人心。</p>
+<details class="fold"><summary>附錄：原文字典與出處</summary><div class="foldbody">
+<p class="subpage">本機中文原條保留；只有判定需補譯的條目，才按已審主庫加入中文補譯及英文原句。英文原文完整保留；已知來源缺項不猜填。</p>
+<details class="ntfold" id="H07206"><summary>H07206 — רְאוּבֵנִי「看哪！一個兒子」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>H07206｜רְאוּבֵנִי｜Rᵉ'uwbeniy｜專有名詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 雅各之子流便的後裔</li></ul><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) a descendant of Reuben the son of Jacob</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【7206】רְאוּבֵנִי</li>
+<li>＜音譯＞ Rᵉ'uwbeniy</li>
+<li>＜詞性＞ 專有名詞</li>
+<li>＜字源＞ 來自 SH7205 、源於父名或祖先名的姓名</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>〔流便〕族名 雅各的兒子，流便的後裔， 流便人 ， 民26:7 34:14 申3:12,16 4:43 29:8 書1:12 12:6 13:8 22:1 王下10:33 代上5:6,26 11:42 12:37 26:32 27:16 。</div><div class="dict-line">參考底本：《尋根版聖經.原文字典》／Chinese Bible With Strong's Concordance Numbers/Biblical Greek And Hebrew-Chinese Dictionary（浸宣出版社）、梁望惠博士的舊約 parsing，以及希伯來文字典 BDB。</div><div class="dict-line">意見請聯繫twcbhdic「@」fhl.net 註：</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] patronymic from 7205 ;
+a Reubenite or descendant of Reuben</li><li>1) a descendant of Reuben the son of Jacob</li></ul></div>
+</div></details> <details class="ntfold" id="H01425"><summary>H01425 — גָּדִי「軍隊」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>H01425｜גָּדִי｜Gadiy｜形容詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 迦得的後裔</li></ul><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) one of the tribe descended from Gad</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【1425】גָּדִי</li>
+<li>＜音譯＞ Gadiy</li>
+<li>＜詞性＞ 形容詞</li>
+<li>＜字源＞ 來自 SH1410</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>〔迦得〕族名 取自父名的，迦得人或迦得的後裔， 申3:12,16 4:43 書1:12 12:6 22:1 撒下23:36 王下10:33 代上5:18,26 ；</div><div class="dict-line">指支派， 申29:8 書13:8 代上12:8,37 26:32 。</div><div class="dict-line">參考底本：《尋根版聖經.原文字典》／Chinese Bible With Strong's Concordance Numbers/Biblical Greek And Hebrew-Chinese Dictionary（浸宣出版社）、梁望惠博士的舊約 parsing，以及希伯來文字典 BDB。</div><div class="dict-line">意見請聯繫twcbhdic「@」fhl.net 註：</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] patronymically from 1410 ;
+a Gadite (collectively) or descendants of Gad</li><li>1) one of the tribe descended from Gad</li></ul></div>
+</div></details> <details class="ntfold" id="H02677"><summary>H02677 — חֵצִי「一半或中間」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>H02677｜חֵצִי｜chetsiy｜名詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 一半</li><li>1a) 一半</li><li>1b) 中間</li></ul><div class="dict-restore"><p><strong>按英文補譯（完整沒刪，不是本機中文原條）</strong></p><ul class="dict-plain"><li>1) 一半。<span class="en-src">half</span></li><li>1a) 一半。<span class="en-src">half</span></li><li>1b) 中間。<span class="en-src">middle</span></li></ul></div><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) half</li><li>1a) half</li><li>1b) middle</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【2677】חֵצִי</li>
+<li>＜音譯＞ chetsiy</li>
+<li>＜詞性＞ 名詞</li>
+<li>＜字源＞ 來自 SH2673</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>單陽חֲצִי 王上3:25,25 。</div><div class="dict-line">單陽附屬形חֲצִי 出24:6 。</div><div class="dict-line">單陽3單陽詞尾חֶצְיוֹ 出38:4 。</div><div class="dict-line">單陽3單陰詞尾חֶצְיָהּ 尼4:6 。</div><div class="dict-line">單陽3複陽詞尾חֶצְיָם 亞14:8 。</div><div class="dict-line">單陽1複詞尾חֶצְיֵנוּ 撒下18:3 。</div><div class="dict-b">• 1. 一半 。</div><div class="dict-line">祭牲的血， 出24:6,6 。</div><div class="dict-line">鬍鬚， 撒下10:4 。</div><div class="dict-line">油 半 欣， 民15:9,10 28:14 。</div><div class="dict-line">幔子， 出26:12 。</div><div class="dict-line">חֲצִי הַשָּׁבוּעַ一七之 半 ， 但9:27 ；</div><div class="dict-line">אַמָּה וַחֲצִי一肘 半 ， 出26:16 36:21 ；</div><div class="dict-line">וְלַחֲצִי שֵׁבֶט 半個 支派， 民32:33 34:13,14,15 ；</div><div class="dict-line">我們陣亡 一半 ， 撒下18:3 19:40 王上16:21,21,21 ；</div><div class="dict-line">חֲצִי הַמְּנֻחוֹת 一半 米努哈人， 代上2:52 ；</div><div class="dict-line">חֲצִי הַמָּנַחְתִּי 一半 瑪拿哈人， 代上2:54 ；</div><div class="dict-line">כְּבַחֲצִי מַעֲנָה 半 犁溝， 撒上14:14 。</div><div class="dict-b">• 2. 中間 。</div><div class="dict-line">בַּחֲצִי הַלַּיְלָה 半 夜， 出12:29 士16:3 得3:8 ；</div><div class="dict-line">半截 的衣服， 撒下10:4 代上19:4 ；</div><div class="dict-line">壇的 半腰 ， 出27:5 ；</div><div class="dict-line">這橄欖山必從 中間 分裂， 亞14:4 ；</div><div class="dict-line">בַּחֲצִי יָמָי 中 年， 詩102:24 耶17:11 。</div><div class="dict-line">參考底本：《尋根版聖經.原文字典》／Chinese Bible With Strong's Concordance Numbers/Biblical Greek And Hebrew-Chinese Dictionary（浸宣出版社）、梁望惠博士的舊約 parsing，以及希伯來文字典 BDB。</div><div class="dict-line">意見請聯繫twcbhdic「@」fhl.net 註：</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] from 2673 ;
+the half or middle</li><li>1) half</li><li>1a) half</li><li>1b) middle</li></ul></div>
+</div></details> <details class="ntfold" id="H07626"><summary>H07626 — שֵׁבֶט「分支、子孫、杖」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>H07626｜שֵׁבֶט｜shebet｜名詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 杖, 棍子, 權杖</li><li>1a) 杖, 棍子</li><li>1b) 箭桿(矛, 箭)</li><li>1c) 棍棒(指牧羊人的放牧工具)</li><li>1d) 指揮棒, 權杖(權柄的象徵)</li><li>2) 支派</li><li>2a) 以色列的支派</li><li>2b) 百姓的支派</li><li>2c) 支派之下的分支</li></ul><div class="dict-restore"><p><strong>按英文補譯（完整沒刪，不是本機中文原條）</strong></p><ul class="dict-plain"><li>1) 杖、棍、枝、旁枝、棍棒、權杖、支派。<span class="en-src">rod, staff, branch, offshoot, club, sceptre, tribe</span></li><li>1a) 杖、棍。<span class="en-src">rod, staff</span></li><li>1b) 矛或箭的桿。<span class="en-src">shaft (of spear, dart)</span></li><li>1c) 牧人的棍棒。<span class="en-src">club (of shepherd's implement)</span></li><li>1d) 短杖、權杖，權柄標記。<span class="en-src">truncheon, sceptre (mark of authority)</span></li><li>1e) 宗族、支派。<span class="en-src">clan, tribe</span></li></ul></div><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) rod, staff, branch, offshoot, club, sceptre, tribe</li><li>1a) rod, staff</li><li>1b) shaft (of spear, dart)</li><li>1c) club (of shepherd's implement)</li><li>1d) truncheon, sceptre (mark of authority)</li><li>1e) clan, tribe</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【7626】שֵׁבֶט</li>
+<li>＜音譯＞ shebet</li>
+<li>＜詞性＞ 名詞</li>
+<li>＜字源＞ 來自一不用的字根</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>單陽שָּׁבֶט 申1:23 。</div><div class="dict-line">單陽附屬形שֵׁבֶט 創49:10 。</div><div class="dict-line">單陽3單陽詞尾שִׁבְטוֹ 士21:24 。</div><div class="dict-line">單陽2單陽詞尾שִׁבְטְךָ 詩23:4 。</div><div class="dict-line">複陽שְׁבָטִים 王上11:31 。</div><div class="dict-line">複陽附屬形שִׁבְטֵי 撒上10:20 。</div><div class="dict-line">複陽3單陽詞尾שְׁבָטָיו 書7:16 。</div><div class="dict-line">複陽3單陰詞尾שְׁבָטֶיהָ 賽19:13 。</div><div class="dict-line">複陽3複陽詞尾שִׁבְטֵיהֶם 書11:23 。</div><div class="dict-line">複陽2單陽詞尾שְׁבָטֶיךָ 申12:14 。</div><div class="dict-line">複陽2複陽詞尾שִׁבְטֵיכֶם 申5:23 。</div><div class="dict-h"><strong>一、</strong> 杖 、 棍子 、 權杖</div><div class="dict-b">• 1. 杖 、 棍子 。</div><div class="dict-line">打人， 出21:20 彌5:1 賽10:15 （比喻）；</div><div class="dict-line">箴10:13 ；</div><div class="dict-line">שֵׁבֶט מוּסָר管教的 杖 ， 箴22:15 29:15 。</div><div class="dict-line">打大茴香， 賽28:27 。</div><div class="dict-line">作武器， 撒下23:21 ＝ 代上11:23 。</div><div class="dict-line">比喻神的懲罰：國家， 賽10:24 30:31 14:29 ；</div><div class="dict-line">שֵׁבֶט אַפִּי怒氣的 棍 ， 賽10:5 ；</div><div class="dict-line">שֵׁבֶט עֶבְרָתוֹ忿怒的 杖 ， 哀3:1 ；</div><div class="dict-line">個人的， 伯9:34 21:9 37:13 撒下7:14 詩89:32 。</div><div class="dict-b">• 2. 箭桿 。</div><div class="dict-line">三杆 短槍 ， 撒下18:14 。</div><div class="dict-b">• 3. 指牧羊人的放牧工具。</div><div class="dict-line">杖 ， 詩23:4 ；</div><div class="dict-line">רְעֵה עַמְּךָ牧放你的民， 彌7:14 ；</div><div class="dict-line">用於趕羊或數羊， 結20:37 （比喻）；</div><div class="dict-line">利27:32 。</div><div class="dict-b">• 4. 指揮棒 、 權杖 。</div><div class="dict-line">權柄的象徵：שֵׁבֶט סֹפֵר持 杖 檢點民數的， 士5:14 ；</div><div class="dict-line">שֵׁבֶט מֹשְׁלִים轄制人的 圭 ， 賽14:5 創49:10 亞10:11 結19:11,14 。</div><div class="dict-line">תוֹמֵךְ שֵׁבֶט掌 權 的， 摩1:5,8 ；</div><div class="dict-line">征服的象徵， 民24:17 ；</div><div class="dict-line">שֵׁבֶט בַּרְזֶל鐵 杖 ， 詩2:9 ；</div><div class="dict-line">שֵׁבֶט הָרֶשַׁע惡人的 杖 ， 詩125:3 ；</div><div class="dict-line">שֵׁבֶט עֶבְרָתוֹ逞怒的 杖 ， 箴22:8 。</div><div class="dict-h"><strong>二、</strong> 支派</div><div class="dict-b">• 1. 以色列的（12）支派， 創49:16,28 申33:5 出24:4 民4:18 士18:1,19,30 20:2,10,12 21:3,5,6,8,15,17,24 ；</div><div class="dict-line">撒母耳記約14次；</div><div class="dict-line">列王紀約13次；</div><div class="dict-line">歷代志約15次；</div><div class="dict-line">詩篇約7次；</div><div class="dict-line">先知書約16次。</div><div class="dict-b">• 2. 百姓的支派， 詩74:2 耶10:16 ＝ 耶51:19 。</div><div class="dict-b">• 3. 支派之下的分支，שֵׁבֶט מִשְׁפְּחֹת家族的 支族 ， 民4:18 撒下7:7,14 。</div><div class="dict-line">參考底本：《尋根版聖經.原文字典》／Chinese Bible With Strong's Concordance Numbers/Biblical Greek And Hebrew-Chinese Dictionary（浸宣出版社）、梁望惠博士的舊約 parsing，以及希伯來文字典 BDB。</div><div class="dict-line">意見請聯繫twcbhdic「@」fhl.net 註：</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] from an unused root probably meaning to branch off;
+a scion , i.e. (literally) a stick (for punishing, writing, fighting, ruling, walking, etc.) or (figuratively) a clan</li><li>1) rod, staff, branch, offshoot, club, sceptre, tribe</li><li>1a) rod, staff</li><li>1b) shaft (of spear, dart)</li><li>1c) club (of shepherd's implement)</li><li>1d) truncheon, sceptre (mark of authority)</li><li>1e) clan, tribe</li></ul></div>
+</div></details> <details class="ntfold" id="H04519"><summary>H04519 — מְנַשֶּׁה「致使遺忘」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>H04519｜מְנַשֶּׁה｜Menashsheh｜專有名詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 約瑟的長子, 瑪拿西族的祖先</li><li>1a) 瑪拿西的後裔種族</li><li>1b) 瑪拿西族佔有的領土</li><li>2) 猶大王希西家之子</li><li>3) 在以斯拉時代拋棄外邦妻子的巴哈摩押之後裔</li><li>4) 在以斯拉時代拋棄外邦妻子的哈順之後裔</li></ul><div class="dict-restore"><p><strong>按英文補譯（完整沒刪，不是本機中文原條）</strong></p><ul class="dict-plain"><li>1) 約瑟的長子、瑪拿西支派的祖先。<span class="en-src">the eldest son of Joseph and progenitor of the tribe of Manasseh</span></li><li>1a) 瑪拿西後裔的支派。<span class="en-src">the tribe descended from Manasseh</span></li><li>1b) 瑪拿西支派佔有的領土。<span class="en-src">the territory occupied by the tribe of Manasseh</span></li><li>2) 猶大王希西家的兒子，其後本人作猶大王；他是導致被擄的直接原因。<span class="en-src">son of king Hezekiah of Judah and himself king of Judah; he was the immediate and direct cause for the exile</span></li><li>3) 巴哈摩押的後裔，在以斯拉時代休了外邦妻子。<span class="en-src">a descendant of Pahath-moab who put away a foreign wife in the time of Ezra</span></li><li>4) 哈順的後裔，在以斯拉時代休了外邦妻子。<span class="en-src">a descendant of Hashum who put away a foreign wife in the time of Ezra</span></li></ul></div><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) the eldest son of Joseph and progenitor of the tribe of Manasseh</li><li>1a) the tribe descended from Manasseh</li><li>1b) the territory occupied by the tribe of Manasseh</li><li>2) son of king Hezekiah of Judah and himself king of Judah; he was the immediate and direct cause for the exile</li><li>3) a descendant of Pahath-moab who put away a foreign wife in the time of Ezra</li><li>4) a descendant of Hashum who put away a foreign wife in the time of Ezra</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【4519】מְנַשֶּׁה</li>
+<li>＜音譯＞ Menashsheh</li>
+<li>＜詞性＞ 專有名詞</li>
+<li>＜字源＞ 來自 SH5382</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>〔瑪拿西〕同名者有四人：</div><div class="dict-b">• 1. 約瑟的長子瑪拿西，雅各因較愛以法蓮，於是立以法蓮在瑪拿西之上， 創41:51 46:20 48:1,5,13,14,14,17,20 50:23 。</div><div class="dict-line">瑪拿西的後裔就是瑪拿西人， 民2:20 書16:9 17:17 22:30,31 代上12:19 ；</div><div class="dict-line">瑪拿西支派， 民10:23 13:11 34:23 書20:8 代上5:18,23,26 6:61,70,71 。</div><div class="dict-b">• 2. 猶大國的第14個王， 王下21:1-16 。</div><div class="dict-b">• 3. 娶外邦女子的一人，巴哈摩押的子孫， 拉10:30 。</div><div class="dict-b">• 4. 又一娶外邦女子的一人，哈順的子孫， 拉10:33 。</div><div class="dict-line">參考底本：《尋根版聖經.原文字典》／Chinese Bible With Strong's Concordance Numbers/Biblical Greek And Hebrew-Chinese Dictionary（浸宣出版社）、梁望惠博士的舊約 parsing，以及希伯來文字典 BDB。</div><div class="dict-line">意見請聯繫twcbhdic「@」fhl.net 註：</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] from 5382 ; causing to forget ;
+Menashsheh , a grandson of Jacob, also the tribe descended from him, and its territory</li><li>1) the eldest son of Joseph and progenitor of the tribe of Manasseh</li><li>1a) the tribe descended from Manasseh</li><li>1b) the territory occupied by the tribe of Manasseh</li><li>2) son of king Hezekiah of Judah and himself king of Judah; he was the immediate and direct cause for the exile</li><li>3) a descendant of Pahath-moab who put away a foreign wife in the time of Ezra</li><li>4) a descendant of Hashum who put away a foreign wife in the time of Ezra</li></ul></div>
+</div></details> <details class="ntfold" id="H00559"><summary>H00559 — אָמַר「說、談話、命令、應許、囑咐、呼召、思想」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>H00559｜אָמַר｜'amar｜動詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 說, 講, 發言</li><li>1a) (Qal)</li><li>1a1) (神) 說</li><li>1a2) 心裡說, 想</li><li>1a3) 應許</li><li>1a4) 命令</li><li>1b) (Niphal) 被告知, 被說出, 被呼叫</li><li>1c) (Hithpael) 自誇, 舉止高傲</li><li>1d) (Hiphil) 公開宣稱, 斷言 ( 申 26:17 )</li></ul><div class="dict-restore"><p><strong>按英文補譯（完整沒刪，不是本機中文原條）</strong></p><ul class="dict-plain"><li>1) 說、講、發言。<span class="en-src">to say, speak, utter</span></li><li>1a) Qal：說、回答、心裡說、想、命令、應許、打算。<span class="en-src">(Qal) to say, to answer, to say in one's heart, to think, to command, to promise, to intend</span></li><li>1b) Niphal：被告知、被說、被稱為。<span class="en-src">(Niphal) to be told, to be said, to be called</span></li><li>1c) Hithpael：自誇、高傲行事。<span class="en-src">(Hithpael) to boast, to act proudly</span></li><li>1d) Hiphil：公開宣稱、確認。<span class="en-src">(Hiphil) to avow, to avouch</span></li></ul></div><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) to say, speak, utter</li><li>1a) (Qal) to say, to answer, to say in one's heart, to think, to command, to promise, to intend</li><li>1b) (Niphal) to be told, to be said, to be called</li><li>1c) (Hithpael) to boast, to act proudly</li><li>1d) (Hiphil) to avow, to avouch</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【559】אָמַר</li>
+<li>＜音譯＞ 'amar</li>
+<li>＜詞性＞ 動詞</li>
+<li>＜字源＞ 一原形字根</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p></div><div class="dict-h"><strong>一、</strong>Qal 完成式－3單陽אָמַר 創3:1 。</div><div class="dict-line">3複אָמְרוּ 撒下12:18 。</div><div class="dict-line">2單陽אָמַרְתָּ 民11:21 。</div><div class="dict-line">2單陰אָמַרְתְּ 士17:2 。</div><div class="dict-line">2複陽אֲמַרְתֶּם 民14:31 。</div><div class="dict-line">1單אָמַרְתִּי 民18:24 。</div><div class="dict-line">連續式3單陽וְאָמַר 民5:19 。</div><div class="dict-line">連續式3單陰וְאָמְרָה 民5:22 。</div><div class="dict-line">連續式3複וְאָמְרוּ 民14:14 。</div><div class="dict-line">連續式2單陽וְאָמַרְתָּ 民6:2 。</div><div class="dict-line">連續式2單陰וְאָמַרְתְּ 王上1:13 。</div><div class="dict-line">連續式2複陽וַאֲמַרְתֶּם 利15:2 。</div><div class="dict-line">連續式1單וְאָמַרְתִּי 撒下13:28 。</div><div class="dict-line">未完成式－3單陽יֹאמַר 創31:8,8 。</div><div class="dict-line">3單陰תֹּאמַר 創21:12 ；</div><div class="dict-line">תֹאמֵר 箴1:21 。</div><div class="dict-line">3複陽2單陽詞尾יֹאמְרֻךָ 詩139:20 。</div><div class="dict-line">2單陽תֹּאמַר 利17:8 。</div><div class="dict-line">2複陽תֹּמְרוּ 撒下19:13 。</div><div class="dict-line">2複陽+古代的詞尾תֹאמְרוּן , ן 撒上11:9 。</div><div class="dict-line">1單אֹמַר 創22:2 。</div><div class="dict-line">3複陽יֹאמְרוּ 出4:1 。</div><div class="dict-line">1複נֹאמַר 撒下12:18 。</div><div class="dict-line">敘述式3單陽וַיֹּאמֶר 創1:3 ；</div><div class="dict-line">וַיֹּאמֶרו 撒上15:16 。</div><div class="dict-line">敘述式3單陰וַתֹּאמֶר 士4:9 。</div><div class="dict-line">敘述式3複陽וַיֹּאמְרוּ 民9:7 ；</div><div class="dict-line">וַיֹּאמְרֻ 撒上12:10 。</div><div class="dict-line">敘述式3複陰וַתֹּאמַרְנָה 得1:10 。</div><div class="dict-line">敘述式2單陰וַתֹּאמְרִי 賽47:7 。</div><div class="dict-line">敘述式2複陽וַתֹּאמְרוּ 申1:14 。</div><div class="dict-line">敘述式1單+詞尾וָאֹמְרָה , ָה 士6:10 。</div><div class="dict-line">敘述式1單וָאוֹמַר 尼2:7,17,20 。</div><div class="dict-line">祈願式3單陽יֹאמַר 王上1:36 。</div><div class="dict-line">祈願式3複陽יֹאמְרוּ 代上16:31 。</div><div class="dict-line">鼓勵式1複נֹאמַר 賽41:26 。</div><div class="dict-line">祈使式－單陽אֱמֹר 創45:17 。</div><div class="dict-line">單陰אִמְרִי 創20:13 。</div><div class="dict-line">複陽אִמְרוּ 王上20:9 。</div><div class="dict-line">不定詞－獨立形אָמֹר 出21:5 。</div><div class="dict-line">附屬形אֲמֹר 結25:8 ；</div><div class="dict-line">הַאֲמֹר 伯34:18 。</div><div class="dict-line">附屬形3複陽詞尾אָמְרָם 詩42:10 。</div><div class="dict-line">附屬形2複陽詞尾אֲמָרְכֶם 耶23:38 。</div><div class="dict-line">附屬形1單詞尾אָמְרִי 書6:10 。</div><div class="dict-line">主動分詞－單陽אֹמֵר 創32:9 。</div><div class="dict-line">複陽אֹמְרִים 撒下21:4 。</div><div class="dict-line">複陰אֹמְרוֹת 耶38:22 。</div><div class="dict-line">被動分詞－單陽אָמוּר 彌2:7 。</div><div class="dict-b">• 1. 說 。</div><div class="dict-line">主詞神， 創3:1,9 ；</div><div class="dict-line">蛇， 創3:1 ；</div><div class="dict-line">人， 創32:4 ；</div><div class="dict-line">驢， 民22:28 ；</div><div class="dict-line">馬，יֹאמַר הֶאָח牠就 說 啊哈， 伯39:25 等；</div><div class="dict-line">無生命的東西，擬人化：深淵、滄海， 伯28:14,14 ；</div><div class="dict-line">滅没， 伯28:22 等；</div><div class="dict-line">在比喻或寓言中， 士9:8 王下14:9 等；</div><div class="dict-line">在敘述中，וַיּאֹמֶר 等， 創4:6 ；</div><div class="dict-line">大部分緊隨其後的是所說的話， 創4:6 申27:16 士12:6 創44:16 王上20:14 。</div><div class="dict-line">與副詞（如此、這樣）連用： 創32:4 民20:14 王上20:2,5 ；</div><div class="dict-line">כֹּה־אָמַר יְהוָה耶和華這樣 說 ， 出5:1 7:17 8:1,20 代上17:4 。</div><div class="dict-line">說話者透過介系詞אֶל引出受話對象：וַיֹּאמֶר אֶל-הָאִשָּׁה牠對那女人 說 ， 創3:1 15:7 22:7 利21:1 撒下3:7 王上12:5,23 ；</div><div class="dict-line">與介系詞לְ， 創3:13 4:15 撒上20:2 撒下2:21 王上14:2 ；</div><div class="dict-line">較罕見的組合是，יֹאמְרוּ בְאָזְנַיִךְ在你的耳朵 說 ， 賽49:20 ；</div><div class="dict-line">וַיֹּאמֶר אֵלָיו לְעֵינֵי在人眼前對他 說 ， 申31:7 書10:12 耶28:11 。</div><div class="dict-line">＝ 提及 、 命名 、 指示 ： 創22:2,3 43:27,29 出32:13 民14:40 撒上10:16 16:3 撒下6:22 尼6:19 ；</div><div class="dict-line">יֹאמְרֻךָ לִמְזִמָּה他們 說 惡言頂撞你， 詩139:20 。</div><div class="dict-line">＝ 告訴 、 宣告 （後面只接直接受詞）： 詩40:10 結13:7 。</div><div class="dict-line">回答問題＝ 回答 ： 出12:27 書4:7 王上9:9 耶5:19 22:9 。</div><div class="dict-b">• 2. 心裡說 （＝ 想 ）。</div><div class="dict-line">אָמַרְתָּ בִּלְבָבֶךָ你心裡 說 ， 申8:17 王上12:26 詩10:6,11,13 14:1 傳2:1,15 3:17,18 賽14:13 47:8,10 49:21 ；</div><div class="dict-line">יֹאמְרוּ לִלְבָבָם在心裡 說 ， 何7:2 ；</div><div class="dict-line">וַיֹּאמֶר אֶל-לִבּוֹ就在他的心裡 說 ， 創8:21 撒上27:1 ；</div><div class="dict-line">אָמְרָה נַפְשִׁי我心裡 說 ， 哀3:24 ；</div><div class="dict-line">אָמַר單獨使用： 創20:11 26:9 民24:11 得4:4 撒上20:26 撒下5:6 12:22 王下5:11 。</div><div class="dict-line">＝ 渴望 、 想望 ：מַה-תֹּאמַר נַפְשְׁךָ你心裡所 說 （想）的， 撒上20:4 斯2:13 。</div><div class="dict-line">與不定詞連用＝目的：難道你是 說 要殺我，像你殺那埃及人嗎， 出2:14 書22:33 撒上30:6 王上5:5 代下28:10,13 ；</div><div class="dict-line">期待 ，וַיֹּאמֶר לְהַכּוֹת אֶת־דָּוִד他 說 要殺大衛， 撒下21:16 代下13:8 32:1 。</div><div class="dict-b">• 3. 應許 （後接不定詞）， 代上27:23 代下21:7 斯4:7 ；</div><div class="dict-line">לְ＋人稱，כַּאֲשֶׁר אָמַר־לוֹ照他所 應許 大衛的話， 王下8:19 尼9:15,23 。</div><div class="dict-b">• 4. 命令 ：אֶל＋人稱，וְאָמַרְתָּ אֲלֵהֶם對他們 說 ， 民15:38 書11:9 撒下16:11 王下4:24 代上21:18 伯9:7 詩106:34 。</div><div class="dict-line">接不定詞， 撒上24:10 代上21:17 代下29:27,30 31:11 35:21 斯1:17 4:13,15 6:1 9:14 。</div><div class="dict-line">後接直接受詞，王 吩咐 將燔祭和贖罪祭為以色列眾人獻上， 代下29:24 ；</div><div class="dict-line">吩咐 人為我砍伐黎巴嫩的香柏木， 王上5:6 斯2:15 。</div><div class="dict-line">帶關係代名詞אֲשֶׁר子句： 尼13:19,22 ；</div><div class="dict-line">與連接詞כִּי因為， 伯36:10 ；</div><div class="dict-line">獨立使用：אָמַר 撒上16:16 詩105:31,34 107:25 代上14:12 代下24:8 尼13:9,19 。</div><div class="dict-line">指定 ， 王上11:18 ＝ 恐嚇 ， 申9:25 詩106:23 。</div><div class="dict-h"><strong>二、</strong>Nifal 完成式－3單陽נֶאֱמַר 但8:26 。</div><div class="dict-line">未完成式－3單陽יֵאָמֵר 創22:14 賽4:3 。</div><div class="dict-line">敘述式3單陽וַיֵּאָמַר 書2:2 。</div><div class="dict-line">被告知 、 被說 ， 創10:9 22:14 詩87:5 耶4:11 16:14 ；</div><div class="dict-line">所以書上 說 ， 民21:14 ；</div><div class="dict-line">相關 、 被告知 ：異象， 但8:26 ；</div><div class="dict-line">說 、 告訴 ： 書2:2 何2:1 番3:16 。</div><div class="dict-line">被告知有關 、 論及 ， 民23:23 結13:12 ；</div><div class="dict-line">你們將 被稱為 ， 賽61:6 ；</div><div class="dict-line">必 稱 為， 賽4:3 19:18 32:5 62:4 ；</div><div class="dict-line">וְלֹא-יֵאָמֵר עוֹד הַתֹּפֶת不再 稱 為陀斐特， 耶7:32 ；</div><div class="dict-line">主詞是שֵׁם（名字）， 創32:29 ；</div><div class="dict-line">כִּי-אֶל-אֵל הֶאָמַר有誰對神 說 ， 伯34:31 ，אֶל־אֵל被置於疑問詞的前面作強調用。</div><div class="dict-h"><strong>三、</strong>Hifil 完成式－2單陽הֶאֱמַרְתָּ 申26:17,18 。</div><div class="dict-line">3單陽2單陽詞尾הֶאֱמִירְךָ 申26:18 。</div><div class="dict-line">未完成式－敘述式3單陰וַתֹּאמַר 撒上2:1 。</div><div class="dict-line">鼓勵式1單אֹמְרָה 創46:31 。</div><div class="dict-line">公開宣稱 、 斷言 。</div><div class="dict-line">אֶת-יְהוָה הֶאֱמַרְתָּ הַיּוֹם לִהְיוֹת לְךָ לֵאלֹהִים你今日 稱 耶和華為你的神，申26:17；</div><div class="dict-line">וַיהוָה הֶאֱמִירְךָ הַיּוֹם לִהְיוֹת לוֹ לְעַם סְגֻלָּה耶和華今日 認 你為祂寶貴的產業的子民， 申26:18 撒上2:1 斯5:7 箴4:4 7:13 。</div><div class="dict-h"><strong>四、</strong>Hithpae 自己誇張 未完成式－3複陽יִתְאַמְּרוּ作孽的人全都 誇耀 自己， 詩94:4 。</div><div class="dict-line">參考底本：《尋根版聖經.原文字典》／Chinese Bible With Strong's Concordance Numbers/Biblical Greek And Hebrew-Chinese Dictionary（浸宣出版社）、梁望惠博士的舊約 parsing，以及希伯來文字典 BDB。</div><div class="dict-line">意見請聯繫twcbhdic「@」fhl.net 註：</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] a primitive root;
+to say (used with great latitude)</li><li>1) to say, speak, utter</li><li>1a) (Qal) to say, to answer, to say in one's heart, to think, to command, to promise, to intend</li><li>1b) (Niphal) to be told, to be said, to be called</li><li>1c) (Hithpael) to boast, to act proudly</li><li>1d) (Hiphil) to avow, to avouch</li></ul></div>
+</div></details> <details class="ntfold" id="H03091"><summary>H03091 — יְהוֹשׁוּעַ「耶和華已拯救」</summary><div class="ntbody">
+<div class="dict-sec"><strong>①基本資料</strong>
+<p>H03091｜יְהוֹשׁוּעַ｜Yehowshuwa`｜專有名詞</p></div>
+<div class="dict-sec"><strong>②CBOL分類</strong><ul class="dict-senses"><li>1) 以法蓮支派嫩的兒子, 為以色列子民的領袖和摩西的繼承人; 帶領奪取迦南地之人</li><li>2) 伯示麥的一個居民, 伯示麥是在非力士人歸還約櫃後停下的地方</li><li>3) 約薩答之子, 以色列人從波斯歸回後的大祭司</li><li>4) 約西亞王統治之耶路撒冷邑宰, 他將耶路撒冷的一個城門命名為自己的名字 ( 王下 23:8 )</li></ul><div class="dict-restore"><p><strong>按英文補譯（完整沒刪，不是本機中文原條）</strong></p><ul class="dict-plain"><li>1) 以法蓮支派嫩的兒子，繼承摩西作以色列人的領袖，帶領征服迦南。<span class="en-src">son of Nun of the tribe of Ephraim and successor to Moses as the leader of the children of Israel; led the conquest of Canaan</span></li><li>2) 伯示麥居民；非利士人歸還約櫃後，約櫃停在他的地上。<span class="en-src">a resident of Beth-shemesh on whose land the Ark of the Covenant came to a stop after the Philistines returned it</span></li><li>3) 約薩答的兒子，復興後的大祭司。<span class="en-src">son of Jehozadak and high priest after the restoration</span></li><li>4) 約西亞王麾下耶路撒冷的邑宰，耶路撒冷一城門以他命名。<span class="en-src">governor of Jerusalem under king Josiah who gave his name to a gate of the city of Jerusalem</span></li></ul></div><p><strong>英文分類</strong></p><ul class="dict-plain"><li>1) son of Nun of the tribe of Ephraim and successor to Moses as the leader of the children of Israel; led the conquest of Canaan</li><li>2) a resident of Beth-shemesh on whose land the Ark of the Covenant came to a stop after the Philistines returned it</li><li>3) son of Jehozadak and high priest after the restoration</li><li>4) governor of Jerusalem under king Josiah who gave his name to a gate of the city of Jerusalem</li></ul></div>
+<div class="dict-sec"><strong>③字義資料</strong>
+<ul class="dict-meta">
+<li>【3091】יְהוֹשׁוּעַ</li>
+<li>＜音譯＞ Yehowshuwa`</li>
+<li>＜詞性＞ 專有名詞</li>
+<li>＜字源＞ 來自 SH3068 及 SH3467</li>
+</ul></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>〔約書亞〕同名者有三人：</div><div class="dict-b">• 1. 嫩的兒子，為摩西的幫手，曾領以色列人進迦南， 出17:9,10,13,14 24:13 32:17 33:11 民11:28 13:16 14:6,30,38 26:65 27:18,22 32:12,28 34:17 申1:38 3:28 31:3,7,14,14 31:23 34:9 書1:1 （約書亞記有一百多次）；</div><div class="dict-line">士1:1 2:6,7,8,21,23 王上16:34 代上7:27 。</div><div class="dict-b">• 2. 非利士人歸還約櫃時，約櫃曾停留在一伯士麥人的田裏， 撒上6:14 。</div><div class="dict-b">• 3. 約西亞王時耶路撒冷的一邑宰， 王下23:8 。</div><div class="dict-b">• 4. 帶領以色列子孫從被擄之地回耶路撒冷的大祭司， 該1:1,12,14 2:2,4 亞3:1,3,6,8,9 6:11 。</div><div class="dict-line">參考底本：《尋根版聖經.原文字典》／Chinese Bible With Strong's Concordance Numbers/Biblical Greek And Hebrew-Chinese Dictionary（浸宣出版社）、梁望惠博士的舊約 parsing，以及希伯來文字典 BDB。</div><div class="dict-line">意見請聯繫twcbhdic「@」fhl.net 註：</p></div></div>
+<div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] or יְהוֹשֻׁעַ ; from 3068 and 3467 ; Jehovah-saved ;
+Jehoshua (i.e. Joshua), the Jewish leader</li><li>1) son of Nun of the tribe of Ephraim and successor to Moses as the leader of the children of Israel; led the conquest of Canaan</li><li>2) a resident of Beth-shemesh on whose land the Ark of the Covenant came to a stop after the Philistines returned it</li><li>3) son of Jehozadak and high priest after the restoration</li><li>4) governor of Jerusalem under king Josiah who gave his name to a gate of the city of Jerusalem</li></ul></div>
+</div></details>
+</div></details>
+<nav class="verse-nav nav-bottom"><a href="../../index.html">總目錄</a><a href="06_%E7%B4%84%E6%9B%B8%E4%BA%9E%E8%A8%98_Joshua%20jos_01_11_%E7%84%A1%E8%81%B2_%E8%87%A8%E6%A8%99.html">上一節</a><span>約書亞記 第1章12節</span><a href="06_%E7%B4%84%E6%9B%B8%E4%BA%9E%E8%A8%98_Joshua%20jos_01_13_%E7%84%A1%E8%81%B2_%E8%87%A8%E6%A8%99.html">下一節</a></nav>
+<hr/>
+
+</div>
+</div>
+</details>
+<nav class="footbar">
+<button class="mini" id="toTop">↑ 回頂部</button>
+<a class="mini" download="06_約書亞記_Joshua jos_01_12_無聲_臨標.html" href="#" id="dlAll">⬇ 下載本節全部（文字，單一檔）</a>
+</nav>
+
+</div>
+<div id="fabpanel" aria-label="快捷全功能面板">
+  <div class="fsec">字級・行距</div>
+  <div class="frow">
+    <button type="button" id="fpFsM">A−</button><span class="fv" id="fpFsV">15px</span><button type="button" id="fpFsP">A＋</button>
+  </div>
+  <div class="frow">
+    <button type="button" id="fpLhM">行−</button><span class="fv" id="fpLhV">1.9</span><button type="button" id="fpLhP">行＋</button>
+  </div>
+  <div class="fsec">摺層控制（Toggle）</div>
+  <div class="frow">
+    <button type="button" class="fbtn" onclick="setAllToggles(true)">▾ 全展開</button>
+    <button type="button" class="fbtn" onclick="setAllToggles(false)">▸ 全摺起</button>
+  </div>
+  <div class="fsec">頁面變色</div>
+  <div class="frow theme" id="ftheme"></div>
+</div>
+<button id="fab" title="頁面變色">✎</button>
+<button id="topFab" title="回頂部">↑</button>
+<script>
+
+'use strict';
+function el(id){ return document.getElementById(id); }
+var THEME = [
+  ['宣紙', '#efe9dd', '#3a352d'],
+  ['夜書', '#1c1b1f', '#cfcabd'],
+  ['青瓷', '#e4ece7', '#2f3a35'],
+  ['茶褐', '#efe7de', '#4a3f36'],
+  ['藍箋', '#e6ebf1', '#2b3542'],
+  ['暮灰', '#e9e9e9', '#3c3c3c']
+];
+var ti = 0, fs = 15, lh = 1.9;
+function Sv(k, v){ try { localStorage.setItem(k, v); } catch (e) {} }
+function Gv(k, d){ try { var v = localStorage.getItem(k); return (v === null) ? d : v; } catch (e) { return d; } }
+function apply(){
+  var T = THEME[ti];
+  var r = document.documentElement.style;
+  r.setProperty('--bg', T[1]);
+  r.setProperty('--ink', T[2]);
+  r.setProperty('--fs', fs + 'px');
+  r.setProperty('--lh', lh);
+  var fsv = el('fsv'), lhv = el('lhv');
+  if (fsv) fsv.textContent = fs + 'px';
+  if (lhv) lhv.textContent = Number(lh).toFixed(1);
+  // sync theme buttons
+  document.querySelectorAll('#sw .sw, #ftheme .ftsw, #reftheme .rtsw').forEach(function(b){
+    var idx = parseInt(b.getAttribute('data-ti'), 10);
+    var on = (idx === ti);
+    if (b.classList.contains('sw')) b.className = 'sw' + (on ? ' on' : '');
+    if (b.classList.contains('ftsw')) { b.className = 'ftsw' + (on ? ' on' : ''); }
+    if (b.classList.contains('rtsw')) { b.className = 'rtsw' + (on ? ' on' : ''); }
+  });
+}
+function buildThemeButtons(host, cls){
+  if (!host) return;
+  host.innerHTML = '';
+  THEME.forEach(function(T, idx){
+    var b = document.createElement('button');
+    b.className = cls + (idx === ti ? ' on' : '');
+    b.setAttribute('data-ti', String(idx));
+    b.textContent = T[0];
+    b.style.background = T[1];
+    b.style.color = T[2];
+    b.onclick = function(){ ti = idx; Sv('ti', String(idx)); apply(); };
+    host.appendChild(b);
+  });
+}
+function studyPlain(){
+  var box = document.querySelector('.refbody');
+  return box ? box.innerText.trim() + '\n' : '';
+}
+function saveMD(){
+  var blob = new Blob(['\ufeff' + studyPlain()], {type: 'text/markdown;charset=utf-8'});
+  var a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = decodeURIComponent(location.pathname.split('/').pop() || '逐節查經.html').replace(/\.html?$/i,'')+'.md';
+  document.body.appendChild(a); a.click();
+  setTimeout(function(){ if (a.parentNode) a.parentNode.removeChild(a); }, 800);
+}
+function copyAll(){
+  var t = studyPlain();
+  writeCopyText(t);
+}
+function toastLater(){
+  alert('讀稿／語音後補（本版先做靜態查經殼）');
+}
+
+ti = parseInt(Gv('ti', '0'), 10);
+if (!(ti >= 0 && ti < THEME.length)) ti = 0;
+fs = parseFloat(Gv('sscos_fs_v2', '15')) || 15;
+lh = parseFloat(Gv('sscos_lh_v2', '1.9')) || 1.9;
+if (fs < 15) fs = 15; if (fs > 32) fs = 32;
+if (lh < 1.4) lh = 1.4; if (lh > 2.6) lh = 2.6;
+
+buildThemeButtons(el('sw'), 'sw');
+buildThemeButtons(el('ftheme'), 'ftsw');
+buildThemeButtons(el('reftheme'), 'rtsw');
+apply();
+
+var fr = el('fr'), lr = el('lr');
+if (fr) {
+  fr.value = fs;
+  fr.oninput = function(){ fs = parseInt(fr.value, 10); Sv('sscos_fs_v2', String(fs)); apply(); };
+}
+if (lr) {
+  lr.value = lh;
+  lr.oninput = function(){ lh = parseFloat(lr.value); Sv('sscos_lh_v2', String(lh)); apply(); };
+}
+
+['pb','sb','fb','vs0','vs1','rm','rp','rr'].forEach(function(id){
+  var n = el(id);
+  if (!n) return;
+  n.disabled = true;
+  n.classList.add('btn-dis');
+  n.onclick = toastLater;
+});
+document.querySelectorAll('#vbx .vb, #fabpanel button').forEach(function(b){
+  if (b.id === 'topFab') return;
+  if (b.closest && b.closest('#ftheme')) return;
+  if (b.classList.contains('ftsw') || b.classList.contains('rtsw')) return;
+  if (['fplay','fstop','fminus','fplus','fvolm','fvolp','fv1','fv2'].indexOf(b.id) >= 0) {
+    b.disabled = true;
+    b.onclick = toastLater;
+  }
+});
+
+var mb = el('mb'); if (mb) mb.onclick = saveMD;
+var cb = el('cb'); if (cb) cb.onclick = copyAll;
+
+var fab = el('fab'), fabpanel = el('fabpanel');
+if (fab && fabpanel) {
+  fab.title = '頁面變色';
+  fab.textContent = '✎';
+  fab.onclick = function(){
+    fabpanel.classList.toggle('open');
+    fab.classList.toggle('open');
+  };
+}
+var topFab = el('topFab');
+if (topFab) topFab.onclick = function(){ window.scrollTo({top:0, behavior:'auto'}); };
+var tt = el('toTop');
+if (tt) tt.onclick = function(){ window.scrollTo({top:0, behavior:'auto'}); };
+
+// download current page html
+function wireDl(a){
+  if (!a) return;
+  a.onclick = function(ev){
+    ev.preventDefault();
+    var html = '<!doctype html>\n' + document.documentElement.outerHTML;
+    var blob = new Blob([html], {type: 'text/html;charset=utf-8'});
+    var url = URL.createObjectURL(blob);
+    var x = document.createElement('a');
+    x.href = url;
+    x.download = decodeURIComponent(location.pathname.split('/').pop() || '逐節查經.html');
+    document.body.appendChild(x); x.click();
+    setTimeout(function(){ URL.revokeObjectURL(url); if (x.parentNode) x.parentNode.removeChild(x); }, 800);
+  };
+}
+wireDl(el('dlAllBar'));
+wireDl(el('dlAll'));
+
+// open study by default on mobile-friendly: keep closed like gold (user expands)
+
+</script>
+
+</div><script>
+function writeCopyText(t){
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).catch(function(){legacyCopyText(t);});}
+  else{legacyCopyText(t);}
+}
+function legacyCopyText(t){
+  var x=document.createElement('textarea');x.value=t;x.style.position='fixed';x.style.opacity='0';document.body.appendChild(x);x.focus();x.select();document.execCommand('copy');x.remove();
+}
+async function copyText(text,button,original){text=text.replace(/\n{3,}/g,'\n\n').trim();try{await navigator.clipboard.writeText(text)}catch(e){const a=document.createElement('textarea');a.value=text;a.style.position='fixed';a.style.left='-9999px';document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}button.textContent='已複製';button.classList.add('copied');setTimeout(()=>{button.textContent=original;button.classList.remove('copied')},1400)}
+function miniButton(host,number,getText){const strong=host.querySelector('strong');if(!strong)return;const b=document.createElement('button');b.type='button';b.className='mini-copy';b.textContent='小複製'+number;strong.appendChild(b);b.addEventListener('click',async e=>{e.preventDefault();e.stopPropagation();await copyText(getText(),b,'小複製'+number)})}
+function bindDetails(){const root=(function(){let a=null;document.querySelectorAll('details.fold').forEach(d=>{const s=d.querySelector(':scope>summary');if(s&&s.textContent.includes('附錄：原文字典與出處'))a=d});return a})();if(!root)return;[root,...root.querySelectorAll('details')].forEach(details=>{const summary=details.querySelector(':scope>summary');if(!summary)return;details.addEventListener('click',e=>{if(!details.open||e.target.closest('summary,button,a,input,select,textarea')||e.target.closest('details')!==details)return;const body=details.querySelector(':scope>.foldbody,:scope>.ntbody');if(body&&body.contains(e.target))details.open=false});const original=details.classList.contains('ntfold')?'全複製':'複製',b=document.createElement('button');b.type='button';b.className='copy-toggle';b.textContent=original;details.appendChild(b);b.addEventListener('click',async e=>{e.preventDefault();e.stopPropagation();const c=details.cloneNode(true);c.querySelectorAll('.copy-toggle,.mini-copy').forEach(x=>x.remove());await copyText(c.innerText,b,original)})});root.querySelectorAll('details.ntfold').forEach(details=>{const body=details.querySelector(':scope>.ntbody');if(!body)return;const s=[...body.querySelectorAll(':scope>.dict-sec')];if(s.length<5)return;const basic=s[0],cbol=s[1],restore=cbol.querySelector('.dict-restore'),englishP=[...cbol.querySelectorAll(':scope>p')].find(p=>p.textContent.includes('英文分類'));miniButton(basic,1,()=>{const b=basic.cloneNode(true),c=cbol.cloneNode(true);b.querySelectorAll('.mini-copy').forEach(x=>x.remove());c.querySelectorAll('.dict-restore,.mini-copy').forEach(x=>x.remove());c.querySelectorAll(':scope>p').forEach(p=>{if(p.textContent.includes('英文分類')){if(p.nextElementSibling)p.nextElementSibling.remove();p.remove()}});return details.querySelector(':scope>summary').textContent+'\n'+b.innerText+'\n'+c.innerText});if(restore)miniButton(restore,2,()=>{const c=restore.cloneNode(true);c.querySelectorAll('.mini-copy').forEach(x=>x.remove());return c.innerText});if(englishP)miniButton(englishP,3,()=>{const c=englishP.cloneNode(true);c.querySelectorAll('.mini-copy').forEach(x=>x.remove());return c.innerText+'\n'+(englishP.nextElementSibling?englishP.nextElementSibling.innerText:'')});[3,4,5].forEach((n,i)=>{const section=s[i+2];miniButton(section,n+1,()=>{const c=section.cloneNode(true);c.querySelectorAll('.mini-copy').forEach(x=>x.remove());return c.innerText})})})}
+bindDetails();
+</script>
+<script>
+(function(){
+  function copyTextBtn(btn, txt){
+    if(!txt) return;
+    var orig = btn.textContent;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(function(){
+        btn.textContent = '✓ 已複製';
+        setTimeout(function(){ btn.textContent = orig; }, 1200);
+      }).catch(function(){});
+    }
+  }
+  window.cpSec = function(btn, ev){
+    if(ev){ ev.stopPropagation(); ev.preventDefault(); }
+    var sec = btn.closest('.dict-sec');
+    if(!sec) return;
+    var clone = sec.cloneNode(true);
+    clone.querySelectorAll('button').forEach(function(b){ b.remove(); });
+    copyTextBtn(btn, clone.innerText.trim());
+  };
+  document.querySelectorAll('details').forEach(function(d){
+    var sum = d.querySelector(':scope > summary');
+    if(sum && !sum.querySelector('.mini-cp')){
+      var cp = document.createElement('button');
+      cp.type = 'button'; cp.className = 'mini-cp'; cp.textContent = '⧉ 複製';
+      cp.onclick = function(ev){
+        ev.stopPropagation(); ev.preventDefault();
+        var clone = d.cloneNode(true);
+        clone.querySelectorAll('.toggle-foot, .mini-cp, .mini-fold').forEach(function(x){ x.remove(); });
+        copyTextBtn(cp, clone.innerText.trim());
+      };
+      sum.appendChild(cp);
+    }
+    var body = d.querySelector(':scope > .foldbody, :scope > .ntbody, :scope > .refbody');
+    if(body && !body.querySelector(':scope > .toggle-foot')){
+      var tf = document.createElement('div'); tf.className = 'toggle-foot';
+      var cp2 = document.createElement('button'); cp2.type = 'button'; cp2.className = 'mini-cp'; cp2.textContent = '⧉ 複製本欄';
+      cp2.onclick = function(ev){
+        ev.stopPropagation();
+        var clone = body.cloneNode(true);
+        clone.querySelectorAll('.toggle-foot, .mini-cp, .mini-fold').forEach(function(x){ x.remove(); });
+        copyTextBtn(cp2, clone.innerText.trim());
+      };
+      var cl = document.createElement('button'); cl.type = 'button'; cl.className = 'mini-fold'; cl.textContent = '▲ 收起此欄';
+      cl.onclick = function(ev){ ev.stopPropagation(); d.open = false; d.scrollIntoView({behavior:'smooth', block:'nearest'}); };
+      tf.appendChild(cp2); tf.appendChild(cl); body.appendChild(tf);
+    }
+  });
+  document.querySelectorAll('.gcard').forEach(function(card){
+    var h = card.querySelector('.gcard-h');
+    if(!h || h.querySelector('.mini-cp')) return;
+    var left = document.createElement('span'); left.className = 'gcard-hl';
+    while(h.firstChild) left.appendChild(h.firstChild);
+    h.appendChild(left);
+    var cp = document.createElement('button'); cp.type = 'button'; cp.className = 'mini-cp'; cp.textContent = '⧉ 複製';
+    cp.onclick = function(ev){
+      ev.stopPropagation();
+      var clone = card.cloneNode(true);
+      clone.querySelectorAll('button').forEach(function(b){ b.remove(); });
+      copyTextBtn(cp, clone.innerText.trim());
+    };
+    h.appendChild(cp);
+  });
+  window.setAllToggles = function(openState){
+    document.querySelectorAll('details').forEach(function(d){ d.open = !!openState; });
+  };
+  function syncTypoPanel(){
+    var fr = document.getElementById('fr'), lr = document.getElementById('lr');
+    var fpFsV = document.getElementById('fpFsV'), fpLhV = document.getElementById('fpLhV');
+    if(fr && fpFsV) fpFsV.textContent = fr.value + 'px';
+    if(lr && fpLhV) fpLhV.textContent = Number(lr.value).toFixed(1);
+  }
+  function stepSlider(id, delta, minV, maxV, fixed){
+    var inp = document.getElementById(id);
+    if(!inp) return;
+    var nxt = Math.max(minV, Math.min(maxV, parseFloat(inp.value) + delta));
+    inp.value = fixed ? nxt.toFixed(1) : String(Math.round(nxt));
+    inp.dispatchEvent(new Event('input'));
+    syncTypoPanel();
+  }
+  var bFsM = document.getElementById('fpFsM'), bFsP = document.getElementById('fpFsP');
+  var bLhM = document.getElementById('fpLhM'), bLhP = document.getElementById('fpLhP');
+  if(bFsM) bFsM.onclick = function(){ stepSlider('fr', -1, 15, 32, false); };
+  if(bFsP) bFsP.onclick = function(){ stepSlider('fr', +1, 15, 32, false); };
+  if(bLhM) bLhM.onclick = function(){ stepSlider('lr', -0.1, 1.4, 2.6, true); };
+  if(bLhP) bLhP.onclick = function(){ stepSlider('lr', +0.1, 1.4, 2.6, true); };
+  var frEl = document.getElementById('fr'), lrEl = document.getElementById('lr');
+  if(frEl) frEl.addEventListener('input', syncTypoPanel);
+  if(lrEl) lrEl.addEventListener('input', syncTypoPanel);
+  var fab = document.getElementById('fab');
+  if(fab){ fab.textContent = '⚙'; fab.title = '全功能控制面板'; }
+  syncTypoPanel();
+})();
+</script>
+</body>
+</html>
