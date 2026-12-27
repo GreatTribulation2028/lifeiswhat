@@ -29,6 +29,17 @@ main{max-width:980px;margin:0 auto;padding:12px 14px 64px;}
 .mem a{color:inherit;font-weight:700;}
 .foot{margin-top:18px;padding-top:12px;border-top:1px solid var(--bd);font-size:13px;display:flex;flex-wrap:wrap;gap:14px;}
 .foot a{color:inherit;text-decoration:none;border-bottom:1px solid var(--bd);}
+
+.radio-box{margin-top:24px;padding-top:16px;border-top:1px solid var(--bd);}
+.radio-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;}
+.radio-head h2{margin:0;font-size:15px;letter-spacing:.05em;}
+.radio-reroll{font:inherit;font-size:12px;padding:4px 10px;border-radius:7px;border:1px solid var(--bd);background:transparent;color:inherit;cursor:pointer;}
+.radio-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;}
+.rcard{display:flex;flex-direction:column;gap:6px;padding:12px 14px;border-radius:10px;border:1px solid var(--bd);background:var(--card);text-decoration:none;color:inherit;}
+.rcard:hover{border-color:var(--ac);}
+.rcard-ref{font-size:11.5px;opacity:.68;letter-spacing:.06em;}
+.rcard-t{font-size:14.5px;font-weight:700;line-height:1.4;}
+.rcard-p{font-size:13px;opacity:.85;line-height:1.7;margin:0;}
 </style>
 </head>
 <body>
@@ -50,6 +61,13 @@ main{max-width:980px;margin:0 auto;padding:12px 14px 64px;}
     <span>起步記念存檔（永久保留）：</span>
     <a href="../m/mal_01_01.html">瑪拉基書 1:1 早期離線典藏初稿 →</a>
   </div>
+  <section class="radio-box" aria-label="深夜電台每日三篇節錄">
+    <div class="radio-head">
+      <h2>📻 深夜電台・每日隨機三篇節錄</h2>
+      <button class="radio-reroll" onclick="renderRadio(true)">↻ 換一組</button>
+    </div>
+    <div class="radio-list" id="radioList"></div>
+  </section>
   <nav class="foot">
     <a href="../index.html">返回生死記錄儀</a>
     <a href="../GoodNews.html">福音暖爐</a>
@@ -76,6 +94,23 @@ function showTest(t){
   document.getElementById('secOT').hidden = (t!=='OT');
   document.getElementById('secNT').hidden = (t!=='NT');
 }
+
+var RADIO_POOL = [{"ref": "詩篇 13:1–2", "title": "夜深未眠，祈禱像沒有回音的時候", "excerpt": "最觸動我嘅唔係大衛有幾慘，係佢一邊喊住話自己被遺忘，一邊仲係直接叫住耶和華。就算覺得　神唔理佢，佢都係捉住　神嚟懇求同哀求。", "href": "mal_01_01_sample.html"}, {"ref": "瑪拉基書 1:1", "title": "當心冷淡麻木，神仍差遣帶重量的話", "excerpt": "「默示」喺希伯來文原意係肩頭上沉甸甸嘅重擔。肯對你講真話、肯叫醒裝睡良心嘅，先至係真正顧念你嘅主。", "href": "mal_01_01_sample.html"}, {"ref": "瑪拉基書 1:2", "title": "在困頓裡懷疑「你在何事上愛我們呢？」", "excerpt": "耶和華冇先數算百姓嘅錯，而係先宣告「我曾愛你們」。當現實艱難令心疲乏，回頭睇歷史嘅保守，先校正到我哋衡量恩典嘅尺度。", "href": "mal_01_01_sample.html"}, {"ref": "哈該書 1:7–8", "title": "停一停，省察自己所行嘅路", "excerpt": "人忙住為自己裝修天花板，卻任由心入面敬拜　神嘅殿荒涼。省察唔係自責，係將錯位嘅先後次序重新擺正。", "href": "mal_01_01_sample.html"}, {"ref": "約翰一書 1:9", "title": "唔使再收埋自己，光明裡有真實赦免", "excerpt": "承認自己嘅軟弱同過犯，唔係將自己推去絕路，而係行返入　神信實同公義嘅懷抱裡，俾潔淨重新開始。", "href": "mal_01_01_sample.html"}, {"ref": "約翰二書 1:3", "title": "恩惠、憐憫、平安，在真理與愛心裡", "excerpt": "真正嘅平安唔係逃避現實，而係企穩喺真理同愛心入面；縱然外頭風浪大，主嘅恩惠憐憫仍然托住每個誠實行路嘅人。", "href": "mal_01_01_sample.html"}, {"ref": "約翰三書 1:2", "title": "靈魂興盛，凡事與身體都蒙眷顧", "excerpt": "老約翰對弟兄最真摯嘅祝福，先祝願佢靈魂健壯。外在環境會起跌，但靈裡有根基嘅人，行過低谷依然有氣力。", "href": "mal_01_01_sample.html"}, {"ref": "猶大書 1:24", "title": "那能保守你唔失腳嘅主", "excerpt": "行到攰極驚自己撐唔住嗰陣，記住保守你到底嘅唔係你自己嘅硬頸意志，而係那位能保守你唔失腳、叫你歡歡喜喜站喺佢面前嘅　神。", "href": "mal_01_01_sample.html"}];
+function renderRadio(shuffle) {
+  var pool = RADIO_POOL.slice();
+  var seed = new Date().toISOString().slice(0,10).split('-').reduce(function(a,b){return a*31+parseInt(b,10);}, 7);
+  if (shuffle) seed = Math.floor(Math.random()*99999);
+  for (var i = pool.length - 1; i > 0; i--) {
+    seed = (seed * 1103515245 + 12345) & 0x7fffffff;
+    var j = seed % (i + 1);
+    var tmp = pool[i]; pool[i] = pool[j]; pool[j] = tmp;
+  }
+  var picks = pool.slice(0, 3);
+  document.getElementById('radioList').innerHTML = picks.map(function(it){
+    return '<a class="rcard" href="'+it.href+'"><span class="rcard-ref">'+it.ref+'</span><span class="rcard-t">'+it.title+'</span><p class="rcard-p">'+it.excerpt+'</p></a>';
+  }).join('');
+}
+renderRadio(false);
 </script>
 </body>
 </html>
