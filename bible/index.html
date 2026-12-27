@@ -1,124 +1,69 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-Hant" data-theme="day">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
-<title>聖經逐節查經與深夜粵語伴讀｜雙軌專區樣本</title>
-<style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    background: radial-gradient(circle at top, #221a13 0%, #14100d 55%, #0d0a08 100%);
-    color: #f6ecdc;
-    font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang HK", sans-serif;
-    min-height: 100dvh;
-    padding-bottom: 76px;
-    line-height: 1.75;
-  }
-  .wrap { max-width: 680px; margin: 0 auto; padding: 18px 14px 28px; }
-  .hero {
-    text-align: center;
-    padding: 22px 16px;
-    border-radius: 18px;
-    background: linear-gradient(155deg, rgba(246,201,120,.14), rgba(98,214,159,.07));
-    border: 1px solid rgba(246,201,120,.28);
-    margin-bottom: 18px;
-  }
-  .hero h1 { font-size: 22px; color: #f8cf82; letter-spacing: 1px; margin-bottom: 6px; }
-  .hero p { font-size: 13.5px; color: #dacbb4; }
-  .dual-grid { display: grid; grid-template-columns: 1fr; gap: 14px; margin-bottom: 20px; }
-  @media (min-width: 580px) { .dual-grid { grid-template-columns: 1fr 1fr; } }
-  .card {
-    background: rgba(30,23,18,.94);
-    border: 1px solid rgba(246,201,120,.24);
-    border-radius: 16px;
-    padding: 16px;
-    box-shadow: 0 12px 30px rgba(0,0,0,.42);
-  }
-  .card.memorial { border-color: rgba(139,228,184,.38); background: rgba(24,29,25,.92); }
-  .tag {
-    display: inline-block; font-size: 11px; padding: 3px 10px; border-radius: 99px;
-    margin-bottom: 8px; font-weight: 600;
-  }
-  .tag-gold { background: rgba(246,201,120,.16); color: #f9d896; border: 1px solid rgba(246,201,120,.36); }
-  .tag-green { background: rgba(98,214,159,.15); color: #8be4b8; border: 1px solid rgba(98,214,159,.36); }
-  .card h2 { font-size: 17px; color: #fff1d6; margin-bottom: 6px; }
-  .card p { font-size: 13.5px; color: #d4c4ae; margin-bottom: 12px; }
-  .btn {
-    display: inline-block; text-decoration: none; font-size: 13.5px; font-weight: 600;
-    padding: 9px 15px; border-radius: 10px; border: 1px solid rgba(246,201,120,.4);
-    background: linear-gradient(135deg, rgba(246,201,120,.24), rgba(240,184,92,.14));
-    color: #fff2d6; cursor: pointer;
-  }
-  .btn-green {
-    border-color: rgba(98,214,159,.45);
-    background: linear-gradient(135deg, rgba(98,214,159,.22), rgba(62,184,132,.14));
-    color: #dcffec;
-  }
-  .script-box {
-    background: rgba(24,18,14,.96);
-    border: 1px solid rgba(246,201,120,.26);
-    border-radius: 16px;
-    padding: 18px 16px;
-    margin-bottom: 18px;
-  }
-  .script-box h3 { font-size: 17px; color: #f8cf82; margin-bottom: 6px; }
-  .verse-quote {
-    padding: 12px 14px; margin: 12px 0;
-    border-left: 3px solid #f0b85c;
-    background: rgba(246,201,120,.08);
-    border-radius: 0 10px 10px 0;
-    font-size: 14.5px; color: #ffeac2;
-  }
-  .reading-text { font-size: 15px; color: #eadcc8; white-space: pre-line; }
-  .meta-note {
-    font-size: 12.5px; color: #bcae98; margin-top: 12px;
-    padding-top: 10px; border-top: 1px solid rgba(246,201,120,.16);
-  }
-  .footer-nav {
-    position: fixed; bottom: 0; left: 0; right: 0;
-    background: rgba(20,16,13,.94); backdrop-filter: blur(10px);
-    border-top: 1px solid rgba(246,201,120,.2);
-    display: flex; justify-content: center; gap: 10px; padding: 10px 12px; flex-wrap: wrap;
-  }
-  .footer-nav a {
-    color: #e6d4b8; text-decoration: none; font-size: 12.5px; padding: 6px 11px;
-    border-radius: 10px; background: rgba(246,201,120,.1); border: 1px solid rgba(246,201,120,.22);
-  }
-</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>聖經逐節閱讀室・深夜粵語伴讀</title>
+<link rel="stylesheet" href="bible_style.css">
 </head>
 <body>
-<div class="wrap">
-  <header class="hero">
-    <h1>聖經逐節查經・深夜粵語伴讀專區</h1>
-    <p>忠於和合本與希伯來／希臘原文｜雙軌並行：永久保留「瑪拉基書 1:1 記念初稿」＋ 開展全新 66 卷 31,103 節黃金母版工程</p>
-  </header>
+<header class="topbar">
+  <a class="topbar-brand" href="../index.html">← 返回主頁</a>
+  <div class="topbar-tools">
+    <button class="tool-btn" onclick="adjFont(-1)">A−</button>
+    <button class="tool-btn" onclick="adjFont(1)">A＋</button>
+    <button class="tool-btn" id="themeBtn" onclick="toggleTheme()">夜間暖陶</button>
+  </div>
+</header>
 
-  <section class="dual-grid">
-    <article class="card memorial">
-      <span class="tag tag-green">軌一・永久保留記念初稿</span>
-      <h2>瑪拉基書 1:1（早期完全離線記念版）</h2>
-      <p>記錄逐節查經工程起步初心與早期完全離線語音版；日後全新 66 卷版本完成瑪拉基書時，兩版並行留存，互不覆蓋。</p>
-      <a class="btn btn-green" href="../m/mal_01_01.html">📖 開啟瑪拉基書 1:1 記念版</a>
-    </article>
+<main class="page">
+  <div class="page-header">
+    <p class="page-kicker">安靜閱讀室・和合本原文核對與粵語深夜伴讀</p>
+    <h1 class="page-title">聖經逐節閱讀與伴讀</h1>
+    <p class="page-lead">這裏沒有催促、沒有計時。無論白天靜讀，還是凌晨未眠，都可以慢慢打開一卷書，安靜讀經。</p>
+  </div>
 
-    <article class="card">
-      <span class="tag tag-gold">軌二・2027 全新 66 卷（Batch 2 雙卷封口・93 節）</span>
-      <h2>瑪拉基書（55 節）＋ 哈該書（38 節）</h2>
-      <p>全新 2027 黃金母版雙卷完工！雙 93/93 通過 39 條硬閘（1,058 處 Strong's 核實・0 偽號・短句粵語伴讀），與左邊 1:1 記念初稿雙軌並行。</p>
-      <div style="display:flex;gap:8px;flex-wrap:wrap">
-        <a class="btn" href="malachi.html">📖 瑪拉基書 55 節</a>
-        <a class="btn" href="haggai.html">📖 哈該書 38 節</a>
+  <section class="reader-card">
+    <div class="section-label">2027 全新 66 卷黃金母版（已完成 3 卷・106 節・持續上線中）</div>
+    <div class="book-list">
+      <div class="book-item">
+        <div>
+          <h3>瑪拉基書（第 1–4 章・全卷 55 節）</h3>
+          <p>粵語短句伴讀 ＋ 深度逐節解經（630 處希伯來原文核實）</p>
+        </div>
+        <a class="btn-primary" href="malachi.html">靜心閱讀</a>
       </div>
-    </article>
+      <div class="book-item">
+        <div>
+          <h3>哈該書（第 1–2 章・全卷 38 節）</h3>
+          <p>粵語短句伴讀 ＋ 深度逐節解經（428 處希伯來原文核實）</p>
+        </div>
+        <a class="btn-primary" href="haggai.html">靜心閱讀</a>
+      </div>
+      <div class="book-item">
+        <div>
+          <h3>約翰二書（第 1 章・全卷 13 節）</h3>
+          <p>粵語短句伴讀 ＋ 深度逐節解經（144 處希臘原文核實）</p>
+        </div>
+        <a class="btn-primary" href="2john.html">靜心閱讀</a>
+      </div>
+    </div>
   </section>
 
-  <section id="ep01" class="script-box">
-    <span class="tag tag-gold">2027 新版第 01 集｜詩篇第十三篇 1–2 節</span>
-    <h3>夜深未瞓得著，祈禱好似冇回音：大衛四問「到幾時呢」</h3>
-    <div class="verse-quote">
-      「耶和華啊，你忘記我要到幾時呢？要到永遠嗎？你掩面不顧我要到幾時呢？我心裏籌算，終日愁苦，要到幾時呢？我的仇敵升高壓制我，要到幾時呢？」（詩篇 13:1–2 和合本）
+  <section class="reader-card">
+    <div class="section-label">起步存檔・永久保留記念初稿</div>
+    <h2 class="card-title">瑪拉基書 1:1（早期完全離線記念版）</h2>
+    <p class="card-desc">保留最初起步時的完全離線語音初稿作為記念；與上方全新 2027 瑪拉基書全卷雙軌並行，互不取代。</p>
+    <div class="action-row">
+      <a class="btn-quiet" href="../m/mal_01_01.html">開啟瑪拉基書 1:1 記念初稿</a>
     </div>
-    <div class="reading-text">夜深靜落嚟，出面街燈映住窗簾。
+  </section>
+
+  <section class="reader-card">
+    <div class="section-label">深夜伴讀示範・詩篇第十三篇 1–2 節</div>
+    <h2 class="card-title">夜深未眠，祈禱像沒有回音的時候</h2>
+    <blockquote class="verse-quote">「耶和華啊，你忘記我要到幾時呢？要到永遠嗎？你掩面不顧我要到幾時呢？我心裏籌算，終日愁苦，要到幾時呢？我的仇敵升高壓制我，要到幾時呢？」</blockquote>
+    <div class="reading-body">夜深靜落嚟，出面街燈映住窗簾。
 唔知你而家係咪仲未瞓得著呢？
 手機螢幕熄咗又著，著咗又熄。
 明明好攰，但係個腦停唔到咁轉。
@@ -127,57 +72,44 @@
 連半點回音都冇。
 心入面果份無力感，真係好重。
 
-如果今晚你都係咁，
-我想陪你聽一首好舊嘅詩。
-係聖經詩篇第十三篇，第一同第二節。
-寫呢首詩嘅大衛，一開口冇半句客套，
-直接將心底果句吶喊攤出嚟。
-你聽下，短短兩節，佢連問咗四次，到幾時呢。
-
-好多人覺得，信　神就要乖乖哋，唔可以怨，唔可以問。
-但係大衛冇幫　神講好話，佢將最真實嘅痛，直頭擺上枱面。
-佢第一句問，你忘記我要到幾時。
-喺希伯來文入面，呢個忘記，唔係指老人家冇記性果種唔記得。
-佢帶住一種好急嘅語氣，好似話，我哋明明約定咗㗎嘛，你應承過會睇住我，點解遲遲唔出手呢？
-果種等到頸都長嘅煎熬，大衛完全講中晒。
-
-跟住佢話，你掩面不顧我。
-喺舊約聖經入面，　神嘅臉光照住你，代表佢嘅恩典，代表佢喺你身邊。
-所以掩面，就係恩典同在嘅反面。
-大衛覺得，　神好似特登擰轉面唔望佢。
-果種被冷落嘅孤單，真係好難受。
-
-第三句，佢話自己心裏籌算，終日愁苦。
-籌算，即係個腦不斷諗計，不斷打轉，點諗都諗唔通。
-而「終日」呢兩個字，原文其實係指日頭。
-平時我哋以為，夜晚先會胡思亂想，
-但係大衛連大日頭、出晒太陽果陣，心入面果陣鬱悶，由朝捱到晚都甩唔到。
-
-不過，成段經文最觸動我嘅，唔係佢有幾慘。
+不過，成段經文最觸動我嘅，唔係大衛有幾慘。
 係佢一邊喊住話自己被遺忘，一邊都仲係直接叫住「耶和華」。
-佢冇收埋自己，冇轉身行開。
 就算覺得　神唔理佢，佢都係捉住　神嚟問，捉住　神嚟懇求同哀求。
-呢份唔肯放手嘅真實，本身就已經係好深嘅關係。
-
-老友，今晚我唔會同你講，聽朝瞓醒就會冇事，好快就會好返。
-因為好多難關，真係唔係一晚過得到。
-亦都唔係因為你信心唔夠，先會覺得攰。
 今晚唔使夾硬搵答案，亦都唔使扮到自己好堅強。
-如果你仲未瞓得著，不如就咁合埋眼，深呼吸一下。
-將你心入面果句「到幾時呢」，原原本本交喺　神面前。
-唔使修飾，唔使客氣。
-今夜，就咁樣，已經好夠。我喺呢度陪住你，慢慢唞下啦。</div>
-    <div class="meta-note">
-      架構說明：本專區採用「輕量純文字網頁（GitHub Pages）＋ 外部無上限音訊直鏈（零爆倉架構）」，待 66 卷逐批過 39 閘硬審與親耳驗音後，按卷章節持續掛載上線。
-    </div>
+將心入面果句「到幾時呢」，原原本本交喺　神面前，已經好夠。</div>
   </section>
-</div>
+</main>
 
-<footer class="footer-nav">
-  <a href="../index.html">⏳ 生死記錄儀</a>
-  <a href="../dawn2/gallery.html">🌅 曙光畫廊</a>
-  <a href="../GoodNews.html">🕊 福音微光</a>
-  <a href="../timeline04.html">📜 七災年</a>
-</footer>
+<nav class="bottom-bar">
+  <a href="../index.html">生死記錄儀</a>
+  <a href="../GoodNews.html">福音微光</a>
+  <a href="../timeline04.html">七災年</a>
+  <a href="../dawn2/gallery.html">曙光畫廊</a>
+</nav>
+<script>
+(function(){
+  const saved = localStorage.getItem('bible_theme') || 'day';
+  document.documentElement.setAttribute('data-theme', saved);
+  const sz = parseInt(localStorage.getItem('bible_font') || '18', 10);
+  document.documentElement.style.setProperty('--body-size', sz + 'px');
+})();
+function toggleTheme(){
+  const cur = document.documentElement.getAttribute('data-theme') === 'night' ? 'day' : 'night';
+  document.documentElement.setAttribute('data-theme', cur);
+  localStorage.setItem('bible_theme', cur);
+  const b = document.getElementById('themeBtn');
+  if(b) b.textContent = cur === 'night' ? '日間宣紙' : '夜間暖陶';
+}
+function adjFont(d){
+  const cur = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--body-size')) || 18;
+  const nxt = Math.max(15, Math.min(26, cur + d));
+  document.documentElement.style.setProperty('--body-size', nxt + 'px');
+  localStorage.setItem('bible_font', String(nxt));
+}
+window.addEventListener('DOMContentLoaded', () => {
+  const b = document.getElementById('themeBtn');
+  if(b) b.textContent = document.documentElement.getAttribute('data-theme') === 'night' ? '日間宣紙' : '夜間暖陶';
+});
+</script>
 </body>
 </html>
