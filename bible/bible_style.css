@@ -118,3 +118,26 @@ button { cursor: pointer; }
   :root { --page-gutter: 32px; --body-size: 19px; }
   .page { padding-top: 24px; }
 }
+
+
+.verse-card {
+  padding: clamp(18px, 4.5vw, 28px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  background: var(--card-bg);
+  box-shadow: var(--shadow-card);
+  margin-bottom: 18px;
+}
+.verse-tag {
+  font-size: 13.5px; color: var(--text-muted); letter-spacing: 0.06em;
+  margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1px solid var(--border);
+}
+.verse-p {
+  margin: 0 0 1.15em; font-size: var(--body-size); line-height: 1.92;
+  letter-spacing: 0.015em; color: var(--text-main);
+}
+.verse-p:last-child { margin-bottom: 0; }
+.ex-h3 { margin: 1.1em 0 0.5em; font-size: 18.5px; font-weight: 600; color: var(--text-main); }
+.ex-h4 { margin: 0.9em 0 0.4em; font-size: 16.5px; font-weight: 600; color: var(--text-muted); }
+.ex-li { margin: 0 0 0.65em; font-size: calc(var(--body-size) - 1px); line-height: 1.85; padding-left: 4px; }
+code { background: var(--quote-bg); padding: 1px 5px; border-radius: 5px; font-size: 0.9em; }
