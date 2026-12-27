@@ -1,246 +1,81 @@
-<!DOCTYPE html>
-<html lang="zh-Hant" data-theme="light">
+<!doctype html>
+<html lang="zh-Hant">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>靜夜讀經室・粵語深夜伴讀</title>
-<link rel="stylesheet" href="bible_style.css?v=20261227v3">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>逐節查經｜66 卷快選目錄</title>
+<style>
+:root{--bg:#efe9dd;--ink:#3a352d;--card:rgba(128,128,128,.08);--bd:rgba(128,128,128,.32);--ac:#8b5e34;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans HK","Microsoft JhengHei","PingFang HK",sans-serif;line-height:1.55;transition:background .18s,color .18s;}
+header{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--bd);padding:10px 14px;}
+.hrow{max-width:980px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;}
+h1{margin:0;font-size:18px;letter-spacing:.04em;}
+.sw-bar{display:flex;flex-wrap:wrap;gap:5px;align-items:center;}
+.sw{font:inherit;font-size:12px;padding:3px 8px;border-radius:6px;border:1px solid var(--bd);cursor:pointer;}
+.sw.on{outline:2px solid currentColor;font-weight:700;}
+main{max-width:980px;margin:0 auto;padding:12px 14px 64px;}
+.tabs{display:flex;gap:8px;margin:6px 0 12px;flex-wrap:wrap;align-items:center;}
+.tab{font:inherit;font-size:14px;padding:6px 14px;border-radius:8px;border:1px solid var(--bd);background:transparent;color:inherit;cursor:pointer;}
+.tab.on{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:700;}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(108px,1fr));gap:7px;}
+.bk{display:flex;flex-direction:column;gap:2px;padding:8px 9px;border-radius:8px;border:1px solid var(--bd);background:var(--card);color:inherit;text-decoration:none;}
+.bk:hover{border-color:currentColor;}
+.bk.ready{border:2px solid var(--ac);background:rgba(139,94,52,.13);font-weight:700;}
+.bn{font-size:11px;opacity:.6;font-variant-numeric:tabular-nums;}
+.bt{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.bm{font-size:11px;opacity:.7;}
+.mem{margin-top:16px;padding:10px 12px;border:1px dashed var(--bd);border-radius:8px;font-size:13px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;}
+.mem a{color:inherit;font-weight:700;}
+.foot{margin-top:18px;padding-top:12px;border-top:1px solid var(--bd);font-size:13px;display:flex;flex-wrap:wrap;gap:14px;}
+.foot a{color:inherit;text-decoration:none;border-bottom:1px solid var(--bd);}
+</style>
 </head>
 <body>
-<svg class="paper-grain" aria-hidden="true">
-  <filter id="paperNoise">
-    <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" stitchTiles="stitch"/>
-  </filter>
-  <rect width="100%" height="100%" filter="url(#paperNoise)"/>
-</svg>
-
-<header class="topbar" id="topbar">
-  <div class="topbar-inner">
-    <a class="topbar-back" href="../index.html">← 返回主站</a>
-    <div class="topbar-actions">
-      <button class="icon-btn" id="aaBtn" aria-label="閱讀設定" aria-expanded="false" onclick="toggleAa()">Aa</button>
-      <div class="aa-popover" id="aaPopover" role="dialog" aria-label="閱讀設定">
-  <div class="aa-row-label">紙張光線</div>
-  <div class="aa-grid">
-    <button class="aa-choice" data-set-theme="light" onclick="setTheme('light')">日間宣紙</button>
-    <button class="aa-choice" data-set-theme="dark" onclick="setTheme('dark')">夜間暖灰</button>
-  </div>
-  <div class="aa-row-label">文字大小</div>
-  <div class="aa-grid-3">
-    <button class="aa-choice" data-set-scale="0.95" onclick="setScale('0.95')">小</button>
-    <button class="aa-choice" data-set-scale="1.05" onclick="setScale('1.05')">適中</button>
-    <button class="aa-choice" data-set-scale="1.20" onclick="setScale('1.20')">偏大</button>
-  </div>
-</div>
-    </div>
+<header>
+  <div class="hrow">
+    <h1>逐節查經｜66 卷快選目錄</h1>
+    <div class="sw-bar" id="sw"></div>
   </div>
 </header>
-
-<main class="sanctuary">
-  <section class="hero">
-    <p class="hero-whisper">靜夜伴讀・安靜讀經</p>
-    <h1 class="hero-title">靜夜讀經室</h1>
-    <p class="hero-epigraph">「耶和華啊，你忘記我要到幾時呢……<br>但我倚靠你的慈愛，我的心因你的救恩快樂。」</p>
-    <div class="hero-play-wrap">
-      <button class="hero-play-btn" id="heroPlayBtn" aria-label="聆聽今晚伴讀" onclick="toggleCompanionAudio()">
-        <svg id="heroPlayIcon" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <path d="M8 5.14v14l11-7-11-7z"/>
-        </svg>
-      </button>
-      <span class="hero-play-caption" id="heroPlayCaption">聆聽今晚伴讀・詩篇第十三篇 1–2 節（3分40秒）</span>
-    </div>
-  </section>
-
-  <div class="edition-wrap">
-    <div class="segmented" role="tablist" aria-label="書卷版本">
-      <button id="tab2027" aria-pressed="true" onclick="switchEdition('new')">2027 精修版</button>
-      <button id="tabMem" aria-pressed="false" onclick="switchEdition('mem')">典藏初稿版</button>
-    </div>
+<main>
+  <div class="tabs">
+    <button class="tab on" id="tOT" onclick="showTest('OT')">舊約（39 卷）</button>
+    <button class="tab" id="tNT" onclick="showTest('NT')">新約（27 卷）</button>
+    <a class="tab" href="mal_01_01_sample.html" style="text-decoration:none;border-color:var(--ac)">▶ 先睇瑪拉基書 1:1 正本克隆樣本</a>
   </div>
-
-  <section id="editionNew">
-    <p class="section-eyebrow">已上線書卷</p>
-    <ul class="book-index">
-      <li><a class="book-row" href="malachi.html"><span class="book-row-title">瑪拉基書</span><span class="book-row-meta">第 1–4 章・55 節</span></a></li>
-      <li><a class="book-row" href="haggai.html"><span class="book-row-title">哈該書</span><span class="book-row-meta">第 1–2 章・38 節</span></a></li>
-      <li><a class="book-row" href="2john.html"><span class="book-row-title">約翰二書</span><span class="book-row-meta">第 1 章・13 節</span></a></li>
-      <li><a class="book-row" href="3john.html"><span class="book-row-title">約翰三書</span><span class="book-row-meta">第 1 章・15 節</span></a></li>
-    </ul>
-  </section>
-
-  <section id="editionMem" hidden>
-    <p class="section-eyebrow">起步記念存檔</p>
-    <ul class="book-index">
-      <li><a class="book-row" href="../m/mal_01_01.html"><span class="book-row-title">瑪拉基書 1:1（典藏初稿）</span><span class="book-row-meta">早期完全離線語音版</span></a></li>
-    </ul>
-  </section>
-
-  <article class="companion-sample">
-    <p class="verse-num">今晚伴讀・詩篇第十三篇 1–2 節</p>
-    <h2 class="sample-heading">夜深未眠，祈禱像沒有回音的時候</h2>
-    <blockquote class="scripture-quote">「耶和華啊，你忘記我要到幾時呢？要到永遠嗎？你掩面不顧我要到幾時呢？我心裏籌算，終日愁苦，要到幾時呢？我的仇敵升高壓制我，要到幾時呢？」</blockquote>
-    <p class="prose-p">夜深靜落嚟，出面街燈映住窗簾。唔知你而家係咪仲眼光光，望住天花板，瞓極都瞓唔著呢？手機螢幕熄咗又著，著咗又熄。唔係唔攰，係個腦熄唔到機，停唔到咁轉。最難頂嘅，未必係件事本身，係你祈禱咗好耐，好似寄咗封信，地址冇寫錯，寄極都冇人覆，連半點回音都冇。</p>
-    <p class="prose-p">不過，最觸動我嘅唔係大衛有幾慘，係佢一邊喊住話自己被遺忘，一邊仲係直接叫住耶和華。佢冇收埋自己，冇轉身行開。就算覺得　神唔理佢，佢都係捉住　神嚟問，捉住　神嚟懇求同哀求。原來信心唔一定係笑住話冇事，有時係喊到眼腫，把口仲嗌得出，攬住唔放。</p>
-    <p class="prose-p">今晚唔使夾硬搵答案，亦唔使扮堅強。如果你仲未瞓得著，不如合埋眼，深呼吸一下。將心入面果句「到幾時呢」，原原本本交喺　神面前，將個最重嘅袋擺低，先至唞到氣。</p>
-  </article>
-
-  <footer class="colophon">
-    <details>
-      <summary>關於本譯本與校對說明</summary>
-      <div class="colophon-body">
-        本閱讀室採用和合本經文，逐節核對希伯來文與希臘文 Strong's 原文字根，並輔以自然港味粵語伴讀與深度逐節解經。2027 精修版正由六十六卷逐卷上線；早期起步製作的《瑪拉基書 1:1》離線初稿同步保留於「典藏初稿版」以作記念。
-      </div>
-    </details>
-    <div class="colophon-links">
-      <a href="../GoodNews.html">福音微光</a>
-      <a href="../dawn2/gallery.html">曙光畫廊</a>
-      <a href="../index.html">返回主站</a>
-    </div>
-  </footer>
+  <section id="secOT"><div class="grid"><a class="bk" href="#" title="01 創世記（50章・1533節）"><span class="bn">01</span><span class="bt">創世記</span><span class="bm">50章</span></a><a class="bk" href="#" title="02 出埃及記（40章・1213節）"><span class="bn">02</span><span class="bt">出埃及記</span><span class="bm">40章</span></a><a class="bk" href="#" title="03 利未記（27章・859節）"><span class="bn">03</span><span class="bt">利未記</span><span class="bm">27章</span></a><a class="bk" href="#" title="04 民數記（36章・1288節）"><span class="bn">04</span><span class="bt">民數記</span><span class="bm">36章</span></a><a class="bk" href="#" title="05 申命記（34章・959節）"><span class="bn">05</span><span class="bt">申命記</span><span class="bm">34章</span></a><a class="bk" href="#" title="06 約書亞記（24章・658節）"><span class="bn">06</span><span class="bt">約書亞記</span><span class="bm">24章</span></a><a class="bk" href="#" title="07 士師記（21章・618節）"><span class="bn">07</span><span class="bt">士師記</span><span class="bm">21章</span></a><a class="bk" href="#" title="08 路得記（4章・85節）"><span class="bn">08</span><span class="bt">路得記</span><span class="bm">4章</span></a><a class="bk" href="#" title="09 撒母耳記上（31章・810節）"><span class="bn">09</span><span class="bt">撒母耳記上</span><span class="bm">31章</span></a><a class="bk" href="#" title="10 撒母耳記下（24章・695節）"><span class="bn">10</span><span class="bt">撒母耳記下</span><span class="bm">24章</span></a><a class="bk" href="#" title="11 列王紀上（22章・816節）"><span class="bn">11</span><span class="bt">列王紀上</span><span class="bm">22章</span></a><a class="bk" href="#" title="12 列王紀下（25章・719節）"><span class="bn">12</span><span class="bt">列王紀下</span><span class="bm">25章</span></a><a class="bk" href="#" title="13 歷代志上（29章・942節）"><span class="bn">13</span><span class="bt">歷代志上</span><span class="bm">29章</span></a><a class="bk" href="#" title="14 歷代志下（36章・822節）"><span class="bn">14</span><span class="bt">歷代志下</span><span class="bm">36章</span></a><a class="bk" href="#" title="15 以斯拉記（10章・280節）"><span class="bn">15</span><span class="bt">以斯拉記</span><span class="bm">10章</span></a><a class="bk" href="#" title="16 尼希米記（13章・406節）"><span class="bn">16</span><span class="bt">尼希米記</span><span class="bm">13章</span></a><a class="bk" href="#" title="17 以斯帖記（10章・167節）"><span class="bn">17</span><span class="bt">以斯帖記</span><span class="bm">10章</span></a><a class="bk" href="#" title="18 約伯記（42章・1070節）"><span class="bn">18</span><span class="bt">約伯記</span><span class="bm">42章</span></a><a class="bk" href="#" title="19 詩篇（150章・2461節）"><span class="bn">19</span><span class="bt">詩篇</span><span class="bm">150章</span></a><a class="bk" href="#" title="20 箴言（31章・915節）"><span class="bn">20</span><span class="bt">箴言</span><span class="bm">31章</span></a><a class="bk" href="#" title="21 傳道書（12章・222節）"><span class="bn">21</span><span class="bt">傳道書</span><span class="bm">12章</span></a><a class="bk" href="#" title="22 雅歌（8章・117節）"><span class="bn">22</span><span class="bt">雅歌</span><span class="bm">8章</span></a><a class="bk" href="#" title="23 以賽亞書（66章・1292節）"><span class="bn">23</span><span class="bt">以賽亞書</span><span class="bm">66章</span></a><a class="bk" href="#" title="24 耶利米書（52章・1364節）"><span class="bn">24</span><span class="bt">耶利米書</span><span class="bm">52章</span></a><a class="bk" href="#" title="25 耶利米哀歌（5章・154節）"><span class="bn">25</span><span class="bt">耶利米哀歌</span><span class="bm">5章</span></a><a class="bk" href="#" title="26 以西結書（48章・1273節）"><span class="bn">26</span><span class="bt">以西結書</span><span class="bm">48章</span></a><a class="bk" href="#" title="27 但以理書（12章・357節）"><span class="bn">27</span><span class="bt">但以理書</span><span class="bm">12章</span></a><a class="bk" href="#" title="28 何西阿書（14章・197節）"><span class="bn">28</span><span class="bt">何西阿書</span><span class="bm">14章</span></a><a class="bk" href="#" title="29 約珥書（3章・73節）"><span class="bn">29</span><span class="bt">約珥書</span><span class="bm">3章</span></a><a class="bk" href="#" title="30 阿摩司書（9章・146節）"><span class="bn">30</span><span class="bt">阿摩司書</span><span class="bm">9章</span></a><a class="bk" href="#" title="31 俄巴底亞書（1章・21節）"><span class="bn">31</span><span class="bt">俄巴底亞書</span><span class="bm">1章</span></a><a class="bk" href="#" title="32 約拿書（4章・48節）"><span class="bn">32</span><span class="bt">約拿書</span><span class="bm">4章</span></a><a class="bk" href="#" title="33 彌迦書（7章・105節）"><span class="bn">33</span><span class="bt">彌迦書</span><span class="bm">7章</span></a><a class="bk" href="#" title="34 那鴻書（3章・47節）"><span class="bn">34</span><span class="bt">那鴻書</span><span class="bm">3章</span></a><a class="bk" href="#" title="35 哈巴谷書（3章・56節）"><span class="bn">35</span><span class="bt">哈巴谷書</span><span class="bm">3章</span></a><a class="bk" href="#" title="36 西番雅書（3章・53節）"><span class="bn">36</span><span class="bt">西番雅書</span><span class="bm">3章</span></a><a class="bk" href="#" title="37 哈該書（2章・38節）"><span class="bn">37</span><span class="bt">哈該書</span><span class="bm">2章</span></a><a class="bk" href="#" title="38 撒迦利亞書（14章・211節）"><span class="bn">38</span><span class="bt">撒迦利亞書</span><span class="bm">14章</span></a><a class="bk ready" href="mal_01_01_sample.html" title="39 瑪拉基書（4章・55節）"><span class="bn">39</span><span class="bt">瑪拉基書</span><span class="bm">樣本</span></a></div></section>
+  <section id="secNT" hidden><div class="grid"><a class="bk" href="#" title="40 馬太福音（28章・1071節）"><span class="bn">40</span><span class="bt">馬太福音</span><span class="bm">28章</span></a><a class="bk" href="#" title="41 馬可福音（16章・678節）"><span class="bn">41</span><span class="bt">馬可福音</span><span class="bm">16章</span></a><a class="bk" href="#" title="42 路加福音（24章・1151節）"><span class="bn">42</span><span class="bt">路加福音</span><span class="bm">24章</span></a><a class="bk" href="#" title="43 約翰福音（21章・879節）"><span class="bn">43</span><span class="bt">約翰福音</span><span class="bm">21章</span></a><a class="bk" href="#" title="44 使徒行傳（28章・1007節）"><span class="bn">44</span><span class="bt">使徒行傳</span><span class="bm">28章</span></a><a class="bk" href="#" title="45 羅馬書（16章・436節）"><span class="bn">45</span><span class="bt">羅馬書</span><span class="bm">16章</span></a><a class="bk" href="#" title="46 哥林多前書（16章・437節）"><span class="bn">46</span><span class="bt">哥林多前書</span><span class="bm">16章</span></a><a class="bk" href="#" title="47 哥林多後書（13章・257節）"><span class="bn">47</span><span class="bt">哥林多後書</span><span class="bm">13章</span></a><a class="bk" href="#" title="48 加拉太書（6章・149節）"><span class="bn">48</span><span class="bt">加拉太書</span><span class="bm">6章</span></a><a class="bk" href="#" title="49 以弗所書（6章・155節）"><span class="bn">49</span><span class="bt">以弗所書</span><span class="bm">6章</span></a><a class="bk" href="#" title="50 腓立比書（4章・104節）"><span class="bn">50</span><span class="bt">腓立比書</span><span class="bm">4章</span></a><a class="bk" href="#" title="51 歌羅西書（4章・95節）"><span class="bn">51</span><span class="bt">歌羅西書</span><span class="bm">4章</span></a><a class="bk" href="#" title="52 帖撒羅尼迦前書（5章・89節）"><span class="bn">52</span><span class="bt">帖撒羅尼迦前書</span><span class="bm">5章</span></a><a class="bk" href="#" title="53 帖撒羅尼迦後書（3章・47節）"><span class="bn">53</span><span class="bt">帖撒羅尼迦後書</span><span class="bm">3章</span></a><a class="bk" href="#" title="54 提摩太前書（6章・113節）"><span class="bn">54</span><span class="bt">提摩太前書</span><span class="bm">6章</span></a><a class="bk" href="#" title="55 提摩太後書（4章・83節）"><span class="bn">55</span><span class="bt">提摩太後書</span><span class="bm">4章</span></a><a class="bk" href="#" title="56 提多書（3章・46節）"><span class="bn">56</span><span class="bt">提多書</span><span class="bm">3章</span></a><a class="bk" href="#" title="57 腓利門書（1章・25節）"><span class="bn">57</span><span class="bt">腓利門書</span><span class="bm">1章</span></a><a class="bk" href="#" title="58 希伯來書（13章・303節）"><span class="bn">58</span><span class="bt">希伯來書</span><span class="bm">13章</span></a><a class="bk" href="#" title="59 雅各書（5章・108節）"><span class="bn">59</span><span class="bt">雅各書</span><span class="bm">5章</span></a><a class="bk" href="#" title="60 彼得前書（5章・105節）"><span class="bn">60</span><span class="bt">彼得前書</span><span class="bm">5章</span></a><a class="bk" href="#" title="61 彼得後書（3章・61節）"><span class="bn">61</span><span class="bt">彼得後書</span><span class="bm">3章</span></a><a class="bk" href="#" title="62 約翰一書（5章・105節）"><span class="bn">62</span><span class="bt">約翰一書</span><span class="bm">5章</span></a><a class="bk" href="#" title="63 約翰二書（1章・13節）"><span class="bn">63</span><span class="bt">約翰二書</span><span class="bm">1章</span></a><a class="bk" href="#" title="64 約翰三書（1章・15節）"><span class="bn">64</span><span class="bt">約翰三書</span><span class="bm">1章</span></a><a class="bk" href="#" title="65 猶大書（1章・25節）"><span class="bn">65</span><span class="bt">猶大書</span><span class="bm">1章</span></a><a class="bk" href="#" title="66 啟示錄（22章・405節）"><span class="bn">66</span><span class="bt">啟示錄</span><span class="bm">22章</span></a></div></section>
+  <div class="mem">
+    <span>起步記念存檔（永久保留）：</span>
+    <a href="../m/mal_01_01.html">瑪拉基書 1:1 早期離線典藏初稿 →</a>
+  </div>
+  <nav class="foot">
+    <a href="../index.html">返回生死記錄儀</a>
+    <a href="../GoodNews.html">福音暖爐</a>
+    <a href="../dawn2/gallery.html">曙光畫廊</a>
+  </nav>
 </main>
-
-<!-- Real Hidden Audio + 64px Frosted-Glass Companion Bar -->
-<audio id="companionAudio" preload="metadata" src="audio/ep01_psalm13_hk_f.mp3"></audio>
-<div class="audio-bar" role="region" aria-label="深夜粵語伴讀播放器">
-  <button class="audio-toggle" id="barPlayBtn" aria-label="播放或暫停" onclick="toggleCompanionAudio()">
-    <svg id="barPlayIcon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-      <path d="M8 5.14v14l11-7-11-7z"/>
-    </svg>
-  </button>
-  <div class="audio-meta">
-    <div class="audio-title-row">
-      <span>詩篇 13:1–2・溫柔港女伴讀</span>
-      <span class="audio-time" id="audioTime">0:00 / 3:40</span>
-    </div>
-    <div class="audio-track" id="audioTrack" onclick="seekAudio(event)">
-      <div class="audio-fill" id="audioFill"></div>
-    </div>
-  </div>
-  <button class="sleep-btn" id="sleepBtn" aria-pressed="false" onclick="toggleSleepTimer()">15m 靜音</button>
-</div>
-
 <script>
-function switchEdition(mode) {
-  const isNew = mode === 'new';
-  document.getElementById('tab2027').setAttribute('aria-pressed', String(isNew));
-  document.getElementById('tabMem').setAttribute('aria-pressed', String(!isNew));
-  document.getElementById('editionNew').hidden = !isNew;
-  document.getElementById('editionMem').hidden = isNew;
+var THEME=[['宣紙','#efe9dd','#3a352d'],['夜書','#1c1b1f','#cfcabd'],['青瓷','#e4ece7','#2f3a35'],['茶褐','#efe7de','#4a3f36'],['藍箋','#e6ebf1','#2b3542'],['暮灰','#e9e9e9','#3c3c3c']];
+var ti=parseInt(localStorage.getItem('ti')||'0',10); if(!(ti>=0&&ti<THEME.length)) ti=0;
+function apply(){
+  var T=THEME[ti]; document.documentElement.style.setProperty('--bg',T[1]); document.documentElement.style.setProperty('--ink',T[2]);
+  document.querySelectorAll('#sw .sw').forEach(function(b){ b.classList.toggle('on', parseInt(b.dataset.ti,10)===ti); });
 }
-
-const audio = document.getElementById('companionAudio');
-const playSvg = '<path d="M8 5.14v14l11-7-11-7z"/>';
-const pauseSvg = '<path d="M6 5h4v14H6zm8 0h4v14h-4z"/>';
-let sleepTimerId = null;
-
-function fmtTime(sec) {
-  if (!isFinite(sec)) return '0:00';
-  const m = Math.floor(sec / 60);
-  const s = Math.floor(sec % 60);
-  return m + ':' + String(s).padStart(2, '0');
-}
-function syncPlayIcons(playing) {
-  document.getElementById('heroPlayIcon').innerHTML = playing ? pauseSvg : playSvg;
-  document.getElementById('barPlayIcon').innerHTML = playing ? pauseSvg : playSvg;
-  document.getElementById('heroPlayBtn').classList.toggle('is-playing', playing);
-  document.getElementById('heroPlayCaption').textContent = playing
-    ? '正在播放・詩篇第十三篇 1–2 節（可隨時暫停）'
-    : '聆聽今晚伴讀・詩篇第十三篇 1–2 節（3分40秒）';
-}
-function toggleCompanionAudio() {
-  if (audio.paused) audio.play().catch(() => {});
-  else audio.pause();
-}
-function seekAudio(e) {
-  const rect = e.currentTarget.getBoundingClientRect();
-  const ratio = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
-  if (isFinite(audio.duration)) audio.currentTime = ratio * audio.duration;
-}
-function toggleSleepTimer() {
-  const btn = document.getElementById('sleepBtn');
-  if (sleepTimerId) {
-    clearTimeout(sleepTimerId);
-    sleepTimerId = null;
-    btn.setAttribute('aria-pressed', 'false');
-    btn.textContent = '15m 靜音';
-  } else {
-    sleepTimerId = setTimeout(() => {
-      audio.pause();
-      sleepTimerId = null;
-      btn.setAttribute('aria-pressed', 'false');
-      btn.textContent = '已靜音';
-    }, 15 * 60 * 1000);
-    btn.setAttribute('aria-pressed', 'true');
-    btn.textContent = '15m 運作中';
-  }
-}
-audio.addEventListener('play', () => syncPlayIcons(true));
-audio.addEventListener('pause', () => syncPlayIcons(false));
-audio.addEventListener('ended', () => syncPlayIcons(false));
-audio.addEventListener('timeupdate', () => {
-  const dur = isFinite(audio.duration) ? audio.duration : 220;
-  document.getElementById('audioFill').style.width = (audio.currentTime / dur * 100).toFixed(2) + '%';
-  document.getElementById('audioTime').textContent = fmtTime(audio.currentTime) + ' / ' + fmtTime(dur);
+var sw=document.getElementById('sw');
+THEME.forEach(function(T,idx){
+  var b=document.createElement('button'); b.className='sw'; b.dataset.ti=idx; b.textContent=T[0]; b.style.background=T[1]; b.style.color=T[2];
+  b.onclick=function(){ ti=idx; localStorage.setItem('ti',String(idx)); apply(); };
+  sw.appendChild(b);
 });
-</script>
-<script>
-(function(){
-  const theme = localStorage.getItem('bible_theme_v3') || 'light';
-  const scale = localStorage.getItem('bible_scale_v3') || '1.05';
-  document.documentElement.setAttribute('data-theme', theme);
-  document.documentElement.style.setProperty('--font-scale', scale);
-
-  let lastY = window.scrollY;
-  const bar = document.getElementById('topbar');
-  window.addEventListener('scroll', () => {
-    if (!bar) return;
-    const y = window.scrollY;
-    const pop = document.getElementById('aaPopover');
-    if (pop && pop.classList.contains('is-open')) return;
-    if (y > 90 && y > lastY + 8) bar.classList.add('is-hidden');
-    else if (y < lastY - 6 || y <= 40) bar.classList.remove('is-hidden');
-    lastY = y;
-  }, { passive: true });
-
-  window.toggleAa = function() {
-    const pop = document.getElementById('aaPopover');
-    const btn = document.getElementById('aaBtn');
-    const open = !pop.classList.contains('is-open');
-    pop.classList.toggle('is-open', open);
-    btn.setAttribute('aria-expanded', String(open));
-    syncAaState();
-  };
-  window.setTheme = function(t) {
-    document.documentElement.setAttribute('data-theme', t);
-    localStorage.setItem('bible_theme_v3', t);
-    syncAaState();
-  };
-  window.setScale = function(s) {
-    document.documentElement.style.setProperty('--font-scale', String(s));
-    localStorage.setItem('bible_scale_v3', String(s));
-    syncAaState();
-  };
-  function syncAaState() {
-    const t = document.documentElement.getAttribute('data-theme') || 'light';
-    const s = document.documentElement.style.getPropertyValue('--font-scale') || '1.05';
-    document.querySelectorAll('[data-set-theme]').forEach(el => {
-      el.setAttribute('aria-pressed', String(el.dataset.setTheme === t));
-    });
-    document.querySelectorAll('[data-set-scale]').forEach(el => {
-      el.setAttribute('aria-pressed', String(el.dataset.setScale === s));
-    });
-  }
-  document.addEventListener('click', (e) => {
-    const pop = document.getElementById('aaPopover');
-    const btn = document.getElementById('aaBtn');
-    if (!pop || !btn) return;
-    if (pop.classList.contains('is-open') && !pop.contains(e.target) && !btn.contains(e.target)) {
-      pop.classList.remove('is-open');
-      btn.setAttribute('aria-expanded', 'false');
-    }
-  });
-  window.addEventListener('DOMContentLoaded', syncAaState);
-})();
+apply();
+function showTest(t){
+  document.getElementById('tOT').classList.toggle('on', t==='OT');
+  document.getElementById('tNT').classList.toggle('on', t==='NT');
+  document.getElementById('secOT').hidden = (t!=='OT');
+  document.getElementById('secNT').hidden = (t!=='NT');
+}
 </script>
 </body>
 </html>
