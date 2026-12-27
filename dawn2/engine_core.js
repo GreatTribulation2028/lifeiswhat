@@ -461,29 +461,66 @@ window.DawnApp = (function () {
       toast('📄 已下載 .txt 存檔備份');
     },
     restoreCode() {
-      const val = (document.getElementById('restoreInp')?.value || '').trim();
-      if (val === 'GM2027') return this.applyGM();
+      const inp = document.getElementById('restoreInp');
+      const val = (inp?.value || '').trim();
+      if (!val) return toast('⚠️ 請先貼上存檔碼');
+      const up = val.toUpperCase();
+      const clean = up.replace(/^\*/, '');
+      const clearInp = () => { if (inp) inp.value = ''; };
+      const backupBeforeSecret = () => {
+        try {
+          if (!localStorage.getItem(PRE_GM_KEY)) {
+            localStorage.setItem(PRE_GM_KEY, this.encode(S));
+          }
+        } catch (e) {}
+      };
+      if (up === 'GT20271001') {
+        backupBeforeSecret();
+        S.gems += 50000; S.totalGems += 50000;
+        S.lv = Math.max(S.lv, 50);
+        S.maxStage = Math.max(S.maxStage, 140);
+        S.stage = Math.max(S.stage, 140);
+        checkHeroUnlocks(); this.saveLocal(); recalcMonster(false); refreshAll(); clearInp();
+        window.DawnAudio?.chime('win');
+        return toast('✨ 已套用中階進度狀態');
+      }
+      if (up === 'GT20271002') {
+        backupBeforeSecret();
+        S.gems += 500000; S.totalGems += 500000;
+        S.lv = Math.max(S.lv, 120);
+        S.maxStage = Math.max(S.maxStage, 350);
+        S.stage = Math.max(S.stage, 350);
+        checkHeroUnlocks(); this.saveLocal(); recalcMonster(false); refreshAll(); clearInp();
+        window.DawnAudio?.chime('win');
+        return toast('🌟 已套用全滿進度狀態');
+      }
+      if (up === 'GREATRESET') {
+        try {
+          const prev = localStorage.getItem(PRE_GM_KEY);
+          const d = prev ? this.decode(prev) : null;
+          S = d ? Object.assign(defaultState(), d) : defaultState();
+          localStorage.removeItem(PRE_GM_KEY);
+        } catch (e) {
+          S = defaultState();
+        }
+        this.saveLocal(); recalcMonster(false); refreshAll(); clearInp();
+        window.DawnAudio?.chime('win');
+        return toast('⏪ 已完整還原初始／原檔進度');
+      }
+      if (clean === 'GTMILLION' || clean === 'GTBILLION' || clean === 'GTTRILLION') {
+        const amtMap = { GTMILLION: 1e6, GTBILLION: 1e9, GTTRILLION: 1e12 };
+        const addAmt = amtMap[clean];
+        S.gems += addAmt; S.totalGems += addAmt;
+        this.saveLocal(); refreshAll(); clearInp();
+        window.DawnAudio?.chime('win');
+        return toast(`💎 已注入 ${addAmt.toLocaleString()} 鑽石`);
+      }
       const d = this.decode(val);
       if (!d) return toast('⚠️ 存檔碼格式不正確，請確認完整貼上');
       S = Object.assign(defaultState(), d);
-      this.saveLocal(); recalcMonster(false); refreshAll();
+      this.saveLocal(); recalcMonster(false); refreshAll(); clearInp();
       window.DawnAudio?.chime('win');
       toast('🎉 進度已成功還原！');
-    },
-    applyGM() {
-      try { localStorage.setItem(PRE_GM_KEY, this.encode(S)); } catch (e) {}
-      S.gems += 50000; S.totalGems += 50000; S.lv = Math.max(S.lv, 50); S.maxStage = Math.max(S.maxStage, 120);
-      checkHeroUnlocks(); refreshAll();
-      toast('🛠️ 已啟用 GM 測試狀態（可隨時一鍵復原原檔）');
-    },
-    revertGM() {
-      try {
-        const d = this.decode(localStorage.getItem(PRE_GM_KEY));
-        if (!d) return toast('ℹ️ 目前未有 GM 測試前備份');
-        S = Object.assign(defaultState(), d);
-        this.saveLocal(); recalcMonster(false); refreshAll();
-        toast('⏪ 已完整復原測試前原本進度！');
-      } catch (e) {}
     }
   };
   function saveLocal() { Save.saveLocal(); }
