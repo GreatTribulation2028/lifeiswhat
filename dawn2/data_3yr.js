@@ -25,11 +25,11 @@ window.DAWN_DATA = {
       role: "暖陽暴擊・重建家園", passiveTxt: "全隊暴擊倍率 +25%", pType: "critDmg", pVal: 25,
       story: "經歷家庭決裂後獨自撫養孩子、在社區重拾笑容的母親。",
       quote: "「就算舊的屋簷塌了，我們依然可以用雙手蓋出更溫暖的家。」" },
-    { id: 6, name: "廢墟拾光者・阿拾", icon: "✨", img: "./assets/hero7_scavenger.webp", unlockType: "maxStage", unlockVal: 60, unlockTxt: "推至第 60 關",
-      role: "拾荒者・前弱後強財富引擎", passiveTxt: "掉鑽 +(等級×0.8)%", pType: "scavenger", pVal: 0.8,
+    { id: 6, name: "廢墟聚光者者・阿拾", icon: "✨", img: "./assets/hero7_scavenger.webp", unlockType: "maxStage", unlockVal: 60, unlockTxt: "推至第 60 關",
+      role: "廢墟聚光者・前弱後強財富引擎", passiveTxt: "掉鑽 +(等級×0.8)%", pType: "scavenger", pVal: 0.8,
       story: "被拖糧欠薪仍在寒冬撿拾微光的勞動者，Lv.31 起迎來幾何財富逆轉。",
       quote: "「別人眼裏的廢鐵，只要肯擦亮，就是無價的黃金。」" },
-    { id: 7, name: "重光行者・明哲", icon: "🔦", img: "./assets/hero8_dawnwalker.webp", unlockType: "greenStep", unlockVal: 31, unlockTxt: "綠化達 4-1 階",
+    { id: 7, name: "破碎重生者・明哲", icon: "🔦", img: "./assets/hero8_dawnwalker.webp", unlockType: "greenStep", unlockVal: 31, unlockTxt: "綠化達 4-1 階",
       role: "更生新生・終極在線共鳴", passiveTxt: "在線每分鐘 +1% 戰力（上限+100%）", pType: "dawnwalker", pVal: 1,
       story: "曾被冤枉入獄走出高牆的更生人士，在曙光找到接納與新生。",
       quote: "「高牆關得住身體，關不住向往光明的靈魂。過去不定義你。」" }
@@ -106,7 +106,7 @@ window.DAWN_DATA = {
     "【流浪機械犬】汪！（牠在螢幕角落蹭了蹭，為你留下一顆暖金色希望結晶。）",
     "【深夜電台 DJ】凌晨未瞓嘅指揮官，辛苦你啦。今日嘅煩惱就交俾聽日嘅自己啦。",
     "【高塔守望者】我喺高處望到你點亮嘅燈火啦，好靚，多謝你冇放棄。",
-    "【荒原拾荒者】執到一塊完好嘅鏡片，入面映住一個好努力生活嘅人，就係你。",
+    "【荒原廢墟聚光者】執到一塊完好嘅鏡片，入面映住一個好努力生活嘅人，就係你。",
     "【時間膠囊】三年後嘅你，一定會多謝今日喺低潮入面依然願意行多一步嘅自己。",
     "【第 89 號溫室】植物唔會因為隔離棵花開得快而焦慮，佢哋只會按住自己節奏生長。"
   ],
