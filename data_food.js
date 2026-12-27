@@ -1,7 +1,9 @@
-// 糧食 | 由 htnl_engine_v2.py 生成 | 共 215 條
+// 糧食 | 由 htnl_engine_v2.py 生成 | 共 217 條
 var DATA_FOOD = `
+2026-12-27	尼日利亞派食物再發生人踩人 至少20人亡	https://news.mingpao.com/ins/%e5%9c%8b%e9%9a%9b/article/20261227/s00005/1798332741577/%e5%b0%bc%e6%97%a5%e5%88%a9%e4%ba%9e%e6%b4%be%e9%a3%9f%e7%89%a9%e5%86%8d%e7%99%bc%e7%94%9f%e4%ba%ba%e8%b8%a9%e4%ba%ba-%e8%87%b3%e5%b0%9120%e4%ba%ba%e4%ba%a1	food	A
+2026-12-27	奈及利亞耶誕節食物發放再傳踩踏 至少20名婦女喪生	https://news.ltn.com.tw/news/world/breakingnews/5684732	food	A
 2026-12-26	奈及利亞耶誕節食物發放活動發生踩踏 至少19死12傷	https://news.ltn.com.tw/news/world/breakingnews/5684112	food	A
-2026-12-26	奈及利亞耶誕節發食物 人潮踩踏至少19死12傷	https://www.ettoday.net/news/20261226/3294926.htm	food	A
+2026-12-24	台灣米288公噸援贈索馬利蘭 緩解乾旱缺糧	https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzV3YzT2R5c1phR1ZrLWZQTzdfRTFEZm9mRFlYVXp3c1JnMWRteDhMQ0JuNzI3UTAxN25MLXk0OVo5OG83dWNSQ2VPS3FEd0NmWVVr?oc=5	food	B
 2026-12-23	聖嬰現象引發極端乾旱！莫三比克農作枯死數百萬人面臨飢荒	https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fRlhXLUpiLTBibk42d3pJdnR0QjZXY0NVbHRWMlp2SnV4RnprOURJTGQ3NWhaZkVYQmpjZkNXZmRBcmxPaHMwbUNXSUxEbjhWQllCQm83SS05TlY2YWRBOA?oc=5	food	A
 2026-12-22	冬至｜做節需求惹禍 深水埗糧食店違規留19隻「過夜雞」 67男店主被捕	https://news.google.com/rss/articles/CBMiyANBVV95cUxQSVIwZHJjYXE2c2dDeExFZWlRSm5RNDUzNV8zYXlVQnRjU0dHQTc4dndCWjFSSUhOQnkwQS1iRzhJTElkQVpPejFMNndNTHMyQkFKN0c2WGdaOHcyaWtTNGNlSzhXWDR1NWZMZWc0VTRNU3NwTzN3d1RtbjJ3aXROcnhnMk5EY015dTVUN2tYb21sRGNPX1lLRnc0bXlSaHA0aU1sQ3FqOVJPTDFvdnVxOHlQYUQxYlZoXzZZMkthcmhaN0l2bkNJbjFhR1hXVUxpZW5vRU9OWndIUVZ6MGU3dGQ4MVRNNjNyUkt2dGNLS2NGVGh1VDNfS1A0QTFUUjZEOGFwOUtxMVdEVE5LQVcyNE5KWTNTVWFIRVJCeW1MV0VkaENNU2w4SXBrS0Y4X2ZMWVllT0FUSlRDQUUxRzVfc0tIb2VoOVVqaDRpdUo3Z0w3aTlLMENkdWx6OFlSRWlqNTFKZFMzWEZCWlpqeDJjUzZWOFBxMmtackx1LVR3Q2RKUlVVclhhSFRpU2RqTTVpcFRwQjlrbVdrTHBCeGhRYU5pcGJJLVY3VGU1UXI0Y3JZXzNraVJtdnItejVxS3dBb25zWWtGNWE?oc=5	food	A
 2026-12-22	俄羅斯供應暴跌引發能源荒 烏茲別克宣布禁止汽油出口	https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWTEZ5RFRrd0VabTdSTHMyTHRielFFYWltazFFLWU4RU1aNHZ5aHhfWm9kOFlweHYtM1h3NEMwcGJKVmNFYUd6aDAyUGM4LUpSdm5vZHdfVXptdkRzeTAtWGFvSTVNZw?oc=5	food	A

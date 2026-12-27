@@ -1,8 +1,20 @@
-// 火警 | 由 htnl_engine_v2.py 生成 | 共 2677 條
+// 火警 | 由 htnl_engine_v2.py 生成 | 共 2689 條
 var DATA_FIRE = `
+2026-12-26	遭誤控性侵！26歲男獲釋返家「被追撞火燒車」 一家4口慘死	https://www.ettoday.net/news/20261226/3295117.htm	fire	A
 2026-12-26	連假寒流雨夜 淡水、蘆洲先後發生住宅火警1人送醫	https://news.google.com/rss/articles/CBMiUEFVX3lxTE43MktXMkN0R1o3NVJtOTZUS2Vyd3ZicnRoazdWM1FVMnBGWW1sakFLazhXa3J1RXF1cVVjQVM0bGxEYXl3RDBqbXhQdmNjZGRT0gFWQVVfeXFMT3JQbE5pX3JGZWV1UmZCd1BCUTNkN21UWmQwQWlqWGtRb3N6OUJPcjFQNk9CMFp1UFk1S0tLTEloTF9BQk5iNVJSVUROZkR6cUM5bFpkWHc?oc=5	fire	A
+2026-12-26	買聖誕禮物！父母出門「留孩子顧家」 接鄰居電話：火災燒死3兄妹	https://www.ettoday.net/news/20261226/3295121.htm	fire	A
 2026-12-26	蘆洲民宅深夜火警 屋內大量雜物悶燒濃煙瀰漫 | 華視新聞	https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jZHkxcld6cXZ4bTJ3eGU2cFNiUWFfOGhRdU1YaHNrRU5IeU1BS1piMWdkTkdtV29XaEIwVEt5ZEpxOWw2QmlXTDl5cDhSTnZuVXVFLVZn?oc=5	fire	A
+2026-12-26	藍田德田邨懷疑垃圾起火 無人受傷	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261226/s00001/1798290619313/%e8%97%8d%e7%94%b0%e5%be%b7%e7%94%b0%e9%82%a8%e6%87%b7%e7%96%91%e5%9e%83%e5%9c%be%e8%b5%b7%e7%81%ab-%e7%84%a1%e4%ba%ba%e5%8f%97%e5%82%b7	fire	A
 2026-12-26	花蓮阿思瑪麗景大飯店深夜火警 住客寒夜疏散5樓燒焦味	https://news.google.com/rss/articles/CBMi6gJBVV95cUxNUnRvc0V6Qnl5NjBNRkY1Ty00Q0djdWFNc0R1SXotckFhU1NRZjU0cUd4OWpqRFR1NGR5YkxSV3B4MmFicGp5Nm9VbXRKdlo2b1dzMkhvaWxuUk1RcnpGM0xWSFVndmpJUGZnR09jel9tTVQ2dmh0VnR6bXROVkw3aWN1V0ExNngwVXBURTJuX0JGb2MyZjdZY2ZiQ2xDZEFFQzNVR3YzSXdHMWloVkpNWG5Jdk96cnZrY1JYc2o2QUZ4OFpMbml1dGRDN0lJQkpZMVpjQVVRc0xuWFlZRXRNRGdFX1BQVzVzQURwVzFZa1kxTW5CS1BVY2ZORF82ejRwamlndHlxT21pR3FPSk1sQ21jRkZqQnN6cl9EMUcxblA5c2c0cVNOUnlaUF9kaWd5aHRqcWNKODV1Z3k2R3RVbFJvUFZsd3kzMzZnbzZyUDJwMzU2WEkwSFFwd0FLTDREaDNjd1YweHNxQQ?oc=5	fire	A
+2026-12-26	快訊／基隆住宅大火！恐怖火舌狂竄 屋主嚇壞急報案	https://www.ettoday.net/news/20261226/3295128.htm	fire	A
+2026-12-26	彰化二林深夜火警！雞舍「全面燃燒」陷火海 警消急搶救	https://www.ettoday.net/news/20261226/3295081.htm	fire	A
+2026-12-26	巴西安養院聖誕夜惡火！至少14長者喪命、8人受傷 全市哀悼7天	https://www.ettoday.net/news/20261226/3295202.htm	fire	A
+2026-12-26	寒流襲！ 猝死風險恐升 當心取暖家電藏「火災危機」	https://news.google.com/rss/articles/CBMie0FVX3lxTE42ZkpULURQaldtTjhRMmRpUGc5WU96LUlScGZTRUdTV3FSckZFNVRsczRVSFdpVFlzY2pOcURXN21HZG1WeGdaeTRLZFktRkJxejcyUkJUZmRaNWxZQVpodWhtd29GVlNpREJBcGxZU1JxNldaR0lwc0IzWQ?oc=5	fire	B
+2026-12-26	安徽銅陵昨日下午有企業發生火警 4人喪生	https://news.rthk.hk/rthk/ch/component/k2/1882904-20261226.htm	fire	A
+2026-12-26	天冷煮食油鍋起火件數多 初期滅火3步驟切勿潑水	https://www.cna.com.tw/news/asoc/202612260092.aspx	fire	A
+2026-12-26	土瓜灣道大廈起火冒黑煙 無人受傷	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261226/s00001/1798282754609/%e5%9c%9f%e7%93%9c%e7%81%a3%e9%81%93%e5%a4%a7%e5%bb%88%e8%b5%b7%e7%81%ab%e5%86%92%e9%bb%91%e7%85%99-%e7%84%a1%e4%ba%ba%e5%8f%97%e5%82%b7	fire	A
+2026-12-26	土瓜灣唯一大廈有單位垃圾桶起火 消防到場將火救熄	https://news.rthk.hk/rthk/ch/component/k2/1882929-20261226.htm	fire	A
+2026-12-26	去年才喪妻！公車起火3度折返救人被嗆傷 勇司機：怕有乘客受困	https://www.ettoday.net/news/20261226/3295179.htm	fire	A
 2026-12-25	黑煙衝天！阿里山特富野部落大火 多戶住宅「陷火海」	https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vTDBvUlBSN2FBdVc3Z3NTU09rQ3VLLWNtc3RMVjlBc3ZycjJwSUJaMkQtbGFKNnhqdUhpUmNfQnJEVUxRMUxTVkliaGc1Yjg?oc=5	fire	A
 2026-12-25	黃色火災危險警告生效 大嶼山嶼北界碑附近山火 消防一小時救熄	https://news.google.com/rss/articles/CBMisANBVV95cUxQVUY1ZllYeldQQmZzaHc0ck4wNERzT3ZwektTTVBCVExBLWIzN3hBOTI5VE5IUjdrOGNSNVRvajhCQUJ2T3daYXFGZjg2SWF0UEhxbi0xRXhwMjAyZmN1ZnJCOGI5azQxbXpkU0p0QjdIdzE4THc1SWlWS3A5MHZPXy1VeUp6WEhiZ1ZBVF9ob2FUZGhEaVJQcXo0VUQ1d3hKaEJIMUJWbHFTODdkcjdxam1WS2RZN1VhdGFHenA1YXJvdldYMDJrY2k1dXI4eW4ta0ZPZW83blFmR1ZNZ2kyQ0VOLThGOVlUYWFsRzJnbXRZWThjSzVXUGV3Q29PNktjTzJ0bFhYMlFjYnJVdXJmTzd5eTItbVdUYTZWNU5iZXQtLVBhMEc0UnYzdVB1YmxiajJxelZ0MTR3cUJUVzMxWGE0RGRLdW9kV0lQUW54T253b3hkMXh2TmhCcWlESFU3czlzQlJjUWc0UkFQanpRblJJTE9vanFLczNLQlBjLTJic3N1VkFFMlJ1bTF6c054eWtRWjE0Qm5OMXpFaDJlcGphUDhDTWdrNGFnMS1LY3k?oc=5	fire	A
 2026-12-25	高雄透天厝火警！6歲女童機警逃生 母抱2幼子困3樓獲救	https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aZ0VpaURSMk1lUUQ2RFB5eGFiZGx1SXFDMHRfY1U0MnpyZ1RkSUo5YXN1dkNGWFBsbjEwZFRBSXVxNDFxV1hkTkFhVW5iNlg5WldR?oc=5	fire	A

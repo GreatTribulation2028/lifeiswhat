@@ -1,11 +1,17 @@
-// 自殺 | 由 htnl_engine_v2.py 生成 | 共 5087 條
+// 自殺 | 由 htnl_engine_v2.py 生成 | 共 5093 條
 var DATA_SUICIDE = `
+2026-12-27	陸戰隊排長自縊 法院認定連長霸凌	https://news.ltn.com.tw/news/society/paper/1783829	上吊懸吊	A
+2026-12-27	男星遭兒子生母控告性侵！13年情史藏噩夢 女方控遭掐脖險輕生	https://tw.news.yahoo.com/%E7%94%B7%E6%98%9F%E9%81%AD%E5%85%92%E5%AD%90%E7%94%9F%E6%AF%8D%E6%8E%A7%E5%91%8A%E6%80%A7%E4%BE%B5-13%E5%B9%B4%E6%83%85%E5%8F%B2%E8%97%8F%E5%99%A9%E5%A4%A2-%E5%A5%B3%E6%96%B9%E6%8E%A7%E9%81%AD%E6%8E%90%E8%84%96%E9%9A%AA%E8%BC%95%E7%94%9F-010000528.html	其他方式	A
+2026-12-26	近年進軍台灣 成人片男星墜樓死亡！年僅38歲	https://www.ettoday.net/news/20261226/3295247.htm	跳樓墮樓	B
+2026-12-26	台積電難複製、更無法武力奪取！法國自媒體：中國攻台猶如經濟自殺	https://ec.ltn.com.tw/article/breakingnews/5684679	其他方式	B
+2026-12-26	台大醫輕生搶救3天不治！家屬悲痛現身相驗 死因結果出爐	http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b306f1414a244ca946ee96e7eb9f081&url=https%3a%2f%2fwww.knews.com.tw%2fnews%2f8D9BFFF3A44D36567B7650974B19A440&c=3925391055182234531&mkt=zh-hk	其他方式	A
 2026-12-26	Google AI植入車艙 運動模式、調整懸吊都能動口就完成	https://tw.news.yahoo.com/google-ai%E6%A4%8D%E5%85%A5%E8%BB%8A%E8%89%99-%E9%81%8B%E5%8B%95%E6%A8%A1%E5%BC%8F-%E8%AA%BF%E6%95%B4%E6%87%B8%E5%90%8A%E9%83%BD%E8%83%BD%E5%8B%95%E5%8F%A3%E5%B0%B1%E5%AE%8C%E6%88%90-014200097.html	上吊懸吊	A
 2026-12-25	珍惜生命｜新蒲崗工廈17歲女租戶疑仰藥殞命 警網上巡邏揭發惜太遲	https://hk.news.yahoo.com/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD-%E6%96%B0%E8%92%B2%E5%B4%97%E5%B7%A5%E5%BB%8817%E6%AD%B2%E5%A5%B3%E7%A7%9F%E6%88%B6%E7%96%91%E4%BB%B0%E8%97%A5%E6%AE%9E%E5%91%BD-%E8%AD%A6%E7%B6%B2%E4%B8%8A%E5%B7%A1%E9%82%8F%E6%8F%AD%E7%99%BC%E6%83%9C%E5%A4%AA%E9%81%B2-023342273.html	其他方式	B
 2026-12-25	快訊／聖誕節傳憾事！北市中山區驚傳墜樓 63歲婦頂樓墜落身亡	https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GMHdITVNhOWtfNmY4NXBwV000QlluNlBySG12NW8xQkpnR19fQmw2QTdOa25XOTFwdVRJTVZhVlE2QVpQTDFWQUFrR19QODA?oc=5	跳樓墮樓	B
 2026-12-25	快訊／北市中山區驚傳墜樓 63歲婦人頂樓落下當場慘死	https://www.ettoday.net/news/20261225/3294821.htm	跳樓墮樓	B
 2026-12-25	中大深圳畢業生疑遭職場霸凌墜樓亡 母校清空悼念品惹不滿	https://www.cna.com.tw/news/acn/202612250140.aspx	跳樓墮樓	B
 2026-12-25	中大深圳畢業生入職華為3個月墮樓亡 疑遭職場霸凌 校方清空「榮譽牆」惹議後致歉	https://news.mingpao.com/ins/%e5%85%a9%e5%b2%b8/article/20261225/s00004/1798179103207/%e4%b8%ad%e5%a4%a7%e6%b7%b1%e5%9c%b3%e7%95%a2%e6%a5%ad%e7%94%9f%e5%85%a5%e8%81%b7%e8%8f%af%e7%82%ba3%e5%80%8b%e6%9c%88%e5%a2%ae%e6%a8%93%e4%ba%a1-%e7%96%91%e9%81%ad%e8%81%b7%e5%a0%b4%e9%9c%b8%e5%87%8c-%e6%a0%a1%e6%96%b9%e6%b8%85%e7%a9%ba%e3%80%8c%e6%a6%ae%e8%ad%bd%e7%89%86%e3%80%8d%e6%83%b9%e8%ad%b0%e5%be%8c%e8%87%b4%e6%ad%89	跳樓墮樓	A
+2026-12-25	18歲內地少年浮屍屯門龍鼓灘未見遺書死因待查- 港聞	https://news.google.com/rss/articles/CBMiekFVX3lxTE9seDlFLVhZbVZpajhUakYxWVA1RHg3Wk1PMkRGR25wX18zbUc4TXlhZTl6cDFPa1ZDZlpzNTZjZ0k2T3pITDNZX2pnSkJZRFRHR0hmTDk0TzJ0NUtOcGZqUEtwV19fYjAxdWtOVlVUdm1HVThjMFlCZzR3?oc=5	其他方式	C
 2026-12-24	討論牆 | 彰化消防隊精英墜樓亡！31歲隊員「才剛復職」深夜傳噩耗 分隊同仁悲慟搶救仍不治	https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MdlI0d1I5STFOeWhSU2xJdzZmb3BqMEVXTER1a3BiRlJiYWlnUGIxWGxHRmhIQzJDdXI4UnFETl9Ba2xOeVdTTXctaVFnam9zLW94QkZaZWlxamZWRW1obW5XSm0?oc=5	跳樓墮樓	B
 2026-12-24	白田邨女子房間內上吊昏迷 父親揭發急召救護車送院	https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdHNZX3cxNUlHSU1BdmNZci1RWDlacC1CNV9ZTWcwMndNX2NudE1qNDRRbWFHY0tYLXA5Qkxxc1l6QkJjbkR1Z2pxNjZJMS1LSTNUVVJpbkR1VE9xY0QxLXpVTk5kR1FZQ1NYS0RPcGJuZTFGcmZKdnRMUE5QY1ZZbzNOWVVmYTNMMFk0?oc=5	上吊懸吊	A
 2026-12-24	珍惜生命｜白田邨41歲婦房間上吊昏迷 母揭發報警	https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vZGZJcEg2eW16amNIREQ4WUxsbTl0UUFzdlpCeXRiUG9qWTRabjBiSHVWeXNSdDFwYVV5YzYyX2hTZTNhVHAxRXktM3FoRElWWlE?oc=5	上吊懸吊	A
