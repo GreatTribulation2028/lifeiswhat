@@ -42,15 +42,43 @@
   .audio-bar button:active { transform: scale(.96); }
   .track-name { font-size: 12px; color: #cbbba3; flex: 1; min-width: 110px; text-align: center; }
   .tabs {
-    display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 18px;
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-bottom: 18px;
     position: sticky; top: 8px; z-index: 20;
-    background: rgba(20,16,13,.88); backdrop-filter: blur(10px);
-    padding: 6px; border-radius: 14px; border: 1px solid rgba(246,201,120,.2);
+    background: rgba(20,16,13,.92); backdrop-filter: blur(10px);
+    padding: 6px; border-radius: 14px; border: 1px solid rgba(246,201,120,.22);
   }
   .tab-btn {
-    padding: 10px 8px; border-radius: 10px; border: none;
-    background: transparent; color: #c9b9a3; font-size: 14px; font-weight: 600;
+    padding: 9px 4px; border-radius: 10px; border: none;
+    background: transparent; color: #c9b9a3; font-size: 12.5px; font-weight: 600;
   }
+  .stage-pills { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+  .pill {
+    padding: 6px 10px; border-radius: 99px; font-size: 12px; font-weight: 600;
+    background: rgba(246,201,120,.1); color: #d8c6aa; border: 1px solid rgba(246,201,120,.24);
+  }
+  .pill.active {
+    background: linear-gradient(135deg, rgba(246,201,120,.32), rgba(98,214,159,.24));
+    color: #fff3d9; border-color: rgba(246,201,120,.65);
+  }
+  .player-box {
+    background: rgba(30,23,18,.94); border: 1px solid rgba(246,201,120,.24);
+    border-radius: 18px; overflow: hidden; margin-bottom: 16px;
+  }
+  .player-ctrl { padding: 12px 14px; display: flex; flex-direction: column; gap: 9px; }
+  .player-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .player-row button {
+    background: rgba(246,201,120,.16); color: #f9d896; border: 1px solid rgba(246,201,120,.34);
+    border-radius: 10px; padding: 6px 11px; font-size: 12.5px; font-weight: 600;
+  }
+  .slider { width: 100%; accent-color: #f0b85c; height: 6px; cursor: pointer; }
+  .thumb-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .thumb-card {
+    background: rgba(30,23,18,.92); border: 1px solid rgba(246,201,120,.2);
+    border-radius: 14px; overflow: hidden; cursor: pointer;
+  }
+  .thumb-card.cur { border-color: #f6c978; box-shadow: 0 0 0 2px rgba(246,201,120,.35); }
+  .thumb-card img { width: 100%; display: block; aspect-ratio: 9/16; object-fit: cover; }
+  .thumb-cap { padding: 7px 9px; font-size: 12px; color: #e8d8be; text-align: center; }
   .tab-btn.active {
     background: linear-gradient(135deg, rgba(246,201,120,.26), rgba(98,214,159,.18));
     color: #fff2d6; border: 1px solid rgba(246,201,120,.4);
@@ -126,8 +154,10 @@
   </div>
 
   <nav class="tabs">
-    <button class="tab-btn active" id="tabH" onclick="switchTab('heroes')">🌿 8 位同行者故事</button>
-    <button class="tab-btn" id="tabS" onclick="switchTab('scenes')">🌅 世界重生畫卷 (4)</button>
+    <button class="tab-btn active" id="tabH" onclick="switchTab('heroes')">🌿 同行者(8)</button>
+    <button class="tab-btn" id="tab70" onclick="switchTab('stages70')">🌅 7階進化(70)</button>
+    <button class="tab-btn" id="tab30" onclick="switchTab('meadow30')">🌾 心靈草原(30)</button>
+    <button class="tab-btn" id="tabS" onclick="switchTab('scenes')">✨ 場景(4)</button>
   </nav>
 
   <section id="sec-heroes" class="section active">
@@ -277,6 +307,51 @@
       </div>
     </article>
   </section>
+
+  <section id="sec-stages70" class="section">
+    <div class="stage-pills" id="stagePills"></div>
+    <div class="player-box">
+      <div class="img-wrap" onclick="openZoom(curStageSrc(), curStageCap())">
+        <img id="s70MainImg" src="assets/gallery_100/stages/Stage01_01.webp" alt="7階段微漸變" loading="lazy">
+        <span class="zoom-hint">🔍 點圖全屏細賞</span>
+      </div>
+      <div class="player-ctrl">
+        <div class="player-row">
+          <strong id="s70Title" style="color:#f9d896;font-size:14px;">階段 I・灰燼邊境（第 1 / 10 步）</strong>
+          <button id="s70PlayBtn" onclick="togglePlay70()">▶ 自動播放</button>
+        </div>
+        <input type="range" min="1" max="10" value="1" class="slider" id="s70Range" oninput="setStep70(+this.value)">
+        <div class="player-row">
+          <button onclick="step70(-1)">◀ 上一步</button>
+          <span id="s70Desc" style="font-size:12px;color:#cbbba3;text-align:center;flex:1;">拖動滑桿或按自動播放，細看每一步微光變化</span>
+          <button onclick="step70(1)">下一步 ▶</button>
+        </div>
+      </div>
+    </div>
+    <div class="thumb-grid" id="s70Grid"></div>
+  </section>
+
+  <section id="sec-meadow30" class="section">
+    <div class="player-box">
+      <div class="img-wrap" onclick="openZoom(curMeadowSrc(), curMeadowCap())">
+        <img id="m30MainImg" src="assets/gallery_100/meadow/SoulMeadow_01.webp" alt="心靈草原變化" loading="lazy">
+        <span class="zoom-hint">🔍 點圖全屏細賞</span>
+      </div>
+      <div class="player-ctrl">
+        <div class="player-row">
+          <strong id="m30Title" style="color:#8be4b8;font-size:14px;">心靈草原・甦醒歷程（第 1 / 30 步）</strong>
+          <button id="m30PlayBtn" onclick="togglePlay30()">▶ 自動播放</button>
+        </div>
+        <input type="range" min="1" max="30" value="1" class="slider" id="m30Range" oninput="setStep30(+this.value)">
+        <div class="player-row">
+          <button onclick="step30(-1)">◀ 上一步</button>
+          <span style="font-size:12px;color:#cbbba3;text-align:center;flex:1;">從第一株嫩芽到繁花晨曦草原・30 步細緻變化</span>
+          <button onclick="step30(1)">下一步 ▶</button>
+        </div>
+      </div>
+    </div>
+    <div class="thumb-grid" id="m30Grid"></div>
+  </section>
 </div>
 
 <div class="lightbox" id="lb" onclick="closeZoom()">
@@ -329,11 +404,96 @@ function adjVol(d) {
   updateAudioUI();
 }
 function switchTab(which) {
-  document.getElementById('sec-heroes').classList.toggle('active', which === 'heroes');
-  document.getElementById('sec-scenes').classList.toggle('active', which === 'scenes');
-  document.getElementById('tabH').classList.toggle('active', which === 'heroes');
-  document.getElementById('tabS').classList.toggle('active', which === 'scenes');
+  const map = { heroes: ['sec-heroes','tabH'], stages70: ['sec-stages70','tab70'], meadow30: ['sec-meadow30','tab30'], scenes: ['sec-scenes','tabS'] };
+  Object.entries(map).forEach(([k, [sid, tid]]) => {
+    document.getElementById(sid).classList.toggle('active', k === which);
+    document.getElementById(tid).classList.toggle('active', k === which);
+  });
+  if (which === 'stages70' && !inited70) init70();
+  if (which === 'meadow30' && !inited30) init30();
   window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+const STAGES = [
+  ['01', 'I・灰燼邊境'], ['02', 'II・微光滲流'], ['03', 'III・藤蔓回聲'],
+  ['04', 'IV・溫室初醒'], ['05', 'V・林冠復燃'], ['06', 'VI・金曦交界'], ['07', 'VII・萬象曙光']
+];
+let curSt = 0, curStep70 = 1, timer70 = null, inited70 = false;
+let curStep30 = 1, timer30 = null, inited30 = false;
+const pad2 = n => String(n).padStart(2, '0');
+const curStageSrc = () => `assets/gallery_100/stages/Stage${STAGES[curSt][0]}_${pad2(curStep70)}.webp`;
+const curStageCap = () => `階段 ${STAGES[curSt][1]} — 第 ${curStep70} / 10 步`;
+const curMeadowSrc = () => `assets/gallery_100/meadow/SoulMeadow_${pad2(curStep30)}.webp`;
+const curMeadowCap = () => `心靈草原甦醒歷程 — 第 ${curStep30} / 30 步`;
+
+function init70() {
+  inited70 = true;
+  const pills = document.getElementById('stagePills');
+  pills.innerHTML = STAGES.map((s, i) => `<button class="pill ${i===0?'active':''}" id="pill-${i}" onclick="selectStage(${i})">${s[1]}</button>`).join('');
+  renderStage70();
+}
+function selectStage(i) {
+  curSt = i; curStep70 = 1;
+  STAGES.forEach((_, idx) => document.getElementById('pill-' + idx)?.classList.toggle('active', idx === i));
+  renderStage70();
+}
+function renderStage70() {
+  document.getElementById('s70MainImg').src = curStageSrc();
+  document.getElementById('s70Title').textContent = curStageCap();
+  document.getElementById('s70Range').value = curStep70;
+  const grid = document.getElementById('s70Grid');
+  grid.innerHTML = Array.from({length:10}, (_,k) => {
+    const n = k + 1;
+    const src = `assets/gallery_100/stages/Stage${STAGES[curSt][0]}_${pad2(n)}.webp`;
+    return `<div class="thumb-card ${n===curStep70?'cur':''}" onclick="setStep70(${n})"><img src="${src}" loading="lazy" alt="第${n}步"><div class="thumb-cap">${STAGES[curSt][1]}・第 ${n} 步</div></div>`;
+  }).join('');
+}
+function setStep70(n) {
+  curStep70 = Math.max(1, Math.min(10, n));
+  document.getElementById('s70MainImg').src = curStageSrc();
+  document.getElementById('s70Title').textContent = curStageCap();
+  document.getElementById('s70Range').value = curStep70;
+  document.querySelectorAll('#s70Grid .thumb-card').forEach((el, idx) => el.classList.toggle('cur', idx + 1 === curStep70));
+}
+function step70(d) {
+  let nxt = curStep70 + d;
+  if (nxt > 10) { if (curSt < 6) { selectStage(curSt + 1); return; } nxt = 1; }
+  if (nxt < 1) { if (curSt > 0) { curSt--; curStep70 = 10; STAGES.forEach((_, idx) => document.getElementById('pill-' + idx)?.classList.toggle('active', idx === curSt)); renderStage70(); return; } nxt = 10; }
+  setStep70(nxt);
+}
+function togglePlay70() {
+  if (timer70) { clearInterval(timer70); timer70 = null; document.getElementById('s70PlayBtn').textContent = '▶ 自動播放'; return; }
+  document.getElementById('s70PlayBtn').textContent = '⏸ 暫停播放';
+  timer70 = setInterval(() => step70(1), 1600);
+}
+
+function init30() {
+  inited30 = true;
+  const grid = document.getElementById('m30Grid');
+  grid.innerHTML = Array.from({length:30}, (_,k) => {
+    const n = k + 1;
+    const src = `assets/gallery_100/meadow/SoulMeadow_${pad2(n)}.webp`;
+    return `<div class="thumb-card ${n===1?'cur':''}" onclick="setStep30(${n})"><img src="${src}" loading="lazy" alt="草原第${n}步"><div class="thumb-cap">心靈草原・第 ${n} / 30 步</div></div>`;
+  }).join('');
+  setStep30(1);
+}
+function setStep30(n) {
+  curStep30 = Math.max(1, Math.min(30, n));
+  document.getElementById('m30MainImg').src = curMeadowSrc();
+  document.getElementById('m30Title').textContent = curMeadowCap();
+  document.getElementById('m30Range').value = curStep30;
+  document.querySelectorAll('#m30Grid .thumb-card').forEach((el, idx) => el.classList.toggle('cur', idx + 1 === curStep30));
+}
+function step30(d) {
+  let nxt = curStep30 + d;
+  if (nxt > 30) nxt = 1;
+  if (nxt < 1) nxt = 30;
+  setStep30(nxt);
+}
+function togglePlay30() {
+  if (timer30) { clearInterval(timer30); timer30 = null; document.getElementById('m30PlayBtn').textContent = '▶ 自動播放'; return; }
+  document.getElementById('m30PlayBtn').textContent = '⏸ 暫停播放';
+  timer30 = setInterval(() => step30(1), 1400);
 }
 function openZoom(src, cap) {
   document.getElementById('lbImg').src = src;
