@@ -141,7 +141,7 @@ table{width:100%;border-collapse:collapse;font-size:16px}th,td{padding:12px 8px;
 /* v5 premium art */
 .wrap{max-width:560px;padding:0 14px 118px}
 .hero{min-height:600px;border-radius:0 0 38px 38px;margin:0 -14px;border:0;border-bottom:1px solid rgba(255,210,140,.45)}
-.hero img{object-position:center 30%}
+.hero img{object-position:50% 8%}
 .hero .shade{background:linear-gradient(180deg,rgba(3,8,20,.55),transparent 30%,transparent 52%,rgba(3,8,20,.92) 96%),linear-gradient(90deg,rgba(3,8,20,.45),transparent 60%)}
 .hero-in{min-height:340px;padding:30px 24px 24px}
 h1{font-size:64px;color:#fff;background:linear-gradient(180deg,#ffffff,#ffe9c4 55%,#ffb45e);-webkit-background-clip:text;background-clip:text}
@@ -744,13 +744,13 @@ body.inPlay24 #miniBattle,body.v26-not-home #miniBattle{display:none!important}
 .v26-tier{padding:5px 2px;border-radius:8px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)}
 
 /* 8) 8 英雄統一畫功・3 動作態・升級縮圖・共享共鳴表 */
-.charcard img.v26-hero-img{width:100%;height:100%;object-fit:cover;object-position:top center;border-radius:12px;display:block}
+.charcard img.v26-hero-img{width:100%;height:100%;object-fit:cover;object-position:50% 8%;border-radius:12px;display:block}
 .v26-pose-0{filter:brightness(1) saturate(1.04)}
 .v26-pose-1{filter:brightness(1.12) contrast(1.06) drop-shadow(0 0 10px rgba(56,226,213,.65))}
 .v26-pose-2{filter:brightness(1.18) saturate(1.18) drop-shadow(0 0 14px rgba(248,201,103,.85))}
 .v26-hero-panel{display:grid;grid-template-columns:88px 1fr;gap:10px;align-items:center;padding:10px;border-radius:16px;background:rgba(8,20,42,.9);border:1px solid var(--v26-bd);margin:8px 0}
 .v26-hero-thumb{width:88px;height:112px;border-radius:12px;overflow:hidden;border:2px solid var(--v26-gold);background:#09152a}
-.v26-hero-thumb img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.v26-hero-thumb img{width:100%;height:100%;object-fit:cover;object-position:50% 8%}
 .v26-res-table{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}
 .v26-res-table td,.v26-res-table th{padding:5px 6px;border-bottom:1px solid rgba(255,255,255,.1);text-align:left;font-variant-numeric:tabular-nums}
 .v26-res-table th{color:var(--v26-sub);font-weight:600}
@@ -760,7 +760,7 @@ body.inPlay24 #miniBattle,body.v26-not-home #miniBattle{display:none!important}
 .v26-eq-slot{background:rgba(12,28,54,.92);border:1px solid rgba(248,201,103,.32);border-radius:14px;padding:8px 6px;text-align:center;font-size:12px;line-height:1.35}
 .v26-eq-slot .ic{font-size:20px;display:block;margin-bottom:2px}
 .v26-eq-hero{width:122px;height:158px;border-radius:16px;overflow:hidden;border:2px solid var(--v26-gold);margin:0 auto;box-shadow:0 0 20px rgba(248,201,103,.25)}
-.v26-eq-hero img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.v26-eq-hero img{width:100%;height:100%;object-fit:cover;object-position:50% 8%}
 
 /* 10) 19 粒醒目左選、射擊準星、切水果、多層疊牌 5 格倉、Raven IQ */
 .v26-bead-sel{background:linear-gradient(135deg,#fde047,#f59e0b)!important;border:3px solid #fff!important;
@@ -4495,16 +4495,16 @@ body.inPlay24 #miniBattle{display:none!important}
  const sb = $('startBtn');
  if(sb) sb.textContent = '今日啟航';
 
- /* ---- V26-21..24: Unified 8 Heroes + 3 Action States + Cross-Hero Resonance ---- */
+ /* ---- V26-21..24: Unified 8 Heroes (Official 2026-12-27 Locked Names + Shared ../dawn2/img/ Portraits) ---- */
  const HERO_ROSTER_V26 = [
-  { name:'斷星裁決者・伊嵐', sex:'女', job:'星刃裁決', weapon:'斷星刃', fx:'⚔️', fxName:'斷星裂界', skill:'斷星裂界', desc:'於高塔失位後重鑄秩序，專精爆發破盾。', bonus:'暴擊+10%', atk:19, def:12, spd:12, crit:14, hp:135 },
-  { name:'潮痕織夢師・瑟芙', sex:'女', job:'潮汐織夢', weapon:'潮汐弦輪', fx:'🌊', fxName:'潮汐弦輪', skill:'潮汐弦輪', desc:'以靜水護盾溫柔承接衝擊，專精續航防禦。', bonus:'防禦+18%', atk:16, def:16, spd:11, crit:11, hp:155 },
-  { name:'衡金守藏者・羅恩', sex:'男', job:'衡金守藏', weapon:'衡金雙刃', fx:'💎', fxName:'衡金反擊', skill:'衡金雙刃', desc:'於財務低谷止損反擊，專精鑽石加成。', bonus:'鑽石+15%', atk:18, def:13, spd:14, crit:15, hp:130 },
-  { name:'靜鐘觀星者・艾妲', sex:'女', job:'靜鐘觀星', weapon:'無聲星盤', fx:'✨', fxName:'星盤流光', skill:'無聲星盤', desc:'從容掌控節奏，長者與專注訓練最佳拍檔。', bonus:'經驗+18%', atk:17, def:13, spd:13, crit:12, hp:145 },
-  { name:'棲光養護者・恩雅', sex:'女', job:'棲光養護', weapon:'心火容器', fx:'🔥', fxName:'心火護盾', skill:'心火容器', desc:'守護長期透支的心力，溢出護盾轉化傷害。', bonus:'血量+22%', atk:16, def:15, spd:11, crit:10, hp:175 },
-  { name:'定界破局者・祁洛', sex:'男', job:'定界破局', weapon:'零點羅盤', fx:'🧭', fxName:'零點穿透', skill:'零點羅盤', desc:'迷惘中鎖定核心，穿透敵陣快速破局。', bonus:'攻速+18%', atk:20, def:10, spd:18, crit:18, hp:125 },
-  { name:'廢墟拾光者・拾七', sex:'女', job:'廢墟拾光', weapon:'黃金拾光杖', fx:'🌟', fxName:'金色回收風暴', skill:'金色回收風暴', desc:'於欠薪破產廢墟中拾回希望，前弱後強財富倍增。', bonus:'後段鑽石+25%', atk:15, def:12, spd:14, crit:14, hp:140, img: ASSETS.hero7 },
-  { name:'重光行者・晏川', sex:'男', job:'重光行者', weapon:'破暗燈槍', fx:'🌅', fxName:'破暗重光', skill:'破暗燈槍', desc:'走出人生低谷與冤屈，逆境蓄勢照亮前路。', bonus:'逆境全能+20%', atk:21, def:14, spd:14, crit:16, hp:155, img: ASSETS.hero8 }
+  { name:'林曦・心靈建築師', sex:'女', job:'心靈建築師', weapon:'暖金繪圖尺', fx:'🏛️', fxName:'磐石之基', skill:'磐石之基', desc:'今日砌唔到一堵牆唔緊要，我哋放好呢一塊磚就夠。坐低抖下，風吹唔入嚟。', bonus:'淨化+12%・安慰+25%', atk:19, def:12, spd:12, crit:14, hp:135, img:'../dawn2/img/hero_H01.webp' },
+  { name:'瑟芙・靈魂樂師', sex:'女', job:'靈魂樂師', weapon:'古樸木豎琴', fx:'🪈', fxName:'靜水安息', skill:'靜水安息', desc:'凌晨三點未瞓得著？唔使逼自己即刻好返，聽完呢十秒琴聲，我陪你等天光。', bonus:'防禦+18%・離線+15%', atk:16, def:16, spd:11, crit:11, hp:155, img:'../dawn2/img/hero_H02.webp' },
+  { name:'羅恩・生命守望者', sex:'男', job:'生命守望者', weapon:'守望古銅盾', fx:'🛡️', fxName:'谷中守望', skill:'谷中守望', desc:'辛苦你頂咗咁耐。今日唔使你一個人硬撐，呢段路我企前面，你行後面抖啖氣。', bonus:'鑽石+15%・抗性+15%', atk:18, def:13, spd:14, crit:15, hp:130, img:'../dawn2/img/hero_H03.webp' },
+  { name:'艾妲・大賢者婆婆', sex:'女', job:'大賢者婆婆', weapon:'古羊皮古卷', fx:'📜', fxName:'古卷微言', skill:'古卷微言', desc:'返嚟啦？飲啖熱茶先，唔使急住講自己做得唔夠好。你今日肯行入嚟，已經好叻。', bonus:'經驗+20%・暖心紅包', atk:17, def:13, spd:13, crit:12, hp:145, img:'../dawn2/img/hero_H04.webp' },
+  { name:'恩雅・光之沒藥師', sex:'女', job:'光之沒藥師', weapon:'金沒藥琉璃盞', fx:'🌿', fxName:'沒藥裹傷', skill:'沒藥裹傷', desc:'呢啲冇人睇見嘅內傷最痛，我幫你敷少少暖沒藥膏，今日唔好再責怪自己喇。', bonus:'血量+22%・農場+25%', atk:16, def:15, spd:11, crit:10, hp:175, img:'../dawn2/img/hero_H05.webp' },
+  { name:'祁洛・心之護航員', sex:'男', job:'心之護航員', weapon:'復古引航羅盤', fx:'🧭', fxName:'破霧引航', skill:'破霧引航', desc:'個腦太亂唔知點算？唔緊要，我同你一齊刪走晒啲雜音，今日淨係做眼前呢一件細事。', bonus:'攻速+18%・暴擊+15%', atk:20, def:10, spd:18, crit:18, hp:125, img:'../dawn2/img/hero_H06.webp' },
+  { name:'阿拾・廢墟聚光者', sex:'男', job:'廢墟聚光者', weapon:'翡翠古銅提燈', fx:'🏮', fxName:'聚沙成光', skill:'聚沙成光', desc:'我以前都覺得自己乜都冇，但原來每日執起一粒微光，半年之後回頭望，已經係一片星海。', bonus:'全遊戲掉鑽+20%', atk:15, def:12, spd:14, crit:14, hp:140, img:'../dawn2/img/hero_H07.webp' },
+  { name:'晏川・破碎重生者', sex:'男', job:'破碎重生者', weapon:'破曉長燈杖', fx:'🔥', fxName:'灰燼重燃', skill:'灰燼重燃', desc:'唔好同自己講太遲。我由比呢度更黑嘅地方爬返出嚟，你今日肯伸手，就一定仲有得救。', bonus:'Boss傷+20%・重生祝福', atk:21, def:14, spd:14, crit:16, hp:155, img:'../dawn2/img/hero_H08.webp' }
  ];
  while(CHARS.length < 8) CHARS.push({ name:'', sex:'男', job:'', weapon:'', fx:'✨', fxName:'', atk:12, def:8, spd:10, crit:10, hp:120 });
  HERO_ROSTER_V26.forEach((h, i) => { Object.assign(CHARS[i], h); });
@@ -6022,16 +6022,31 @@ body.inPlay24 #miniBattle{display:none!important}
   });
  })();
 
- /* 4) 180ms Visceral Hit-Feel Battle Arena with REAL 2027 Boss Sprites (ZERO 1960s Emoji Monsters!) */
- const BOSSES_27 = [
-  { name:'虛空數據幽影', img: A27.boss1, cls:'' },
-  { name:'星塵機械魔龍', img: A27.boss2, cls:'' },
-  { name:'赤金虛空領主', img: A27.boss1, cls:'v27-boss-v2' },
-  { name:'翡翠星穹古龍', img: A27.boss2, cls:'v27-boss-v3' }
+ /* 4) 180ms Visceral Hit-Feel Battle Arena with Shared ../dawn2/img/ Tiered Bosses (T1 1-20 Pure Non-Humanoid!) */
+ const BOSSES_T1 = [
+  { name:'焦灰蟲群', img:'../dawn2/img/boss_t1_01.webp', cls:'' },
+  { name:'鏽蝕荊棘團', img:'../dawn2/img/boss_t1_02.webp', cls:'' },
+  { name:'暗霧碎石塊', img:'../dawn2/img/boss_t1_03.webp', cls:'' },
+  { name:'焦油淤泥怪', img:'../dawn2/img/boss_t1_04.webp', cls:'' },
+  { name:'破損舊機骸', img:'../dawn2/img/boss_t1_05.webp', cls:'' }
  ];
+ const BOSSES_T2 = [
+  { name:'焦銅鏽龍', img:'../dawn2/img/boss_t2_01.webp', cls:'' },
+  { name:'廢墟石巨像', img:'../dawn2/img/boss_t2_02.webp', cls:'' },
+  { name:'晦暗鐘塔獸', img:'../dawn2/img/boss_t2_03.webp', cls:'' },
+  { name:'焦土沙蠍機甲', img:'../dawn2/img/boss_t2_04.webp', cls:'' }
+ ];
+ const BOSSES_T3 = [
+  { name:'晦暗執政殘影', img:'../dawn2/img/boss_t3_01.webp', cls:'' },
+  { name:'焦土守門執政者', img:'../dawn2/img/boss_t3_02.webp', cls:'' },
+  { name:'虛無高塔主宰', img:'../dawn2/img/boss_t3_03.webp', cls:'' }
+ ];
+ function getBossPoolV1(st){ return st <= 20 ? BOSSES_T1 : (st <= 50 ? BOSSES_T2 : BOSSES_T3); }
  gBattle13 = function(){
   let kills = 0, stay = 0, mi = 0, stage = stageOf('曙光打怪');
+  const pool0 = getBossPoolV1(stage);
   let maxhp = 90 + stage * 48, hp = maxhp, hitstopUntil = 0;
+  let v1AutoOn = (typeof U.v1AutoOn === 'boolean') ? U.v1AutoOn : true;
   const st = charStats(), c = CHARS[V.char || 0];
   const pl = $('play');
   pl.innerHTML = `
@@ -6040,26 +6055,29 @@ body.inPlay24 #miniBattle{display:none!important}
      <span>⚔️ <b>${c.name}</b>（攻 ${st.atk}）</span>
      <span id="v27BatDia" style="color:#f8c967;font-weight:900;font-variant-numeric:tabular-nums">💎 ${rpg.diamonds.toLocaleString()}</span>
     </div>
-    <div class="v27-arena" id="v27Arena">
+    <div class="v27-arena" id="v27Arena" style="background:url('../dawn2/img/bg_battle_${((stage-1)%5)+1}.webp') center/cover no-repeat;touch-action:none">
      <canvas id="v27FxCanvas"></canvas>
-     <div class="v27-boss-wrap" id="v27BossHit">
-      <img id="v27BossImg" class="v27-boss-img ${BOSSES_27[0].cls}" src="${BOSSES_27[0].img}" alt="${BOSSES_27[0].name}">
+     <div class="v27-boss-wrap" id="v27BossHit" style="touch-action:none">
+      <img id="v27BossImg" class="v27-boss-img ${pool0[0].cls}" style="object-fit:contain;object-position:center bottom" src="${pool0[0].img}" alt="${pool0[0].name}">
      </div>
      <div style="text-align:center;margin-top:8px">
-      <div style="font-size:15px;font-weight:900;color:#fff" id="v27BossNm">${BOSSES_27[0].name} Lv.${stage}</div>
+      <div style="font-size:15px;font-weight:900;color:#fff;text-shadow:0 1px 4px #000" id="v27BossNm">${pool0[0].name} Lv.${stage}</div>
       <div class="v27-hpbar"><div id="v27HpTrail" style="width:100%"></div><div id="v27HpFill" style="width:100%"></div></div>
       <div style="font-size:12px;color:#fca5a5;font-variant-numeric:tabular-nums" id="v27BossHp">${hp} / ${maxhp}</div>
      </div>
     </div>
     <div style="font-size:12px;color:#a7c0df;margin:6px 0" id="v27BatMeta">擊殺 ${kills}/5｜停留 ${stay}s｜累計擊殺 ${rpg.kills||0}（無限階段大獎）</div>
-    <button type="button" class="v26-btn gold" id="v27HitBtn" style="width:100%;font-size:17px;letter-spacing:1px">⚡ 斬擊怪獸（直接點怪獸亦可！）</button>
+    <div class="v26-grid2">
+     <button type="button" class="v26-btn gold" id="v27HitBtn" style="font-size:15px;touch-action:none;user-select:none;-webkit-user-select:none" oncontextmenu="return false">⚡ 按住連發斬擊</button>
+     <button type="button" class="v26-btn ${v1AutoOn?'teal':'ghost'}" id="v27ToggleAuto" style="font-size:14px">${v1AutoOn?'⚡ 自動連發：開':'⏸ 自動連發：關'}</button>
+    </div>
     <div class="v26-grid2" style="margin-top:8px">
      <button type="button" class="v26-btn disabled" id="v27NextBat">⏭ 下一關（需 5 隻或 15 秒）</button>
      <button type="button" class="v26-btn teal" onclick="show('save')">🎁 獎勵・存檔</button>
     </div>
     <div class="v26-grid2" style="margin-top:8px">
-     <button type="button" class="v26-btn ghost" id="v27BuyAuto" style="font-size:12px">⚡ 自動連擊 Lv.${U.autoClickLv}｜${150*(U.autoClickLv+1)}鑽</button>
-     <button type="button" class="v26-btn ghost" id="v27BuyHold" style="font-size:12px">${U.holdClickUnlocked?'✅ 按住連打已開':'👆 按住連打｜200鑽'}</button>
+     <button type="button" class="v26-btn ghost" id="v27BuyAuto" style="font-size:12px">⚡ 提速 Lv.${U.autoClickLv}｜${150*(U.autoClickLv+1)}鑽</button>
+     <button type="button" class="v26-btn ghost" id="v27BuyHold" style="font-size:12px">✅ 按住連打免費開啟</button>
     </div>
    </div>`;
 
@@ -6147,8 +6165,9 @@ body.inPlay24 #miniBattle{display:none!important}
     const eGain = Math.round((14 + stage * 3) * (1 + equipPct(0) / 100));
     rpg.diamonds += dGain; gainExp(eGain); saveRpg();
     if(CORE.checkKillMilestones) CORE.checkKillMilestones();
-    mi = (mi + 1) % BOSSES_27.length;
-    const nb = BOSSES_27[mi];
+    const poolNow = getBossPoolV1(stage);
+    mi = (mi + 1) % poolNow.length;
+    const nb = poolNow[mi];
     maxhp = 90 + stage * 48 + kills * 14; hp = maxhp;
     if(bi){ bi.src = nb.img; bi.alt = nb.name; bi.className = 'v27-boss-img ' + nb.cls; }
     if($('v27BossNm')) $('v27BossNm').textContent = `${nb.name} Lv.${stage}`;
@@ -6156,11 +6175,24 @@ body.inPlay24 #miniBattle{display:none!important}
    }
    paintBat();
   }
-  $('v27HitBtn').onclick = doHit;
-  $('v27BossHit').onclick = doHit;
   let holdInt = null;
-  $('v27HitBtn').onpointerdown = () => { if(U.holdClickUnlocked) holdInt = setInterval(doHit, 165); };
-  $('v27HitBtn').onpointerup = $('v27HitBtn').onpointerleave = () => clearInterval(holdInt);
+  const startHoldV1 = (e) => { if(e && e.preventDefault) e.preventDefault(); doHit(); clearInterval(holdInt); holdInt = setInterval(doHit, 155); };
+  const stopHoldV1 = () => { if(holdInt){ clearInterval(holdInt); holdInt = null; } };
+  $('v27HitBtn').onpointerdown = startHoldV1;
+  $('v27BossHit').onpointerdown = startHoldV1;
+  $('v27HitBtn').onpointerup = $('v27HitBtn').onpointerleave = $('v27HitBtn').onpointercancel = stopHoldV1;
+  $('v27BossHit').onpointerup = $('v27BossHit').onpointerleave = $('v27BossHit').onpointercancel = stopHoldV1;
+  let autoT = null;
+  function syncV1Auto(){
+   if(autoT){ clearInterval(autoT); autoT = null; }
+   const tb = $('v27ToggleAuto');
+   if(tb){ tb.textContent = v1AutoOn ? '⚡ 自動連發：開' : '⏸ 自動連發：關'; tb.className = 'v26-btn ' + (v1AutoOn ? 'teal' : 'ghost'); }
+   if(v1AutoOn){
+    autoT = setInterval(() => { if(!$('v27HitBtn')){ clearInterval(autoT); return; } doHit(); }, Math.max(200, 480 - U.autoClickLv * 60));
+    timers.push(autoT);
+   }
+  }
+  $('v27ToggleAuto').onclick = () => { v1AutoOn = !v1AutoOn; U.v1AutoOn = v1AutoOn; syncV1Auto(); toast13(v1AutoOn ? '⚡ 自動連發已開啟' : '⏸ 自動連發已暫停'); };
   $('v27NextBat').onclick = () => {
    if(kills < 5 && stay < 15){ toast13('打滿 5 隻或逗留 15 秒即可按下一關！'); return; }
    W.stages['曙光打怪'] = stage + 1; U.greenCycles++; saveRpg(); v26Chime('jackpot');
@@ -6169,19 +6201,12 @@ body.inPlay24 #miniBattle{display:none!important}
   $('v27BuyAuto').onclick = () => {
    const c2 = 150 * (U.autoClickLv + 1);
    if(rpg.diamonds < c2){ toast13('💎 唔夠 ' + c2 + ' 鑽'); return; }
-   rpg.diamonds -= c2; U.autoClickLv++; saveRpg(); toast13(`⚡ 自動連擊升至 Lv.${U.autoClickLv}`); gBattle13();
+   rpg.diamonds -= c2; U.autoClickLv++; v1AutoOn = true; U.v1AutoOn = true; saveRpg(); toast13(`⚡ 自動連發提速至 Lv.${U.autoClickLv}`); gBattle13();
   };
-  $('v27BuyHold').onclick = () => {
-   if(U.holdClickUnlocked) return;
-   if(rpg.diamonds < 200){ toast13('💎 唔夠 200 鑽'); return; }
-   rpg.diamonds -= 200; U.holdClickUnlocked = true; saveRpg(); toast13('👆 按住連打已解鎖！'); gBattle13();
-  };
+  $('v27BuyHold').onclick = () => { U.holdClickUnlocked = true; toast13('✅ 按住連打已免費開啟，直接按住斬擊掣即可！'); };
   const secT = setInterval(() => { if(!$('v27HitBtn')){ clearInterval(secT); return; } stay++; paintBat(); }, 1000);
   timers.push(secT);
-  if(U.autoClickLv > 0){
-   const autoT = setInterval(() => { if(!$('v27HitBtn')){ clearInterval(autoT); return; } doHit(); }, Math.max(240, 1150 - U.autoClickLv * 140));
-   timers.push(autoT);
-  }
+  syncV1Auto();
   say('打怪・升級・減壓｜打滿 5 隻或逗留 15 秒即可按下一關，唔按會一直打落去。');
  };
  /* Rebind Battle in GAMES array */
