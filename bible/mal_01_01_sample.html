@@ -256,12 +256,115 @@ p.yr-method {margin:0.3em 0 0.7em;}
 .il-e{font-size:.78em;opacity:.75;line-height:1.25;margin-top:.08em;}
 .il-run{margin:.15em 0 .7em;line-height:1.95;}
 .dict-restore .en-src{display:block;font-size:.92em;opacity:.82;margin:.1em 0 .15em;padding-left:.2em;}
+
+/* ===== 2026-12-27 Post 10-Point Upgrade CSS ===== */
+#stickyTopNav{
+  position:sticky;top:0;z-index:120;
+  background:var(--bg);color:var(--ink);
+  border-bottom:1px solid rgba(128,128,128,.32);
+  padding:7px 10px;
+}
+#stickyTopNav .srow{
+  max-width:1000px;margin:0 auto;
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;
+}
+#stickyTopNav .sgrp{display:flex;flex-wrap:wrap;align-items:center;gap:6px;}
+#stickyTopNav a,#stickyTopNav button{
+  font:inherit;font-size:13px;padding:4px 10px;border-radius:7px;
+  border:1px solid rgba(128,128,128,.45);background:transparent;color:inherit;
+  text-decoration:none;cursor:pointer;line-height:1.4;
+}
+#stickyTopNav .stitle{font-weight:700;font-size:14px;padding:0 4px;}
+
+/* Sticky summary sits cleanly below stickyTopNav */
+.ntx details.ntfold[open]>summary,
+.ntx details.fold[open]>summary{
+  position:sticky;top:44px;z-index:20;
+  background:var(--bg,#efe9dd);
+  border-bottom:1px solid rgba(128,128,128,.28);
+}
+.ntx details.ntfold[open]>summary::after{content:"";}
+
+/* Small copy & fold buttons inside toggles and gcards */
+.mini-cp,.mini-fold{
+  font:inherit;font-size:12px;line-height:1.3;
+  padding:2px 8px;border-radius:6px;margin-left:8px;
+  border:1px solid rgba(128,128,128,.45);
+  background:rgba(128,128,128,.12);color:var(--ink);
+  cursor:pointer;vertical-align:middle;
+}
+.mini-cp:hover,.mini-fold:hover{background:rgba(128,128,128,.24);}
+.toggle-foot{
+  display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;
+  margin-top:12px;padding-top:10px;
+  border-top:1px dashed rgba(128,128,128,.32);
+}
+.gcard-h{justify-content:space-between;}
+.gcard-hl{display:flex;align-items:baseline;gap:.55em;flex-wrap:wrap;}
+
+/* Bulletized orig-zh & dict readability */
+.orig-zh-list{margin:.4em 0 .8em;padding-left:1.35em;line-height:1.75;}
+.orig-zh-list li{margin:.2em 0;}
+.dict-h{margin:.75em 0 .25em;font-weight:700;color:var(--ink);}
+.dict-b{margin:.22em 0 .22em .6em;line-height:1.75;}
+.ntx .dict-line{margin:.2em 0;line-height:1.75;}
+.sem-ul{margin:.35em 0 .75em;padding-left:1.35em;}
+.sem-ul li{margin:.35em 0;line-height:1.85;}
+.sem-h{font-weight:700;margin:.9em 0 .3em;color:var(--ink);font-size:1.03em;}
+.sem-h:first-child{margin-top:.1em;}
+
+/* Enlarged Download Button with Light White-Gray Background */
+#dlAll,#dlAllBar.dl-big{
+  display:inline-block;
+  font-size:16px !important;
+  font-weight:700 !important;
+  padding:12px 22px !important;
+  border-radius:10px !important;
+  background:#f2f2f0 !important;
+  color:#1f1f1f !important;
+  border:1.5px solid #bcbcb8 !important;
+  text-decoration:none !important;
+  box-shadow:0 2px 6px rgba(0,0,0,.08);
+}
+#dlAll:hover{background:#e7e7e4 !important;}
+
+/* Full-featured Right-Side Floating Panel (solid bg, ZERO backdrop-filter) */
+#fabpanel{
+  width:min(82vw, 268px);
+  max-height:76vh;
+  overflow-y:auto;
+  right:66px;bottom:24px;
+  gap:8px;padding:12px 13px;
+}
+#fabpanel .fsec{
+  font-size:11.5px;opacity:.72;margin-top:3px;
+  border-top:1px solid #3c3833;padding-top:6px;text-align:left;
+}
+#fabpanel .fsec:first-child{border-top:none;padding-top:0;margin-top:0;}
+#fabpanel .frow{justify-content:space-between;flex-wrap:wrap;}
+#fabpanel .fbtn{flex:1 1 auto;padding:6px 8px;font-size:13px;}
+#fabpanel .fbtn.on{outline:2px solid #e8d9a0;font-weight:700;}
+
 </style>
 <style>
 details.fold:has(details.ntfold),details.ntfold{position:relative}details.fold:has(details.ntfold)>summary,details.ntfold>summary{padding-right:70px!important}.copy-toggle{position:absolute;right:6px;top:6px;z-index:4;border:1px solid #7776;border-radius:6px;background:var(--bg);color:var(--ink);font:11px/1.2 sans-serif;padding:5px 7px;cursor:pointer}.copied{background:#385b42!important;color:#fff!important}.mini-copy{float:right;margin-left:7px;padding:2px 5px;font:11px/1.4 sans-serif;border:1px solid #7776;border-radius:5px;background:var(--bg);color:var(--ink);cursor:pointer}
 </style>
 </head>
 <body>
+<nav id="stickyTopNav" aria-label="置頂導覽列">
+  <div class="srow">
+    <div class="sgrp">
+      <a href="index.html">🏠 首頁目錄</a>
+      <a href="index.html" title="本節為本卷首節">‹ 上一節</a>
+      <span class="stitle">瑪拉基書 1:1</span>
+      <a href="index.html" title="待續上線">下一節 ›</a>
+    </div>
+    <div class="sgrp">
+      <button type="button" onclick="setAllToggles(true)">▾ 全展</button>
+      <button type="button" onclick="setAllToggles(false)">▸ 全摺</button>
+    </div>
+  </div>
+</nav>
 <div id="bar">
 <div class="row" id="audioRow">
 <button class="pri" id="pb">▶ 播放伴讀</button>
@@ -272,8 +375,11 @@ details.fold:has(details.ntfold),details.ntfold{position:relative}details.fold:h
   <button class="vb" data-voice="hk_child" disabled title="錄製中">小朋友（待錄）</button>
   <button class="vb" data-voice="hk_elder" disabled title="錄製中">長者（待錄）</button>
 </span>
+</div>
+<div class="row" id="audioRow2">
+<span class="lbl">音量</span><input id="vr" max="1" min="0" step="0.05" type="range" value="0.9"/><b id="vlv">90%</b>
 <span class="lbl">語速</span><input id="sr" max="1.5" min="0.75" step="0.05" type="range" value="1.0"/><b id="spv">1.00×</b>
-<span id="meta">0:00 / 0:00</span>
+<span id="meta">0:00 / 3:39</span>
 </div>
 <audio id="aud" preload="metadata" src="audio/ep01_psalm13_hk_f.mp3"></audio>
 <div class="row">
@@ -331,7 +437,7 @@ details.fold:has(details.ntfold),details.ntfold{position:relative}details.fold:h
 瑪拉基傳的。</blockquote>
 <details class="fold" open><summary>詞表（含形態標記）</summary><div class="foldbody">
 <p class="orig-gr">מַשָּׂ֥א דְבַר ־ יְהוָ֖ה אֶל ־ יִשְׂרָאֵ֑ל בְּ/יַ֖ד מַלְאָכִֽי ׃</p>
-<p class="orig-zh">I. 利慕伊勒王的國度；II. 重擔、負擔、貢物；III. 默示、神諭；話語、事情；雅威，尊稱「上主」；對、向、往；以色列；手、邊、力量、權勢；瑪拉基</p>
+<ul class="orig-zh-list"><li>I. 利慕伊勒王的國度</li><li>II. 重擔、負擔、貢物</li><li>III. 默示、神諭</li><li>話語、事情</li><li>雅威，尊稱「上主」</li><li>對、向、往</li><li>以色列</li><li>手、邊、力量、權勢</li><li>瑪拉基</li></ul>
 <div class="il-wrap">
 <div class="il">
 <span class="ilw"><a class="il-g snlink" href="#H04853">מַשָּׂ֥א</a><span class="il-t">ma.Sa'</span><span class="il-z">I. 利慕伊勒王的國度；II. 重擔、負擔、貢物；III. 默示、神諭</span><span class="il-e">[the] oracle of</span></span>
@@ -348,39 +454,66 @@ details.fold:has(details.ntfold),details.ntfold{position:relative}details.fold:h
 <h3>1️⃣ 雅威的話臨到以色列｜מַשָּׂא דְבַר־ יְהוָה אֶל־ יִשְׂרָאֵל</h3>
 <blockquote>מַשָּׂא דְבַר־ יְהוָה אֶל־ יִשְׂרָאֵל</blockquote>
 <ul>
-<li><strong>מַשָּׂא</strong>（重擔、默示、神諭，<a class="snlink" href="#H04853"><code class="sn">H04853</code></a>）：名詞・陽性・單數・附屬形。原意指肩頭上沉甸甸的擔子，用於先知宣講時，代表莊嚴、不容輕忽的審判與託付。</li>
-<li><strong>דְבַר־</strong>（話語、事情、諭令，<a class="snlink" href="#H01697"><code class="sn">H01697</code></a>）：名詞・陽性・單數・附屬形。緊接在重擔之後，點明先知所背負的不是個人情緒，而是雅威親自發出的話。</li>
+<li><strong>מַשָּׂא</strong>（重擔、默示、神諭，<a class="snlink" href="#H04853"><code class="sn">H04853</code></a>）：名詞・陽性・單數・附屬形。原意指肩頭上沉甸甸的擔子；用於先知宣講時，代表莊嚴、不容輕忽的審判與託付。</li>
+<li><strong>דְבַר־</strong>（話語、事情、諭令，<a class="snlink" href="#H01697"><code class="sn">H01697</code></a>）：名詞・陽性・單數・附屬形。緊接在重擔之後，點明先知背負的不是個人情緒，而是雅威親自發出的話。</li>
 <li><strong>יְהוָה</strong>（雅威，自有永有的立約真　神，<a class="snlink" href="#H03068"><code class="sn">H03068</code></a>）：專有名詞・神名。全節真正的發話者與立約主權者。</li>
-<li><strong>אֶל־ יִשְׂרָאֵל</strong>（向著以色列，<a class="snlink" href="#H00413"><code class="sn">H00413</code></a>＋<a class="snlink" href="#H03478"><code class="sn">H03478</code></a>）：介系詞指明方向，鎖定受話對象。雖然當時歸回者主要居於猶大省，經文仍沿用全族立約名號「以色列」，提醒他們身分從未取消。</li>
+<li><strong>אֶל־ יִשְׂרָאֵל</strong>（向著以色列，<a class="snlink" href="#H00413"><code class="sn">H00413</code></a>＋<a class="snlink" href="#H03478"><code class="sn">H03478</code></a>）：介系詞指明方向，鎖定受話對象。雖然當時歸回者多居於猶大省，經文仍沿用全族立約名號「以色列」，提醒他們身分從未取消。</li>
 </ul>
 <h3>2️⃣ 就是藉瑪拉基傳的｜בְּיַד מַלְאָכִי</h3>
 <blockquote>בְּיַד מַלְאָכִי</blockquote>
 <ul>
-<li><strong>בְּיַד</strong>（藉著……的手，<a class="snlink" href="#H03027"><code class="sn">H03027</code></a>）：介系詞加名詞「手」，在希伯來語中代表權柄媒介——先知只是忠實傳遞信息的管道。</li>
-<li><strong>מַלְאָכִי</strong>（瑪拉基，意即「我的使者」，<a class="snlink" href="#H04401"><code class="sn">H04401</code></a>）：專有名詞。經文刻意不提其父名或家世，將全場焦點鎖定在發言的雅威身上，並與卷內三章一節「我的使者」遙相呼應。</li>
+<li><strong>בְּיַד</strong>（藉著……的手，<a class="snlink" href="#H03027"><code class="sn">H03027</code></a>）：介系詞加名詞「手」，在希伯來語中代表權柄與媒介，表明先知只是忠實傳遞信息的管道。</li>
+<li><strong>מַלְאָכִי</strong>（瑪拉基，意即「我的使者」，<a class="snlink" href="#H04401"><code class="sn">H04401</code></a>）：專有名詞。經文不提其父名或家世，將全場焦點完全鎖定在發言的雅威身上，並與卷內三章一節「我的使者」遙相呼應。</li>
 </ul>
 <hr/>
 <details class="fold"><summary>三、數值備考</summary><div class="foldbody"><div class="gcards"><div class="gcard"><div class="gcard-h"><span class="gw">מַשָּׂא</span><span class="gid">H04853</span></div><ul><li><b>主數值</b> 341</li><li><b>H小數</b> 8</li><li><b>H標準</b> 341</li><li><b>H序數</b> 35</li><li><b>H_Atbash</b> 412</li><li><b>H_Sofit擴展</b> 341</li><li>語言：希伯來文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">דָּבָר</span><span class="gid">H01697</span></div><ul><li><b>主數值</b> 206</li><li><b>H小數</b> 8</li><li><b>H標準</b> 206</li><li><b>H序數</b> 26</li><li><b>H_Atbash</b> 403</li><li><b>H_Sofit擴展</b> 206</li><li>語言：希伯來文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">יְהֹוָה</span><span class="gid">H03068</span></div><ul><li><b>主數值</b> 26</li><li><b>H小數</b> 17</li><li><b>H標準</b> 26</li><li><b>H序數</b> 26</li><li><b>H_Atbash</b> 300</li><li><b>H_Sofit擴展</b> 26</li><li>語言：希伯來文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">יִשְׂרָאֵל</span><span class="gid">H03478</span></div><ul><li><b>主數值</b> 541</li><li><b>H小數</b> 10</li><li><b>H標準</b> 541</li><li><b>H序數</b> 64</li><li><b>H_Atbash</b> 465</li><li><b>H_Sofit擴展</b> 541</li><li>語言：希伯來文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">יָד</span><span class="gid">H03027</span></div><ul><li><b>主數值</b> 14</li><li><b>H小數</b> 5</li><li><b>H標準</b> 14</li><li><b>H序數</b> 14</li><li><b>H_Atbash</b> 140</li><li><b>H_Sofit擴展</b> 14</li><li>語言：希伯來文（lemma.value_status=ok）</li></ul></div><div class="gcard"><div class="gcard-h"><span class="gw">מַלְאָכִי</span><span class="gid">H04401</span></div><ul><li><b>主數值</b> 101</li><li><b>H小數</b> 11</li><li><b>H標準</b> 101</li><li><b>H序數</b> 47</li><li><b>H_Atbash</b> 500</li><li><b>H_Sofit擴展</b> 101</li><li>語言：希伯來文（lemma.value_status=ok）</li></ul></div></div></div></details>
 <h2>四、對照經文</h2>
 <div class="ntcallout"><div class="nticon">📖</div><div class="ntbody">
-<p><strong>撒迦利亞書 9:1；12:1</strong>：同屬被擄歸回時期先知書，均以「耶和華的默示（מַשָּׂא דְבַר־יְהוָה）」起筆，顯明這組詞是先知宣告神聖審判與立約介入的莊重起手式。</p>
-<p><strong>希伯來書 1:1</strong>：「　神既在古時藉著眾先知多次多方地曉諭列祖」——與本節三方格局（發話的　神、作管道的先知、受話的子民）一脈相承，表明先知話語的權威永遠源於　神自己。</p>
-<p><strong>啟示錄 1:1</strong>：「就是　神賜給他，叫他將必要快成的事指示他的眾僕人」——同樣是　神差遣、使者傳遞、眾僕人受話，貫穿舊約壓軸與新約終章。</p>
+<ul class="sem-ul">
+<li><strong>撒迦利亞書 9:1；12:1</strong>：同屬被擄歸回時期先知書，均以「耶和華的默示（מַשָּׂא דְבַר־יְהוָה）」起筆，顯明這組詞是先知宣告神聖審判與立約介入的莊重起手式。</li>
+<li><strong>希伯來書 1:1</strong>：「　神既在古時藉著眾先知多次多方地曉諭列祖。」與本節三方格局（發話的　神、作管道的先知、受話的子民）一脈相承，表明先知話語的權威永遠源於　神自己。</li>
+<li><strong>啟示錄 1:1</strong>：「就是　神賜給他，叫他將必要快成的事指示他的眾僕人。」同樣是　神差遣、使者傳遞、眾僕人受話，貫穿舊約壓軸與新約終章。</li>
+</ul>
 </div></div>
 <h2>五、語意</h2>
 <div class="ntcallout"><div class="nticon">💧</div><div class="ntbody">
-<ul>
-<li><strong>字面</strong>：雅威的話成為沉重託付，藉著使者瑪拉基的手，定向傳給立約之民以色列。</li>
-<li><strong>本書用法</strong>：本節是全卷四章的門牌與定調——發話者是雅威、管道是瑪拉基、受話者是以色列。往後全書六場尖銳辯論（從祭司藐視聖名、百姓奉獻敷衍到婚姻毀約），全部建立在「這話不是人的牢騷，而是立約之主親自問責」之上。</li>
-<li><strong>舊約根源</strong>：被擄歸回後的猶大人雖重建了聖殿，卻在波斯帝國治下陷入長期經濟困頓與屬靈麻木。雅威沒有因他們疆域縮小而改稱「猶大殘民」，反而堅持喚他們「以色列」，顯明　神的立約信實並未因人的冷淡而廢去。</li>
-<li><strong>新約慣用</strong>：馬太福音 11:10 與馬可福音 1:2 直接引用瑪拉基書三章一節「我的使者」指向施洗約翰為主預備道路；瑪拉基作為舊約最後一位先知，其名與其書正是承接四百年靜默、指向基督降臨的最後鐘聲。</li>
-<li><strong>跨篇深意</strong>：管道可以被祭司的冷淡堵塞，但雅威的話永不落空。聽見默示的人必須先認清自己站在受話者的位置，帶著敬畏回應發話的　神，而不是把經文當作旁觀別人的歷史檔案。</li>
-<li><strong>常見問難回應（<code>[並呈]</code>）</strong>：<em>問：「瑪拉基」究竟是先知的本名，還是匿名先知的職銜？</em> 傳統猶太文獻與多數保守派解經家認為「瑪拉基」確為先知專名，符合十二小先知書卷首皆署名的慣例；另有一派學者留意到本詞與三章一節「我的使者」拼法相同，加上全書未提父名籍貫，推測可能是編纂者賦予匿名先知的稱號。無論何者，文本焦點不在傳信者的家世，而在於所傳之言全屬雅威的權威默示。</li>
+<div class="sem-h">1. 字面</div>
+<ul class="sem-ul">
+<li>雅威的話成為沉重託付，藉著使者瑪拉基的手，定向傳給立約之民以色列。</li>
+</ul>
+<div class="sem-h">2. 本書用法</div>
+<ul class="sem-ul">
+<li>本節是全卷四章的門牌與定調：發話者是雅威、管道是瑪拉基、受話者是以色列。</li>
+<li>往後全書六場尖銳辯論（祭司藐視聖名、奉獻敷衍、婚姻毀約），全部建立在「這話不是人的牢騷，而是立約之主親自問責」之上。</li>
+</ul>
+<div class="sem-h">3. 舊約根源</div>
+<ul class="sem-ul">
+<li>被擄歸回後的猶大人雖重建了聖殿，卻在波斯帝國治下陷入長期經濟困頓與屬靈麻木。</li>
+<li>雅威沒有因他們疆域縮小而改稱「猶大殘民」，反而堅持喚他們「以色列」，顯明　神的立約信實並未因人的冷淡而廢去。</li>
+</ul>
+<div class="sem-h">4. 新約慣用</div>
+<ul class="sem-ul">
+<li>馬太福音 11:10 與馬可福音 1:2 直接引用瑪拉基書三章一節「我的使者」，指向施洗約翰為主預備道路。</li>
+<li>瑪拉基作為舊約最後一位先知，其名與其書正是承接四百年靜默、指向基督降臨的最後鐘聲。</li>
+</ul>
+<div class="sem-h">5. 跨篇深意</div>
+<ul class="sem-ul">
+<li>管道可以被祭司的冷淡堵塞，但雅威的話永不落空。</li>
+<li>聽見默示的人必須先認清自己站在受話者的位置，帶著敬畏回應發話的　神，而不是把經文當作旁觀別人的歷史檔案。</li>
+</ul>
+<div class="sem-h">6. 常見問難回應（<code>[並呈]</code>）</div>
+<ul class="sem-ul">
+<li><strong>問</strong>：「瑪拉基」究竟是先知的本名，還是匿名先知的職銜？</li>
+<li><strong>傳統與保守派立場</strong>：多數解經家認為「瑪拉基」確為先知專名，符合十二小先知書卷首皆署名的慣例。</li>
+<li><strong>另一派學者觀察</strong>：本詞與三章一節「我的使者」拼法相同，加上全書未提父名籍貫，推測可能是編纂者賦予匿名先知的稱號。</li>
+<li><strong>核心聚焦</strong>：無論何者，文本焦點從不在傳信者的家世，而在於所傳之言全屬雅威的權威默示。</li>
 </ul>
 </div></div>
 <h2>六、總意</h2>
-<p>瑪拉基書一章一節看似只是一句簡短書題，實則一舉定下全卷書不可動搖的屬靈座標：發言的是立約的雅威，傳遞的是作管道的使者，受話的是蒙揀選卻日漸麻木的以色列。當百姓在平淡與困頓中把敬拜變成機械儀式、把神的話當作耳邊風，雅威沒有沉默離去，而是把一份帶重量的「默示」重新交到他們面前。</p>
-<p>這份重量不是為了壓垮人，而是為了喚醒裝睡的良心——唯有肯對你講真話、不放任你繼續麻木的主，才是真正守約施慈愛的　神。讀這節經文時，先放下自以為是的旁觀姿態，承認自己正是被　神點名說話的受話者，向雅威敞開已漸冷淡的心。</p>
+<p>瑪拉基書一章一節看似只是一行簡短的書題，其實一開口便立下了全卷書不可動搖的屬靈座標。發話的是自有永有、與民立約的雅威；傳遞的是不提家世、只作管道的使者瑪拉基；受話的則是經歷過亡國被擄、如今在波斯帝國陰影下日漸冷淡的以色列。先知落筆的第一個字「默示」，在原文裏本是肩頭上沉甸甸的重擔。先知不是拿著一張輕飄飄的通告前來寒暄，而是先背上了從天而來的分量，才站到百姓面前開口。</p>
+<p>這份重量背後，藏著一種極深而克制的父愛。當時的猶大人已經重建聖殿，節期照守、祭物照獻，表面看來一切如常，心裏那團敬畏的火卻幾乎熄滅。經濟沒有起色，盼望一再落空，人就容易在平淡與疲憊中變得麻木，把敬拜走成機械流程，甚至心底暗暗懷疑　神是否早已忘記了他們。就在人最想敷衍了事、最容易自暴自棄的時候，雅威沒有轉身沉默，更沒有任憑他們在冷淡裏自生自滅，反而特特差遣使者，把帶重量的真話重新擺在他們面前。</p>
+<p>更動人的是，雖然歸回故土的人數稀少、疆域狹窄，雅威卻沒有改口叫他們「猶大殘民」，而是依然鄭重稱呼他們為「以色列」。這四個字本身就是一份不離不棄的提醒：人的光景跌落了，約的身分卻沒有撤銷；百姓的心涼了，立約之主的信實卻從未縮水。往後全卷書的責備聽起來固然嚴厲，甚至句句直指痛處，但那嚴厲絕非外人冷眼旁觀的嘲諷，而是立約之主不肯放手的挽回。</p>
+<p>讀到這一節時，我們最容易犯的毛病，是把自己放在旁觀者的座位上，以為這只是兩千多年前對古代祭司的歷史存檔。其實每一代信徒走久了，都會不知不覺落入同樣的屬靈疲乏：禱告照常開口，聚會照常出席，靈裏卻漸漸失去了對　神話語的顫抖與渴慕。唯有肯對你講真話、肯用分量敲醒裝睡良心的主，才是真正顧念你生命的主。願我們放下自以為是的辯解與麻木，先安靜認清自己正是被點名說話的受話者，在雅威面前重新敞開心，把那份曾經冷卻的敬畏與信靠，一步一步交回給說話的　神。</p>
 <details class="fold"><summary>附錄：原文字典與出處</summary><div class="foldbody">
 <p class="subpage">本機中文原條保留；只有判定需補譯的條目，才按已審主庫加入中文補譯及英文原句。英文原文完整保留；已知來源缺項不猜填。</p>
 <details class="ntfold" id="H04853"><summary>H04853 — מַשָּׂא「擔子、重擔、默示、預言、歌唱」</summary><div class="ntbody">
@@ -394,8 +527,7 @@ details.fold:has(details.ntfold),details.ntfold{position:relative}details.fold:h
 <li>＜詞性＞ 名、陽</li>
 <li>＜字源＞ 來自 SH5375</li>
 </ul></div>
-<div class="dict-sec"><strong>④中文詳解</strong>
-<p>單陽מַשָּׂא 尼13:19 。單陽附屬形מַשָּׂא 王下5:17 。單陽3單陽詞尾מַשָּׂאוֹ 出23:5 。單陽3複陽詞尾מַשָּׂאָם 民4:27 。單陽2複陽詞尾מַשַּׂאֲכֶם 申1:12 。 一、 重擔、承受、貢品 ： 1. 負擔 、 重擔 。驢， 出23:5 ；騾子， 王下5:17 8:9 賽46:1,2 。掛在釘子上 負重 ， 賽22:25 （比喻）。安息日的禁令， 耶17:21,22,24,27 尼13:15,19 。比喻用法：百姓如同重擔， 民11:11,17 申1:12 ；與我同去必 累贅 我主， 撒下15:33 19:35 ；וָאֶהְיֶה עָלַי לְמַשָּׂא使我 厭棄 自己的性命， 伯7:20 ；比喻罪孽， 詩38:4 。 2. 振奮 、 鼓舞 。מַשָּׂא נַפְשָׁם心裡 所看重的 兒女， 結24:25 ，即心中所仰賴而寄託的。 3. 承受 、 攜帶 ， 民4:24 代下20:25 35:3 。聲音高昂， 歌唱 人的首領， 代上15:22,22,27 ；搬運會幕和聖所器具的責任與義務， 民4:15,19,27,27,49 ；וַעֲבֹדַת מַשָּׂא 抬 物之工， 民4:47 ；מִשְׁמֶרֶת מַשָּׂאָם 所抬的 器具， 民4:31,32 。 4. 進貢 、 所運送之物 。וְכֶסֶף מַשָּׂא 貢 銀， 代下17:11 。 二、 預言 、 神諭 ：先知的宣告， 王下9:25 賽14:28 結12:10 代下24:27 ；מַשָּׂא בָּבֶל有關巴比倫的 神諭 ， 賽13:1 ；מַשָּׂא מוֹאָב論摩押的 默示 ， 賽15:1 17:1 19:1 21:1,11 22:1 23:1 30:6 鴻1:1 ；מַשָּׂא בַּעְרָב論亞拉伯的 默示 ， 賽21:13 ；מַשָּׂא＝ 啟示 ：הַמַּשָּׂא אֲשֶׁר חָזָה חֲבַקּוּק הַנָּבִיא先知哈巴谷所得的 默示 ， 哈1:1 ；耶和華的 默示 ， 耶23:33,34,36,38,38,38 ；מַשָּׂא דְבַר-יְהוָה這是 默示 ，是耶和華的話語， 亞9:1 12:1 瑪1:1 。 三、此字也可作專有名詞，「瑪撒」；但在和合本譯為 真言 ， 箴30:1 31:1 。 參考底本：《尋根版聖經.原文字典》／Chinese Bible With Strong's Concordance Numbers/Biblical Greek And Hebrew-Chinese Dictionary（浸宣出版社）、梁望惠博士的舊約 parsing，以及希伯來文字典 BDB。意見請聯繫twcbhdic「@」fhl.net 註：</p></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>單陽מַשָּׂא 尼13:19 。</div><div class="dict-line">單陽附屬形מַשָּׂא 王下5:17 。</div><div class="dict-line">單陽3單陽詞尾מַשָּׂאוֹ 出23:5 。</div><div class="dict-line">單陽3複陽詞尾מַשָּׂאָם 民4:27 。</div><div class="dict-line">單陽2複陽詞尾מַשַּׂאֲכֶם 申1:12 。</div><div class="dict-h"><strong>一、</strong> 重擔、承受、貢品 ：</div><div class="dict-b">• 1. 負擔 、 重擔 。</div><div class="dict-line">驢， 出23:5 ；</div><div class="dict-line">騾子， 王下5:17 8:9 賽46:1,2 。</div><div class="dict-line">掛在釘子上 負重 ， 賽22:25 （比喻）。</div><div class="dict-line">安息日的禁令， 耶17:21,22,24,27 尼13:15,19 。</div><div class="dict-line">比喻用法：百姓如同重擔， 民11:11,17 申1:12 ；</div><div class="dict-line">與我同去必 累贅 我主， 撒下15:33 19:35 ；</div><div class="dict-line">וָאֶהְיֶה עָלַי לְמַשָּׂא使我 厭棄 自己的性命， 伯7:20 ；</div><div class="dict-line">比喻罪孽， 詩38:4 。</div><div class="dict-b">• 2. 振奮 、 鼓舞 。</div><div class="dict-line">מַשָּׂא נַפְשָׁם心裡 所看重的 兒女， 結24:25 ，即心中所仰賴而寄託的。</div><div class="dict-b">• 3. 承受 、 攜帶 ， 民4:24 代下20:25 35:3 。</div><div class="dict-line">聲音高昂， 歌唱 人的首領， 代上15:22,22,27 ；</div><div class="dict-line">搬運會幕和聖所器具的責任與義務， 民4:15,19,27,27,49 ；</div><div class="dict-line">וַעֲבֹדַת מַשָּׂא 抬 物之工， 民4:47 ；</div><div class="dict-line">מִשְׁמֶרֶת מַשָּׂאָם 所抬的 器具， 民4:31,32 。</div><div class="dict-b">• 4. 進貢 、 所運送之物 。</div><div class="dict-line">וְכֶסֶף מַשָּׂא 貢 銀， 代下17:11 。</div><div class="dict-h"><strong>二、</strong> 預言 、 神諭 ：先知的宣告， 王下9:25 賽14:28 結12:10 代下24:27 ；</div><div class="dict-line">מַשָּׂא בָּבֶל有關巴比倫的 神諭 ， 賽13:1 ；</div><div class="dict-line">מַשָּׂא מוֹאָב論摩押的 默示 ， 賽15:1 17:1 19:1 21:1,11 22:1 23:1 30:6 鴻1:1 ；</div><div class="dict-line">מַשָּׂא בַּעְרָב論亞拉伯的 默示 ， 賽21:13 ；</div><div class="dict-line">מַשָּׂא＝ 啟示 ：הַמַּשָּׂא אֲשֶׁר חָזָה חֲבַקּוּק הַנָּבִיא先知哈巴谷所得的 默示 ， 哈1:1 ；</div><div class="dict-line">耶和華的 默示 ， 耶23:33,34,36,38,38,38 ；</div><div class="dict-line">מַשָּׂא דְבַר-יְהוָה這是 默示 ，是耶和華的話語， 亞9:1 12:1 瑪1:1 。</div><div class="dict-h"><strong>三、</strong>此字也可作專有名詞，「瑪撒」；</div><div class="dict-line">但在和合本譯為 真言 ， 箴30:1 31:1 。</div><div class="dict-line">參考底本：《尋根版聖經.原文字典》／Chinese Bible With Strong's Concordance Numbers/Biblical Greek And Hebrew-Chinese Dictionary（浸宣出版社）、梁望惠博士的舊約 parsing，以及希伯來文字典 BDB。</div><div class="dict-line">意見請聯繫twcbhdic「@」fhl.net 註：</p></div></div>
 <div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] from 5375 ;
 a burden ; specifically, tribute , or (abstractly) porterage ; figuratively, an utterance , chiefly a doom , especially singing ; mental, desire</li><li>1) load, bearing, tribute, burden, lifting</li><li>1a) load, burden</li><li>1b) lifting, uplifting, that to which the soul lifts itself up</li><li>1c) bearing, carrying</li><li>1d) tribute, that which is carried or brought or borne</li><li>2) utterance, oracle, burden n pr m (BDB) Massa = "burden"</li><li>3) a son of Ishmael</li></ul></div>
 </div></details> <details class="ntfold" id="H01697"><summary>H01697 — דָּבָר「說話、話、事實、緣由、言論、命令、行為、事件」</summary><div class="ntbody">
@@ -409,8 +541,7 @@ a burden ; specifically, tribute , or (abstractly) porterage ; figuratively, an 
 <li>＜詞性＞ 名、陽</li>
 <li>＜字源＞ 來自 SH1696</li>
 </ul></div>
-<div class="dict-sec"><strong>④中文詳解</strong>
-<p>單陽דָּבָר 創18:14 。單陽附屬形דְּבַר 創12:17 。單陽3單陽詞尾דְבָרוֹ 詩103:20 。單陽2單陽詞尾דְּבָרֶךָ 詩119:16 。單陽2單陰詞尾דְּבָרֵךְ 王上17:13 。單陽1單詞尾דְבָרִי 民11:23 。單陽1複詞尾דְּבָרֵנוּ 書2:14 。複陽דְּבָרִים 出4:10 。複陽附屬形דִּבְרֵי 創24:29 。複陽3單陽詞尾דְּבָרָיו 創37:8 。複陽3單陰詞尾דִּבָרֶיהָ 士16:16 。複陽3複陽詞尾דִּבְרֵיהֶם 代下9:6 。複陽2單陽詞尾דְּבָרֶיךָ 詩119:57 。複陽2單陰詞尾דְּבָרָיִךְ 王上1:14 。複陽2複陽詞尾דִבְרֵיכֶם 書2:21 。複陽1單詞尾דְּבָרַי 詩50:17 。 一、 言論 、 言語 。 1. 人的： A. נְבוֹן דָּבָר 說話 明理， 撒上16:18 ；דְּבַר-שְׂפָתֵימוֹ他們嘴裡的 言語 ， 詩59:12 ；只靠嘴唇的 話說 ， 賽36:5 （＝ 王下18:20 ）； 箴14:23 ；דָּבָר מָר苦毒的 言語 ， 詩64:3 ；דְבַר-כָּזָב謊 言 ， 箴30:8 ；טוֹב דְּבָרְךָ你的 話 很好， 撒上9:10 ；וּדְבַר-אַבְנֵר הָיָה עִם-זִקְנֵי יִשְׂרָאֵל有押尼珥的 話 帶給以色列長老， 撒下3:17 （比較 王上1:7 和祭司亞比亞他 商議 ）；אֲמָרְכֶם אֶת-הַדָּבָר הַזֶּה說這句 話 ， 耶23:38 31:23 ；比較 耶13:12 14:17 撒上8:10 。 B. 命令 。וּדְבַר הַמֶּלֶךְ王的 命令 ， 代上21:4,6 斯1:12 傳8:4 代下30:5 31:5 但9:23,25 ；דְבַר-מַלְכוּת國家的 命令 ， 斯1:19 降旨；אֲשֶׁר דִּבֵּר照約瑟所說的 話 行了， 創44:2 47:30 出8:10 8:31 12:35 32:28 利10:7 士11:10 拉10:5 尼5:12,13 ；比較 撒下17:6 （忠告的話）； 王上3:12 （請求）； 王上17:13 （建議）。 C. 訊息 、 消息 。הַדָּבָר הָרָע聽見這凶 信 ， 出33:4 ；比較 王上20:12 ；אֱמֶת הָיָה הַדָּבָר 言論 是真實的， 王上10:6 代下9:5 ；עַד בּוֹא דָבָר מֵעִמָּכֶם לְהַגִּיד לִי直到有 話 從你們報給我， 撒下15:28 ；וַיִּגַּע הַדָּבָר אֶל-מֶלֶך נִינְוֵה這 消息 傳到尼尼微王那裡， 拿3:6 ；וַהֲשִׁבֵנִי דָּבָר 回來報 信 給我， 創37:14 民13:26 22:8 申1:22,25 書14:7 22:32 王上2:30 20:9 王下22:9,20 （ 代下34:16,28 )。 回答 ，照先前的 話 ， 撒上17:30 撒下3:11 24:13 （＝ 代上21:12 ） 王上12:6,9 （ 代下10:6,9 ）； 王上12:16 尼2:20 箴18:13 27:11 賽41:28 結9:11 ； 回答 某事或什麼都不 回答 ， 王上18:21 王下18:36 詩119:42 賽36:21 耶44:20 ； 返回的話 ， 出19:8 箴24:26 。 D. 參議 、 建言 。בִּדְבַר בִּלְעָם巴蘭的 計謀 ， 民31:16 士20:7 撒下19:43 斯5:5 。 E. 請求 。婢女 所求的 ， 撒下14:15,22 。 F. 應許 。לֹא יַחֵל דְּבָרוֹ不可食 言 ， 民30:2 ；יָקִים אֶת־הַדָּבָר成就這 應許 ， 尼5:13 。 G. 指控 、 怨言 。אֱמֶת הָיָה הַדָּבָר הַזֶּה這 事 若是真的， 申22:20 ；參 申13:14 17:4 ；將 罪 歸我， 撒上22:15 ；וְשָׂם לָהּ עֲלִילֹת דְּבָרִים信口 說 她， 申22:14,17 。 H. 決議 、 宣判 。דְּבַר הַמִּשְׁפָּט將判 語 指示你， 申17:9,10,11 。 I. 主題 、 故事 。רָחַשׁ לִבִּי דָּבָר טוֹב我心裡湧出美 辭 ， 詩45:1 ；וּדְבַר-גְּבוּרוֹת大能的 事 ， 伯41:12 。 2. 神的 話語 ，以 誡命 、 預言 和 應許 的形式與祂的子民進行神聖的交流： A. 耶和華的 話 臨到， 撒上15:10 撒下7:4 王上6:11 13:20 16:1 17:2,8 21:17,28 代下11:2 賽38:4 耶1:4 結3:16 拿1:1 該2:20 亞4:8 6:9 7:4,8 8:1,18 。הָיָה דְבַר-יְהוָה אֶל耶和華有 話 對...， 創15:1 代下12:7 耶25:3 結1:3 但9:2 亞1:1,7 7:1 ；הִנֵּה דְבַר-יְהוָה אֵלָיו看哪！耶和華的 話 又臨到他， 創15:4 王上19:9 ；דְבַר-יְהוָה הָיָה אֶל耶和華的 話 臨到， 撒下24:11 王上16:7 18:1 王下20:4 結24:20 ；הָיָה דְבַר-יְהוָה בְּיַד 該1:1 2:1,10 ；וַיְהִי דְּבַר-יְהוָה בְּיַד 該1:3 ；דְּבַר־יְהוָה אֲשֶׁר הָיָה 何1:1 珥1:1 番1:1 ；אֲשֶׁר הָיָה דְבַר-יְהוָה אֵלָיו耶和華的 話 曾臨到他， 王上18:31 耶1:2 ；אֲשֶׁר הָיָה דְבַר-יְהוָה אֶל-יִרְמְיָהוּ耶和華的 話 臨到耶利米， 耶14:1 46:1 47:1 49:34 ；הַדָּבָר אֲשֶׁר הָיָה אֶל 話 從耶和華那裡臨到， 耶7:1 ；אוֹתוֹ דְּבַר-יְהוָה 王下3:12 耶23:28 27:18 ；比較אֵלַי דָּבָר יְגֻנָּב有 話 暗暗地傳達給我， 伯4:12 ；比較וְטֶרֶם יִגָּלֶה אֵלָיו דְּבַר-יְהוָה耶和華的 話 也未向他揭示， 撒上3:7 ；耶和華יִשְׁלַח דְּבָרוֹ發出他的 話 ， 詩107:20 147:18 賽9:8 耶42:5 ；也是一個צִוָּה命令， 出16:16,32 35:4 利8:5 9:6 17:2 民30:2 36:6 申4:2 12:32 15:15 書1:13 4:10 代上16:15 尼1:8 耶7:23 ，比較הַדְּבָרִים אֲשֶׁר-צִוָּה 出35:1 利8:36 出19:7 申6:6 。 B. 耶和華確認祂的 應許 ， 申9:5 撒上1:23 王上2:4 6:12 8:20 耶29:10 33:14 和他的警戒， 王上12:15 但9:12 ；他的 話 永遠立定， 賽40:8 ；永遠安定在天上， 詩119:89 ；他記念דְּבַר קָדְשׁוֹ他的聖 言 ， 詩105:42 ；成就他 命令 的， 珥2:11 ；成全他 旨意 ， 詩103:20 ；和大自然的力量， 詩148:8 ；諸天藉耶和華的 命 而造， 詩33:6 ；這 話 卻離你甚近， 申30:14 ；你的 話 是我腳前的燈， 詩119:105 。 二、 說話 、 發言 、 判決 。 1. 人的： A. וְדָבָר בְּעִתּוֹ 話 合其時， 箴15:23 ；一句良 言 使心歡樂， 箴12:25 。複數型態：דִּבְרֵי הַשִּׁירָה這一篇歌的 話 ， 申31:30 32:44 詩18:1 137:3 ；大衛和先見亞薩的 詩詞 ， 代下29:30 ；דִּבְרֵי חֲכָמִים智慧人的 言詞 ， 箴1:6 22:17 傳9:17 12:11 ；比較דִּבְרֵי הָאִגֶּרֶת信上的 話 ， 斯9:26 ；וְהַדְּבָרִים עַתִּיקִים古時的 記載 ， 代上4:22 ；כְּדִבְרֵי הַסֵּפֶר書卷的 言語 ， 賽29:11,18 耶29:1 。 B. 著作的標題：דִּבְרֵי קֹהֶלֶת傳道者的 言語 ， 傳1:1 ；דִּבְרֵי אָגוּר亞古珥的 言語 ， 箴30:1 ；דִּבְרֵי יִרְמְיָהוּ耶利米的 話 ， 耶1:1 摩1:1 尼1:1 。附加的短語或子句：עַד-הֵנָּה דִּבְרֵי יִרְמְיָהוּ耶利米的 話 到此為止， 耶51:64 ；תַּמּוּ דִּבְרֵי אִיּוֹב約伯的 話 說完了， 伯31:40 。 C. 在歷代志中以作品的名稱命名：דִּבְרֵי מַלְכֵי יִשְׂרָאֵל以色列諸王 記 ， 代下33:18,19 ；בְּדִבְרֵי שְׁמַעְיָה示瑪雅的史 記 ， 代下12:15 ；תוּבִים בְּדִבְרֵי耶戶的 書 ， 代下20:34 ；עַל-דִּבְרֵי שְׁמוּאֵל在撒母耳的 紀錄 上， 代上29:29 代下9:29 。 2. 神的：עֲשֶׂרֶת הַדְּבָרִים十條 誡 ， 出34:28 申4:13 ；הַדְּבָרִים其上的 字 ， 出34:1 申4:10,36 5:22 9:10 10:2 ；聖約法典的命令， 出24:3,4,8 ；律法書上的一切 言語 ， 申17:19 王下22:11 23:3,24 耶11:2,8 34:19 ；這些 話 都寫在神的律法書上， 書24:26 ；耶和華誡 命 ， 拉7:11 9:4 尼8:9,13 ；耶和華藉耶利米所寫的 話 ， 耶25:13 36:4,32 51:61 ；藉但以理所寫的 話 ， 但12:4,9 。一般命令， 撒上15:11 詩50:17 119:57 119:130,139 ；應許， 撒下7:28 尼9:8 ；參 代上25:5 代下36:16 。 三、 言語 、 字句 。 1. 人的：שָׂפָה אֶחָ֑ת וּדְבָרִים אֲחָדִים 一種語言和一樣的 話 ， 創11:1 ；אֵין-אֹמֶר וְאֵין דְּבָרִים 無 言 無語， 詩19:3 ；אִישׁ דְּבָרִים能 言 的人， 出4:10 ；許多的 言語 ， 伯11:2 箴10:19 傳5:2 ；קְחוּ עִמָּכֶם דְּבָרִים帶著你的 言語 ， 何14:2 ；בְּדִבְרֵי-שָׁקֶר虛謊的 言語 ， 出5:9 23:7 箴13:5 29:12 賽59:13 耶7:4,8 ；דִבְרֵי-רוּחַ虛空的 言語 ， 伯16:3 ；וּמַה-שֵּׁמֶץ דָּבָר נִשְׁמַע-בּוֹ我們所聽於他的是何等細微的 話語 ， 伯26:14 。 2. 神的 話 ： 創20:8 出19:6 民12:6 書3:9 出4:28,30 民11:24 申18:19 書23:14 撒上3:18 8:10 15:1 代下11:4 伯42:7 箴30:6 賽31:2 但10:11 摩8:11 彌2:7 結2:7 亞1:6 。 四、 事情 、 事件 。 1. 事業 、 職業 。דְבַר-הַמֶּלֶךְ王的 事 ， 撒上21:8 代上26:32 代上27:1 代下19:11 ；לְכָל-דְּבָרֶיךָ你的 命令 ， 代上28:21 ；דְּבַר הַמִּזְבֵּחַ壇內的 事 ， 民18:7 ；דָבָר אֵין-לָהֶם עִם-אָדָם與別人沒有 來往 ， 士18:7,28 ；דְּבַר-יוֹם בְּיוֹמוֹ每天收每天的 分量 ， 出5:13,19 16:4 利23:37 王上8:59 王下25:30 代上16:37 代下8:13 31:16 拉3:4 尼11:23 12:47 耶52:34 但1:5 ；דְּבַר-שָׁנָה בְּשָׁנָה每年有一定之 例 ， 王上10:25 代下9:24 。 2. 複數： 所行的事 。複陽附屬形דִּבְרֵי שְׁלֹמֹה所羅門的 事 ， 王上11:41 代上29:29 代下12:15 16:11 ；וּדְבָרָיו他的 言 行， 代下13:22 35:27 ；וְיֶתֶר דִּבְרֵי...עַל-סֵפֶר דִּבְרֵי安其餘的 事 ...被寫在紀錄的 書 上， 王上14:29 ；וְיֶתֶר דְּבָרָיו其餘的 事 ， 代下28:26 ；וּשְׁאָר דִּבְרֵי其餘的 事 ， 代下9:29 ；大衛王的דִּבְרֵי-הַיָּמִים年代 誌 上， 代上27:24 ；עַל-דִּבְרֵי מַלְכֵי יִשְׂרָאֵל它們都在以色列諸王 記 上， 代下33:18 ；דְּבָרִים טוֹבִים善益的 事 ， 代下12:12 19:3 ；דִּבְרֵי עֲוֹנֹת罪孽之 事 ， 詩65:3 ；דִבְרֵי-רָע惡 事 ， 耶5:28 ；僅用於神：כָל-דְּבָרָיו לֹא-יַעֲנֶה祂不回應祂的任何一件 事 ， 伯33:13 ；דִּבְרֵי אֹתוֹתָיו他神蹟的 事 ， 詩105:27 ；דִבְרֵי נִפְלְאוֹתֶיךָ你奇妙的 作為 ， 詩145:5 。 3. 事情 。בִּדְבַר אוּרִיָּה烏利亞那件 事 ， 王上15:5 ；שֹׁרֶשׁ דָּבָר惹 事 的根， 伯19:28 ；מֶה-הָיָה הַדָּבָר 事情 怎樣， 撒上4:16 撒下1:4 ；挽回這 事 ， 撒下14:20 ；דִּבְרֵי הָאֲתֹנוֹת驢的 事 ， 撒上10:2 ；זֶה דְּבַר הָרֹצֵחַ這是殺人犯的 條例 ， 申19:4 ；לְכָל-דְּבָרָיו一切的 事 ， 王上6:38 。 4. 事件 、 事物 。片語אַחַר הַדְּבָרִים הָאֵלֶּה這 事 以後（及時發生的事件）， 創15:1 22:1 40:1 王上17:17 21:1 拉7:1 斯2:1 3:1 。אַחֲרֵי הַדְּבָרִים הָאֵלֶּה這些 事 以後， 創48:1 書24:29 創22:20 代下32:1 。 5. 案子 ，立案調查。כִּי-יִהְיֶה לָהֶם דָּבָר他們有 事 的時候， 出18:16 22:9 ；凡有 爭訟 的， 出24:14 ；你的 事 有情有理， 撒下15:3 。 6. 某 事 。עָשָׂה דָּבָר行了這 事 ， 創22:16 ；אֵלֶּה הַדְּבָרִים עֲשִׂיתִם這些事我都要 成就 ， 賽42:16 ；הֲיִפָּלֵא מֵיְהוָה דָּבָר在耶和華豈有難成的 事 嗎？ 創18:14 ；比較 耶32:17,27 ；לֹא יְעַדְּרוּ דָּבָר一無所缺， 王上5:7 ；沒有任何 事 ， 王上10:3 賽39:2 耶42:4 ；אֵין נִגְרָע מֵעֲבֹדַתְכֶם דָּבָר你們工作的 事 不能減少， 出5:11 ；אֵין-דָּבָר沒有 別的 ， 民20:19 ；沒 事 ， 撒上20:21 ；לֹא-הָיָה דָבָר沒有 一句 是， 書8:35 11:15 21:45 23:14 ；כָּל-דָּבָר 任何 、 凡 ， 民31:23 申23:19 ；דָבָר רָע邪惡的 事 ， 詩141:4 ；דָּבָר טוֹב善 行 ， 王上14:13 ；דְבַר מַה什麼 事 ， 民23:3 ；עֶרְוַת דָּבָר污穢之 事 ， 申23:14 ，即不潔或不合時宜的事物（營中不雅的行為）；休妻也是如此， 申24:1 。 7. 方式 。זֶה דְּבַר הַשְּׁמִטָּה豁免的 定例 ， 申15:2 ；כֵן דְּבַר הַמֶּלֶךְ按王的 常規 ， 斯1:14 ；כַּדָּבָר הַזֶּה像這樣的 事 （ 照樣 、 如此 ）， 創18:25 32:19 44:7 撒下15:6 拉10:5 尼5:12,13 撒上9:21 撒下14:3 17:6 撒上17:27,30 賽8:20 尼6:4,5 ；比較 撒上17:30 王下7:19 ；כַּדָּבָר הָרָע הַזֶּה像這樣的惡 事 ， 申13:11 19:20 ；כַּדָּבָר הַגָּדוֹל הַזֶּה這樣的大 事 ， 申4:32 ；כַּדְּבָרִים הָאֵלֶּה עָשָׂהּ用這些 事 對待我， 創39:19 撒上2:23 。 8. 理由 、 肇因 。זֶה דְבַר挑選的這件 事 ， 王上9:15 ；זֶה אֲשֶׁרהַדָּבָר行割禮的 緣故 ， 書5:4 王上11:27 撒上17:29 ；עַל-דְּבַר為...的 緣故 ， 創20:11,18 12:17 43:18 出8:12 民16:49 詩45:4 79:9 ；עַל-דִּבְרֵי 論到 ， 耶14:1 ；עַל-דִּבְרֵיכֶם為你們的 緣故 ， 申4:21 ；עַל-דְּבַר אֲשֶׁר 因為 ， 申22:24,24 23:4 撒下13:22 。 參考底本：《尋根版聖經.原文字典》／Chinese Bible With Strong's Concordance Numbers/Biblical Greek And Hebrew-Chinese Dictionary（浸宣出版社）、梁望惠博士的舊約 parsing，以及希伯來文字典 BDB。意見請聯繫twcbhdic「@」fhl.net 註：</p></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>單陽דָּבָר 創18:14 。</div><div class="dict-line">單陽附屬形דְּבַר 創12:17 。</div><div class="dict-line">單陽3單陽詞尾דְבָרוֹ 詩103:20 。</div><div class="dict-line">單陽2單陽詞尾דְּבָרֶךָ 詩119:16 。</div><div class="dict-line">單陽2單陰詞尾דְּבָרֵךְ 王上17:13 。</div><div class="dict-line">單陽1單詞尾דְבָרִי 民11:23 。</div><div class="dict-line">單陽1複詞尾דְּבָרֵנוּ 書2:14 。</div><div class="dict-line">複陽דְּבָרִים 出4:10 。</div><div class="dict-line">複陽附屬形דִּבְרֵי 創24:29 。</div><div class="dict-line">複陽3單陽詞尾דְּבָרָיו 創37:8 。</div><div class="dict-line">複陽3單陰詞尾דִּבָרֶיהָ 士16:16 。</div><div class="dict-line">複陽3複陽詞尾דִּבְרֵיהֶם 代下9:6 。</div><div class="dict-line">複陽2單陽詞尾דְּבָרֶיךָ 詩119:57 。</div><div class="dict-line">複陽2單陰詞尾דְּבָרָיִךְ 王上1:14 。</div><div class="dict-line">複陽2複陽詞尾דִבְרֵיכֶם 書2:21 。</div><div class="dict-line">複陽1單詞尾דְּבָרַי 詩50:17 。</div><div class="dict-h"><strong>一、</strong> 言論 、 言語 。</div><div class="dict-b">• 1. 人的： A. נְבוֹן דָּבָר 說話 明理， 撒上16:18 ；</div><div class="dict-line">דְּבַר-שְׂפָתֵימוֹ他們嘴裡的 言語 ， 詩59:12 ；</div><div class="dict-line">只靠嘴唇的 話說 ， 賽36:5 （＝ 王下18:20 ）；</div><div class="dict-line">箴14:23 ；</div><div class="dict-line">דָּבָר מָר苦毒的 言語 ， 詩64:3 ；</div><div class="dict-line">דְבַר-כָּזָב謊 言 ， 箴30:8 ；</div><div class="dict-line">טוֹב דְּבָרְךָ你的 話 很好， 撒上9:10 ；</div><div class="dict-line">וּדְבַר-אַבְנֵר הָיָה עִם-זִקְנֵי יִשְׂרָאֵל有押尼珥的 話 帶給以色列長老， 撒下3:17 （比較 王上1:7 和祭司亞比亞他 商議 ）；</div><div class="dict-line">אֲמָרְכֶם אֶת-הַדָּבָר הַזֶּה說這句 話 ， 耶23:38 31:23 ；</div><div class="dict-line">比較 耶13:12 14:17 撒上8:10 。</div><div class="dict-line">B. 命令 。</div><div class="dict-line">וּדְבַר הַמֶּלֶךְ王的 命令 ， 代上21:4,6 斯1:12 傳8:4 代下30:5 31:5 但9:23,25 ；</div><div class="dict-line">דְבַר-מַלְכוּת國家的 命令 ， 斯1:19 降旨；</div><div class="dict-line">אֲשֶׁר דִּבֵּר照約瑟所說的 話 行了， 創44:2 47:30 出8:10 8:31 12:35 32:28 利10:7 士11:10 拉10:5 尼5:12,13 ；</div><div class="dict-line">比較 撒下17:6 （忠告的話）；</div><div class="dict-line">王上3:12 （請求）；</div><div class="dict-line">王上17:13 （建議）。</div><div class="dict-line">C. 訊息 、 消息 。</div><div class="dict-line">הַדָּבָר הָרָע聽見這凶 信 ， 出33:4 ；</div><div class="dict-line">比較 王上20:12 ；</div><div class="dict-line">אֱמֶת הָיָה הַדָּבָר 言論 是真實的， 王上10:6 代下9:5 ；</div><div class="dict-line">עַד בּוֹא דָבָר מֵעִמָּכֶם לְהַגִּיד לִי直到有 話 從你們報給我， 撒下15:28 ；</div><div class="dict-line">וַיִּגַּע הַדָּבָר אֶל-מֶלֶך נִינְוֵה這 消息 傳到尼尼微王那裡， 拿3:6 ；</div><div class="dict-line">וַהֲשִׁבֵנִי דָּבָר 回來報 信 給我， 創37:14 民13:26 22:8 申1:22,25 書14:7 22:32 王上2:30 20:9 王下22:9,20 （ 代下34:16,28 )。</div><div class="dict-line">回答 ，照先前的 話 ， 撒上17:30 撒下3:11 24:13 （＝ 代上21:12 ） 王上12:6,9 （ 代下10:6,9 ）；</div><div class="dict-line">王上12:16 尼2:20 箴18:13 27:11 賽41:28 結9:11 ；</div><div class="dict-line">回答 某事或什麼都不 回答 ， 王上18:21 王下18:36 詩119:42 賽36:21 耶44:20 ；</div><div class="dict-line">返回的話 ， 出19:8 箴24:26 。</div><div class="dict-line">D. 參議 、 建言 。</div><div class="dict-line">בִּדְבַר בִּלְעָם巴蘭的 計謀 ， 民31:16 士20:7 撒下19:43 斯5:5 。</div><div class="dict-line">E. 請求 。</div><div class="dict-line">婢女 所求的 ， 撒下14:15,22 。</div><div class="dict-line">F. 應許 。</div><div class="dict-line">לֹא יַחֵל דְּבָרוֹ不可食 言 ， 民30:2 ；</div><div class="dict-line">יָקִים אֶת־הַדָּבָר成就這 應許 ， 尼5:13 。</div><div class="dict-line">G. 指控 、 怨言 。</div><div class="dict-line">אֱמֶת הָיָה הַדָּבָר הַזֶּה這 事 若是真的， 申22:20 ；</div><div class="dict-line">參 申13:14 17:4 ；</div><div class="dict-line">將 罪 歸我， 撒上22:15 ；</div><div class="dict-line">וְשָׂם לָהּ עֲלִילֹת דְּבָרִים信口 說 她， 申22:14,17 。</div><div class="dict-line">H. 決議 、 宣判 。</div><div class="dict-line">דְּבַר הַמִּשְׁפָּט將判 語 指示你， 申17:9,10,11 。</div><div class="dict-line">I. 主題 、 故事 。</div><div class="dict-line">רָחַשׁ לִבִּי דָּבָר טוֹב我心裡湧出美 辭 ， 詩45:1 ；</div><div class="dict-line">וּדְבַר-גְּבוּרוֹת大能的 事 ， 伯41:12 。</div><div class="dict-b">• 2. 神的 話語 ，以 誡命 、 預言 和 應許 的形式與祂的子民進行神聖的交流： A. 耶和華的 話 臨到， 撒上15:10 撒下7:4 王上6:11 13:20 16:1 17:2,8 21:17,28 代下11:2 賽38:4 耶1:4 結3:16 拿1:1 該2:20 亞4:8 6:9 7:4,8 8:1,18 。</div><div class="dict-line">הָיָה דְבַר-יְהוָה אֶל耶和華有 話 對...， 創15:1 代下12:7 耶25:3 結1:3 但9:2 亞1:1,7 7:1 ；</div><div class="dict-line">הִנֵּה דְבַר-יְהוָה אֵלָיו看哪！耶和華的 話 又臨到他， 創15:4 王上19:9 ；</div><div class="dict-line">דְבַר-יְהוָה הָיָה אֶל耶和華的 話 臨到， 撒下24:11 王上16:7 18:1 王下20:4 結24:20 ；</div><div class="dict-line">הָיָה דְבַר-יְהוָה בְּיַד 該1:1 2:1,10 ；</div><div class="dict-line">וַיְהִי דְּבַר-יְהוָה בְּיַד 該1:3 ；</div><div class="dict-line">דְּבַר־יְהוָה אֲשֶׁר הָיָה 何1:1 珥1:1 番1:1 ；</div><div class="dict-line">אֲשֶׁר הָיָה דְבַר-יְהוָה אֵלָיו耶和華的 話 曾臨到他， 王上18:31 耶1:2 ；</div><div class="dict-line">אֲשֶׁר הָיָה דְבַר-יְהוָה אֶל-יִרְמְיָהוּ耶和華的 話 臨到耶利米， 耶14:1 46:1 47:1 49:34 ；</div><div class="dict-line">הַדָּבָר אֲשֶׁר הָיָה אֶל 話 從耶和華那裡臨到， 耶7:1 ；</div><div class="dict-line">אוֹתוֹ דְּבַר-יְהוָה 王下3:12 耶23:28 27:18 ；</div><div class="dict-line">比較אֵלַי דָּבָר יְגֻנָּב有 話 暗暗地傳達給我， 伯4:12 ；</div><div class="dict-line">比較וְטֶרֶם יִגָּלֶה אֵלָיו דְּבַר-יְהוָה耶和華的 話 也未向他揭示， 撒上3:7 ；</div><div class="dict-line">耶和華יִשְׁלַח דְּבָרוֹ發出他的 話 ， 詩107:20 147:18 賽9:8 耶42:5 ；</div><div class="dict-line">也是一個צִוָּה命令， 出16:16,32 35:4 利8:5 9:6 17:2 民30:2 36:6 申4:2 12:32 15:15 書1:13 4:10 代上16:15 尼1:8 耶7:23 ，比較הַדְּבָרִים אֲשֶׁר-צִוָּה 出35:1 利8:36 出19:7 申6:6 。</div><div class="dict-line">B. 耶和華確認祂的 應許 ， 申9:5 撒上1:23 王上2:4 6:12 8:20 耶29:10 33:14 和他的警戒， 王上12:15 但9:12 ；</div><div class="dict-line">他的 話 永遠立定， 賽40:8 ；</div><div class="dict-line">永遠安定在天上， 詩119:89 ；</div><div class="dict-line">他記念דְּבַר קָדְשׁוֹ他的聖 言 ， 詩105:42 ；</div><div class="dict-line">成就他 命令 的， 珥2:11 ；</div><div class="dict-line">成全他 旨意 ， 詩103:20 ；</div><div class="dict-line">和大自然的力量， 詩148:8 ；</div><div class="dict-line">諸天藉耶和華的 命 而造， 詩33:6 ；</div><div class="dict-line">這 話 卻離你甚近， 申30:14 ；</div><div class="dict-line">你的 話 是我腳前的燈， 詩119:105 。</div><div class="dict-h"><strong>二、</strong> 說話 、 發言 、 判決 。</div><div class="dict-b">• 1. 人的： A. וְדָבָר בְּעִתּוֹ 話 合其時， 箴15:23 ；</div><div class="dict-line">一句良 言 使心歡樂， 箴12:25 。</div><div class="dict-line">複數型態：דִּבְרֵי הַשִּׁירָה這一篇歌的 話 ， 申31:30 32:44 詩18:1 137:3 ；</div><div class="dict-line">大衛和先見亞薩的 詩詞 ， 代下29:30 ；</div><div class="dict-line">דִּבְרֵי חֲכָמִים智慧人的 言詞 ， 箴1:6 22:17 傳9:17 12:11 ；</div><div class="dict-line">比較דִּבְרֵי הָאִגֶּרֶת信上的 話 ， 斯9:26 ；</div><div class="dict-line">וְהַדְּבָרִים עַתִּיקִים古時的 記載 ， 代上4:22 ；</div><div class="dict-line">כְּדִבְרֵי הַסֵּפֶר書卷的 言語 ， 賽29:11,18 耶29:1 。</div><div class="dict-line">B. 著作的標題：דִּבְרֵי קֹהֶלֶת傳道者的 言語 ， 傳1:1 ；</div><div class="dict-line">דִּבְרֵי אָגוּר亞古珥的 言語 ， 箴30:1 ；</div><div class="dict-line">דִּבְרֵי יִרְמְיָהוּ耶利米的 話 ， 耶1:1 摩1:1 尼1:1 。</div><div class="dict-line">附加的短語或子句：עַד-הֵנָּה דִּבְרֵי יִרְמְיָהוּ耶利米的 話 到此為止， 耶51:64 ；</div><div class="dict-line">תַּמּוּ דִּבְרֵי אִיּוֹב約伯的 話 說完了， 伯31:40 。</div><div class="dict-line">C. 在歷代志中以作品的名稱命名：דִּבְרֵי מַלְכֵי יִשְׂרָאֵל以色列諸王 記 ， 代下33:18,19 ；</div><div class="dict-line">בְּדִבְרֵי שְׁמַעְיָה示瑪雅的史 記 ， 代下12:15 ；</div><div class="dict-line">תוּבִים בְּדִבְרֵי耶戶的 書 ， 代下20:34 ；</div><div class="dict-line">עַל-דִּבְרֵי שְׁמוּאֵל在撒母耳的 紀錄 上， 代上29:29 代下9:29 。</div><div class="dict-b">• 2. 神的：עֲשֶׂרֶת הַדְּבָרִים十條 誡 ， 出34:28 申4:13 ；</div><div class="dict-line">הַדְּבָרִים其上的 字 ， 出34:1 申4:10,36 5:22 9:10 10:2 ；</div><div class="dict-line">聖約法典的命令， 出24:3,4,8 ；</div><div class="dict-line">律法書上的一切 言語 ， 申17:19 王下22:11 23:3,24 耶11:2,8 34:19 ；</div><div class="dict-line">這些 話 都寫在神的律法書上， 書24:26 ；</div><div class="dict-line">耶和華誡 命 ， 拉7:11 9:4 尼8:9,13 ；</div><div class="dict-line">耶和華藉耶利米所寫的 話 ， 耶25:13 36:4,32 51:61 ；</div><div class="dict-line">藉但以理所寫的 話 ， 但12:4,9 。</div><div class="dict-line">一般命令， 撒上15:11 詩50:17 119:57 119:130,139 ；</div><div class="dict-line">應許， 撒下7:28 尼9:8 ；</div><div class="dict-line">參 代上25:5 代下36:16 。</div><div class="dict-h"><strong>三、</strong> 言語 、 字句 。</div><div class="dict-b">• 1. 人的：שָׂפָה אֶחָ֑ת וּדְבָרִים אֲחָדִים 一種語言和一樣的 話 ， 創11:1 ；</div><div class="dict-line">אֵין-אֹמֶר וְאֵין דְּבָרִים 無 言 無語， 詩19:3 ；</div><div class="dict-line">אִישׁ דְּבָרִים能 言 的人， 出4:10 ；</div><div class="dict-line">許多的 言語 ， 伯11:2 箴10:19 傳5:2 ；</div><div class="dict-line">קְחוּ עִמָּכֶם דְּבָרִים帶著你的 言語 ， 何14:2 ；</div><div class="dict-line">בְּדִבְרֵי-שָׁקֶר虛謊的 言語 ， 出5:9 23:7 箴13:5 29:12 賽59:13 耶7:4,8 ；</div><div class="dict-line">דִבְרֵי-רוּחַ虛空的 言語 ， 伯16:3 ；</div><div class="dict-line">וּמַה-שֵּׁמֶץ דָּבָר נִשְׁמַע-בּוֹ我們所聽於他的是何等細微的 話語 ， 伯26:14 。</div><div class="dict-b">• 2. 神的 話 ： 創20:8 出19:6 民12:6 書3:9 出4:28,30 民11:24 申18:19 書23:14 撒上3:18 8:10 15:1 代下11:4 伯42:7 箴30:6 賽31:2 但10:11 摩8:11 彌2:7 結2:7 亞1:6 。</div><div class="dict-h"><strong>四、</strong> 事情 、 事件 。</div><div class="dict-b">• 1. 事業 、 職業 。</div><div class="dict-line">דְבַר-הַמֶּלֶךְ王的 事 ， 撒上21:8 代上26:32 代上27:1 代下19:11 ；</div><div class="dict-line">לְכָל-דְּבָרֶיךָ你的 命令 ， 代上28:21 ；</div><div class="dict-line">דְּבַר הַמִּזְבֵּחַ壇內的 事 ， 民18:7 ；</div><div class="dict-line">דָבָר אֵין-לָהֶם עִם-אָדָם與別人沒有 來往 ， 士18:7,28 ；</div><div class="dict-line">דְּבַר-יוֹם בְּיוֹמוֹ每天收每天的 分量 ， 出5:13,19 16:4 利23:37 王上8:59 王下25:30 代上16:37 代下8:13 31:16 拉3:4 尼11:23 12:47 耶52:34 但1:5 ；</div><div class="dict-line">דְּבַר-שָׁנָה בְּשָׁנָה每年有一定之 例 ， 王上10:25 代下9:24 。</div><div class="dict-b">• 2. 複數： 所行的事 。</div><div class="dict-line">複陽附屬形דִּבְרֵי שְׁלֹמֹה所羅門的 事 ， 王上11:41 代上29:29 代下12:15 16:11 ；</div><div class="dict-line">וּדְבָרָיו他的 言 行， 代下13:22 35:27 ；</div><div class="dict-line">וְיֶתֶר דִּבְרֵי...עַל-סֵפֶר דִּבְרֵי安其餘的 事 ...被寫在紀錄的 書 上， 王上14:29 ；</div><div class="dict-line">וְיֶתֶר דְּבָרָיו其餘的 事 ， 代下28:26 ；</div><div class="dict-line">וּשְׁאָר דִּבְרֵי其餘的 事 ， 代下9:29 ；</div><div class="dict-line">大衛王的דִּבְרֵי-הַיָּמִים年代 誌 上， 代上27:24 ；</div><div class="dict-line">עַל-דִּבְרֵי מַלְכֵי יִשְׂרָאֵל它們都在以色列諸王 記 上， 代下33:18 ；</div><div class="dict-line">דְּבָרִים טוֹבִים善益的 事 ， 代下12:12 19:3 ；</div><div class="dict-line">דִּבְרֵי עֲוֹנֹת罪孽之 事 ， 詩65:3 ；</div><div class="dict-line">דִבְרֵי-רָע惡 事 ， 耶5:28 ；</div><div class="dict-line">僅用於神：כָל-דְּבָרָיו לֹא-יַעֲנֶה祂不回應祂的任何一件 事 ， 伯33:13 ；</div><div class="dict-line">דִּבְרֵי אֹתוֹתָיו他神蹟的 事 ， 詩105:27 ；</div><div class="dict-line">דִבְרֵי נִפְלְאוֹתֶיךָ你奇妙的 作為 ， 詩145:5 。</div><div class="dict-b">• 3. 事情 。</div><div class="dict-line">בִּדְבַר אוּרִיָּה烏利亞那件 事 ， 王上15:5 ；</div><div class="dict-line">שֹׁרֶשׁ דָּבָר惹 事 的根， 伯19:28 ；</div><div class="dict-line">מֶה-הָיָה הַדָּבָר 事情 怎樣， 撒上4:16 撒下1:4 ；</div><div class="dict-line">挽回這 事 ， 撒下14:20 ；</div><div class="dict-line">דִּבְרֵי הָאֲתֹנוֹת驢的 事 ， 撒上10:2 ；</div><div class="dict-line">זֶה דְּבַר הָרֹצֵחַ這是殺人犯的 條例 ， 申19:4 ；</div><div class="dict-line">לְכָל-דְּבָרָיו一切的 事 ， 王上6:38 。</div><div class="dict-b">• 4. 事件 、 事物 。</div><div class="dict-line">片語אַחַר הַדְּבָרִים הָאֵלֶּה這 事 以後（及時發生的事件）， 創15:1 22:1 40:1 王上17:17 21:1 拉7:1 斯2:1 3:1 。</div><div class="dict-line">אַחֲרֵי הַדְּבָרִים הָאֵלֶּה這些 事 以後， 創48:1 書24:29 創22:20 代下32:1 。</div><div class="dict-b">• 5. 案子 ，立案調查。</div><div class="dict-line">כִּי-יִהְיֶה לָהֶם דָּבָר他們有 事 的時候， 出18:16 22:9 ；</div><div class="dict-line">凡有 爭訟 的， 出24:14 ；</div><div class="dict-line">你的 事 有情有理， 撒下15:3 。</div><div class="dict-b">• 6. 某 事 。</div><div class="dict-line">עָשָׂה דָּבָר行了這 事 ， 創22:16 ；</div><div class="dict-line">אֵלֶּה הַדְּבָרִים עֲשִׂיתִם這些事我都要 成就 ， 賽42:16 ；</div><div class="dict-line">הֲיִפָּלֵא מֵיְהוָה דָּבָר在耶和華豈有難成的 事 嗎？ 創18:14 ；</div><div class="dict-line">比較 耶32:17,27 ；</div><div class="dict-line">לֹא יְעַדְּרוּ דָּבָר一無所缺， 王上5:7 ；</div><div class="dict-line">沒有任何 事 ， 王上10:3 賽39:2 耶42:4 ；</div><div class="dict-line">אֵין נִגְרָע מֵעֲבֹדַתְכֶם דָּבָר你們工作的 事 不能減少， 出5:11 ；</div><div class="dict-line">אֵין-דָּבָר沒有 別的 ， 民20:19 ；</div><div class="dict-line">沒 事 ， 撒上20:21 ；</div><div class="dict-line">לֹא-הָיָה דָבָר沒有 一句 是， 書8:35 11:15 21:45 23:14 ；</div><div class="dict-line">כָּל-דָּבָר 任何 、 凡 ， 民31:23 申23:19 ；</div><div class="dict-line">דָבָר רָע邪惡的 事 ， 詩141:4 ；</div><div class="dict-line">דָּבָר טוֹב善 行 ， 王上14:13 ；</div><div class="dict-line">דְבַר מַה什麼 事 ， 民23:3 ；</div><div class="dict-line">עֶרְוַת דָּבָר污穢之 事 ， 申23:14 ，即不潔或不合時宜的事物（營中不雅的行為）；</div><div class="dict-line">休妻也是如此， 申24:1 。</div><div class="dict-b">• 7. 方式 。</div><div class="dict-line">זֶה דְּבַר הַשְּׁמִטָּה豁免的 定例 ， 申15:2 ；</div><div class="dict-line">כֵן דְּבַר הַמֶּלֶךְ按王的 常規 ， 斯1:14 ；</div><div class="dict-line">כַּדָּבָר הַזֶּה像這樣的 事 （ 照樣 、 如此 ）， 創18:25 32:19 44:7 撒下15:6 拉10:5 尼5:12,13 撒上9:21 撒下14:3 17:6 撒上17:27,30 賽8:20 尼6:4,5 ；</div><div class="dict-line">比較 撒上17:30 王下7:19 ；</div><div class="dict-line">כַּדָּבָר הָרָע הַזֶּה像這樣的惡 事 ， 申13:11 19:20 ；</div><div class="dict-line">כַּדָּבָר הַגָּדוֹל הַזֶּה這樣的大 事 ， 申4:32 ；</div><div class="dict-line">כַּדְּבָרִים הָאֵלֶּה עָשָׂהּ用這些 事 對待我， 創39:19 撒上2:23 。</div><div class="dict-b">• 8. 理由 、 肇因 。</div><div class="dict-line">זֶה דְבַר挑選的這件 事 ， 王上9:15 ；</div><div class="dict-line">זֶה אֲשֶׁרהַדָּבָר行割禮的 緣故 ， 書5:4 王上11:27 撒上17:29 ；</div><div class="dict-line">עַל-דְּבַר為...的 緣故 ， 創20:11,18 12:17 43:18 出8:12 民16:49 詩45:4 79:9 ；</div><div class="dict-line">עַל-דִּבְרֵי 論到 ， 耶14:1 ；</div><div class="dict-line">עַל-דִּבְרֵיכֶם為你們的 緣故 ， 申4:21 ；</div><div class="dict-line">עַל-דְּבַר אֲשֶׁר 因為 ， 申22:24,24 23:4 撒下13:22 。</div><div class="dict-line">參考底本：《尋根版聖經.原文字典》／Chinese Bible With Strong's Concordance Numbers/Biblical Greek And Hebrew-Chinese Dictionary（浸宣出版社）、梁望惠博士的舊約 parsing，以及希伯來文字典 BDB。</div><div class="dict-line">意見請聯繫twcbhdic「@」fhl.net 註：</p></div></div>
 <div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] from 1696 ;
 a word ; by implication, a matter (as spoken of) or thing ; adverbially, a cause</li><li>1) speech, word, speaking, thing</li><li>1a) speech</li><li>1b) saying, utterance</li><li>1c) word, words</li><li>1d) business, occupation, acts, matter, case, something, manner (by extension)</li></ul></div>
 </div></details> <details class="ntfold" id="H03068"><summary>H03068 — יְהֹוָה「自有永有的」</summary><div class="ntbody">
@@ -424,8 +555,7 @@ a word ; by implication, a matter (as spoken of) or thing ; adverbially, a cause
 <li>＜詞性＞ 專有名詞</li>
 <li>＜字源＞ 來自 SH1961</li>
 </ul></div>
-<div class="dict-sec"><strong>④中文詳解</strong>
-<p>〔耶和華〕神名 一、 耶和華 （Yahweh雅威），以色列之神的專有名稱。在以下組合中：אדני יהוה（主耶和華）和יהוה אדני（耶和華主），以及與介詞連用的形式 בַּיהוָֺה（在耶和華中）、לַיהוָֺה（向耶和華）和מֵיהוָֺה（從耶和華），未能顯示其原始形式。根據 出20:7 與 利24:11 ，耶和華被視為一個不可言說的聖名，猶太人稱之為 הַשֵּׁם（哈-舍姆，意為「那名」），而撒馬利亞人則稱之為 שׁימא（希瑪）。 二、יהוה和אֱלֹהִים一起合用： 1. 與אֱלֹהֶיךָ合用：יְהוָה אֱלֹהֶיךָ 耶和華 你的神， 出20:2 ＝ 申5:6 出34:24,26 書1:9,17 9:9,24 士6:26 代上11:2 22:11,12 代下9:8,8 16:7 賽7:11 37:4,4 41:13 43:3 51:15 55:5 耶40:2 何12:9 13:4 14:2 摩9:15 詩81:10 。 2. 與אֱלֹהֵיכֶם合用：יְהוָה אֱלֹהֵיכֶם 耶和華 你們的神， 出23:25 8:28 10:8,16,17 士6:10 撒上12:12,14 王下17:39 23:21 代上22:18 詩76:11 耶13:16 結20:5 ,7,19,20 珥2:13 亞6:15 。 3. 與אֱלֹהֵינוּ合用：יהוָה אֱלֹהֵינוּ 耶和華 我們的神， 出3:18 5:3 8:10 10:25,26 士11:24 撒上7:8 王上8:57,59,61,65 王下18:22 賽36:7 37:20 代上13:2 耶3:22 但9:10,13,14 。 4. 與אֱלֹהֵיהֶם合用：יְהוָה אֱלֹהֵיהֶם 耶和華 他們的神， 出10:7 29:46,46 利26:44 士3:7 8:34 撒上12:9 王上9:9 王下17:7,9,14,16,19 18:12 代下31:6 33:17 34:33 尼9:3,3,4 耶3:21 22:9 30:9 43:1,1 50:4 結28:26 34:30 39:22,28 何1:7 3:5 7:10 番2:7 該1:12,12 亞 9:16 10:6 。 5. 與אֱלֹהָיו合用：יְהוָה אֱלֹהָיו 耶和華 他的神， 民23:21 出32:11 利4:22 申17:19 18:7 撒上30:6 王上5:3 11:4 15:3,4 王下5:11 16:2 代下1:1 彌5:4 耶7:28 詩33:12 144:15 146:5 拿2:1 。 6. 與אֱלֹהָי合用：יְהוָה אֱלֹהָי 耶和華 我的神， 民22:18 申4:5 18:16 26:14 書14:8,9 撒下24:24 王上3:7 5:4,5 8:28 17:20,21 代上21:17 22:6 代下2:4 6:19 拉7:28 9:5 詩7:3 13:3 18:28 30:12 35:24 40:5 104:1 109:26 賽25:1 耶31:18 但9:4,20 拿2:6 哈1:12 亞11:4 13:9 14:5 。 7. 與אֱלֹהַיִךְ合用：יְהוָה אֱלֹהַיִךְ 耶和華 妳的神， 賽60:9 耶2:17,19 3:13 彌7:10 番3:17 。 8. 與אֱלֹהִים合用：יְהוָה אֱלֹהִים 耶和華 神， 創2:4 3:23 出9:30 撒下7:25 代上17:16,17 28:20 29:1 代下1:9 6:41,41 詩72:18 84:11 拿4:6 。 三、אֲנִי יהוה （我是 耶和華 ）值得注意： 1. 在אָמַר（說）之後單獨出現， 出6:2,29 ；或在關係子句及其他子句之前出現， 創28:13 15:7 出6:6 ；與אֱלֹהֵיכֶם（你們的神）連用， 士6:10 結20:5 。 2. 出現在יָדַע כִּי（你必知道）之後， 出7:17 10:2 14:4,18 王上20:13,28 耶24:7 結6:7 （在以西結書有48次）。與אֱלֹהֵיכֶם（你們的神）連用， 出6:7 16:12 申29:6 結20:20 珥3:17 。與אֱלֹהֵיהֶם（他們的神）連用， 出29:46 結28:26 34:30 39:22,28 。出現在關係子句及其他子句之前， 賽45:3 49:23,26 60:16 結7:9 17:24 22:22 35:12 36:36 。與קָדַשׁ（聖潔）連用， 出31:13 結20:12 37:28 39:7 。與דִּבַּרְתִּי（我說）連用， 結5:13 17:21 。 3. 在כִּי之後的各種組合： 利11:44,45 民35:34 利20:7,26 21:8,15,23 22:16 24:22 25:17 26:1,44 出15:26 賽41:13 43:3 61:8 耶9:23 結12:25 20:48 亞10:6 瑪3:6 。 4. 加強語氣， 出6:8 12:12 利26:2,45 民3:13,41,45 利18:5,6,21 19:12,14,16,18,28,30,32,37 21:12 22:2,3,8,30,31,33 賽43:15 ；與אֱלֹהֵיהֶם（他們的神）連用， 出29:46 ；與אֱלֹהֶיךָ（你的神）連用， 賽48:17 ；與אֱלֹהֵיכֶם（你們的神）連用， 利23:43 25:38,55 民10:10 15:41,41 結20:7,19 珥2:27 ；與（מְקַדֵּשׁ分別為聖）連用， 利20:8 22:9,32 ；與（דִּבַּרְתִּי我說）連用， 民14:35 結5:15 ＋（有11次在以西結書）；與子句， 賽27:3 41:4,17 42:6,8 45:5,6,7,8,18,19,21 60:22 耶17:10 32:27 結14:4,7,9 34:24 。 四、神的名字יְהוָה 耶和華 一詞語常與其它語詞合用，組成另一個專有名詞，例如：ְיְהוָה יִרְאֶה耶和華以勒（ SH3070 ），意為耶和華必有預備， 創22:14 ；יְהוָה נִסִּי耶和華尼西（ SH3071 ），意為耶和華是我的旌旗， 出17:15 ；יְהוָה שָׁלוֹם耶和華沙龍（ SH3073 ），意為耶和華是平安， 士6:24 ；יְהוָה צִדְקֵנוּ耶和華我們的義（ SH3072 ）， 耶23:6 ；יְהוָה שָׁמָּה耶和華沙瑪（ SH3074 ），意為耶和華在那裡， 結48:35 ，等等。 參考底本：《尋根版聖經.原文字典》／Chinese Bible With Strong's Concordance Numbers/Biblical Greek And Hebrew-Chinese Dictionary（浸宣出版社）、梁望惠博士的舊約 parsing，以及希伯來文字典 BDB。意見請聯繫twcbhdic「@」fhl.net 註：</p></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>〔耶和華〕神名</div><div class="dict-h"><strong>一、</strong> 耶和華 （Yahweh雅威），以色列之神的專有名稱。</div><div class="dict-line">在以下組合中：אדני יהוה（主耶和華）和יהוה אדני（耶和華主），以及與介詞連用的形式 בַּיהוָֺה（在耶和華中）、לַיהוָֺה（向耶和華）和מֵיהוָֺה（從耶和華），未能顯示其原始形式。</div><div class="dict-line">根據 出20:7 與 利24:11 ，耶和華被視為一個不可言說的聖名，猶太人稱之為 הַשֵּׁם（哈-舍姆，意為「那名」），而撒馬利亞人則稱之為 שׁימא（希瑪）。</div><div class="dict-h"><strong>二、</strong>יהוה和אֱלֹהִים一起合用：</div><div class="dict-b">• 1. 與אֱלֹהֶיךָ合用：יְהוָה אֱלֹהֶיךָ 耶和華 你的神， 出20:2 ＝ 申5:6 出34:24,26 書1:9,17 9:9,24 士6:26 代上11:2 22:11,12 代下9:8,8 16:7 賽7:11 37:4,4 41:13 43:3 51:15 55:5 耶40:2 何12:9 13:4 14:2 摩9:15 詩81:10 。</div><div class="dict-b">• 2. 與אֱלֹהֵיכֶם合用：יְהוָה אֱלֹהֵיכֶם 耶和華 你們的神， 出23:25 8:28 10:8,16,17 士6:10 撒上12:12,14 王下17:39 23:21 代上22:18 詩76:11 耶13:16 結20:5 ,7,19,20 珥2:13 亞6:15 。</div><div class="dict-b">• 3. 與אֱלֹהֵינוּ合用：יהוָה אֱלֹהֵינוּ 耶和華 我們的神， 出3:18 5:3 8:10 10:25,26 士11:24 撒上7:8 王上8:57,59,61,65 王下18:22 賽36:7 37:20 代上13:2 耶3:22 但9:10,13,14 。</div><div class="dict-b">• 4. 與אֱלֹהֵיהֶם合用：יְהוָה אֱלֹהֵיהֶם 耶和華 他們的神， 出10:7 29:46,46 利26:44 士3:7 8:34 撒上12:9 王上9:9 王下17:7,9,14,16,19 18:12 代下31:6 33:17 34:33 尼9:3,3,4 耶3:21 22:9 30:9 43:1,1 50:4 結28:26 34:30 39:22,28 何1:7 3:5 7:10 番2:7 該1:12,12 亞 9:16 10:6 。</div><div class="dict-b">• 5. 與אֱלֹהָיו合用：יְהוָה אֱלֹהָיו 耶和華 他的神， 民23:21 出32:11 利4:22 申17:19 18:7 撒上30:6 王上5:3 11:4 15:3,4 王下5:11 16:2 代下1:1 彌5:4 耶7:28 詩33:12 144:15 146:5 拿2:1 。</div><div class="dict-b">• 6. 與אֱלֹהָי合用：יְהוָה אֱלֹהָי 耶和華 我的神， 民22:18 申4:5 18:16 26:14 書14:8,9 撒下24:24 王上3:7 5:4,5 8:28 17:20,21 代上21:17 22:6 代下2:4 6:19 拉7:28 9:5 詩7:3 13:3 18:28 30:12 35:24 40:5 104:1 109:26 賽25:1 耶31:18 但9:4,20 拿2:6 哈1:12 亞11:4 13:9 14:5 。</div><div class="dict-b">• 7. 與אֱלֹהַיִךְ合用：יְהוָה אֱלֹהַיִךְ 耶和華 妳的神， 賽60:9 耶2:17,19 3:13 彌7:10 番3:17 。</div><div class="dict-b">• 8. 與אֱלֹהִים合用：יְהוָה אֱלֹהִים 耶和華 神， 創2:4 3:23 出9:30 撒下7:25 代上17:16,17 28:20 29:1 代下1:9 6:41,41 詩72:18 84:11 拿4:6 。</div><div class="dict-h"><strong>三、</strong>אֲנִי יהוה （我是 耶和華 ）值得注意：</div><div class="dict-b">• 1. 在אָמַר（說）之後單獨出現， 出6:2,29 ；</div><div class="dict-line">或在關係子句及其他子句之前出現， 創28:13 15:7 出6:6 ；</div><div class="dict-line">與אֱלֹהֵיכֶם（你們的神）連用， 士6:10 結20:5 。</div><div class="dict-b">• 2. 出現在יָדַע כִּי（你必知道）之後， 出7:17 10:2 14:4,18 王上20:13,28 耶24:7 結6:7 （在以西結書有48次）。</div><div class="dict-line">與אֱלֹהֵיכֶם（你們的神）連用， 出6:7 16:12 申29:6 結20:20 珥3:17 。</div><div class="dict-line">與אֱלֹהֵיהֶם（他們的神）連用， 出29:46 結28:26 34:30 39:22,28 。</div><div class="dict-line">出現在關係子句及其他子句之前， 賽45:3 49:23,26 60:16 結7:9 17:24 22:22 35:12 36:36 。</div><div class="dict-line">與קָדַשׁ（聖潔）連用， 出31:13 結20:12 37:28 39:7 。</div><div class="dict-line">與דִּבַּרְתִּי（我說）連用， 結5:13 17:21 。</div><div class="dict-b">• 3. 在כִּי之後的各種組合： 利11:44,45 民35:34 利20:7,26 21:8,15,23 22:16 24:22 25:17 26:1,44 出15:26 賽41:13 43:3 61:8 耶9:23 結12:25 20:48 亞10:6 瑪3:6 。</div><div class="dict-b">• 4. 加強語氣， 出6:8 12:12 利26:2,45 民3:13,41,45 利18:5,6,21 19:12,14,16,18,28,30,32,37 21:12 22:2,3,8,30,31,33 賽43:15 ；</div><div class="dict-line">與אֱלֹהֵיהֶם（他們的神）連用， 出29:46 ；</div><div class="dict-line">與אֱלֹהֶיךָ（你的神）連用， 賽48:17 ；</div><div class="dict-line">與אֱלֹהֵיכֶם（你們的神）連用， 利23:43 25:38,55 民10:10 15:41,41 結20:7,19 珥2:27 ；</div><div class="dict-line">與（מְקַדֵּשׁ分別為聖）連用， 利20:8 22:9,32 ；</div><div class="dict-line">與（דִּבַּרְתִּי我說）連用， 民14:35 結5:15 ＋（有11次在以西結書）；</div><div class="dict-line">與子句， 賽27:3 41:4,17 42:6,8 45:5,6,7,8,18,19,21 60:22 耶17:10 32:27 結14:4,7,9 34:24 。</div><div class="dict-h"><strong>四、</strong>神的名字יְהוָה 耶和華 一詞語常與其它語詞合用，組成另一個專有名詞，例如：ְיְהוָה יִרְאֶה耶和華以勒（ SH3070 ），意為耶和華必有預備， 創22:14 ；</div><div class="dict-line">יְהוָה נִסִּי耶和華尼西（ SH3071 ），意為耶和華是我的旌旗， 出17:15 ；</div><div class="dict-line">יְהוָה שָׁלוֹם耶和華沙龍（ SH3073 ），意為耶和華是平安， 士6:24 ；</div><div class="dict-line">יְהוָה צִדְקֵנוּ耶和華我們的義（ SH3072 ）， 耶23:6 ；</div><div class="dict-line">יְהוָה שָׁמָּה耶和華沙瑪（ SH3074 ），意為耶和華在那裡， 結48:35 ，等等。</div><div class="dict-line">參考底本：《尋根版聖經.原文字典》／Chinese Bible With Strong's Concordance Numbers/Biblical Greek And Hebrew-Chinese Dictionary（浸宣出版社）、梁望惠博士的舊約 parsing，以及希伯來文字典 BDB。</div><div class="dict-line">意見請聯繫twcbhdic「@」fhl.net 註：</p></div></div>
 <div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] from 1961 ;
 (the) self- Existent or Eternal; Jeho-vah , Jewish national name of God</li><li>1) the proper name of the one true God</li><li>1a) unpronounced except with the vowel pointings of 0136</li></ul></div>
 </div></details> <details class="ntfold" id="H00413"><summary>H00413 — אֵל「靠近、在…中、在…旁、反對、關於、向著、往」</summary><div class="ntbody">
@@ -440,8 +570,7 @@ near , with or among ; often in general, to</li></ul></div>
 <li>＜詞性＞ 介系詞</li>
 <li>＜字源＞ 一原形質詞</li>
 </ul></div>
-<div class="dict-sec"><strong>④中文詳解</strong>
-<p>一常用介系詞，用於描述人或物的動向、位置等；此字在舊約聖經出現五千多次，但大多無翻譯。 1. 指動作，帶 到 那人面前， 創2:19,22 3:19 8:9 14:22 16:9 等等。常跟在各種表示動作的動詞之後（בּוֺא, הָלַךְ, יָצָא等等）：וַיִּתֵּן אֶל-הָגָר給夏甲， 創21:14 35:4 ；דִּבֶּר אֵלֶיךָ לֵאמֹר他 對 你說， 申13:2 。וְלֹא פַחְדָּתִי אֵלַיִךְ不存敬畏我的心， 耶2:19 。אֶל-אַמָּה 到 一肘， 創6:16 ；אֶל-הַגַּנּוֹת 進入 園內， 賽66:17 ；כְּבוֹאָם אֶל-תּוֹךְ הָעִיר他們到了城中， 耶41:7 ；זְנוֹת אֶל向...行淫， 民25:1 結16:26,28,29 ；דֹרֵשׁ אֶל尋找...， 申18:11 賽8:19 11:10 ；אֶל-עֵמֶק הַשִּׂדִּים一起（來）到， 創14:3 19:27 。 2. 只限實際進去的動作， 入 ... 。 進入 方舟， 創6:18 7:1 19:3 41:21 42:17 。常跟在丟、扔、放置等動詞之後：הַשְׁלִיכוּ אֹתוֹ אֶל-הַבּוֹר丟 在 坑裡， 創37:22 39:20 出28:30 申23:24 ；קָבַר埋葬， 創23:19 25:9 49:29 ；שָׂחַט擠、壓， 創40:11 ；מָחָה塗抹， 民5:23 ，等等。隱喻：וַיִּתְעַצֵּב אֶל-לִבּוֹ祂的心受傷， 創6:6 申4:39 撒下19:19 ；他藏 在 器物堆中， 撒上10:22 ；不要 在 荊棘裡撒種， 耶4:3 。 3. 指方向， 向著 。וַיִּתֵּן פְּנֵי הַצֹּאן אֶל使羊的臉 對著 ， 創30:40 ；עֵינֶיהָ אֶל 創39:7 出25:20 民6:26 書8:18 詩28:2 王上8:29,30,38 ；וַיֶּחֶרְדוּ אִישׁ אֶל-אָחִיו戰戰兢兢彼此說， 創42:28 43:33 賽13:8 ；פָּחֲדוּ אִישׁ אֶל-רֵעֵהוּ就害怕，面面相覷， 耶36:16 。無動詞：פָּנִים אֶל-פָּנִים面 對 面， 創32:30 ；פֶּה אֶל-פֶּה口 對 口， 民12:8 ；你們父親的氣色 向 我不如從前了， 創31:5 。與言辭表達的動詞連用：אָמַר說， 創3:1 ；דִּבֶּר 說， 創8:15 ；קָרָא喊叫， 創19:5 ；פָּלַל禱告， 創20:17 ；שָׁמַע聽， 創16:11 ；הָלַל讚美， 創12:15 。與表達思想方向的動詞連用，如קָוָה等待， 詩27:14 ；יָחַל仰望， 賽51:5 ；נֹשֵׂא אֶת-נַפְשׁוֹ他的心掛念着， 申24:15 詩25:1 ；שָׂם לִבּוֹ אֶל-דְּבַר這話放 在 他心上， 出9:21 耶10:2 ；חָרַדְתְּ אֵלֵינוּ 為 我們費心思， 王下4:13 創43:30 申28:32 ；עֵינֵינוּ אֶל-עֶזְרָתֵנוּ我們的眼目仰望幫助， 哀4:17 賽63:15 撒下3:8 王上14:13 詩40:5 。 4. 不友善的動作或趨勢， 衝著 。該隱起來 打 他兄弟， 創4:8 出14:5 民32:14 。與動詞קָבַץ聚集連用，聚集來 攻擊 ， 書10:6 ；הָלַךְ去，去 攻打 ， 士1:10 20:30 ；苦難בּוֹא臨到， 創42:21 士9:57 撒上2:34 王上14:10 賽2:4 3:8 32:6 ；וְאֵלַי יְחַשְּׁבוּ-רָע他們竟圖謀 抗拒 我， 何7:15 ；וָיָּשַׂר אֶל-מַלְאָךְ與天使較力， 何12:4 。片語：הִנְנִי אֵלַיִךְ我必 與妳為敵 ， 鴻2:13 3:5 耶21:13 50:31 51:25 結 13:8,20 29:10 30:22 34:10 35:3 38:3 39:1 。 5. 除 ... 之外 、 對著 ... 。וְאִשָּׁה אֶל-אֲחֹתָהּ לֹא תִקָּח你不可娶妻 對抗 她的姊妹， 利18:18 書13:22 。吃אֶל-הַדָּם 帶 血的肉， 撒上14:34 ；奔 向 אֶל-ַשָּׁלָל擄物， 撒上14:34 ；וּשְׁמֻעָה אֶל-שְׁמוּעָה風聲 接連 風聲， 結7:26 。 6. 關於 ...、 就 ... 而論 、 由於 。撒母耳 為 掃羅悲傷， 撒上15:35 。נָחַם改變主意， 就 不降這災， 撒下24:16 。דָּרַשׁ尋求， 有關 她兒子的事， 王上14:5 ；הִתְפַּלָּלְתִּי祈求， 為 這孩子， 撒上1:27 王下19:20 ；לִצְעֹק אֶל-הַמֶּלֶךְ哀求王， 王下8:3,5 ；נֶעְצַב אֶל-דָּוִד 為 大衛愁煩， 撒上20:34 撒下10:2 王上16:13 21:22 。אֶל-נַפְשׁוֹ 因為 ， 為了 某人的生命， 王上19:3 王下7:7 。 7. 規矩或標準， 按照 。書亞 照 耶和華所吩咐的， 書15:13 17:4 21:3 。 8. 表達一個人的在場， 在 ...、... 旁 。來到米倫水 邊 ， 書11:5 。在門檻上折斷， 撒上5:4 ；בְּאַחֲרֵי הַחֲנִית אֶל-הַחֹמֶשׁ槍從他的背後透出， 撒下2:23 申33:28 出29:12 利4:7 ；אֶל-גִּבְעַת 在 包皮山那裡給以色列人行割禮， 書5:3 22:11 士12:6 撒下3:32 14:30 ；אֶל-יַד הַשַּׁעַר 在 城門旁， 撒下18:4 ；אֶל-הַשֻּׁלְחָן他們坐席的時候， 王上13:20 王下11:14 耶41:12 ；אֶל-נְהַר-פְּרָת 在 北方伯拉河邊， 耶46:10 結3:15 11:11 17:8 31:7 40:18 43:3 47:7 48:12 。 9. 置於其他介系詞之首，增添動作或方向的意思之間， 在 ... 之內 、 向 ... 之內 、 到 ... 。אֶל-אַחֲרֵיהֶם要轉 到 他們後頭， 撒下5:23 ； 王下9:18,19 ；אֶל-בֵּין 在 厚樹枝中間， 結31:10,14 ；אֶל-בֵּינוֹת 結10:2 ；אֶל-מִבֵּית לַפָּרֹכֶת入幔子內， 利16:15 王下11:15 ；אֶל-מִחוּץ לַמַּחֲנֶה搬到營外， 利4:12,21 ；אֶל-נֹכַח 向 會幕前面， 民19:4 ；אֶל-תַּחַת到橡樹底下， 士6:19 王上8:6 。 參考底本：《尋根版聖經.原文字典》／Chinese Bible With Strong's Concordance Numbers/Biblical Greek And Hebrew-Chinese Dictionary（浸宣出版社）、梁望惠博士的舊約 parsing，以及希伯來文字典 BDB。意見請聯繫twcbhdic「@」fhl.net 註：</p></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>一常用介系詞，用於描述人或物的動向、位置等；</div><div class="dict-line">此字在舊約聖經出現五千多次，但大多無翻譯。</div><div class="dict-b">• 1. 指動作，帶 到 那人面前， 創2:19,22 3:19 8:9 14:22 16:9 等等。</div><div class="dict-line">常跟在各種表示動作的動詞之後（בּוֺא, הָלַךְ, יָצָא等等）：וַיִּתֵּן אֶל-הָגָר給夏甲， 創21:14 35:4 ；</div><div class="dict-line">דִּבֶּר אֵלֶיךָ לֵאמֹר他 對 你說， 申13:2 。</div><div class="dict-line">וְלֹא פַחְדָּתִי אֵלַיִךְ不存敬畏我的心， 耶2:19 。</div><div class="dict-line">אֶל-אַמָּה 到 一肘， 創6:16 ；</div><div class="dict-line">אֶל-הַגַּנּוֹת 進入 園內， 賽66:17 ；</div><div class="dict-line">כְּבוֹאָם אֶל-תּוֹךְ הָעִיר他們到了城中， 耶41:7 ；</div><div class="dict-line">זְנוֹת אֶל向...行淫， 民25:1 結16:26,28,29 ；</div><div class="dict-line">דֹרֵשׁ אֶל尋找...， 申18:11 賽8:19 11:10 ；</div><div class="dict-line">אֶל-עֵמֶק הַשִּׂדִּים一起（來）到， 創14:3 19:27 。</div><div class="dict-b">• 2. 只限實際進去的動作， 入 ... 。</div><div class="dict-line">進入 方舟， 創6:18 7:1 19:3 41:21 42:17 。</div><div class="dict-line">常跟在丟、扔、放置等動詞之後：הַשְׁלִיכוּ אֹתוֹ אֶל-הַבּוֹר丟 在 坑裡， 創37:22 39:20 出28:30 申23:24 ；</div><div class="dict-line">קָבַר埋葬， 創23:19 25:9 49:29 ；</div><div class="dict-line">שָׂחַט擠、壓， 創40:11 ；</div><div class="dict-line">מָחָה塗抹， 民5:23 ，等等。</div><div class="dict-line">隱喻：וַיִּתְעַצֵּב אֶל-לִבּוֹ祂的心受傷， 創6:6 申4:39 撒下19:19 ；</div><div class="dict-line">他藏 在 器物堆中， 撒上10:22 ；</div><div class="dict-line">不要 在 荊棘裡撒種， 耶4:3 。</div><div class="dict-b">• 3. 指方向， 向著 。</div><div class="dict-line">וַיִּתֵּן פְּנֵי הַצֹּאן אֶל使羊的臉 對著 ， 創30:40 ；</div><div class="dict-line">עֵינֶיהָ אֶל 創39:7 出25:20 民6:26 書8:18 詩28:2 王上8:29,30,38 ；</div><div class="dict-line">וַיֶּחֶרְדוּ אִישׁ אֶל-אָחִיו戰戰兢兢彼此說， 創42:28 43:33 賽13:8 ；</div><div class="dict-line">פָּחֲדוּ אִישׁ אֶל-רֵעֵהוּ就害怕，面面相覷， 耶36:16 。</div><div class="dict-line">無動詞：פָּנִים אֶל-פָּנִים面 對 面， 創32:30 ；</div><div class="dict-line">פֶּה אֶל-פֶּה口 對 口， 民12:8 ；</div><div class="dict-line">你們父親的氣色 向 我不如從前了， 創31:5 。</div><div class="dict-line">與言辭表達的動詞連用：אָמַר說， 創3:1 ；</div><div class="dict-line">דִּבֶּר 說， 創8:15 ；</div><div class="dict-line">קָרָא喊叫， 創19:5 ；</div><div class="dict-line">פָּלַל禱告， 創20:17 ；</div><div class="dict-line">שָׁמַע聽， 創16:11 ；</div><div class="dict-line">הָלַל讚美， 創12:15 。</div><div class="dict-line">與表達思想方向的動詞連用，如קָוָה等待， 詩27:14 ；</div><div class="dict-line">יָחַל仰望， 賽51:5 ；</div><div class="dict-line">נֹשֵׂא אֶת-נַפְשׁוֹ他的心掛念着， 申24:15 詩25:1 ；</div><div class="dict-line">שָׂם לִבּוֹ אֶל-דְּבַר這話放 在 他心上， 出9:21 耶10:2 ；</div><div class="dict-line">חָרַדְתְּ אֵלֵינוּ 為 我們費心思， 王下4:13 創43:30 申28:32 ；</div><div class="dict-line">עֵינֵינוּ אֶל-עֶזְרָתֵנוּ我們的眼目仰望幫助， 哀4:17 賽63:15 撒下3:8 王上14:13 詩40:5 。</div><div class="dict-b">• 4. 不友善的動作或趨勢， 衝著 。</div><div class="dict-line">該隱起來 打 他兄弟， 創4:8 出14:5 民32:14 。</div><div class="dict-line">與動詞קָבַץ聚集連用，聚集來 攻擊 ， 書10:6 ；</div><div class="dict-line">הָלַךְ去，去 攻打 ， 士1:10 20:30 ；</div><div class="dict-line">苦難בּוֹא臨到， 創42:21 士9:57 撒上2:34 王上14:10 賽2:4 3:8 32:6 ；</div><div class="dict-line">וְאֵלַי יְחַשְּׁבוּ-רָע他們竟圖謀 抗拒 我， 何7:15 ；</div><div class="dict-line">וָיָּשַׂר אֶל-מַלְאָךְ與天使較力， 何12:4 。</div><div class="dict-line">片語：הִנְנִי אֵלַיִךְ我必 與妳為敵 ， 鴻2:13 3:5 耶21:13 50:31 51:25 結 13:8,20 29:10 30:22 34:10 35:3 38:3 39:1 。</div><div class="dict-b">• 5. 除 ... 之外 、 對著 ... 。</div><div class="dict-line">וְאִשָּׁה אֶל-אֲחֹתָהּ לֹא תִקָּח你不可娶妻 對抗 她的姊妹， 利18:18 書13:22 。</div><div class="dict-line">吃אֶל-הַדָּם 帶 血的肉， 撒上14:34 ；</div><div class="dict-line">奔 向 אֶל-ַשָּׁלָל擄物， 撒上14:34 ；</div><div class="dict-line">וּשְׁמֻעָה אֶל-שְׁמוּעָה風聲 接連 風聲， 結7:26 。</div><div class="dict-b">• 6. 關於 ...、 就 ... 而論 、 由於 。</div><div class="dict-line">撒母耳 為 掃羅悲傷， 撒上15:35 。</div><div class="dict-line">נָחַם改變主意， 就 不降這災， 撒下24:16 。</div><div class="dict-line">דָּרַשׁ尋求， 有關 她兒子的事， 王上14:5 ；</div><div class="dict-line">הִתְפַּלָּלְתִּי祈求， 為 這孩子， 撒上1:27 王下19:20 ；</div><div class="dict-line">לִצְעֹק אֶל-הַמֶּלֶךְ哀求王， 王下8:3,5 ；</div><div class="dict-line">נֶעְצַב אֶל-דָּוִד 為 大衛愁煩， 撒上20:34 撒下10:2 王上16:13 21:22 。</div><div class="dict-line">אֶל-נַפְשׁוֹ 因為 ， 為了 某人的生命， 王上19:3 王下7:7 。</div><div class="dict-b">• 7. 規矩或標準， 按照 。</div><div class="dict-line">書亞 照 耶和華所吩咐的， 書15:13 17:4 21:3 。</div><div class="dict-b">• 8. 表達一個人的在場， 在 ...、... 旁 。</div><div class="dict-line">來到米倫水 邊 ， 書11:5 。</div><div class="dict-line">在門檻上折斷， 撒上5:4 ；</div><div class="dict-line">בְּאַחֲרֵי הַחֲנִית אֶל-הַחֹמֶשׁ槍從他的背後透出， 撒下2:23 申33:28 出29:12 利4:7 ；</div><div class="dict-line">אֶל-גִּבְעַת 在 包皮山那裡給以色列人行割禮， 書5:3 22:11 士12:6 撒下3:32 14:30 ；</div><div class="dict-line">אֶל-יַד הַשַּׁעַר 在 城門旁， 撒下18:4 ；</div><div class="dict-line">אֶל-הַשֻּׁלְחָן他們坐席的時候， 王上13:20 王下11:14 耶41:12 ；</div><div class="dict-line">אֶל-נְהַר-פְּרָת 在 北方伯拉河邊， 耶46:10 結3:15 11:11 17:8 31:7 40:18 43:3 47:7 48:12 。</div><div class="dict-b">• 9. 置於其他介系詞之首，增添動作或方向的意思之間， 在 ... 之內 、 向 ... 之內 、 到 ... 。</div><div class="dict-line">אֶל-אַחֲרֵיהֶם要轉 到 他們後頭， 撒下5:23 ；</div><div class="dict-line">王下9:18,19 ；</div><div class="dict-line">אֶל-בֵּין 在 厚樹枝中間， 結31:10,14 ；</div><div class="dict-line">אֶל-בֵּינוֹת 結10:2 ；</div><div class="dict-line">אֶל-מִבֵּית לַפָּרֹכֶת入幔子內， 利16:15 王下11:15 ；</div><div class="dict-line">אֶל-מִחוּץ לַמַּחֲנֶה搬到營外， 利4:12,21 ；</div><div class="dict-line">אֶל-נֹכַח 向 會幕前面， 民19:4 ；</div><div class="dict-line">אֶל-תַּחַת到橡樹底下， 士6:19 王上8:6 。</div><div class="dict-line">參考底本：《尋根版聖經.原文字典》／Chinese Bible With Strong's Concordance Numbers/Biblical Greek And Hebrew-Chinese Dictionary（浸宣出版社）、梁望惠博士的舊約 parsing，以及希伯來文字典 BDB。</div><div class="dict-line">意見請聯繫twcbhdic「@」fhl.net 註：</p></div></div>
 <div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] (but only used in the shortened constructive form אֶל ); a primitive particle; properly, denoting motion towards , but occasionally used of a quiescent position, i.e.
 near , with or among ; often in general, to</li><li>short) [字源] (but only used in the shortened constructive form אֶל ); a primitive particle; properly, denoting motion towards , but occasionally used of a quiescent position, i.e.
 near , with or among ; often in general, to</li></ul></div>
@@ -456,8 +585,7 @@ near , with or among ; often in general, to</li></ul></div>
 <li>＜詞性＞ 專有名詞</li>
 <li>＜字源＞ 來自 SH8280 及 SH410</li>
 </ul></div>
-<div class="dict-sec"><strong>④中文詳解</strong>
-<p>〔以色列〕人名 以撒的兒子，亞伯拉罕的孫子，原名雅各，因與天使較力得勝，神給他改名叫以色列， 創32:28 35:10 出32:13 何12:13 士18:29 民1:20 26:5 王下17:34 代上1:34 詩105:23 。בֵּית יִשְׂרָאֵל 以色列 家， 得4:11 ；בְּנֵי יִשְׂרָאֵל 以色列 的兒子們， 創42:5 45:21 46:5 。 〔以色列〕國名 雅各被上帝改名叫以色列後，他的後裔就叫以色列人， 創47:27 49:7 申1:1 18:6 33:10 士11:17 撒上17:21 撒下24:9 。建國後不久就分裂成南北二國，北國十個支派叫以色列國， 撒下2:9,10 3:10 4:1 5:5 12:7 20:1 王上1:35 4:20 。 參考底本：《尋根版聖經.原文字典》／Chinese Bible With Strong's Concordance Numbers/Biblical Greek And Hebrew-Chinese Dictionary（浸宣出版社）、梁望惠博士的舊約 parsing，以及希伯來文字典 BDB。意見請聯繫twcbhdic「@」fhl.net 註：</p></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>〔以色列〕人名 以撒的兒子，亞伯拉罕的孫子，原名雅各，因與天使較力得勝，神給他改名叫以色列， 創32:28 35:10 出32:13 何12:13 士18:29 民1:20 26:5 王下17:34 代上1:34 詩105:23 。</div><div class="dict-line">בֵּית יִשְׂרָאֵל 以色列 家， 得4:11 ；</div><div class="dict-line">בְּנֵי יִשְׂרָאֵל 以色列 的兒子們， 創42:5 45:21 46:5 。</div><div class="dict-line">〔以色列〕國名 雅各被上帝改名叫以色列後，他的後裔就叫以色列人， 創47:27 49:7 申1:1 18:6 33:10 士11:17 撒上17:21 撒下24:9 。</div><div class="dict-line">建國後不久就分裂成南北二國，北國十個支派叫以色列國， 撒下2:9,10 3:10 4:1 5:5 12:7 20:1 王上1:35 4:20 。</div><div class="dict-line">參考底本：《尋根版聖經.原文字典》／Chinese Bible With Strong's Concordance Numbers/Biblical Greek And Hebrew-Chinese Dictionary（浸宣出版社）、梁望惠博士的舊約 parsing，以及希伯來文字典 BDB。</div><div class="dict-line">意見請聯繫twcbhdic「@」fhl.net 註：</p></div></div>
 <div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] from 8280 and 410 ;
 he will rule as God ; Jisraël , a symbolical name of Jacob; also (typically) of his posterity</li><li>1) the second name for Jacob given to him by God after his wrestling with the angel at Peniel</li><li>2) the name of the descendants and the nation of the descendants of Jacob</li><li>2a) the name of the nation until the death of Solomon and the split</li><li>2b) the name used and given to the northern kingdom consisting of the 10 tribes under Jeroboam; the southern kingdom was known as Judah</li><li>2c) the name of the nation after the return from exile</li></ul></div>
 </div></details> <details class="ntfold" id="H03027"><summary>H03027 — יָד「手、權力、力量、輪軸、一部份」</summary><div class="ntbody">
@@ -471,8 +599,7 @@ he will rule as God ; Jisraël , a symbolical name of Jacob; also (typically) of
 <li>＜詞性＞ 名、陰</li>
 <li>＜字源＞ 一原形字根</li>
 </ul></div>
-<div class="dict-sec"><strong>④中文詳解</strong>
-<p>單陰יָד 創38:28 。單陰附屬形יַד 創41:35 。單陰3單陽詞尾יָדוֹ 亞2:1 。單陰3單陰詞尾יָדָהּ 耶50:15 。單陰3複陽詞尾יָדָם 亞11:6 。單陰2單陽詞尾דְךָיָ 創22:12 ；יָדְכָה 出13:16 。單陰2單陰詞尾יָדֵךְ 賽57:10 。單陰2複陽詞尾בְּיֶדְכֶם 創9:2 。單陰2複陰詞尾יֶדְכֶן 結13:21,21,23 。單陰1單詞尾יָדִי 創14:22 。單陰1複詞尾יָדֵנוּ 耶11:21 。雙陰יָדַיִם 創34:21 。雙陰附屬形יְדֵי 創24:30 ；וִידֵו 結1:8 。雙陰3單陽詞尾יָדָיו 亞4:9 ；יָדֵיהוּ 哈3:10 ；יָדָו 結43:26 。雙陰3單陰יָדֶיהָ詞尾 哀1:17 。雙陰3複陽詞尾יְדֵיהֶם 該2:14 。雙陰3複陰詞尾יְדֵיהֶן 結23:42 。雙陰2單陽詞尾יָדֶיךָ 出15:17 。雙陰2單陰詞尾יָדָיִךְ 番3:16 。雙陰2複陽詞尾יְדֵיכֶם 亞8:9 。雙陰1複詞尾יָדֵינוּ 何14:3 。雙陰1單詞尾יָדָי 但10:10 。複陰יָדוֹת 創43:34 ；יָדֹת 創47:24 。複陰附屬形ידוֹת 王上7:32 ；יְדֵי 耶38:4 。複陰3單陽詞尾יְדֹתָיו 出26:19 。複陰3單陰詞尾יְדֹתֶיהָ 王上7:35,36 。複陰3複陽詞尾יְדוֹתָם 王上7:33 。 一、人的 手 ， 創3:22 4:11 8:9 ；תַּבְנִית יָד 手 的樣式， 結8:3 （在以西結的異象中）；基路伯תַּבְנִית יַד-אָדָם顯出有人 手 的樣式， 結10:8 ；דְמוּת יְדֵי אָדָם人 手 的樣式， 結10:21 。 1. יַד-יְמִינוֹ右 手 ， 創48:17 士7:20 撒下20:9 耶22:24 結39:3 詩73:23 121:5 ；יָדָם הַיְמָנִית右 手 ， 出29:20 利8:23,24 14:14,17,25,28 ；אִטֵּר יַד-יְמִינוֹ左 手 便利的， 士3:15 20:16 ；יַד שְׂמֹאלוֹ左 手 ， 士3:21 7:20 。人的 雙手 ，雙數יָדַיִם， 創27:22 王下3:11 ；שְׁתֵּי יָדָי我的 兩手 ， 申9:15,17 。雙數也可指多人的 手 ， 創5:29 出29:10,15,19 申31:29 王下11:16 代下23:15 結21:7 ；有時單數也可指多人的手， 創19:16 出29:9 利8:24 申1:25 17:7,7 士7:20,20 。 2. שְׁתֵּי כַּפּוֹת יָדָיו兩 手 掌， 撒上5:4 ；כַפּוֹת הַיָּדָיִם 手 掌， 王下9:35 但10:10 ；אַצִּלוֹת יָדֶיךָ 胳肢 窩， 耶38:12 結13:18 ；יָדָם בֹּהֶן右 手 的大拇指， 出29:20 ；בְּהֹנוֹת יָדָיו וְרַגְלָיו他的 手 和他的腳的大姆指， 士1:6,7 ；手鐲戴在 手 上，即手腕上， 創24:22,30,47 ；עַל־יָדוֹ שָׁנִי紅線拴在他 手 上， 創38:28,28,29,30 ；參孫 手 上的繩子， 士15:14 ；戒指戴在 手 上，即手指上， 創41:42 斯3:10 。 3. 雙手 的運用：זְרֹעֵי יָדָיו他的 手臂 敏捷， 創49:24 ，即雙臂使手變得有用；מִלֵּא יָדוֹ בַקֶּשֶׁת拉滿他 手 中的弓， 王下9:24 ，即是使他的手抓住、握緊它；הַרְכֵּב יָדְךָ עַל-הַקֶּשֶׁת你用 手 拿弓， 王下13:16,16 ；特別是象徵性地指奉獻或任命（如作為祭司）：מָלֵא יָד授與（承接）祭司職， 士17:5,12 王上13:33 出28:41 （平行詞קָדַשׁ分別為聖）； 出29:9,29 （平行詞מָשַׁח膏抹）； 出29:33,35 利8:33 代下13:9 ；後接不定詞，וּמִלֵּא אֶת-יָדוֹ לִלְבֹּשׁ אֶת-הַבְּגָדִים承接聖職，穿了(聖)衣的， 利21:10 （平行經文יוּצַק שֶׁמֶן膏油）； 民3:3 （平行詞מָשַׁח膏抹）；מִלֵּאתֶם יֶדְכֶם לַיהוָה你們歸耶和華為聖， 代下29:31 ＝你們已將自己獻給神，顯然是對會眾說的；同樣的表達出現在 出32:29 和 代上29:5 ，將禮物奉獻給神。為壇行潔淨之禮七日，מִלְאוּ יָדָו將它分別為聖， 結43:26 ；יָדָהּ לַיָּתֵד תִּשְׁלַחְנָה她的 手 伸出拿橛子， 士5:26 ；伸 手 在某事物上象徵承諾：מִשְׁלַח יֶדְכֶם你手所辦的一切事， 申12:7,18 15:10 23:20 28:8,20 ；帶介系詞 בְּ，有敵意，לֹא שָׁלַח יָדוֹ בִּמְלֶאכֶת רֵעֵהוּ確定他沒有伸他的 手 在他鄰舍的物件上， 出22:8 ；לִשְׁלֹחַ יָדִי בּוֹ伸我的 手 害他， 撒上24:6,10 26:11 詩55:20 ；אֱדוֹם וּמוֹאָב מִשְׁלוֹח יָדָם伸 手 制服以東和摩押， 賽11:14 ；手中的武器可致人於死：בְּאֶבֶן יָד 手 拿石頭， 民35:17 ；עֵץ-יָד 手 拿木器， 民35:18 ；מַקֵּל יָד 手 拿木杖， 結39:9 ；人לְמַעֲשֵׂה יָדָיו יִשְׁתַּחֲווּ跪拜自己 手 所造的（偶像）， 賽2:8 ；人是神 手 中的傑作， 伯14:15 。 4. 片詞：親吻 手 背或用 手 摀口；表示安靜或沉默，וַתִּשַּׁק יָדִי לְפִי口便親 手 ， 伯31:27 ；יָדִי שַׂמְתִּי לְמוֹ-פִי用 手 摀口， 伯40:4 彌7:16 （עַל-פֶּה）；債主要豁免他בַּעַל מַשֵּׁה יָדוֹ 手 裡借給他的， 申15:2 ；וּמַשָּׁא כָל-יָד一切的債務， 尼10:31 ；תְּרוּמַת יֶדְכֶם你們 手 中的舉祭， 申12:6,11,17 ；תַּחַת יָדְךָ 手 放在對方大腿下表示起誓， 創24:2 ；向天舉 手 表示發誓，הֲרִימֹתִי יָדִי אֶל-יְהוָה我向耶和華高舉我的 手 ， 創14:22 ；יָד עַל-כֵּס יָהּ 手 放在耶和華的寶座上， 出17:16 ；אֶשָּׂא אֶל-שָׁמַיִם יָדִי我向天舉起我的 手 ， 申32:40 ；接不定詞יָדִי לָתֵת 出6:8 民14:30 結20:28,42 47:14 。獨立使用：אֲנִי נָשָׂאתִי אֶת-יָדִי我起 誓 ， 結36:7 尼9:15 詩106:26 ；אָמֵן אָמֵן בְּמֹעַל יְדֵיהֶם他們的 手 高舉應聲說：阿們！阿們！ 尼8:6 ；禱告， 詩28:2 ；舉 手 禱告， 詩68:31 ；יָדִי לַיְלָה נִגְּרָה וְלֹא תָפוּג在夜間我的 手 不住地伸出， 詩77:2 ；יְנֹפֵף יָדוֹ揮舞他的 手 ， 賽10:32 ；הֵנִיף יָדוֹ伸 手 ， 賽11:15 （在神的審判中）； 賽19:16 番2:13 ；יִשְׁרֹק יָנִיעַ יָדוֹ搖 手 嗤笑她， 番2:15 ；מְנָעֲךָ יְהוָה מִבּוֹא בְדָמִים耶和華既然阻止你 親手 報仇， 撒上25:26,33 ；יָגְעָה יָדוֹ他的 手 疲乏， 撒下23:10 ；וַתִּדְבַּק יָדוֹ אֶל-הַחֶרֶב他的 手 黏住刀(把)， 撒下23:10 ；שֶׁבֶר יָד斷 手 ， 利21:19 ；置於נָתַן後，應許וַיִּתְּנוּ יָדָם לְהוֹצִיא נְשֵׁיהֶם休他們的妻， 拉10:19 ；נָתְנוּ יָד תַּחַת שְׁלֹמֹה הַמֶּלֶךְ都伸出 手 在所羅門王以下（表順服）， 代上29:24 ，即他們承認他是他們的主人；תְּנוּ-יָד לַיהוָה歸順耶和華， 代下30:8 。 5. 手 代表 力量 、 助力 。 A. 指人的：עֹצֶם יָדִי我 手 的能力， 申8:17 （平行詞כֹּחִי我的力量）；以東的戰鬥力，בְיָד חֲזָקָה強硬的 手 ， 民20:20 ；קִצְרֵי-יָד 力量 甚小， 王下19:26 ＝ 賽37:27 。片語：יָד רָמָה 膽量大 ；以色列人出埃及是בְּיָד רָמָה 昂然無懼地 出去； 出14:8 民33:3 ，即大膽地、挑釁地；וְהַנֶּפֶשׁ אֲשֶׁר-תַּעֲשֶׂה בְּיָד רָמָה那 擅敢 行事的人， 民15:30 （褻瀆了耶和華）。 加強 、 強化 的片語：אֲשֶׁר-חִזְּקוּ אֶת-יָדָיו強化他的 手 ， 士9:24 ；חַזֵּק אֶת-יָדָי求祢堅固我的 手 ， 尼6:9 ；חִזְּקוּ בִידֵיהֶם堅固他們的 手 ， 拉1:6 ；לֹא-יַחֲזִיק בְּיַד-מְרֵעִים不扶助邪惡人的 手 ， 伯8:20 ；לְהַחֲזִיק הַמַּמְלָכָה בְּיָדוֹ使國度在他 手 中堅立， 王下15:19 ；מִי הוּא לְיָדִי יִתָּקֵעַ誰肯與我擊 掌 呢？ 伯17:3 （即擔保）；וַיִּרְפּוּ יָדָיו他的 手 就發軟， 撒下4:1 （片語手發軟即喪膽）；רְפֵה יָדַיִם 雙手 發軟， 撒下17:2 。 B. 神的 手 ：來自雅各大能者的 手 ， 創49:24 ；若伸 手 用瘟疫攻擊你， 出9:15 ；וַיִּשְׁלַח יָדוֹ הַמַּלְאָךְ天使伸他的 手 ， 撒下24:16 （相反於הֶרֶף יָדֶךָ停住你的手）；作打擊：יָדוֹ נָגְעָה בָּנוּ祂的 手 擊打我們， 撒上6:9 ； 伯19:21 ；攻擊城市， 撒上5:9 ；יַד־יְהוָה耶和華的 手 ...，用痔瘡擊打他們， 撒上5:6 ；כָּבְדָה שָׁם重重臨到那裡， 撒上5:11 ；קָשְׁתָה עַל重重加在...的身上， 撒上5:7 ；לֹא-תָסוּר יָדוֹ מִכֶּם祂的 手 不離開你們， 撒上6:3 ；אוּלַי יָקֵל אֶת-יָדוֹ或者把祂的 手 放輕些， 撒上6:5 。耶和華拯救祂百姓的能力：耶和華בְּחֹזֶק יָד用大能的 手 ， 出13:3,14,16 ；使他因我בְיָד חֲזָקָה大能的 手 容以色列人去， 出6:1 13:9 申6:21 7:8 書4:24 。片語：בְיָד חֲזָקָה וּבִזְרוֹעַ נְטוּיָה用大能的 手 ，用伸出來的膀臂， 申4:34 ；בְּכֹחַ גָּדוֹל וּבְיָד חֲזָקָה用大力和大能的 手 ， 出32:11 尼1:10 ；הֲיַד יְהוָה תִּקְצָר耶和華的 手 豈是縮短了嗎？ 民11:23 賽50:2 59:1 ；עוֹד יָדוֹ נְטוּיָה他的 手 仍伸不縮， 賽9:12,17,21 10:4 ；וַתְּהִי עָלָיו שָׁם יַד-יְהוָה耶和華的 手 降在他身上， 結1:3 3:22 37:1 40:1 王下3:15 ；וְיַד-יְהוָה עָלַי חָזָקָה耶和華的 手 在我身上大有能力， 結3:14 ；כְּחֶזְקַת הַיָּד以大能的 手 ， 賽8:11 ；יַד-אֱלֹהָיו הַטּוֹבָה עָלָיו神的 手 施恩給他， 拉7:9 8:18 尼2:8,18 ；יַד-יְהוָה אֱלֹהָיו עָלָיו他神的 手 幫助他， 拉7:6,28 8:22,31 ；גַּם בִּיהוּדָה הָיְתָה יַד הָאֱלֹהִים神的 手 也在猶大(人)身上(意思是感動)， 代下30:12 ；וּבְיָדְךָ כֹּחַ וּגְבוּרָה在祢 手 裡有大能和大力， 代上29:12 ；וּבְיָדְךָ לְגַדֵּל וּלְחַזֵּק לַכֹּל在祢 手 裡使所有的人尊大又強盛， 代上29:12 ；將我隱藏בְּצֵל יָדוֹ在祂的 手 蔭之下， 賽49:2 （即保護）。 二、比喻用法： 手 喻為 力量 ：וְלֹא-הָיָה בָהֶם יָדַיִם לָנוּס無 力 向左向右逃跑， 書8:20 ；לֹא-מָצְאוּ כָל-אַנְשֵׁי-חַיִל יְדֵיהֶם沒有一個英雄能措 手 ， 詩76:5 ，即他們的力量在死亡中被癱瘓。財力：לֹא תַגִּיע יָדוֹ דֵּי שֶׂה他的 力量 若不夠獻一隻羊羔， 利5:7 ；וְאִם-לֹא תַשִּׂיג יָדוֹ לִשְׁתֵּי תֹרִים他的 手 (力量)若不夠(獻)兩隻斑鳩， 利5:11 ；אֵין יָדוֹ מַשֶּׂגֶת他的 手 (力量)不能及， 利14:21,22,30,31,32 民6:21 利25:26,47,49 27:8 結46:7 ；אִישׁ כְּמַתְּנַת יָדוֹ各人要照他 手 所能及的禮物， 申16:17 ；מִנְחָה מַתַּת יָדוֹ照他的 力量 而獻， 結46:5,11 ；יֶשׁ-לְאֵל יָדִי我手中原有 能力 ， 創31:29 。王權：לְהָשִׁיב יָדוֹ奪回他的 手 (意思是國權)， 撒下8:3 ；לְהַצִּיב יָדוֹ堅定自己的 手 （建立他的權力）， 代上18:3 （手＝實力展示）；לֹא-זָכְרוּ אֶת-יָדוֹ他們不追念祂的 能力 ( 手 )， 詩78:42 伯27:11 申34:12 ；הַיָּד הַגְּדֹלָה אֲשֶׁר עָשָׂה יְהוָה耶和華向埃及人所施展的大能的 手 ， 出14:31 =神所完成的大事。 三、比喻用法： 邊 （土地、道路）。 1. יַך דֶּרֶךְ在道 旁 ， 撒上4:13 。 2. בְּעַד יַד הַשַּׁעַר在門 旁 ， 撒上4:18 。 3. כָּל-יַד נַחַל יַבֹּק 靠近 雅博河， 申2:37 。 4. 地，雙數：也寬闊רַחֲבַת-יָדַיִם 足可 容下他們， 創34:21 ，即雙向； 士18:10 賽22:18 代上4:40 ；城市， 尼7:4 ；海， 詩104:25 ；江河，רַחֲבֵי יָדָיִם 兩邊 寬闊， 賽33:21 ；מִיַּד כִּתִּים基提 邊界 ， 民24:24 。 5. 邊 （側）= 地方 。אִישׁ אֶת־יָדוֹ各在自己所佔之 地 ， 耶6:3 ；אִישׁ עַל־יָדוֹ各按 本位 ， 民2:17 。 四、יָד用於多種特殊的含意： 1. 紀念碑 ， 撒上15:12 ；押沙龍 柱 ， 撒下18:18 。 2. 部分 、 分 、 分享 ：四 分 可以歸你們， 創47:24 ；有十 分 的情分， 撒下19:43 ；出班的 三分 之二， 王下11:7 ；וְתֵשַׁע הַיָּדוֹת בֶּעָרִים那九 人 住在別的城邑， 尼11:1 。 3. 倍數 、 重覆 ：五 倍 ， 創43:34 但1:20 。 4. 車軸 、 輪軸 ：輪 軸 和座相對， 王上7:32,33 。 5. 支撐端 、 支持 （洗濯盆用）： 撐子 和心子， 王上7:35,36 ；扶 手 ， 王上10:19,19 ＝ 代下9:18,18 。 6. 榫 （在會幕內）：有兩 榫 相對， 出26:17,19,19 36:22,24,24 。 7. אָהַבְתְּ מִשְׁכָּבָם יָד חָזִית妳喜愛跟他們上床，看著 手 ， 賽57:8 ， 手 在這裏可能是隱晦之詞，委婉地代表男性生殖器官，就是在淫穢儀式中所崇拜的對象。 五、יָד帶介系詞： 1. אֶל-יַד：表示 監管或看管之中 ， 斯2:3,8,14 ；אֶל-יַד在城門 旁 ， 撒下18:4 ；אֶל-יָדִי在我的 旁邊 ， 撒下14:30 ；אֶל-יַד דֶּרֶךְ-חֶתְלֹן 沿著 希特倫的路， 結48:1 。 2. בְּיַד 交到手中或掌控中 。בְּיַד יַעֲקֹב בְּנָהּ交在她兒子雅各的 手 裡， 創27:17 ；תִּתֵּן בְּיָדֵנוּ交在我們 手 裡， 出10:25 ；נָתַן יָד 交付 給， 書6:2 7:7 申1:27 士2:14 13:1 15:12 王上22:6 王下18:30 19:10 ；מָכַר בְּיַד賣到某人 手 中， 士2:14 3:8 4:2,9 10:7 ；נָפַל בְּיַד落在人 手 中， 士15:18 撒下24:14 ；וַיְשַׁלְּחֵם בְּיַד-פִּשְׁעָם他把他們交付在他們的背逆的 權勢 中， 伯8:4 ；我們都是你 手 的工作， 賽64:8 。 3. בְּיַד 在手中 。 A. 字面意思：מַטְּךָ אֲשֶׁר בְּיָדֶךָ你 手 裡的杖， 創38:18 出7:17 17:9 32:15 民22:23,31 書5:13 8:18 撒上13:22 14:27 17:50 18:10 撒下20:10 王下11:8,11 代下23:7 摩7:7 賽6:6 結40:3,5 47:3 亞2:1 8:4 ；וּמַה־בְּיָדִי רָעָה我 手 裡有甚麼惡事， 撒上26:18 。 B. 比喻： 擁有 ， 出21:16 ；נִמְצָא בְיָדִי我 手 裡有， 撒上9:8 ，即我剛好有四分之一舍客勒。 C. 有 權力 管轄。使女在你 手 下，你可以隨意待她， 創16:6 伯1:12 ；בְּיַד-לָשׁוֹן在舌頭的 權 下， 箴18:21 ；在約瑟 手 下的事， 創39:23 撒下18:2 民31:49 。 D. בְּיַד 帶動詞לָקַח（取）：וַיִּקַּח בְּיָדוֹ אֶת-הָאֵשׁ 手 裡拿著火， 創22:6 出4:17,20 撒上17:40 王下9:1 ；由此表示陪伴、帶著或與某人在一起：קְחוּ בְיֶדְכֶם צֵידָה 手 裡要帶著路上用的食物， 書9:11 撒下8:10 王上14:3 王下5:5 ；אִישׁ שׁוֹרוֹ בְיָדוֹ用他的 手 把他的牛牽來， 撒上14:34 16:2 ；קַח בְּיָדְךָ מִזֶּה שְׁלֹשִׁים אֲנָשִׁים你從這裡帶領三十人， 耶38:10 。 4. בְּיַד通過或藉由某人的 手 。從那女人 手 裡取回當頭來， 創38:20 撒上11:7 16:20 撒下3:18 10:2 11:14 12:25 王下14:27 。特別是指神透過先知傳達祂的話語：דִּבֶּר יְהוָה בְּיַד-מֹשֶׁה耶和華藉著摩西所說的， 出9:35 利8:36 10:11 民4:37,45 9:23 10:13 書14:2 20:2 21:2,8 撒上28:15,17 王上16:7,12,34 王下9:36 17:13,23 代下1:17 7:6 10:15 33:8 34:14 35:6 尼8:14 9:14,30 ；מוּתֵנוּ בְיַד-יְהוָה死在耶和華的 手 下， 出16:3 ；בְּיַד שְׁנֵי צַנְתְּרוֹת הַזָּהָב在兩個金嘴 旁邊 ， 亞4:12 ；＝ 接近 、 及時 ：נָכוֹן בְּיָדוֹ יוֹם-חֹשֶׁךְ黑暗的日子在他 手 邊預備好了， 伯15:23 ，即近在咫尺。 5. כְּיַד הַמֶּלֶךְ照王的 手 ， 王上10:13 ，即王的權勢； 斯1:7 2:18 。 6. לְיַד 在 旁邊 。עָמַדְתִּי לְיַד-אָבִי站在我父親 旁邊 ， 撒上19:3 代上18:17 23:28 尼11:24 箴8:3 詩140:5 。 7. מִיַּד從 手 中脫離：不受……控制，מִיַּד הָרֹעִים脫離牧羊人的 手 ， 出2:19 18:9,10,10 撒上17:37 ；מִתַּחַת יַד從... 手 下救出來， 出18:10 代下21:8,10 ；מִיַּד הָאֲרִי וּמִיַּד הַדֹּב脫離獅子的 爪 ，又脫離熊 爪 ， 撒上17:37,37 ；מִיַּד-כֶּלֶב脫離犬類的 手 ， 詩22:20 ；מִיַּד לֶהָבָה脫離火燄之 力 ， 賽47:14 ；與動詞לָקַח取，וַיִּקַּח אֶת-כָּל-אַרְצוֹ מִיָּדוֹ從他 手 中奪取了他的全地， 民21:26 王上11:34,35 ；與動詞קָרַע撕裂，מִיַּד בִּנְךָ אֶקְרָעֶנָּה我會從你兒子的 手 中撕裂它， 王上11:12,31 ；מִיַּד-שְׁאוֹל脫離陰間的 權柄 ， 詩89:48 何13:14 詩49:15 ；וּבְמִלְחָמָה מִידֵי חָרֶב在爭戰中，他必救你脫離刀劍的 權力 ， 伯5:20 ；וְיִשְׁפְּטֵנִי מִיָּדֶךָ救我脫離你的 手 ， 撒上24:15 撒下18:19 ；分離：מִיָּדְךָ נִגְזָרוּ與你的眷顧( 手 )隔絕， 詩88:5 ；惡人，與神隔絕。 8. עַל-יָדִי交在 手 裡。תְּנָה אֹתוֹ עַל-יָדִי把他交在我 手 裡， 創42:37 ，即把他託付給我；יַגִּירֻהוּ עַל-יְדֵי-חָרֶב他們必使他倒在刀劍的 手 (指權勢)下， 詩63:10 =把他交給刀劍； 耶18:21 結35:5 。根據……的 手 ＝在……的指引或指導下：עַל-יְדֵי הַמֶּלֶךְ遵王的 旨意 ， 代上25:2 代下26:13 耶5:31 33:13 ；尤其是在歷代志中： 代上25:2 b； 代上25:3,6,6 ；עַל יְדֵי דָוִיד照大衛的 手 所定的例， 代下23:18 拉3:10 ；וְעַל־יְדֵי כְּלֵי 代下29:27 ，依據大衛樂器的指導。在路 旁 ：עַל־יַד דֶּרֶךְ הַשָּׁעַר在城門的道 旁 ， 撒下15:2 ；עַל־יַד הַיְאֹר在河 邊 ， 出2:5 民13:29 耶46:6 但10:4 ；城， 書15:46 ；人， 撒下15:18 代下21:16 。 9. תַחַת-יָדְךָ 掌握 、 支配 。וְאִין יֶשׁ-פֹּה תַחַת-יָדְךָ חֲנִית אוֹ-חָרֶב你 手 上這裡有槍或刀嗎？ 撒上21:8 ；וְהַמַּכְשֵׁלָה הַזֹּאת תַּחַת יָדֶךָ這敗落的事歸在你 手 下吧， 賽3:6 ；וְהִתְעַנִּי תַּחַת יָדֶיהָ服在她 手 下， 創16:9 。 參考底本：《尋根版聖經.原文字典》／Chinese Bible With Strong's Concordance Numbers/Biblical Greek And Hebrew-Chinese Dictionary（浸宣出版社）、梁望惠博士的舊約 parsing，以及希伯來文字典 BDB。意見請聯繫twcbhdic「@」fhl.net 註：</p></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>單陰יָד 創38:28 。</div><div class="dict-line">單陰附屬形יַד 創41:35 。</div><div class="dict-line">單陰3單陽詞尾יָדוֹ 亞2:1 。</div><div class="dict-line">單陰3單陰詞尾יָדָהּ 耶50:15 。</div><div class="dict-line">單陰3複陽詞尾יָדָם 亞11:6 。</div><div class="dict-line">單陰2單陽詞尾דְךָיָ 創22:12 ；</div><div class="dict-line">יָדְכָה 出13:16 。</div><div class="dict-line">單陰2單陰詞尾יָדֵךְ 賽57:10 。</div><div class="dict-line">單陰2複陽詞尾בְּיֶדְכֶם 創9:2 。</div><div class="dict-line">單陰2複陰詞尾יֶדְכֶן 結13:21,21,23 。</div><div class="dict-line">單陰1單詞尾יָדִי 創14:22 。</div><div class="dict-line">單陰1複詞尾יָדֵנוּ 耶11:21 。</div><div class="dict-line">雙陰יָדַיִם 創34:21 。</div><div class="dict-line">雙陰附屬形יְדֵי 創24:30 ；</div><div class="dict-line">וִידֵו 結1:8 。</div><div class="dict-line">雙陰3單陽詞尾יָדָיו 亞4:9 ；</div><div class="dict-line">יָדֵיהוּ 哈3:10 ；</div><div class="dict-line">יָדָו 結43:26 。</div><div class="dict-line">雙陰3單陰יָדֶיהָ詞尾 哀1:17 。</div><div class="dict-line">雙陰3複陽詞尾יְדֵיהֶם 該2:14 。</div><div class="dict-line">雙陰3複陰詞尾יְדֵיהֶן 結23:42 。</div><div class="dict-line">雙陰2單陽詞尾יָדֶיךָ 出15:17 。</div><div class="dict-line">雙陰2單陰詞尾יָדָיִךְ 番3:16 。</div><div class="dict-line">雙陰2複陽詞尾יְדֵיכֶם 亞8:9 。</div><div class="dict-line">雙陰1複詞尾יָדֵינוּ 何14:3 。</div><div class="dict-line">雙陰1單詞尾יָדָי 但10:10 。</div><div class="dict-line">複陰יָדוֹת 創43:34 ；</div><div class="dict-line">יָדֹת 創47:24 。</div><div class="dict-line">複陰附屬形ידוֹת 王上7:32 ；</div><div class="dict-line">יְדֵי 耶38:4 。</div><div class="dict-line">複陰3單陽詞尾יְדֹתָיו 出26:19 。</div><div class="dict-line">複陰3單陰詞尾יְדֹתֶיהָ 王上7:35,36 。</div><div class="dict-line">複陰3複陽詞尾יְדוֹתָם 王上7:33 。</div><div class="dict-h"><strong>一、</strong>人的 手 ， 創3:22 4:11 8:9 ；</div><div class="dict-line">תַּבְנִית יָד 手 的樣式， 結8:3 （在以西結的異象中）；</div><div class="dict-line">基路伯תַּבְנִית יַד-אָדָם顯出有人 手 的樣式， 結10:8 ；</div><div class="dict-line">דְמוּת יְדֵי אָדָם人 手 的樣式， 結10:21 。</div><div class="dict-b">• 1. יַד-יְמִינוֹ右 手 ， 創48:17 士7:20 撒下20:9 耶22:24 結39:3 詩73:23 121:5 ；</div><div class="dict-line">יָדָם הַיְמָנִית右 手 ， 出29:20 利8:23,24 14:14,17,25,28 ；</div><div class="dict-line">אִטֵּר יַד-יְמִינוֹ左 手 便利的， 士3:15 20:16 ；</div><div class="dict-line">יַד שְׂמֹאלוֹ左 手 ， 士3:21 7:20 。</div><div class="dict-line">人的 雙手 ，雙數יָדַיִם， 創27:22 王下3:11 ；</div><div class="dict-line">שְׁתֵּי יָדָי我的 兩手 ， 申9:15,17 。</div><div class="dict-line">雙數也可指多人的 手 ， 創5:29 出29:10,15,19 申31:29 王下11:16 代下23:15 結21:7 ；</div><div class="dict-line">有時單數也可指多人的手， 創19:16 出29:9 利8:24 申1:25 17:7,7 士7:20,20 。</div><div class="dict-b">• 2. שְׁתֵּי כַּפּוֹת יָדָיו兩 手 掌， 撒上5:4 ；</div><div class="dict-line">כַפּוֹת הַיָּדָיִם 手 掌， 王下9:35 但10:10 ；</div><div class="dict-line">אַצִּלוֹת יָדֶיךָ 胳肢 窩， 耶38:12 結13:18 ；</div><div class="dict-line">יָדָם בֹּהֶן右 手 的大拇指， 出29:20 ；</div><div class="dict-line">בְּהֹנוֹת יָדָיו וְרַגְלָיו他的 手 和他的腳的大姆指， 士1:6,7 ；</div><div class="dict-line">手鐲戴在 手 上，即手腕上， 創24:22,30,47 ；</div><div class="dict-line">עַל־יָדוֹ שָׁנִי紅線拴在他 手 上， 創38:28,28,29,30 ；</div><div class="dict-line">參孫 手 上的繩子， 士15:14 ；</div><div class="dict-line">戒指戴在 手 上，即手指上， 創41:42 斯3:10 。</div><div class="dict-b">• 3. 雙手 的運用：זְרֹעֵי יָדָיו他的 手臂 敏捷， 創49:24 ，即雙臂使手變得有用；</div><div class="dict-line">מִלֵּא יָדוֹ בַקֶּשֶׁת拉滿他 手 中的弓， 王下9:24 ，即是使他的手抓住、握緊它；</div><div class="dict-line">הַרְכֵּב יָדְךָ עַל-הַקֶּשֶׁת你用 手 拿弓， 王下13:16,16 ；</div><div class="dict-line">特別是象徵性地指奉獻或任命（如作為祭司）：מָלֵא יָד授與（承接）祭司職， 士17:5,12 王上13:33 出28:41 （平行詞קָדַשׁ分別為聖）；</div><div class="dict-line">出29:9,29 （平行詞מָשַׁח膏抹）；</div><div class="dict-line">出29:33,35 利8:33 代下13:9 ；</div><div class="dict-line">後接不定詞，וּמִלֵּא אֶת-יָדוֹ לִלְבֹּשׁ אֶת-הַבְּגָדִים承接聖職，穿了(聖)衣的， 利21:10 （平行經文יוּצַק שֶׁמֶן膏油）；</div><div class="dict-line">民3:3 （平行詞מָשַׁח膏抹）；</div><div class="dict-line">מִלֵּאתֶם יֶדְכֶם לַיהוָה你們歸耶和華為聖， 代下29:31 ＝你們已將自己獻給神，顯然是對會眾說的；</div><div class="dict-line">同樣的表達出現在 出32:29 和 代上29:5 ，將禮物奉獻給神。</div><div class="dict-line">為壇行潔淨之禮七日，מִלְאוּ יָדָו將它分別為聖， 結43:26 ；</div><div class="dict-line">יָדָהּ לַיָּתֵד תִּשְׁלַחְנָה她的 手 伸出拿橛子， 士5:26 ；</div><div class="dict-line">伸 手 在某事物上象徵承諾：מִשְׁלַח יֶדְכֶם你手所辦的一切事， 申12:7,18 15:10 23:20 28:8,20 ；</div><div class="dict-line">帶介系詞 בְּ，有敵意，לֹא שָׁלַח יָדוֹ בִּמְלֶאכֶת רֵעֵהוּ確定他沒有伸他的 手 在他鄰舍的物件上， 出22:8 ；</div><div class="dict-line">לִשְׁלֹחַ יָדִי בּוֹ伸我的 手 害他， 撒上24:6,10 26:11 詩55:20 ；</div><div class="dict-line">אֱדוֹם וּמוֹאָב מִשְׁלוֹח יָדָם伸 手 制服以東和摩押， 賽11:14 ；</div><div class="dict-line">手中的武器可致人於死：בְּאֶבֶן יָד 手 拿石頭， 民35:17 ；</div><div class="dict-line">עֵץ-יָד 手 拿木器， 民35:18 ；</div><div class="dict-line">מַקֵּל יָד 手 拿木杖， 結39:9 ；</div><div class="dict-line">人לְמַעֲשֵׂה יָדָיו יִשְׁתַּחֲווּ跪拜自己 手 所造的（偶像）， 賽2:8 ；</div><div class="dict-line">人是神 手 中的傑作， 伯14:15 。</div><div class="dict-b">• 4. 片詞：親吻 手 背或用 手 摀口；</div><div class="dict-line">表示安靜或沉默，וַתִּשַּׁק יָדִי לְפִי口便親 手 ， 伯31:27 ；</div><div class="dict-line">יָדִי שַׂמְתִּי לְמוֹ-פִי用 手 摀口， 伯40:4 彌7:16 （עַל-פֶּה）；</div><div class="dict-line">債主要豁免他בַּעַל מַשֵּׁה יָדוֹ 手 裡借給他的， 申15:2 ；</div><div class="dict-line">וּמַשָּׁא כָל-יָד一切的債務， 尼10:31 ；</div><div class="dict-line">תְּרוּמַת יֶדְכֶם你們 手 中的舉祭， 申12:6,11,17 ；</div><div class="dict-line">תַּחַת יָדְךָ 手 放在對方大腿下表示起誓， 創24:2 ；</div><div class="dict-line">向天舉 手 表示發誓，הֲרִימֹתִי יָדִי אֶל-יְהוָה我向耶和華高舉我的 手 ， 創14:22 ；</div><div class="dict-line">יָד עַל-כֵּס יָהּ 手 放在耶和華的寶座上， 出17:16 ；</div><div class="dict-line">אֶשָּׂא אֶל-שָׁמַיִם יָדִי我向天舉起我的 手 ， 申32:40 ；</div><div class="dict-line">接不定詞יָדִי לָתֵת 出6:8 民14:30 結20:28,42 47:14 。</div><div class="dict-line">獨立使用：אֲנִי נָשָׂאתִי אֶת-יָדִי我起 誓 ， 結36:7 尼9:15 詩106:26 ；</div><div class="dict-line">אָמֵן אָמֵן בְּמֹעַל יְדֵיהֶם他們的 手 高舉應聲說：阿們！阿們！ 尼8:6 ；</div><div class="dict-line">禱告， 詩28:2 ；</div><div class="dict-line">舉 手 禱告， 詩68:31 ；</div><div class="dict-line">יָדִי לַיְלָה נִגְּרָה וְלֹא תָפוּג在夜間我的 手 不住地伸出， 詩77:2 ；</div><div class="dict-line">יְנֹפֵף יָדוֹ揮舞他的 手 ， 賽10:32 ；</div><div class="dict-line">הֵנִיף יָדוֹ伸 手 ， 賽11:15 （在神的審判中）；</div><div class="dict-line">賽19:16 番2:13 ；</div><div class="dict-line">יִשְׁרֹק יָנִיעַ יָדוֹ搖 手 嗤笑她， 番2:15 ；</div><div class="dict-line">מְנָעֲךָ יְהוָה מִבּוֹא בְדָמִים耶和華既然阻止你 親手 報仇， 撒上25:26,33 ；</div><div class="dict-line">יָגְעָה יָדוֹ他的 手 疲乏， 撒下23:10 ；</div><div class="dict-line">וַתִּדְבַּק יָדוֹ אֶל-הַחֶרֶב他的 手 黏住刀(把)， 撒下23:10 ；</div><div class="dict-line">שֶׁבֶר יָד斷 手 ， 利21:19 ；</div><div class="dict-line">置於נָתַן後，應許וַיִּתְּנוּ יָדָם לְהוֹצִיא נְשֵׁיהֶם休他們的妻， 拉10:19 ；</div><div class="dict-line">נָתְנוּ יָד תַּחַת שְׁלֹמֹה הַמֶּלֶךְ都伸出 手 在所羅門王以下（表順服）， 代上29:24 ，即他們承認他是他們的主人；</div><div class="dict-line">תְּנוּ-יָד לַיהוָה歸順耶和華， 代下30:8 。</div><div class="dict-b">• 5. 手 代表 力量 、 助力 。</div><div class="dict-line">A. 指人的：עֹצֶם יָדִי我 手 的能力， 申8:17 （平行詞כֹּחִי我的力量）；</div><div class="dict-line">以東的戰鬥力，בְיָד חֲזָקָה強硬的 手 ， 民20:20 ；</div><div class="dict-line">קִצְרֵי-יָד 力量 甚小， 王下19:26 ＝ 賽37:27 。</div><div class="dict-line">片語：יָד רָמָה 膽量大 ；</div><div class="dict-line">以色列人出埃及是בְּיָד רָמָה 昂然無懼地 出去；</div><div class="dict-line">出14:8 民33:3 ，即大膽地、挑釁地；</div><div class="dict-line">וְהַנֶּפֶשׁ אֲשֶׁר-תַּעֲשֶׂה בְּיָד רָמָה那 擅敢 行事的人， 民15:30 （褻瀆了耶和華）。</div><div class="dict-line">加強 、 強化 的片語：אֲשֶׁר-חִזְּקוּ אֶת-יָדָיו強化他的 手 ， 士9:24 ；</div><div class="dict-line">חַזֵּק אֶת-יָדָי求祢堅固我的 手 ， 尼6:9 ；</div><div class="dict-line">חִזְּקוּ בִידֵיהֶם堅固他們的 手 ， 拉1:6 ；</div><div class="dict-line">לֹא-יַחֲזִיק בְּיַד-מְרֵעִים不扶助邪惡人的 手 ， 伯8:20 ；</div><div class="dict-line">לְהַחֲזִיק הַמַּמְלָכָה בְּיָדוֹ使國度在他 手 中堅立， 王下15:19 ；</div><div class="dict-line">מִי הוּא לְיָדִי יִתָּקֵעַ誰肯與我擊 掌 呢？ 伯17:3 （即擔保）；</div><div class="dict-line">וַיִּרְפּוּ יָדָיו他的 手 就發軟， 撒下4:1 （片語手發軟即喪膽）；</div><div class="dict-line">רְפֵה יָדַיִם 雙手 發軟， 撒下17:2 。</div><div class="dict-line">B. 神的 手 ：來自雅各大能者的 手 ， 創49:24 ；</div><div class="dict-line">若伸 手 用瘟疫攻擊你， 出9:15 ；</div><div class="dict-line">וַיִּשְׁלַח יָדוֹ הַמַּלְאָךְ天使伸他的 手 ， 撒下24:16 （相反於הֶרֶף יָדֶךָ停住你的手）；</div><div class="dict-line">作打擊：יָדוֹ נָגְעָה בָּנוּ祂的 手 擊打我們， 撒上6:9 ；</div><div class="dict-line">伯19:21 ；</div><div class="dict-line">攻擊城市， 撒上5:9 ；</div><div class="dict-line">יַד־יְהוָה耶和華的 手 ...，用痔瘡擊打他們， 撒上5:6 ；</div><div class="dict-line">כָּבְדָה שָׁם重重臨到那裡， 撒上5:11 ；</div><div class="dict-line">קָשְׁתָה עַל重重加在...的身上， 撒上5:7 ；</div><div class="dict-line">לֹא-תָסוּר יָדוֹ מִכֶּם祂的 手 不離開你們， 撒上6:3 ；</div><div class="dict-line">אוּלַי יָקֵל אֶת-יָדוֹ或者把祂的 手 放輕些， 撒上6:5 。</div><div class="dict-line">耶和華拯救祂百姓的能力：耶和華בְּחֹזֶק יָד用大能的 手 ， 出13:3,14,16 ；</div><div class="dict-line">使他因我בְיָד חֲזָקָה大能的 手 容以色列人去， 出6:1 13:9 申6:21 7:8 書4:24 。</div><div class="dict-line">片語：בְיָד חֲזָקָה וּבִזְרוֹעַ נְטוּיָה用大能的 手 ，用伸出來的膀臂， 申4:34 ；</div><div class="dict-line">בְּכֹחַ גָּדוֹל וּבְיָד חֲזָקָה用大力和大能的 手 ， 出32:11 尼1:10 ；</div><div class="dict-line">הֲיַד יְהוָה תִּקְצָר耶和華的 手 豈是縮短了嗎？ 民11:23 賽50:2 59:1 ；</div><div class="dict-line">עוֹד יָדוֹ נְטוּיָה他的 手 仍伸不縮， 賽9:12,17,21 10:4 ；</div><div class="dict-line">וַתְּהִי עָלָיו שָׁם יַד-יְהוָה耶和華的 手 降在他身上， 結1:3 3:22 37:1 40:1 王下3:15 ；</div><div class="dict-line">וְיַד-יְהוָה עָלַי חָזָקָה耶和華的 手 在我身上大有能力， 結3:14 ；</div><div class="dict-line">כְּחֶזְקַת הַיָּד以大能的 手 ， 賽8:11 ；</div><div class="dict-line">יַד-אֱלֹהָיו הַטּוֹבָה עָלָיו神的 手 施恩給他， 拉7:9 8:18 尼2:8,18 ；</div><div class="dict-line">יַד-יְהוָה אֱלֹהָיו עָלָיו他神的 手 幫助他， 拉7:6,28 8:22,31 ；</div><div class="dict-line">גַּם בִּיהוּדָה הָיְתָה יַד הָאֱלֹהִים神的 手 也在猶大(人)身上(意思是感動)， 代下30:12 ；</div><div class="dict-line">וּבְיָדְךָ כֹּחַ וּגְבוּרָה在祢 手 裡有大能和大力， 代上29:12 ；</div><div class="dict-line">וּבְיָדְךָ לְגַדֵּל וּלְחַזֵּק לַכֹּל在祢 手 裡使所有的人尊大又強盛， 代上29:12 ；</div><div class="dict-line">將我隱藏בְּצֵל יָדוֹ在祂的 手 蔭之下， 賽49:2 （即保護）。</div><div class="dict-h"><strong>二、</strong>比喻用法： 手 喻為 力量 ：וְלֹא-הָיָה בָהֶם יָדַיִם לָנוּס無 力 向左向右逃跑， 書8:20 ；</div><div class="dict-line">לֹא-מָצְאוּ כָל-אַנְשֵׁי-חַיִל יְדֵיהֶם沒有一個英雄能措 手 ， 詩76:5 ，即他們的力量在死亡中被癱瘓。</div><div class="dict-line">財力：לֹא תַגִּיע יָדוֹ דֵּי שֶׂה他的 力量 若不夠獻一隻羊羔， 利5:7 ；</div><div class="dict-line">וְאִם-לֹא תַשִּׂיג יָדוֹ לִשְׁתֵּי תֹרִים他的 手 (力量)若不夠(獻)兩隻斑鳩， 利5:11 ；</div><div class="dict-line">אֵין יָדוֹ מַשֶּׂגֶת他的 手 (力量)不能及， 利14:21,22,30,31,32 民6:21 利25:26,47,49 27:8 結46:7 ；</div><div class="dict-line">אִישׁ כְּמַתְּנַת יָדוֹ各人要照他 手 所能及的禮物， 申16:17 ；</div><div class="dict-line">מִנְחָה מַתַּת יָדוֹ照他的 力量 而獻， 結46:5,11 ；</div><div class="dict-line">יֶשׁ-לְאֵל יָדִי我手中原有 能力 ， 創31:29 。</div><div class="dict-line">王權：לְהָשִׁיב יָדוֹ奪回他的 手 (意思是國權)， 撒下8:3 ；</div><div class="dict-line">לְהַצִּיב יָדוֹ堅定自己的 手 （建立他的權力）， 代上18:3 （手＝實力展示）；</div><div class="dict-line">לֹא-זָכְרוּ אֶת-יָדוֹ他們不追念祂的 能力 ( 手 )， 詩78:42 伯27:11 申34:12 ；</div><div class="dict-line">הַיָּד הַגְּדֹלָה אֲשֶׁר עָשָׂה יְהוָה耶和華向埃及人所施展的大能的 手 ， 出14:31 =神所完成的大事。</div><div class="dict-h"><strong>三、</strong>比喻用法： 邊 （土地、道路）。</div><div class="dict-b">• 1. יַך דֶּרֶךְ在道 旁 ， 撒上4:13 。</div><div class="dict-b">• 2. בְּעַד יַד הַשַּׁעַר在門 旁 ， 撒上4:18 。</div><div class="dict-b">• 3. כָּל-יַד נַחַל יַבֹּק 靠近 雅博河， 申2:37 。</div><div class="dict-b">• 4. 地，雙數：也寬闊רַחֲבַת-יָדַיִם 足可 容下他們， 創34:21 ，即雙向；</div><div class="dict-line">士18:10 賽22:18 代上4:40 ；</div><div class="dict-line">城市， 尼7:4 ；</div><div class="dict-line">海， 詩104:25 ；</div><div class="dict-line">江河，רַחֲבֵי יָדָיִם 兩邊 寬闊， 賽33:21 ；</div><div class="dict-line">מִיַּד כִּתִּים基提 邊界 ， 民24:24 。</div><div class="dict-b">• 5. 邊 （側）= 地方 。</div><div class="dict-line">אִישׁ אֶת־יָדוֹ各在自己所佔之 地 ， 耶6:3 ；</div><div class="dict-line">אִישׁ עַל־יָדוֹ各按 本位 ， 民2:17 。</div><div class="dict-h"><strong>四、</strong>יָד用於多種特殊的含意：</div><div class="dict-b">• 1. 紀念碑 ， 撒上15:12 ；</div><div class="dict-line">押沙龍 柱 ， 撒下18:18 。</div><div class="dict-b">• 2. 部分 、 分 、 分享 ：四 分 可以歸你們， 創47:24 ；</div><div class="dict-line">有十 分 的情分， 撒下19:43 ；</div><div class="dict-line">出班的 三分 之二， 王下11:7 ；</div><div class="dict-line">וְתֵשַׁע הַיָּדוֹת בֶּעָרִים那九 人 住在別的城邑， 尼11:1 。</div><div class="dict-b">• 3. 倍數 、 重覆 ：五 倍 ， 創43:34 但1:20 。</div><div class="dict-b">• 4. 車軸 、 輪軸 ：輪 軸 和座相對， 王上7:32,33 。</div><div class="dict-b">• 5. 支撐端 、 支持 （洗濯盆用）： 撐子 和心子， 王上7:35,36 ；</div><div class="dict-line">扶 手 ， 王上10:19,19 ＝ 代下9:18,18 。</div><div class="dict-b">• 6. 榫 （在會幕內）：有兩 榫 相對， 出26:17,19,19 36:22,24,24 。</div><div class="dict-b">• 7. אָהַבְתְּ מִשְׁכָּבָם יָד חָזִית妳喜愛跟他們上床，看著 手 ， 賽57:8 ， 手 在這裏可能是隱晦之詞，委婉地代表男性生殖器官，就是在淫穢儀式中所崇拜的對象。</div><div class="dict-h"><strong>五、</strong>יָד帶介系詞：</div><div class="dict-b">• 1. אֶל-יַד：表示 監管或看管之中 ， 斯2:3,8,14 ；</div><div class="dict-line">אֶל-יַד在城門 旁 ， 撒下18:4 ；</div><div class="dict-line">אֶל-יָדִי在我的 旁邊 ， 撒下14:30 ；</div><div class="dict-line">אֶל-יַד דֶּרֶךְ-חֶתְלֹן 沿著 希特倫的路， 結48:1 。</div><div class="dict-b">• 2. בְּיַד 交到手中或掌控中 。</div><div class="dict-line">בְּיַד יַעֲקֹב בְּנָהּ交在她兒子雅各的 手 裡， 創27:17 ；</div><div class="dict-line">תִּתֵּן בְּיָדֵנוּ交在我們 手 裡， 出10:25 ；</div><div class="dict-line">נָתַן יָד 交付 給， 書6:2 7:7 申1:27 士2:14 13:1 15:12 王上22:6 王下18:30 19:10 ；</div><div class="dict-line">מָכַר בְּיַד賣到某人 手 中， 士2:14 3:8 4:2,9 10:7 ；</div><div class="dict-line">נָפַל בְּיַד落在人 手 中， 士15:18 撒下24:14 ；</div><div class="dict-line">וַיְשַׁלְּחֵם בְּיַד-פִּשְׁעָם他把他們交付在他們的背逆的 權勢 中， 伯8:4 ；</div><div class="dict-line">我們都是你 手 的工作， 賽64:8 。</div><div class="dict-b">• 3. בְּיַד 在手中 。</div><div class="dict-line">A. 字面意思：מַטְּךָ אֲשֶׁר בְּיָדֶךָ你 手 裡的杖， 創38:18 出7:17 17:9 32:15 民22:23,31 書5:13 8:18 撒上13:22 14:27 17:50 18:10 撒下20:10 王下11:8,11 代下23:7 摩7:7 賽6:6 結40:3,5 47:3 亞2:1 8:4 ；</div><div class="dict-line">וּמַה־בְּיָדִי רָעָה我 手 裡有甚麼惡事， 撒上26:18 。</div><div class="dict-line">B. 比喻： 擁有 ， 出21:16 ；</div><div class="dict-line">נִמְצָא בְיָדִי我 手 裡有， 撒上9:8 ，即我剛好有四分之一舍客勒。</div><div class="dict-line">C. 有 權力 管轄。</div><div class="dict-line">使女在你 手 下，你可以隨意待她， 創16:6 伯1:12 ；</div><div class="dict-line">בְּיַד-לָשׁוֹן在舌頭的 權 下， 箴18:21 ；</div><div class="dict-line">在約瑟 手 下的事， 創39:23 撒下18:2 民31:49 。</div><div class="dict-line">D. בְּיַד 帶動詞לָקַח（取）：וַיִּקַּח בְּיָדוֹ אֶת-הָאֵשׁ 手 裡拿著火， 創22:6 出4:17,20 撒上17:40 王下9:1 ；</div><div class="dict-line">由此表示陪伴、帶著或與某人在一起：קְחוּ בְיֶדְכֶם צֵידָה 手 裡要帶著路上用的食物， 書9:11 撒下8:10 王上14:3 王下5:5 ；</div><div class="dict-line">אִישׁ שׁוֹרוֹ בְיָדוֹ用他的 手 把他的牛牽來， 撒上14:34 16:2 ；</div><div class="dict-line">קַח בְּיָדְךָ מִזֶּה שְׁלֹשִׁים אֲנָשִׁים你從這裡帶領三十人， 耶38:10 。</div><div class="dict-b">• 4. בְּיַד通過或藉由某人的 手 。</div><div class="dict-line">從那女人 手 裡取回當頭來， 創38:20 撒上11:7 16:20 撒下3:18 10:2 11:14 12:25 王下14:27 。</div><div class="dict-line">特別是指神透過先知傳達祂的話語：דִּבֶּר יְהוָה בְּיַד-מֹשֶׁה耶和華藉著摩西所說的， 出9:35 利8:36 10:11 民4:37,45 9:23 10:13 書14:2 20:2 21:2,8 撒上28:15,17 王上16:7,12,34 王下9:36 17:13,23 代下1:17 7:6 10:15 33:8 34:14 35:6 尼8:14 9:14,30 ；</div><div class="dict-line">מוּתֵנוּ בְיַד-יְהוָה死在耶和華的 手 下， 出16:3 ；</div><div class="dict-line">בְּיַד שְׁנֵי צַנְתְּרוֹת הַזָּהָב在兩個金嘴 旁邊 ， 亞4:12 ；</div><div class="dict-line">＝ 接近 、 及時 ：נָכוֹן בְּיָדוֹ יוֹם-חֹשֶׁךְ黑暗的日子在他 手 邊預備好了， 伯15:23 ，即近在咫尺。</div><div class="dict-b">• 5. כְּיַד הַמֶּלֶךְ照王的 手 ， 王上10:13 ，即王的權勢；</div><div class="dict-line">斯1:7 2:18 。</div><div class="dict-b">• 6. לְיַד 在 旁邊 。</div><div class="dict-line">עָמַדְתִּי לְיַד-אָבִי站在我父親 旁邊 ， 撒上19:3 代上18:17 23:28 尼11:24 箴8:3 詩140:5 。</div><div class="dict-b">• 7. מִיַּד從 手 中脫離：不受……控制，מִיַּד הָרֹעִים脫離牧羊人的 手 ， 出2:19 18:9,10,10 撒上17:37 ；</div><div class="dict-line">מִתַּחַת יַד從... 手 下救出來， 出18:10 代下21:8,10 ；</div><div class="dict-line">מִיַּד הָאֲרִי וּמִיַּד הַדֹּב脫離獅子的 爪 ，又脫離熊 爪 ， 撒上17:37,37 ；</div><div class="dict-line">מִיַּד-כֶּלֶב脫離犬類的 手 ， 詩22:20 ；</div><div class="dict-line">מִיַּד לֶהָבָה脫離火燄之 力 ， 賽47:14 ；</div><div class="dict-line">與動詞לָקַח取，וַיִּקַּח אֶת-כָּל-אַרְצוֹ מִיָּדוֹ從他 手 中奪取了他的全地， 民21:26 王上11:34,35 ；</div><div class="dict-line">與動詞קָרַע撕裂，מִיַּד בִּנְךָ אֶקְרָעֶנָּה我會從你兒子的 手 中撕裂它， 王上11:12,31 ；</div><div class="dict-line">מִיַּד-שְׁאוֹל脫離陰間的 權柄 ， 詩89:48 何13:14 詩49:15 ；</div><div class="dict-line">וּבְמִלְחָמָה מִידֵי חָרֶב在爭戰中，他必救你脫離刀劍的 權力 ， 伯5:20 ；</div><div class="dict-line">וְיִשְׁפְּטֵנִי מִיָּדֶךָ救我脫離你的 手 ， 撒上24:15 撒下18:19 ；</div><div class="dict-line">分離：מִיָּדְךָ נִגְזָרוּ與你的眷顧( 手 )隔絕， 詩88:5 ；</div><div class="dict-line">惡人，與神隔絕。</div><div class="dict-b">• 8. עַל-יָדִי交在 手 裡。</div><div class="dict-line">תְּנָה אֹתוֹ עַל-יָדִי把他交在我 手 裡， 創42:37 ，即把他託付給我；</div><div class="dict-line">יַגִּירֻהוּ עַל-יְדֵי-חָרֶב他們必使他倒在刀劍的 手 (指權勢)下， 詩63:10 =把他交給刀劍；</div><div class="dict-line">耶18:21 結35:5 。</div><div class="dict-line">根據……的 手 ＝在……的指引或指導下：עַל-יְדֵי הַמֶּלֶךְ遵王的 旨意 ， 代上25:2 代下26:13 耶5:31 33:13 ；</div><div class="dict-line">尤其是在歷代志中： 代上25:2 b；</div><div class="dict-line">代上25:3,6,6 ；</div><div class="dict-line">עַל יְדֵי דָוִיד照大衛的 手 所定的例， 代下23:18 拉3:10 ；</div><div class="dict-line">וְעַל־יְדֵי כְּלֵי 代下29:27 ，依據大衛樂器的指導。</div><div class="dict-line">在路 旁 ：עַל־יַד דֶּרֶךְ הַשָּׁעַר在城門的道 旁 ， 撒下15:2 ；</div><div class="dict-line">עַל־יַד הַיְאֹר在河 邊 ， 出2:5 民13:29 耶46:6 但10:4 ；</div><div class="dict-line">城， 書15:46 ；</div><div class="dict-line">人， 撒下15:18 代下21:16 。</div><div class="dict-b">• 9. תַחַת-יָדְךָ 掌握 、 支配 。</div><div class="dict-line">וְאִין יֶשׁ-פֹּה תַחַת-יָדְךָ חֲנִית אוֹ-חָרֶב你 手 上這裡有槍或刀嗎？ 撒上21:8 ；</div><div class="dict-line">וְהַמַּכְשֵׁלָה הַזֹּאת תַּחַת יָדֶךָ這敗落的事歸在你 手 下吧， 賽3:6 ；</div><div class="dict-line">וְהִתְעַנִּי תַּחַת יָדֶיהָ服在她 手 下， 創16:9 。</div><div class="dict-line">參考底本：《尋根版聖經.原文字典》／Chinese Bible With Strong's Concordance Numbers/Biblical Greek And Hebrew-Chinese Dictionary（浸宣出版社）、梁望惠博士的舊約 parsing，以及希伯來文字典 BDB。</div><div class="dict-line">意見請聯繫twcbhdic「@」fhl.net 註：</p></div></div>
 <div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] a primitive word;
 a hand (the open one [indicating power , means , direction , etc.], in distinction from 3709 , the closed one); used (as noun, adverb, etc.) in a great variety of applications, both literally and figuratively, both proximate and remote [as follows]</li><li>1) hand</li><li>1a) hand (of man)</li><li>1b) strength, power (fig.)</li><li>1c) side (of land), part, portion (metaph.) (fig.)</li><li>1d) (various special, technical senses)</li><li>1d1) sign, monument</li><li>1d2) part, fractional part, share</li><li>1d3) time, repetition</li><li>1d4) axle-trees, axle</li><li>1d5) stays, support (for laver)</li><li>1d6) tenons (in tabernacle)</li><li>1d7) a phallus, a hand (meaning unsure)</li><li>1d8) wrists</li></ul></div>
 </div></details> <details class="ntfold" id="H04401"><summary>H04401 — מַלְאָכִי「先知」</summary><div class="ntbody">
@@ -486,15 +613,14 @@ a hand (the open one [indicating power , means , direction , etc.], in distincti
 <li>＜詞性＞ 專有名詞</li>
 <li>＜字源＞ 來源同 SH4397</li>
 </ul></div>
-<div class="dict-sec"><strong>④中文詳解</strong>
-<p>〔瑪拉基〕人名 耶和華的一個先知，瑪拉基書的作者， 瑪1:1 。* 參考底本：《尋根版聖經.原文字典》／Chinese Bible With Strong's Concordance Numbers/Biblical Greek And Hebrew-Chinese Dictionary（浸宣出版社）、梁望惠博士的舊約 parsing，以及希伯來文字典 BDB。意見請聯繫twcbhdic「@」fhl.net 註：</p></div>
+<div class="dict-sec"><strong>④中文詳解 <button type="button" class="mini-cp" onclick="cpSec(this,event)">⧉ 複製</button></strong><div class="dict-line"><p>〔瑪拉基〕人名 耶和華的一個先知，瑪拉基書的作者， 瑪1:1 。</div><div class="dict-line">* 參考底本：《尋根版聖經.原文字典》／Chinese Bible With Strong's Concordance Numbers/Biblical Greek And Hebrew-Chinese Dictionary（浸宣出版社）、梁望惠博士的舊約 parsing，以及希伯來文字典 BDB。</div><div class="dict-line">意見請聯繫twcbhdic「@」fhl.net 註：</p></div></div>
 <div class="dict-sec"><strong>⑤英文定義</strong><ul class="dict-plain"><li>[字源] from the same as 4397 ; ministrative ;
 Malaki , a prophet</li><li>1) the prophet who wrote the last book of the Old Testament; nothing else is known</li></ul></div>
 </div></details>
 </div></details>
 <nav class="verse-nav nav-bottom"><a href="index.html">總目錄</a><span>瑪拉基書 第1章1節</span><a href="39_%E7%91%AA%E6%8B%89%E5%9F%BA%E6%9B%B8_Malachi%20mal_01_02_%E7%84%A1%E8%81%B2_%E8%87%A8%E6%A8%99.html">下一節</a></nav>
 <hr/>
-<p>B 全書機械組裝 t2882・底本 A_ASSEMBLY_FULL_T2553（已嵌原文直譯）・節層殼已復原・不是金標完成</p>
+
 </div>
 </div>
 </details>
@@ -502,11 +628,40 @@ Malaki , a prophet</li><li>1) the prophet who wrote the last book of the Old Tes
 <button class="mini" id="toTop">↑ 回頂部</button>
 <a class="mini" download="39_瑪拉基書_Malachi mal_01_01_無聲_臨標.html" href="#" id="dlAll">⬇ 下載本節全部（文字，單一檔）</a>
 </nav>
-<div class="donebar"><div class="dt">B 機械組裝・節層殼已復原・不是金標完成</div>
+
 </div>
-<div id="fabpanel">
-<div class="ftitle">頁面變色</div>
-<div class="frow theme" id="ftheme"></div>
+<div id="fabpanel" aria-label="快捷全功能面板">
+  <div class="fsec">語音控制</div>
+  <div class="frow">
+    <button type="button" class="fbtn" id="fpPlay">▶ 播放</button>
+    <button type="button" class="fbtn" id="fpStop">⏹ 停止</button>
+  </div>
+  <div class="frow">
+    <button type="button" class="fbtn on" data-fvoice="hk_f">港女</button>
+    <button type="button" class="fbtn" disabled title="待錄">兒童</button>
+    <button type="button" class="fbtn" disabled title="待錄">長者</button>
+  </div>
+  <div class="fsec">音量・語速</div>
+  <div class="frow">
+    <button type="button" id="fpVolM">🔊−</button><span class="fv" id="fpVolV">90%</span><button type="button" id="fpVolP">🔊＋</button>
+  </div>
+  <div class="frow">
+    <button type="button" id="fpSpdM">速−</button><span class="fv" id="fpSpdV">1.00×</span><button type="button" id="fpSpdP">速＋</button>
+  </div>
+  <div class="fsec">字級・行距</div>
+  <div class="frow">
+    <button type="button" id="fpFsM">A−</button><span class="fv" id="fpFsV">15px</span><button type="button" id="fpFsP">A＋</button>
+  </div>
+  <div class="frow">
+    <button type="button" id="fpLhM">行−</button><span class="fv" id="fpLhV">1.9</span><button type="button" id="fpLhP">行＋</button>
+  </div>
+  <div class="fsec">摺層控制（Toggle）</div>
+  <div class="frow">
+    <button type="button" class="fbtn" onclick="setAllToggles(true)">▾ 全展開</button>
+    <button type="button" class="fbtn" onclick="setAllToggles(false)">▸ 全摺起</button>
+  </div>
+  <div class="fsec">頁面變色</div>
+  <div class="frow theme" id="ftheme"></div>
 </div>
 <button id="fab" title="頁面變色">✎</button>
 <button id="topFab" title="回頂部">↑</button>
@@ -655,23 +810,7 @@ wireDl(el('dlAll'));
 // open study by default on mobile-friendly: keep closed like gold (user expands)
 
 </script>
-<script>
 
-/* ===== 原文字典／fold：點開後再點內容任意處即摺回（Ollie 2026-10-25／2026-11-06 silent）=====
-   closest() 對應層級：點 SN 條摺 SN；點 Gematria 摺 Gematria
-   連結不關；summary 本身用原生 toggle */
-document.addEventListener('click', function(e){
-  var t = e.target;
-  if (!t || !t.closest) return;
-  if (t.closest('a,button,input,select,textarea')) return;
-  var d = t.closest('details.ntfold') || t.closest('details.fold');
-  if (!d) return;
-  if (t.closest('summary')) return;
-  if (!d.open) return;
-  d.open = false;
-}, true);
-
-</script>
 </div><script>
 function writeCopyText(t){
   if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).catch(function(){legacyCopyText(t);});}
@@ -687,35 +826,185 @@ bindDetails();
 </script>
 <script>
 (function(){
+  // 1. Copy helper with subtle toast feedback
+  function copyTextBtn(btn, txt){
+    if(!txt) return;
+    var orig = btn.textContent;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(function(){
+        btn.textContent = '✓ 已複製';
+        setTimeout(function(){ btn.textContent = orig; }, 1200);
+      }).catch(function(){});
+    }
+  }
+  window.cpSec = function(btn, ev){
+    if(ev){ ev.stopPropagation(); ev.preventDefault(); }
+    var sec = btn.closest('.dict-sec');
+    if(!sec) return;
+    var clone = sec.cloneNode(true);
+    clone.querySelectorAll('button').forEach(function(b){ b.remove(); });
+    copyTextBtn(btn, clone.innerText.trim());
+  };
+
+  // 2. Inject small '⧉ 複製' into EVERY <details> summary + '[ ⧉ 複製本欄 ] [ ▲ 收起此欄 ]' bottom bar
+  document.querySelectorAll('details').forEach(function(d){
+    var sum = d.querySelector(':scope > summary');
+    if(sum && !sum.querySelector('.mini-cp')){
+      var cp = document.createElement('button');
+      cp.type = 'button';
+      cp.className = 'mini-cp';
+      cp.textContent = '⧉ 複製';
+      cp.onclick = function(ev){
+        ev.stopPropagation(); ev.preventDefault();
+        var clone = d.cloneNode(true);
+        clone.querySelectorAll('.toggle-foot, .mini-cp, .mini-fold').forEach(function(x){ x.remove(); });
+        copyTextBtn(cp, clone.innerText.trim());
+      };
+      sum.appendChild(cp);
+    }
+    var body = d.querySelector(':scope > .foldbody, :scope > .ntbody, :scope > .refbody');
+    if(body && !body.querySelector(':scope > .toggle-foot')){
+      var tf = document.createElement('div');
+      tf.className = 'toggle-foot';
+      var cp2 = document.createElement('button');
+      cp2.type = 'button'; cp2.className = 'mini-cp'; cp2.textContent = '⧉ 複製本欄';
+      cp2.onclick = function(ev){
+        ev.stopPropagation();
+        var clone = body.cloneNode(true);
+        clone.querySelectorAll('.toggle-foot, .mini-cp, .mini-fold').forEach(function(x){ x.remove(); });
+        copyTextBtn(cp2, clone.innerText.trim());
+      };
+      var cl = document.createElement('button');
+      cl.type = 'button'; cl.className = 'mini-fold'; cl.textContent = '▲ 收起此欄';
+      cl.onclick = function(ev){
+        ev.stopPropagation();
+        d.open = false;
+        d.scrollIntoView({behavior:'smooth', block:'nearest'});
+      };
+      tf.appendChild(cp2);
+      tf.appendChild(cl);
+      body.appendChild(tf);
+    }
+  });
+
+  // 3. Inject small '⧉ 複製' into EVERY Gematria .gcard
+  document.querySelectorAll('.gcard').forEach(function(card){
+    var h = card.querySelector('.gcard-h');
+    if(!h || h.querySelector('.mini-cp')) return;
+    var left = document.createElement('span');
+    left.className = 'gcard-hl';
+    while(h.firstChild) left.appendChild(h.firstChild);
+    h.appendChild(left);
+    var cp = document.createElement('button');
+    cp.type = 'button'; cp.className = 'mini-cp'; cp.textContent = '⧉ 複製';
+    cp.onclick = function(ev){
+      ev.stopPropagation();
+      var clone = card.cloneNode(true);
+      clone.querySelectorAll('button').forEach(function(b){ b.remove(); });
+      copyTextBtn(cp, clone.innerText.trim());
+    };
+    h.appendChild(cp);
+  });
+
+  // 4. Global expand/collapse all toggles
+  window.setAllToggles = function(openState){
+    document.querySelectorAll('details').forEach(function(d){ d.open = !!openState; });
+  };
+
+  // 5. Audio + Volume + Speed + Font + LineHeight full sync across Topbar & #fabpanel
   var aud = document.getElementById('aud');
-  var pb = document.getElementById('pb');
-  var sb = document.getElementById('sb');
-  var sr = document.getElementById('sr');
-  var spv = document.getElementById('spv');
+  var pb = document.getElementById('pb'), sb = document.getElementById('sb');
+  var fpPlay = document.getElementById('fpPlay'), fpStop = document.getElementById('fpStop');
+  var vr = document.getElementById('vr'), vlv = document.getElementById('vlv'), fpVolV = document.getElementById('fpVolV');
+  var sr = document.getElementById('sr'), spv = document.getElementById('spv'), fpSpdV = document.getElementById('fpSpdV');
   var meta = document.getElementById('meta');
-  function fmt(s){ if(!isFinite(s)) return '0:00'; var m=Math.floor(s/60), r=Math.floor(s%60); return m+':'+(r<10?'0':'')+r; }
-  if (pb && aud) {
-    pb.disabled = false; pb.classList.remove('btn-dis');
-    pb.onclick = function(){ if(aud.paused) aud.play().catch(function(){}); else aud.pause(); };
-    aud.addEventListener('play', function(){ pb.textContent = '⏸ 暫停伴讀'; });
-    aud.addEventListener('pause', function(){ pb.textContent = '▶ 播放伴讀'; });
-    aud.addEventListener('ended', function(){ pb.textContent = '▶ 播放伴讀'; });
+  var vol = parseFloat(localStorage.getItem('aud_vol') || '0.9');
+  var spd = parseFloat(localStorage.getItem('aud_spd') || '1.0');
+  if(!(vol >= 0 && vol <= 1)) vol = 0.9;
+  if(!(spd >= 0.75 && spd <= 1.5)) spd = 1.0;
+
+  function fmt(sec){ if(!isFinite(sec)) return '0:00'; var m=Math.floor(sec/60), r=Math.floor(sec%60); return m+':'+(r<10?'0':'')+r; }
+  function syncVol(){
+    if(aud) aud.volume = vol;
+    if(vr) vr.value = vol.toFixed(2);
+    var txt = Math.round(vol*100) + '%';
+    if(vlv) vlv.textContent = txt;
+    if(fpVolV) fpVolV.textContent = txt;
+    localStorage.setItem('aud_vol', vol.toFixed(2));
+  }
+  function syncSpd(){
+    if(aud) aud.playbackRate = spd;
+    if(sr) sr.value = spd.toFixed(2);
+    var txt = spd.toFixed(2) + '×';
+    if(spv) spv.textContent = txt;
+    if(fpSpdV) fpSpdV.textContent = txt;
+    localStorage.setItem('aud_spd', spd.toFixed(2));
+  }
+  function syncPlayState(){
+    var playing = aud && !aud.paused;
+    if(pb) pb.textContent = playing ? '⏸ 暫停伴讀' : '▶ 播放伴讀';
+    if(fpPlay) fpPlay.textContent = playing ? '⏸ 暫停' : '▶ 播放';
+  }
+  function togglePlay(){
+    if(!aud) return;
+    if(aud.paused) aud.play().catch(function(){});
+    else aud.pause();
+  }
+  function stopPlay(){
+    if(!aud) return;
+    aud.pause(); aud.currentTime = 0; syncPlayState();
+  }
+
+  if(pb){ pb.disabled=false; pb.classList.remove('btn-dis'); pb.onclick=togglePlay; }
+  if(sb){ sb.disabled=false; sb.classList.remove('btn-dis'); sb.onclick=stopPlay; }
+  if(fpPlay){ fpPlay.onclick=togglePlay; }
+  if(fpStop){ fpStop.onclick=stopPlay; }
+  if(aud){
+    aud.addEventListener('play', syncPlayState);
+    aud.addEventListener('pause', syncPlayState);
+    aud.addEventListener('ended', syncPlayState);
     aud.addEventListener('timeupdate', function(){ if(meta) meta.textContent = fmt(aud.currentTime)+' / '+fmt(aud.duration); });
     aud.addEventListener('loadedmetadata', function(){ if(meta) meta.textContent = '0:00 / '+fmt(aud.duration); });
   }
-  if (sb && aud) {
-    sb.disabled = false; sb.classList.remove('btn-dis');
-    sb.onclick = function(){ aud.pause(); aud.currentTime = 0; };
+  if(vr) vr.oninput = function(){ vol = parseFloat(vr.value)||0.9; syncVol(); };
+  if(sr) sr.oninput = function(){ spd = parseFloat(sr.value)||1.0; syncSpd(); };
+  var elVolM = document.getElementById('fpVolM'), elVolP = document.getElementById('fpVolP');
+  if(elVolM) elVolM.onclick = function(){ vol = Math.max(0, Math.round((vol - 0.1)*20)/20); syncVol(); };
+  if(elVolP) elVolP.onclick = function(){ vol = Math.min(1, Math.round((vol + 0.1)*20)/20); syncVol(); };
+  var elSpdM = document.getElementById('fpSpdM'), elSpdP = document.getElementById('fpSpdP');
+  if(elSpdM) elSpdM.onclick = function(){ spd = Math.max(0.75, Math.round((spd - 0.05)*20)/20); syncSpd(); };
+  if(elSpdP) elSpdP.onclick = function(){ spd = Math.min(1.5, Math.round((spd + 0.05)*20)/20); syncSpd(); };
+
+  // Sync font size & line height in #fabpanel with existing #fr/#lr sliders
+  function syncTypoPanel(){
+    var fr = document.getElementById('fr'), lr = document.getElementById('lr');
+    var fpFsV = document.getElementById('fpFsV'), fpLhV = document.getElementById('fpLhV');
+    if(fr && fpFsV) fpFsV.textContent = fr.value + 'px';
+    if(lr && fpLhV) fpLhV.textContent = Number(lr.value).toFixed(1);
   }
-  if (sr && aud) {
-    sr.oninput = function(){ var v = parseFloat(sr.value)||1; aud.playbackRate = v; if(spv) spv.textContent = v.toFixed(2)+'×'; };
+  function stepSlider(id, delta, minV, maxV, fixed){
+    var inp = document.getElementById(id);
+    if(!inp) return;
+    var nxt = Math.max(minV, Math.min(maxV, parseFloat(inp.value) + delta));
+    inp.value = fixed ? nxt.toFixed(1) : String(Math.round(nxt));
+    inp.dispatchEvent(new Event('input'));
+    syncTypoPanel();
   }
-  document.querySelectorAll('#doc p').forEach(function(p){
-    p.onclick = function(){
-      document.querySelectorAll('#doc p.on').forEach(function(x){ x.classList.remove('on'); });
-      p.classList.add('on');
-    };
-  });
+  var bFsM = document.getElementById('fpFsM'), bFsP = document.getElementById('fpFsP');
+  var bLhM = document.getElementById('fpLhM'), bLhP = document.getElementById('fpLhP');
+  if(bFsM) bFsM.onclick = function(){ stepSlider('fr', -1, 15, 32, false); };
+  if(bFsP) bFsP.onclick = function(){ stepSlider('fr', +1, 15, 32, false); };
+  if(bLhM) bLhM.onclick = function(){ stepSlider('lr', -0.1, 1.4, 2.6, true); };
+  if(bLhP) bLhP.onclick = function(){ stepSlider('lr', +0.1, 1.4, 2.6, true); };
+  var frEl = document.getElementById('fr'), lrEl = document.getElementById('lr');
+  if(frEl) frEl.addEventListener('input', syncTypoPanel);
+  if(lrEl) lrEl.addEventListener('input', syncTypoPanel);
+
+  // Restore #fab title cleanly
+  var fab = document.getElementById('fab');
+  if(fab){ fab.textContent = '⚙'; fab.title = '全功能控制面板'; }
+
+  syncVol(); syncSpd(); syncPlayState(); syncTypoPanel();
 })();
 </script>
 </body>
