@@ -1,12 +1,32 @@
-// 交通 | 由 htnl_engine_v2.py 生成 | 共 3365 條
+// 交通 | 由 htnl_engine_v2.py 生成 | 共 3387 條
 var DATA_TRAFFIC = `
+2026-12-28	花蓮中山地下道明晨除草及清淤 兩側機車道封閉	https://news.ltn.com.tw/news/life/breakingnews/5685430	traffic	A
+2026-12-28	快訊／上班注意！國道砂石車、槽車追撞「回堵10公里」時速剩25km	https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E4%B8%8A%E7%8F%AD%E6%B3%A8%E6%84%8F-%E5%9C%8B%E9%81%93%E7%A0%82%E7%9F%B3%E8%BB%8A-%E6%A7%BD%E8%BB%8A%E8%BF%BD%E6%92%9E-%E5%9B%9E%E5%A0%B510%E5%85%AC%E9%87%8C-010700329.html	traffic	A
+2026-12-28	彰化70歲翁鬼切左轉！害雙載堂姊妹彈飛 1人卡車底驚險獲救	https://www.ettoday.net/news/20261228/3295665.htm	traffic	A
+2026-12-28	19歲速球156公里火球男車禍喪生 馬林魚社群發出哀悼文	https://tw.sports.yahoo.com/news/19%E6%AD%B2%E9%80%9F%E7%90%83156%E5%85%AC%E9%87%8C%E7%81%AB%E7%90%83%E7%94%B7%E8%BB%8A%E7%A6%8D%E5%96%AA%E7%94%9F-%E9%A6%AC%E6%9E%97%E9%AD%9A%E7%A4%BE%E7%BE%A4%E7%99%BC%E5%87%BA%E5%93%80%E6%82%BC%E6%96%87-010724715.html	traffic	A
+2026-12-27	高雄休旅車撞安全島！「瞬間彈起側翻」畫面曝 駕駛自行脫困	https://www.ettoday.net/news/20261227/3295348.htm	traffic	A
 2026-12-27	車禍和解賠550萬還沒完！4子女另求償獲判賠70萬 律師揭原因	https://tw.news.yahoo.com/%E8%BB%8A%E7%A6%8D%E5%92%8C%E8%A7%A3%E8%B3%A0550%E8%90%AC%E9%82%84%E6%B2%92%E5%AE%8C-4%E5%AD%90%E5%A5%B3%E5%8F%A6%E6%B1%82%E5%84%9F%E7%8D%B2%E5%88%A4%E8%B3%A070%E8%90%AC-%E5%BE%8B%E5%B8%AB%E6%8F%AD%E5%8E%9F%E5%9B%A0-010000490.html	traffic	A
+2026-12-27	葵涌道Tesla撞倒過路15歲少年致昏迷 男司機涉危駕被捕	https://hk.news.yahoo.com/%E8%91%B5%E6%B6%8C%E9%81%93tesla%E6%92%9E%E5%80%92%E9%81%8E%E8%B7%AF15%E6%AD%B2%E5%B0%91%E5%B9%B4%E8%87%B4%E6%98%8F%E8%BF%B7-%E7%94%B7%E5%8F%B8%E6%A9%9F%E6%B6%89%E5%8D%B1%E9%A7%95%E8%A2%AB%E6%8D%95-043000551.html	traffic	A
 2026-12-27	葵涌道15歲少年捱私家車撞 昏迷送院 司機涉危駕被捕 - i-CABLE	https://news.google.com/rss/articles/CBMi7AJBVV95cUxQUlMzU05Zdl9CSXozdG8tVkFFa1Q0Ym05YXNMamhKUnkxUF8wVTU5amxjYWQ4dW5weHlHWjFxZVFIYWVkeXM5OC1HX0E1Y1psQTZaWFBXRWhHU0JKekI4cWxDY3Rtc25Lbmw0ME9YdGE4WHRqVjlEMWhHb0E0OVFYOVhoWGNiSjVtZFA2UHVxMXMxYmtXUGlhTkR2U2VWMktZUmFoOGNUWGVocXN0Y3BBd1p2djB5QWZENENpcmVMckl0OFd6a3U5bVZYczNMS1k3bzJPcWYxYTJvd3ViejN1VXJMaXNacVl0aEo0cFFNbVNGSGNPNFYyTTV6bnNiMTRMay1lc1hZRVRIOENnbFR6VkRXSFo1eGdOOW1HSDZ5Y1kzRWVoTlhhYW9HcVduNnlYU2hyaVZoQmszVmtXN3EyTkN3amVRSEZRNmZTcC1KdjJIbU5pTTVUbXFQM3FUNjEwX1Q1TGF4bjlXdDJR?oc=5	traffic	A
-2026-12-27	葵涌少年遭私家車撞倒昏迷送院 司機涉危駕被捕	https://news.google.com/rss/articles/CBMi0AJBVV95cUxQV2NPRkpOUU9jTlFsWFdBRGJNWnhWa1JiSVhVSlM2Qkl2dVFGQlNFSDlfMWZQVnFTV1daRk1yWkYyYnQtYkZ0NFkwb1R2bFQwMU81czFRaU1yXzdWYWlPX3YwcmFMaFY3YlB1Wl9Ka3NGS2M2aWI3cUhFa1JsbDVPZDg4bXE3c1J0b3VDTWNXVnZwUzF0TEdNdUU4YjFYaHhaeWN0YlZXUWZLWFh3c2xWVWdGSGVsRDc0dlRqNVpfQnJVWmRDYldhYTB2OWctcFV3d2xBYW9FU2ZsLXc1TGpHZk9mNEY4a0ppSmtIOEEtSFMyZktsWGdvbEZFalZTVHdRNUpGOHU4dkRmR2x6ZlhCZDZjMUljYi1uQ2RzYTBjNXp3TVdMY1ZTN0ZtR2FZQVJFQ0RsQ1g0YUlCY3NfLXdWTWFOaGFwaEh0U3Q4TFlOMTU?oc=5	traffic	A
+2026-12-27	苗縣通霄3連霸里長就職隔天車禍身亡！選委會：將辦補選	https://www.ettoday.net/news/20261227/3295472.htm	traffic	A
+2026-12-27	神戶巴士剷行人路撞大廈外牆 釀15傷包括司機	https://news.mingpao.com/ins/%e5%9c%8b%e9%9a%9b/article/20261227/s00005/1798363090922/%e7%a5%9e%e6%88%b6%e5%b7%b4%e5%a3%ab%e5%89%b7%e8%a1%8c%e4%ba%ba%e8%b7%af%e6%92%9e%e5%a4%a7%e5%bb%88%e5%a4%96%e7%89%86-%e9%87%8015%e5%82%b7%e5%8c%85%e6%8b%ac%e5%8f%b8%e6%a9%9f	traffic	A
+2026-12-27	神岡女婿求3件在地冷知識！逾300則留言狂揭回憶殺 藍選將：曾發生57死空難	https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yNFAwVkplOVg4QkRMbWllME5hNHNkX1FiWHJEYnJqV1lYMzdFOTRzY1VxbU5EN084d0dlY1RUZjRVNTY4QkJOSXI4cjJZWlJkVjBr?oc=5	traffic	A
 2026-12-27	消防員出車禍挨告找軍醫偷看病歷 2人怕被關急掏79萬和解換緩刑	https://tw.news.yahoo.com/%E6%B6%88%E9%98%B2%E5%93%A1%E5%87%BA%E8%BB%8A%E7%A6%8D%E6%8C%A8%E5%91%8A%E6%89%BE%E8%BB%8D%E9%86%AB%E5%81%B7%E7%9C%8B%E7%97%85%E6%AD%B7-2%E4%BA%BA%E6%80%95%E8%A2%AB%E9%97%9C%E6%80%A5%E6%8E%8F79%E8%90%AC%E5%92%8C%E8%A7%A3%E6%8F%9B%E7%B7%A9%E5%88%91-010000179.html	traffic	A
+2026-12-27	橫過馬路捱撞 少年危殆	https://news.mingpao.com/pns/%e6%b8%af%e8%81%9e/article/20261228/s00002/1798393013900/%e6%a9%ab%e9%81%8e%e9%a6%ac%e8%b7%af%e6%8d%b1%e6%92%9e-%e5%b0%91%e5%b9%b4%e5%8d%b1%e6%ae%86	traffic	A
+2026-12-27	才剛連任就職！苗栗通霄里長隔天駕車自撞 送醫搶救不治	https://www.ettoday.net/news/20261227/3295411.htm	traffic	A
+2026-12-27	快訊／台南男深夜過彎「自撞電桿」！車頭V字凹陷爛毀 送醫不治	https://www.ettoday.net/news/20261227/3295419.htm	traffic	A
 2026-12-27	快訊／三重大都會公園旁車禍！男騎士逆騎遭撞噴 車斷兩截送醫不治	https://www.ettoday.net/news/20261227/3295342.htm	traffic	A
+2026-12-27	左轉撞死行人再撞6機車！駕駛留原地自首判1年 沒緩刑理由曝	https://www.ettoday.net/news/20261227/3295445.htm	traffic	A
+2026-12-27	尼泊爾山區驚傳空難！直升機撞纜線墜河谷 4人無一生還	https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnWllSRlJEZml2UnVvZkxXTlctRHRoQkNBSUlxMUxySW4zWjJGek41azI4MEdHMFBDWndHR0FUck5Ram9veEhpQi11LWRoMnZNM3hv?oc=5	traffic	A
+2026-12-27	宜蘭假車禍搶600萬金飾！幕後藏鏡人判2年2月	https://news.ltn.com.tw/news/society/breakingnews/5685313	traffic	A
+2026-12-27	國際空難 機上4人成焦屍	https://news.google.com/rss/articles/CBMiU0FVX3lxTE1NNXNVbkVaU21MRm85dUJqN3dNUmZNNjlrbmNrRVJGVGkyV2JON1o1TFZHTWpiaVA1ZVBuRi1Xb21rUVZpT3ctMmt4b2lSaXBCUWxB?oc=5	traffic	A
+2026-12-27	國道清晨事故！4車追撞 一度占用內外線道	https://tw.news.yahoo.com/%E5%9C%8B%E9%81%93%E6%B8%85%E6%99%A8%E4%BA%8B%E6%95%85-4%E8%BB%8A%E8%BF%BD%E6%92%9E-%E5%BA%A6%E5%8D%A0%E7%94%A8%E5%85%A7%E5%A4%96%E7%B7%9A%E9%81%93-234600229.html	traffic	A
+2026-12-27	台南自來水管破裂路面塌 1機車陷入無人傷	https://news.ltn.com.tw/news/society/breakingnews/5685204	traffic	A
+2026-12-27	台中14歲國中生奔跑過斑馬線遭撞 駕駛未禮讓行人挨罰	https://www.ettoday.net/news/20261227/3295446.htm	traffic	A
 2026-12-27	台88線連2撞 1死10傷／墾丁快線撞破駕駛艙 司機亡	https://news.ltn.com.tw/news/society/paper/1783828	traffic	A
+2026-12-27	中和巷內連撞7車害2傷秒落跑 毒駕男躲友人家2小時遭逮	https://news.ltn.com.tw/news/society/breakingnews/5685260	traffic	A
 2026-12-27	三重清晨奪命車禍！阿公逆向騎電輔車遭計程車猛撞搶救不治- 社會	https://news.google.com/rss/articles/CBMibkFVX3lxTFB1QTF5STk3MjdoZ1AwbDVITlVWZDhBSWNISWUzV3BOZl95a05SSklobGw4Yk5kQTZ5WUx5bzY4VmIwQzgtVHBLZF9IVUVzQzZqbTRnblJyRWM3NTdXMlQ2V1E1LTlPQ3dTLVN5akN3?oc=5	traffic	A
+2026-12-27	8輛私家車及7輛電單車涉嫌違例非法改裝 被警方拖走檢驗	https://news.rthk.hk/rthk/ch/component/k2/1883007-20261227.htm	traffic	A
 2026-12-26	高雄深夜事故！轎車自撞橋墩分隔島…90度側翻變「立筊」駕駛自行脫困	https://tw.news.yahoo.com/%E9%AB%98%E9%9B%84%E6%B7%B1%E5%A4%9C%E4%BA%8B%E6%95%85-%E8%BD%8E%E8%BB%8A%E8%87%AA%E6%92%9E%E6%A9%8B%E5%A2%A9%E5%88%86%E9%9A%94%E5%B3%B6-90%E5%BA%A6%E5%81%B4%E7%BF%BB%E8%AE%8A-%E7%AB%8B%E7%AD%8A-%E9%A7%95%E9%A7%9B%E8%87%AA%E8%A1%8C%E8%84%AB%E5%9B%B0-234200024.html	traffic	A
 2026-12-26	驚悚！屏東男載母上路疑打瞌睡猛撞柵欄 62歲母夾困毀容緊急轉院高雄	https://tw.news.yahoo.com/%E9%A9%9A%E6%82%9A-%E5%B1%8F%E6%9D%B1%E7%94%B7%E8%BC%89%E6%AF%8D%E4%B8%8A%E8%B7%AF%E7%96%91%E6%89%93%E7%9E%8C%E7%9D%A1%E7%8C%9B%E6%92%9E%E6%9F%B5%E6%AC%84-62%E6%AD%B2%E6%AF%8D%E5%A4%BE%E5%9B%B0%E6%AF%80%E5%AE%B9%E7%B7%8A%E6%80%A5%E8%BD%89%E9%99%A2%E9%AB%98%E9%9B%84-014200786.html	traffic	A
 2026-12-26	駭人畫面曝！大樓消防設備失靈…兒目睹母逃生從16樓墜亡、他苦撐獲救	https://tw.news.yahoo.com/%E9%A7%AD%E4%BA%BA%E7%95%AB%E9%9D%A2%E6%9B%9D-%E5%A4%A7%E6%A8%93%E6%B6%88%E9%98%B2%E8%A8%AD%E5%82%99%E5%A4%B1%E9%9D%88-%E5%85%92%E7%9B%AE%E7%9D%B9%E6%AF%8D%E9%80%83%E7%94%9F%E5%BE%9E16%E6%A8%93%E5%A2%9C%E4%BA%A1-%E4%BB%96%E8%8B%A6%E6%92%90%E7%8D%B2%E6%95%91-012000644.html	traffic	A
@@ -45,8 +65,10 @@ var DATA_TRAFFIC = `
 2026-12-26	五楊高架凌志撞貨車...慘被2度追尾駕駛受困 車頭爛毀畫面曝	https://www.ettoday.net/news/20261226/3295057.htm	traffic	A
 2026-12-25	高雄仁武清晨車禍 機車與微型電動二輪車相撞2傷	https://news.ltn.com.tw/news/society/breakingnews/5683361	traffic	A
 2026-12-25	驚悚！孟加拉少女慘遭撞進店裡慘死 駕駛稱身體不適	https://news.ltn.com.tw/news/world/breakingnews/5684095	traffic	A
+2026-12-25	韓海域撞船洩重油	https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnMHR6bmhZbFVURk5rOUxGRThmRjk2TnBNc2Q2VDU4a04zMW9LajZkUzdtdVdBM2JzdTlFQlBHdGVkR041enhPUExiSHZRMGpxdXlVeUZ4S3licDkyQXBDbTVoenZtVWJR?oc=5	traffic	A
 2026-12-25	韓國凌晨有兩艘船相撞導致重油洩漏 李在明指示全力防止污染擴散	https://news.rthk.hk/rthk/ch/component/k2/1882826-20261225.htm	traffic	A
 2026-12-25	青衣混能私家車冒煙 無人受傷	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261225/s00001/1798193236957/%e9%9d%92%e8%a1%a3%e6%b7%b7%e8%83%bd%e7%a7%81%e5%ae%b6%e8%bb%8a%e5%86%92%e7%85%99-%e7%84%a1%e4%ba%ba%e5%8f%97%e5%82%b7	traffic	A
+2026-12-25	議會大戰「藍白合」翻船彰化議長終結謝家主導1／雙北議長選舉白戰績掛零陳明義跑票投兒子國黨撂黨紀	https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wOGJXdDA5ZHhfaEs3QTAwcDlUSzlYTTNlYjJnanFpNzdzR0xZMDE2ZHNyc1J4WFlGX0gwcFdXV1pLNmFkOFRFUmNGcC1jaWlxRFVxenNkMHA?oc=5	traffic	A
 2026-12-25	秀茂坪7旬翁捱的士撞 撼飛7米昏迷送院搶救 62歲的哥被捕	https://news.google.com/rss/articles/CBMi-gJBVV95cUxNMnM2R1F5eTFDemhSVjljVnNWV2xkckVIR3lXeXFnNm5Mc2U0Wm1OYmN2SDZ6UUpraE5ZZThWTVl0bEt2ZDJ4Q3JwVlp1azFKQW55UmYzemN6c0Z3M2VmYlZsMkxGM0Vpb3poaWUyV1lXaDRxR1A0YW9GTHVLYUpjdWZxWFBfZlEzV0VxVDJyMFI5ZzJQa0FJU2l4UjliYnVZR202WW9XZEpPUVlMb3VZQVVsaU1uWTREczN4TDk5b21RQ2VETUdrb2g1c1RCdVBpcG1HREVwTVREVTdLV1BsbUZfNkJFYXZYdlo2Z2tNcWdCRUt3Z09QaWtRQkE1T2QxRUxKTlBKY2Fib3ZUenVJcUtlMFBhT3JtSVk5NXBRU2o1Y29TcWUyQ0VONkNXTjlyR1pxQkFyV2RaZ3ZCTkNlamtHbi1iaXVvbjJXUjg1Mk4ydzNCZVpDSkJmZzBYbnRhcnc4RkhNaTJzcHhmUkh6eWhmQS15SHZhb1E?oc=5	traffic	A
 2026-12-25	男開小貨車屏東長治撞柵欄 母受困副駕骨折送醫	https://news.ltn.com.tw/news/society/breakingnews/5684014	traffic	A
 2026-12-25	機場南停機坪交通意外 載維修工小巴疑與拖頭相撞9傷	https://hk.news.yahoo.com/%E6%A9%9F%E5%A0%B4%E5%8D%97%E5%81%9C%E6%A9%9F%E5%9D%AA%E4%BA%A4%E9%80%9A%E6%84%8F%E5%A4%96-%E8%BC%89%E7%B6%AD%E4%BF%AE%E5%B7%A5%E5%B0%8F%E5%B7%B4%E7%96%91%E8%88%87%E6%8B%96%E9%A0%AD%E7%9B%B8%E6%92%9E9%E5%82%B7-072724776.html	traffic	A

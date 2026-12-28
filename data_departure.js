@@ -1,7 +1,15 @@
-// 離世 | 由 htnl_engine_v2.py 生成 | 共 2234 條
+// 離世 | 由 htnl_engine_v2.py 生成 | 共 2242 條
 var DATA_DEPARTURE = `
+2026-12-28	台大年輕醫師離世 蘇一峰揭「醫界師徒制」：恐整天被罵	https://tw.news.yahoo.com/%E5%8F%B0%E5%A4%A7%E5%B9%B4%E8%BC%95%E9%86%AB%E5%B8%AB%E9%9B%A2%E4%B8%96-%E8%98%87-%E5%B3%B0%E6%8F%AD-%E9%86%AB%E7%95%8C%E5%B8%AB%E5%BE%92%E5%88%B6-%E6%81%90%E6%95%B4%E5%A4%A9%E8%A2%AB%E7%BD%B5-012945453.html	自然離世	B
+2026-12-28	25歲台大醫離世 蘇一峰憶當年：盡量照顧學弟妹	https://health.ettoday.net/news/3295642	自然離世	B
 2026-12-27	蘆洲老翁離家兩天 警過濾監視器赫見陳屍水溝	https://news.ltn.com.tw/news/society/breakingnews/5684779		A
+2026-12-27	聖誕節淪死亡悲劇！ 奈及利亞24小時內2起踩踏至少39死	https://www.ettoday.net/news/20261227/3295576.htm	自然離世	A
+2026-12-27	疑追求友人前妻惹禍！新竹男耶誕夜遭刺傷 被丟包醫院身亡	https://www.ettoday.net/news/20261227/3295567.htm	自然離世	A
+2026-12-27	洪水橋男子倒斃長凳旁	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261227/s00001/1798377700711/%e6%b4%aa%e6%b0%b4%e6%a9%8b%e7%94%b7%e5%ad%90%e5%80%92%e6%96%83%e9%95%b7%e5%87%b3%e6%97%81		A
+2026-12-27	洪水橋一名70歲男子被發現倒斃在公園長椅	https://news.rthk.hk/rthk/ch/component/k2/1883017-20261227.htm		A
+2026-12-27	日本幼稚園130人玩雪！「3歲男童」脫隊無人知 尋獲時陳屍水溝	https://www.ettoday.net/news/20261227/3295499.htm		A
 2026-12-27	新北翁失聯2天！最後身影轉進小巷…離奇陳屍「加蓋水溝中」	https://www.ettoday.net/news/20261227/3295339.htm		A
+2026-12-27	尼泊爾直升機撞纜線墜毀 機上4人全罹難 尋獲遺體	https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xNVA4Q3ViMW91anl1NXN4ZnJpT2dXZWdJVDFiYWREalNZMlI1SUlnbGY4em52bW9DbTM4UkJjeUpvd3FQQjl5SHlNYmFPRHczZXBVcjdUN3hvZ2hyMVhfOGNFSmRrZkHSAWdBVV95cUxNMTVQOEN1YjFvdWp5dTVzeGZyaU9nV2VnSVQxYmFkRGpTWTJSNUlJZ2xmOHpudm1vQ20zOFJCY3lKb3dxUEI5eUh5TWJhT0R3M2VwVXI3VDd4b2docjFYXzhjRUpka2ZB?oc=5		A
 2026-12-27	失智父徒步外出再也沒回家！兒苦尋2天 五股巷弄水溝驚見遺體	https://tw.news.yahoo.com/%E5%A4%B1%E6%99%BA%E7%88%B6%E5%BE%92%E6%AD%A5%E5%A4%96%E5%87%BA%E5%86%8D%E4%B9%9F%E6%B2%92%E5%9B%9E%E5%AE%B6-%E5%85%92%E8%8B%A6%E5%B0%8B2%E5%A4%A9-%E4%BA%94%E8%82%A1%E5%B7%B7%E5%BC%84%E6%B0%B4%E6%BA%9D%E9%A9%9A%E8%A6%8B%E9%81%BA%E9%AB%94-000200883.html		B
 2026-12-26	發明倉頡輸入法 「中文電腦之父」朱邦復去世 享年89	https://news.mingpao.com/pns/%e6%b8%af%e8%81%9e/article/20261227/s00002/1798307527789/%e7%99%bc%e6%98%8e%e5%80%89%e9%a0%a1%e8%bc%b8%e5%85%a5%e6%b3%95-%e3%80%8c%e4%b8%ad%e6%96%87%e9%9b%bb%e8%85%a6%e4%b9%8b%e7%88%b6%e3%80%8d%e6%9c%b1%e9%82%a6%e5%be%a9%e5%8e%bb%e4%b8%96-%e4%ba%ab%e5%b9%b489	自然離世	B
 2026-12-26	田中魚池驚傳雙屍案 74歲餐廳老闆與女員工同溺身亡	https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zVEhTQ24zVlczZGNnSUlEdEZJdmV6YzFjb2VsY0kwNkxDc3U4QU1iSG1iWkc0WXBONWtMX1lpQW1LelE3S2hOZ0NuLU9xN2VFSlBjbTdEd0djOVo3a3UtcndUQ3BVRlM20gFuQVVfeXFMTXg4RWpVeS1kZUtCUTNHU1d3Ny1PVnpQVkVnVkR1NFl3eWlsVGVJSlRZQUxSYkx0bHRNTGM3QTFaRFQ1ZEhVNzl3S0VPZF8yRG51LS1POHFyU0pVOVd1dTQ3X0xwUUtvYnZpUmNpTWc?oc=5	自然離世	A

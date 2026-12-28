@@ -1,5 +1,24 @@
-// 火警 | 由 htnl_engine_v2.py 生成 | 共 2689 條
+// 火警 | 由 htnl_engine_v2.py 生成 | 共 2709 條
 var DATA_FIRE = `
+2026-12-28	台東烤肉店大火受困四樓 96歲阿嬤5年內兩度遇火劫皆獲救	https://tw.news.yahoo.com/%E5%8F%B0%E6%9D%B1%E7%83%A4%E8%82%89%E5%BA%97%E5%A4%A7%E7%81%AB%E5%8F%97%E5%9B%B0%E5%9B%9B%E6%A8%93-96%E6%AD%B2%E9%98%BF%E5%AC%A45%E5%B9%B4%E5%85%A7%E5%85%A9%E5%BA%A6%E9%81%87%E7%81%AB%E5%8A%AB%E7%9A%86%E7%8D%B2%E6%95%91-005250982.html	fire	A
+2026-12-28	下班抽菸釀鄰廠火災 公司須共賠361萬	https://news.ltn.com.tw/news/society/paper/1783917	fire	A
+2026-12-27	高雄路竹區透天厝起火 4人受困獲救其中1人送醫	https://www.cna.com.tw/news/asoc/202612270031.aspx	fire	A
+2026-12-27	高雄大樓地下室竄濃煙 消防21車灌救撲滅火勢	https://news.ltn.com.tw/news/society/breakingnews/5685346	fire	A
+2026-12-27	雷諾因起火風險 要求逾千輛電動車停駛	https://news.rthk.hk/rthk/ch/component/k2/1882995-20261227.htm	fire	A
+2026-12-27	火警燬5車 揭鐵皮車場做「鬼油站」	https://news.mingpao.com/pns/%e6%b8%af%e8%81%9e/article/20261228/s00002/1798393012199/%e7%81%ab%e8%ad%a6%e7%87%ac5%e8%bb%8a-%e6%8f%ad%e9%90%b5%e7%9a%ae%e8%bb%8a%e5%a0%b4%e5%81%9a%e3%80%8c%e9%ac%bc%e6%b2%b9%e7%ab%99%e3%80%8d	fire	A
+2026-12-27	洪水橋非法加油站火警焚毁5車 消防在另一貨櫃檢3500公升電油	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261227/s00001/1798386737859/%e6%b4%aa%e6%b0%b4%e6%a9%8b%e9%9d%9e%e6%b3%95%e5%8a%a0%e6%b2%b9%e7%ab%99%e7%81%ab%e8%ad%a6%e7%84%9a%e6%af%815%e8%bb%8a-%e6%b6%88%e9%98%b2%e5%9c%a8%e5%8f%a6%e4%b8%80%e8%b2%a8%e6%ab%83%e6%aa%a23500%e5%85%ac%e5%8d%87%e9%9b%bb%e6%b2%b9	fire	A
+2026-12-27	洪水橋車庫起火消防發現油缸疑屬非法加油站 火警原因待調查	https://news.rthk.hk/rthk/ch/component/k2/1882993-20261227.htm	fire	A
+2026-12-27	洪水橋車場起火焚5車 疑被闢作「鬼油站」 附近一男燒傷未知關聯	https://hk.news.yahoo.com/%E6%B4%AA%E6%B0%B4%E6%A9%8B%E8%BB%8A%E5%A0%B4%E8%B5%B7%E7%81%AB%E7%84%9A5%E8%BB%8A-%E7%96%91%E8%A2%AB%E9%97%A2%E4%BD%9C%E3%80%8C%E9%AC%BC%E6%B2%B9%E7%AB%99%E3%80%8D-%E9%99%84%E8%BF%91%E4%B8%80%E7%94%B7%E7%87%92%E5%82%B7%E6%9C%AA%E7%9F%A5%E9%97%9C%E8%81%AF-112457957.html	fire	A
+2026-12-27	洪水橋洪亮路車房起火波及兩車 10人疏散無人傷	https://hk.news.yahoo.com/%E6%B4%AA%E6%B0%B4%E6%A9%8B%E6%B4%AA%E4%BA%AE%E8%B7%AF%E8%BB%8A%E6%88%BF%E8%B5%B7%E7%81%AB%E6%B3%A2%E5%8F%8A%E5%85%A9%E8%BB%8A-10%E4%BA%BA%E7%96%8F%E6%95%A3%E7%84%A1%E4%BA%BA%E5%82%B7-040000975.html	fire	A
+2026-12-27	欠修車費8千多元...基隆男提油桶返車行揚言縱火！襲警遭壓制	https://www.ettoday.net/news/20261227/3295385.htm	fire	A
+2026-12-27	新店安民街民宅吐火舌竄濃煙 48名消防員15分鐘撲滅	https://news.ltn.com.tw/news/society/breakingnews/5685303	fire	A
+2026-12-27	慈康邨一個單位有電暖水袋疑短路過熱起火 一對夫婦不適送院	https://news.rthk.hk/rthk/ch/component/k2/1883018-20261227.htm	fire	A
+2026-12-27	快訊／高雄路竹透天厝清晨大火 4住戶急逃81歲翁嗆傷送醫	https://www.ettoday.net/news/20261227/3295352.htm	fire	A
+2026-12-27	影/5年前噩夢再臨！台東知名烤肉店大火 樓上受困嬤「2度遇劫」	https://tw.news.yahoo.com/%E5%BD%B1-5%E5%B9%B4%E5%89%8D%E5%99%A9%E5%A4%A2%E5%86%8D%E8%87%A8-%E5%8F%B0%E6%9D%B1%E7%9F%A5%E5%90%8D%E7%83%A4%E8%82%89%E5%BA%97%E5%A4%A7%E7%81%AB-%E6%A8%93%E4%B8%8A%E5%8F%97%E5%9B%B0%E5%AC%A4-2%E5%BA%A6%E9%81%87%E5%8A%AB-232112223.html	fire	A
+2026-12-27	基隆男子帶水佯稱汽油 揚言縱火燒車行遭壓制送辦	https://www.cna.com.tw/news/asoc/202612270070.aspx	fire	A
+2026-12-27	國3遊覽車起火17乘客驚魂！司機急靠路肩疏散 疑引擎過熱釀禍	https://www.ettoday.net/news/20261227/3295400.htm	fire	A
+2026-12-27	台東燒烤店大火！93歲嬤2度遇火警倖存 外籍看護視其更甚己命	https://news.ltn.com.tw/news/society/breakingnews/5685359	fire	A
+2026-12-27	台東烤肉店陷火海！96歲嬤受困3樓 5年內竟二度遇火劫	https://www.ettoday.net/news/20261227/3295618.htm	fire	A
 2026-12-26	遭誤控性侵！26歲男獲釋返家「被追撞火燒車」 一家4口慘死	https://www.ettoday.net/news/20261226/3295117.htm	fire	A
 2026-12-26	連假寒流雨夜 淡水、蘆洲先後發生住宅火警1人送醫	https://news.google.com/rss/articles/CBMiUEFVX3lxTE43MktXMkN0R1o3NVJtOTZUS2Vyd3ZicnRoazdWM1FVMnBGWW1sakFLazhXa3J1RXF1cVVjQVM0bGxEYXl3RDBqbXhQdmNjZGRT0gFWQVVfeXFMT3JQbE5pX3JGZWV1UmZCd1BCUTNkN21UWmQwQWlqWGtRb3N6OUJPcjFQNk9CMFp1UFk1S0tLTEloTF9BQk5iNVJSVUROZkR6cUM5bFpkWHc?oc=5	fire	A
 2026-12-26	買聖誕禮物！父母出門「留孩子顧家」 接鄰居電話：火災燒死3兄妹	https://www.ettoday.net/news/20261226/3295121.htm	fire	A
@@ -66,6 +85,7 @@ var DATA_FIRE = `
 2026-12-23	銀主盤撈筍盤｜馬鞍山3房齊頭「3球」有交易 曾陷火警索償糾紛 料需約50萬裝修|香港經濟日報	https://news.google.com/rss/articles/CBMi5gNBVV95cUxOZmhMcHZUcjlncHVJYUJjdGJaYkg1NW8zbjlLQU5WRTBCSlR6bTNrY2s1QWI2QnBuTUZVcFdMcHRMR0xKZFlPSms0ck5nU3BKd25VZFdNTTNJQ0xhaC1ZRXJKUXNiWlY0UFRFRjBfM0xKaE5GcjFEajE3M0Q4NXBxSVZla1BUN0VoemxMbzI1bVdta0VSaFFjUzdYbEpUcXgwdjh5dXZRcFdGVC1VeDdZSTdjdWsxVVJhd01CTDVBbFBLWUU3OFpqOThiNFdhZ3M0amFNQTFWV2dmaEt4cmgwRjRZbG90NS1vYk5iZzJhcDRfTDY1ek9PeWZQcVVjNS00czQ4RVBjeDFVQWMxQ1FsaVhoWk1uaDY3bVYxZ2VqNWMzQlFsN01kUzdUQ3lMMUVpd0JXUkU0QWlHUnVrQi01T1RZeVhLZmhBc21xQ1k2MjVWNGtYUk1wTWc2cHk0MG5ua0w2Yzl3Um5acGZydjhrU3U1LWV4MGhKSXhmZHFyWHJxMnJVVXJpeDU5dWR0eDM4WkNhaWltbGhob0lXMXlxTktNb1NrdXpEaHlRT1M5YnhMV2RndGhDZ3BTYTdrLTJzWU5OV0dFZHpuQnNCbEpaclJ2WElJbUFNX1N3T3hKa29KWldOcFE?oc=5	fire	B
 2026-12-23	討論牆 | 台南火災爆炸聲驚人！跳樓逃生仍3死 陳屍「這樓層」原因曝	https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uYkhjN2w5T2dQX1BYVVhYX3hSNWh1YVY3cTU1YkZlUFNjcUV3YzlBVGF4enRDUk5NWEtscGN6ZTZpQzZGVG80eTEzbVluZlpscXVBTDEyc1pDeTE2bVBFcXRiSGU?oc=5	fire	A
 2026-12-23	維修機車到一半突然燒起來 店家急噴滅火器撲滅	https://news.ltn.com.tw/news/society/breakingnews/5681858	fire	A
+2026-12-23	澳洲首都領地召回兩架消防直升機 應對叢林火災季節	https://news.google.com/rss/articles/CBMi2wJBVV95cUxOWFo3dExFelpJdy03dUwxM2hZb2x5dkNvLUNNUnVQbUZiTjl3aHZvci13cFNuWURpV3dlZHF6bnBlaVFjZjhIUGNXdDZiSlQyV3p2d2pqUVFfNFJUZlVwNG52cGt5Y0M5X3ZEam5uU1h5UW9nNFhNOEpBREE0aXRIcDU1WWxLckgyWGFhYWp1bmMtYjJOcFp0OUQtdG5PUGxSZ3ZCU0lfVFh0SnM1dldUOWVzbDZaVE1pMHE3c1ljZjNtb3pqRWhhdTNWQ0pjSUZLY3N2Ynh1RmZBSXBWVDhGY1RtZkpiRURhVllJRm5Wck5JWllKREtNS2xmYy1oZW1JVlJVYTFxMnh0akxqZlBWQlR0R3B2MWk4R2w2Z2Qxc2c5aXhnQVBfRGxycThJclk3SnNpVERCQ09CYnB5QXh3VGs2eTh1R3g4cFpnUjdiQlNVSE9SRERiTFhvYw?oc=5	fire	A
 2026-12-23	泰山新五路傢俱行大火 (圖)	https://tw.news.yahoo.com/%E6%B3%B0%E5%B1%B1%E6%96%B0%E4%BA%94%E8%B7%AF%E5%82%A2%E4%BF%B1%E8%A1%8C%E5%A4%A7%E7%81%AB-%E5%9C%96-012350137.html	fire	A
 2026-12-23	泰山家具行清晨大火！逾1800坪陷火海、緊鄰加油站 新北桃園7區居民快關窗	https://tw.news.yahoo.com/%E6%B3%B0%E5%B1%B1%E5%AE%B6%E5%85%B7%E8%A1%8C%E6%B8%85%E6%99%A8%E5%A4%A7%E7%81%AB-%E9%80%BE1800%E5%9D%AA%E9%99%B7%E7%81%AB%E6%B5%B7-%E7%B7%8A%E9%84%B0%E5%8A%A0%E6%B2%B9%E7%AB%99-%E6%96%B0%E5%8C%97%E6%A1%83%E5%9C%927%E5%8D%80%E5%B1%85%E6%B0%91%E5%BF%AB%E9%97%9C%E7%AA%97-014500262.html	fire	A
 2026-12-23	新營民宅3死6傷火警！租屋移工分屬2家業者 將清查住宿安排	https://news.google.com/rss/articles/CBMibkFVX3lxTE5mZFU5MnJ4cWlkU1BSbFQyVm0wSWhqd2l2dk9NekFYM1Uzd2U4V3BzTEpSbWZFbDVyQmI1aWduS29IUmZyX2pZQTJoT1pvRTNQeUUyQnl6RHQ0Zm12ODJKUEROQm9zdWhjNTIxY29R?oc=5	fire	A

@@ -1,5 +1,6 @@
-// 遇溺 | 由 htnl_engine_v2.py 生成 | 共 924 條
+// 遇溺 | 由 htnl_engine_v2.py 生成 | 共 925 條
 var DATA_TRAGEDY = `
+2026-12-26	美國佛州倫常慘劇四死三傷 行兇男子圖自殺情況危殆	https://news.google.com/rss/articles/CBMi2wJBVV95cUxPSllfa19kaEY0cXZaOEdsY3pScWdRMnhHVnJsX3RjTkhiM3RjNlpNd0ZWS00zbHN1UUhZV1dUOXRaVTcxazR3ckVMZGRSdUZiM0N0MTR4dm9tcTJYTF9QS0JyOERYMXpPdGtKdHp0VGV5Z0Etb25GeUFhcVNZZ3N2dG9DQ2VvZy1VNlMyc25oRkk0MVFaOUN1WHdITDRTOXRFTFJlOXE5QUlLVjRlYW91ZnNMZjNnaFhnZGdEUkJuZ0F0TGdSUHdFaWtacUZVSXdveEdraEJ4UXZpUy1zQ0JhMXNLcnJ0cENzN2Z6YjRJd1V3aFJwSDZLVU1LTXljZFhkazRIXzBQMG5Pa1RfcmNQN3Q0UUd4UnBJM0NpcmJVN2dSaVloMEg4d0h6RnhxQ0NkaHRidnk1WVRJaXVQR1k4b2xLSkx6SWNSQS1xSTZ0ZklKUVlGVV9ncy1Wbw?oc=5	tragedy	B
 2026-12-26	搶領耶誕救濟食物！奈及利亞爆踩踏慘劇 釀19死12傷	https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iOFRmMm1TVEZsRVNZMEJjR2cxbnRqUWYwRkp5VEZQcktpYXVKQWF0NmtpZVZPR3k3Z0hjZFR4dzlLSWZvV1lneDB3aTFKN0E?oc=5	tragedy	A
 2026-12-26	彰化知名餐廳魚池傳憾事！74歲老闆與前員工落水溺斃	https://news.google.com/rss/articles/CBMiVkFVX3lxTE91NURPTGxvRmhMSUpwaEhXUXVqZlY4bWgwclVCZDBaczVJT29xODB2OEZxMlBlZTdhcGtuQVpXSmNoZVlycnNnRGN5UGhCTWNPOFJ5b1JB?oc=5	tragedy	A
 2026-12-26	彰化田中某餐廳老闆、員工跌落魚池溺斃	https://news.ltn.com.tw/news/society/breakingnews/5684601	tragedy	A

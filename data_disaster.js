@@ -1,5 +1,10 @@
-// 天災 | 由 htnl_engine_v2.py 生成 | 共 1267 條
+// 天災 | 由 htnl_engine_v2.py 生成 | 共 1272 條
 var DATA_DISASTER = `
+2026-12-28	花蓮萬榮06:03發生規模3.5地震 最大震度2級	https://news.ltn.com.tw/news/life/breakingnews/5685387	disaster	A
+2026-12-28	極度低溫火燒6屋 北海道2死5失聯	https://news.ltn.com.tw/news/world/paper/1783907	disaster	A
+2026-12-27	市區昨錄8.8℃新低 洪水橋翁倒斃公園	https://news.mingpao.com/pns/%e6%b8%af%e8%81%9e/article/20261228/s00002/1798393012649/%e5%b8%82%e5%8d%80%e6%98%a8%e9%8c%848-8-%e6%96%b0%e4%bd%8e-%e6%b4%aa%e6%b0%b4%e6%a9%8b%e7%bf%81%e5%80%92%e6%96%83%e5%85%ac%e5%9c%92	disaster	A
+2026-12-27	尼泊爾民營直升機東北部墜毀 機上4人全數罹難 | 民視新聞網	https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Jb3JVcU9lU0JzUGJtSl8yLVhreTJHTVBfbVdCa09GMW5WYkdfN0NHak1CVDBkdHhVUGt5OWE4SGE4QTRrZE9rMVhiSEdZZ3JiZ3I2VWV3?oc=5	disaster	A
+2026-12-27	尼泊爾東北部直升機墜毀釀4死 機身焦黑失事原因仍不明	https://news.google.com/rss/articles/CBMiYEFVX3lxTE5raGhiM2V2dHpFOTU3enN6azZVOTJZNW8xbmhMc3AtaG00S0piZVhWOWJNYTN5eWJscFZCUzBGbnVLMXlKZThmSEp1b19OMWEwWEp0UzBDUkl3OC1admt4VQ?oc=5	disaster	A
 2026-12-27	剛果（金）首都水災 死亡人數增至115	https://news.mingpao.com/ins/%e5%9c%8b%e9%9a%9b/article/20261227/s00005/1798290690001/%e5%89%9b%e6%9e%9c%ef%bc%88%e9%87%91%ef%bc%89%e9%a6%96%e9%83%bd%e6%b0%b4%e7%81%bd-%e6%ad%bb%e4%ba%a1%e4%ba%ba%e6%95%b8%e5%a2%9e%e8%87%b3115	disaster	A
 2026-12-26	聖嬰現象引發暴雨洪災 厄瓜多土石流釀至少17人死亡| 民視新聞網	https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BNG0xN3RxQXY3dldHREJoSXRuMVhmM1hydjFnVHRHRWRvRHY3LXdtYzVsM1BWVjNGdnc0TndKalpUX2htYVZLd3A0YW9fR2ZCYXQxdkx3?oc=5	disaster	A
 2026-12-26	民主剛果首都金夏沙暴雨成災 至少115人死亡、12人失蹤	https://news.ltn.com.tw/news/world/breakingnews/5684118	disaster	A

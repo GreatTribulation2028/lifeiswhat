@@ -1,0 +1,670 @@
+{
+  "generated_at": "2026-12-28 09:50:50",
+  "books_count": 66,
+  "total_verses": 30957,
+  "unique_strongs_cards": 13918,
+  "total_book_gz_bytes": 128271629,
+  "total_dict_gz_bytes": 7336980,
+  "books": [
+    {
+      "num": "01",
+      "code": "gen",
+      "name_zh": "創世記",
+      "testament": "OT",
+      "verses": 1533,
+      "chapters": 50,
+      "first": "gen_01_01",
+      "gz_bytes": 7578170
+    },
+    {
+      "num": "02",
+      "code": "exo",
+      "name_zh": "出埃及記",
+      "testament": "OT",
+      "verses": 1067,
+      "chapters": 35,
+      "first": "exo_01_01",
+      "gz_bytes": 4917610
+    },
+    {
+      "num": "03",
+      "code": "lev",
+      "name_zh": "利未記",
+      "testament": "OT",
+      "verses": 859,
+      "chapters": 27,
+      "first": "lev_01_01",
+      "gz_bytes": 3840817
+    },
+    {
+      "num": "04",
+      "code": "num",
+      "name_zh": "民數記",
+      "testament": "OT",
+      "verses": 1288,
+      "chapters": 36,
+      "first": "num_01_01",
+      "gz_bytes": 5634376
+    },
+    {
+      "num": "05",
+      "code": "deu",
+      "name_zh": "申命記",
+      "testament": "OT",
+      "verses": 959,
+      "chapters": 34,
+      "first": "deu_01_01",
+      "gz_bytes": 4517313
+    },
+    {
+      "num": "06",
+      "code": "jos",
+      "name_zh": "約書亞記",
+      "testament": "OT",
+      "verses": 658,
+      "chapters": 24,
+      "first": "jos_01_01",
+      "gz_bytes": 3077164
+    },
+    {
+      "num": "07",
+      "code": "jdg",
+      "name_zh": "士師記",
+      "testament": "OT",
+      "verses": 618,
+      "chapters": 21,
+      "first": "jdg_01_01",
+      "gz_bytes": 3076633
+    },
+    {
+      "num": "08",
+      "code": "rut",
+      "name_zh": "路得記",
+      "testament": "OT",
+      "verses": 85,
+      "chapters": 4,
+      "first": "rut_01_01",
+      "gz_bytes": 414061
+    },
+    {
+      "num": "09",
+      "code": "1sa",
+      "name_zh": "撒母耳記上",
+      "testament": "OT",
+      "verses": 810,
+      "chapters": 31,
+      "first": "1sa_01_01",
+      "gz_bytes": 4095149
+    },
+    {
+      "num": "10",
+      "code": "2sa",
+      "name_zh": "撒母耳記下",
+      "testament": "OT",
+      "verses": 695,
+      "chapters": 24,
+      "first": "2sa_01_01",
+      "gz_bytes": 3274291
+    },
+    {
+      "num": "11",
+      "code": "1ki",
+      "name_zh": "列王紀上",
+      "testament": "OT",
+      "verses": 816,
+      "chapters": 22,
+      "first": "1ki_01_01",
+      "gz_bytes": 3436836
+    },
+    {
+      "num": "12",
+      "code": "2ki",
+      "name_zh": "列王紀下",
+      "testament": "OT",
+      "verses": 719,
+      "chapters": 25,
+      "first": "2ki_01_01",
+      "gz_bytes": 2773498
+    },
+    {
+      "num": "13",
+      "code": "1ch",
+      "name_zh": "歷代志上",
+      "testament": "OT",
+      "verses": 942,
+      "chapters": 29,
+      "first": "1ch_01_01",
+      "gz_bytes": 2933509
+    },
+    {
+      "num": "14",
+      "code": "2ch",
+      "name_zh": "歷代志下",
+      "testament": "OT",
+      "verses": 822,
+      "chapters": 36,
+      "first": "2ch_01_01",
+      "gz_bytes": 3152234
+    },
+    {
+      "num": "15",
+      "code": "ezr",
+      "name_zh": "以斯拉記",
+      "testament": "OT",
+      "verses": 280,
+      "chapters": 10,
+      "first": "ezr_01_01",
+      "gz_bytes": 937190
+    },
+    {
+      "num": "16",
+      "code": "neh",
+      "name_zh": "尼希米記",
+      "testament": "OT",
+      "verses": 406,
+      "chapters": 13,
+      "first": "neh_01_01",
+      "gz_bytes": 1339100
+    },
+    {
+      "num": "17",
+      "code": "est",
+      "name_zh": "以斯帖記",
+      "testament": "OT",
+      "verses": 167,
+      "chapters": 10,
+      "first": "est_01_01",
+      "gz_bytes": 655886
+    },
+    {
+      "num": "18",
+      "code": "job",
+      "name_zh": "約伯記",
+      "testament": "OT",
+      "verses": 1070,
+      "chapters": 42,
+      "first": "job_01_01",
+      "gz_bytes": 3010153
+    },
+    {
+      "num": "19",
+      "code": "psa",
+      "name_zh": "詩篇",
+      "testament": "OT",
+      "verses": 2461,
+      "chapters": 150,
+      "first": "psa_01_01",
+      "gz_bytes": 6636608
+    },
+    {
+      "num": "20",
+      "code": "pro",
+      "name_zh": "箴言",
+      "testament": "OT",
+      "verses": 915,
+      "chapters": 31,
+      "first": "pro_01_01",
+      "gz_bytes": 2611529
+    },
+    {
+      "num": "21",
+      "code": "ecc",
+      "name_zh": "傳道書",
+      "testament": "OT",
+      "verses": 222,
+      "chapters": 12,
+      "first": "ecc_01_01",
+      "gz_bytes": 796613
+    },
+    {
+      "num": "22",
+      "code": "sng",
+      "name_zh": "雅歌",
+      "testament": "OT",
+      "verses": 117,
+      "chapters": 8,
+      "first": "sng_01_01",
+      "gz_bytes": 391010
+    },
+    {
+      "num": "23",
+      "code": "isa",
+      "name_zh": "以賽亞書",
+      "testament": "OT",
+      "verses": 1292,
+      "chapters": 66,
+      "first": "isa_01_01",
+      "gz_bytes": 4887343
+    },
+    {
+      "num": "24",
+      "code": "jer",
+      "name_zh": "耶利米書",
+      "testament": "OT",
+      "verses": 1364,
+      "chapters": 52,
+      "first": "jer_01_01",
+      "gz_bytes": 5101308
+    },
+    {
+      "num": "25",
+      "code": "lam",
+      "name_zh": "耶利米哀歌",
+      "testament": "OT",
+      "verses": 154,
+      "chapters": 5,
+      "first": "lam_01_01",
+      "gz_bytes": 460570
+    },
+    {
+      "num": "26",
+      "code": "ezk",
+      "name_zh": "以西結書",
+      "testament": "OT",
+      "verses": 1273,
+      "chapters": 48,
+      "first": "ezk_01_01",
+      "gz_bytes": 4706793
+    },
+    {
+      "num": "27",
+      "code": "dan",
+      "name_zh": "但以理書",
+      "testament": "OT",
+      "verses": 357,
+      "chapters": 12,
+      "first": "dan_01_01",
+      "gz_bytes": 1431599
+    },
+    {
+      "num": "28",
+      "code": "hos",
+      "name_zh": "何西阿書",
+      "testament": "OT",
+      "verses": 197,
+      "chapters": 14,
+      "first": "hos_01_01",
+      "gz_bytes": 694790
+    },
+    {
+      "num": "29",
+      "code": "jol",
+      "name_zh": "約珥書",
+      "testament": "OT",
+      "verses": 73,
+      "chapters": 3,
+      "first": "jol_01_01",
+      "gz_bytes": 278580
+    },
+    {
+      "num": "30",
+      "code": "amo",
+      "name_zh": "阿摩司書",
+      "testament": "OT",
+      "verses": 146,
+      "chapters": 9,
+      "first": "amo_01_01",
+      "gz_bytes": 541746
+    },
+    {
+      "num": "31",
+      "code": "oba",
+      "name_zh": "俄巴底亞書",
+      "testament": "OT",
+      "verses": 21,
+      "chapters": 1,
+      "first": "oba_01_01",
+      "gz_bytes": 78468
+    },
+    {
+      "num": "32",
+      "code": "jon",
+      "name_zh": "約拿書",
+      "testament": "OT",
+      "verses": 48,
+      "chapters": 4,
+      "first": "jon_01_01",
+      "gz_bytes": 179354
+    },
+    {
+      "num": "33",
+      "code": "mic",
+      "name_zh": "彌迦書",
+      "testament": "OT",
+      "verses": 105,
+      "chapters": 7,
+      "first": "mic_01_01",
+      "gz_bytes": 403088
+    },
+    {
+      "num": "34",
+      "code": "nam",
+      "name_zh": "那鴻書",
+      "testament": "OT",
+      "verses": 47,
+      "chapters": 3,
+      "first": "nam_01_01",
+      "gz_bytes": 174702
+    },
+    {
+      "num": "35",
+      "code": "hab",
+      "name_zh": "哈巴谷書",
+      "testament": "OT",
+      "verses": 56,
+      "chapters": 3,
+      "first": "hab_01_01",
+      "gz_bytes": 193867
+    },
+    {
+      "num": "36",
+      "code": "zep",
+      "name_zh": "西番雅書",
+      "testament": "OT",
+      "verses": 53,
+      "chapters": 3,
+      "first": "zep_01_01",
+      "gz_bytes": 209553
+    },
+    {
+      "num": "37",
+      "code": "hag",
+      "name_zh": "哈該書",
+      "testament": "OT",
+      "verses": 38,
+      "chapters": 2,
+      "first": "hag_01_01",
+      "gz_bytes": 151322
+    },
+    {
+      "num": "38",
+      "code": "zec",
+      "name_zh": "撒迦利亞書",
+      "testament": "OT",
+      "verses": 211,
+      "chapters": 14,
+      "first": "zec_01_01",
+      "gz_bytes": 801035
+    },
+    {
+      "num": "39",
+      "code": "mal",
+      "name_zh": "瑪拉基書",
+      "testament": "OT",
+      "verses": 55,
+      "chapters": 4,
+      "first": "mal_01_01",
+      "gz_bytes": 217807
+    },
+    {
+      "num": "40",
+      "code": "mat",
+      "name_zh": "馬太福音",
+      "testament": "NT",
+      "verses": 1071,
+      "chapters": 28,
+      "first": "mat_01_01",
+      "gz_bytes": 5806746
+    },
+    {
+      "num": "41",
+      "code": "mrk",
+      "name_zh": "馬可福音",
+      "testament": "NT",
+      "verses": 678,
+      "chapters": 16,
+      "first": "mrk_01_01",
+      "gz_bytes": 3982109
+    },
+    {
+      "num": "42",
+      "code": "luk",
+      "name_zh": "路加福音",
+      "testament": "NT",
+      "verses": 1151,
+      "chapters": 24,
+      "first": "luk_01_01",
+      "gz_bytes": 6529935
+    },
+    {
+      "num": "43",
+      "code": "jhn",
+      "name_zh": "約翰福音",
+      "testament": "NT",
+      "verses": 878,
+      "chapters": 21,
+      "first": "jhn_01_01",
+      "gz_bytes": 3331320
+    },
+    {
+      "num": "44",
+      "code": "act",
+      "name_zh": "使徒行傳",
+      "testament": "NT",
+      "verses": 1007,
+      "chapters": 28,
+      "first": "act_01_01",
+      "gz_bytes": 5704122
+    },
+    {
+      "num": "45",
+      "code": "rom",
+      "name_zh": "羅馬書",
+      "testament": "NT",
+      "verses": 433,
+      "chapters": 16,
+      "first": "rom_01_01",
+      "gz_bytes": 1556837
+    },
+    {
+      "num": "46",
+      "code": "1co",
+      "name_zh": "哥林多前書",
+      "testament": "NT",
+      "verses": 437,
+      "chapters": 16,
+      "first": "1co_01_01",
+      "gz_bytes": 1572168
+    },
+    {
+      "num": "47",
+      "code": "2co",
+      "name_zh": "哥林多後書",
+      "testament": "NT",
+      "verses": 257,
+      "chapters": 13,
+      "first": "2co_01_01",
+      "gz_bytes": 1531334
+    },
+    {
+      "num": "48",
+      "code": "gal",
+      "name_zh": "加拉太書",
+      "testament": "NT",
+      "verses": 149,
+      "chapters": 6,
+      "first": "gal_01_01",
+      "gz_bytes": 550010
+    },
+    {
+      "num": "49",
+      "code": "eph",
+      "name_zh": "以弗所書",
+      "testament": "NT",
+      "verses": 155,
+      "chapters": 6,
+      "first": "eph_01_01",
+      "gz_bytes": 546808
+    },
+    {
+      "num": "50",
+      "code": "php",
+      "name_zh": "腓立比書",
+      "testament": "NT",
+      "verses": 104,
+      "chapters": 4,
+      "first": "php_01_01",
+      "gz_bytes": 401508
+    },
+    {
+      "num": "51",
+      "code": "col",
+      "name_zh": "歌羅西書",
+      "testament": "NT",
+      "verses": 95,
+      "chapters": 4,
+      "first": "col_01_01",
+      "gz_bytes": 351228
+    },
+    {
+      "num": "52",
+      "code": "1th",
+      "name_zh": "帖撒羅尼迦前書",
+      "testament": "NT",
+      "verses": 89,
+      "chapters": 5,
+      "first": "1th_01_01",
+      "gz_bytes": 350684
+    },
+    {
+      "num": "53",
+      "code": "2th",
+      "name_zh": "帖撒羅尼迦後書",
+      "testament": "NT",
+      "verses": 47,
+      "chapters": 3,
+      "first": "2th_01_01",
+      "gz_bytes": 168161
+    },
+    {
+      "num": "54",
+      "code": "1ti",
+      "name_zh": "提摩太前書",
+      "testament": "NT",
+      "verses": 113,
+      "chapters": 6,
+      "first": "1ti_01_01",
+      "gz_bytes": 674378
+    },
+    {
+      "num": "55",
+      "code": "2ti",
+      "name_zh": "提摩太後書",
+      "testament": "NT",
+      "verses": 83,
+      "chapters": 4,
+      "first": "2ti_01_01",
+      "gz_bytes": 469499
+    },
+    {
+      "num": "56",
+      "code": "tit",
+      "name_zh": "提多書",
+      "testament": "NT",
+      "verses": 46,
+      "chapters": 3,
+      "first": "tit_01_01",
+      "gz_bytes": 269297
+    },
+    {
+      "num": "57",
+      "code": "phm",
+      "name_zh": "腓利門書",
+      "testament": "NT",
+      "verses": 25,
+      "chapters": 1,
+      "first": "phm_01_01",
+      "gz_bytes": 139376
+    },
+    {
+      "num": "58",
+      "code": "heb",
+      "name_zh": "希伯來書",
+      "testament": "NT",
+      "verses": 303,
+      "chapters": 13,
+      "first": "heb_01_01",
+      "gz_bytes": 1214888
+    },
+    {
+      "num": "59",
+      "code": "jas",
+      "name_zh": "雅各書",
+      "testament": "NT",
+      "verses": 108,
+      "chapters": 5,
+      "first": "jas_01_01",
+      "gz_bytes": 409537
+    },
+    {
+      "num": "60",
+      "code": "1pe",
+      "name_zh": "彼得前書",
+      "testament": "NT",
+      "verses": 105,
+      "chapters": 5,
+      "first": "1pe_01_01",
+      "gz_bytes": 416768
+    },
+    {
+      "num": "61",
+      "code": "2pe",
+      "name_zh": "彼得後書",
+      "testament": "NT",
+      "verses": 61,
+      "chapters": 3,
+      "first": "2pe_01_01",
+      "gz_bytes": 259199
+    },
+    {
+      "num": "62",
+      "code": "1jn",
+      "name_zh": "約翰一書",
+      "testament": "NT",
+      "verses": 105,
+      "chapters": 5,
+      "first": "1jn_01_01",
+      "gz_bytes": 382511
+    },
+    {
+      "num": "63",
+      "code": "2jn",
+      "name_zh": "約翰二書",
+      "testament": "NT",
+      "verses": 13,
+      "chapters": 1,
+      "first": "2jn_01_01",
+      "gz_bytes": 52067
+    },
+    {
+      "num": "64",
+      "code": "3jn",
+      "name_zh": "約翰三書",
+      "testament": "NT",
+      "verses": 15,
+      "chapters": 1,
+      "first": "3jn_01_01",
+      "gz_bytes": 56960
+    },
+    {
+      "num": "65",
+      "code": "jud",
+      "name_zh": "猶大書",
+      "testament": "NT",
+      "verses": 25,
+      "chapters": 1,
+      "first": "jud_01_01",
+      "gz_bytes": 109519
+    },
+    {
+      "num": "66",
+      "code": "rev",
+      "name_zh": "啟示錄",
+      "testament": "NT",
+      "verses": 405,
+      "chapters": 22,
+      "first": "rev_01_01",
+      "gz_bytes": 1822985
+    }
+  ]
+}

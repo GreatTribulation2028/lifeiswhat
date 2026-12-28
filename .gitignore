@@ -22,3 +22,6 @@ _patch*.py
 .env
 .env.*
 !.env.example
+
+# 2026-12-28 Plan A: 66-book standalone HTMLs stay local/30TB Drive Bank; GitHub uses bible/data/*.json.gz (~130MB) + reader.html
+bible/v/

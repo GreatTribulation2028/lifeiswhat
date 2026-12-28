@@ -1,5 +1,8 @@
-// 意外 | 由 htnl_engine_v2.py 生成 | 共 1121 條
+// 意外 | 由 htnl_engine_v2.py 生成 | 共 1124 條
 var DATA_INDUSTRY = `
+2026-12-27	高雄新工處箱涵工程釀2死3傷！全面職安體檢 鎖定2高風險作業	https://www.ettoday.net/news/20261227/3295422.htm	industry	A
+2026-12-27	新莊工安意外 工人高處墜落送醫不治	https://news.ltn.com.tw/news/society/breakingnews/5685331	industry	A
+2026-12-27	搶救近5小時仍不治！新北33歲工人墜樓 工地主任遭送辦	http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31c092688844119d4e43ff1cf1b759&url=https%3a%2f%2fnews.ebc.net.tw%2fnews%2fsociety%2f587829&c=17976207825898624169&mkt=zh-hk	industry	B
 2026-12-26	有憂外賣員藉漏洞騙工傷錢 勞處：偽造證據涉風險	https://news.mingpao.com/pns/%e6%b8%af%e8%81%9e/article/20261227/s00002/1798307524905/%e6%9c%89%e6%86%82%e5%a4%96%e8%b3%a3%e5%93%a1%e8%97%89%e6%bc%8f%e6%b4%9e%e9%a8%99%e5%b7%a5%e5%82%b7%e9%8c%a2-%e5%8b%9e%e8%99%95-%e5%81%bd%e9%80%a0%e8%ad%89%e6%93%9a%e6%b6%89%e9%a2%a8%e9%9a%aa	industry	A
 2026-12-26	安徽煉鋼廠驚傳「奪命事故」 轉爐噴爆4人喪命- 兩岸	https://news.google.com/rss/articles/CBMibkFVX3lxTFBzMG95UTVFU09uUW9wVlhnVEdIY1VneFY5T2pnRHVFcU1hX0U0TnFQenVyR2w3T1Z0d0I5SVFmMUxVcDg0dmNrRTRYWUN4SzhZZ1FUbzRTT2lKR0NPLXo3UkJ4d04tMm1pZ1l5VnFn?oc=5	industry	A
 2026-12-24	高雄下水道工程疑氣體外洩釀禍! 5移工中毒送醫 2人搶救不治	http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2dcc2ef9d8421c988cab953d08738f&url=https%3a%2f%2fwww.msn.com%2fzh-tw%2fnews%2fnational%2f%25E9%25AB%2598%25E9%259B%2584%25E4%25B8%258B%25E6%25B0%25B4%25E9%2581%2593%25E5%25B7%25A5%25E7%25A8%258B%25E7%2596%2591%25E6%25B0%25A3%25E9%25AB%2594%25E5%25A4%2596%25E6%25B4%25A9%25E9%2587%2580%25E7%25A6%258D-5%25E7%25A7%25BB%25E5%25B7%25A5%25E4%25B8%25AD%25E6%25AF%2592%25E9%2580%2581%25E9%2586%25AB-2%25E4%25BA%25BA%25E6%2590%25B6%25E6%2595%2591%25E4%25B8%258D%25E6%25B2%25BB%2far-AA2kgxdy&c=10117834251808621330&mkt=zh-hk	industry	A

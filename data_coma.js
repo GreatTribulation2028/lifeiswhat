@@ -1,7 +1,10 @@
-// 昏迷 | 由 htnl_engine_v2.py 生成 | 共 1282 條
+// 昏迷 | 由 htnl_engine_v2.py 生成 | 共 1285 條
 var DATA_COMA = `
+2026-12-27	注意保暖！台中昨至今再添5人「非創傷性OHCA」 36小時內25起	https://www.ettoday.net/news/20261227/3295437.htm	急症昏迷	A
+2026-12-27	尖沙嘴海港城對開男子墮海 消防救起送院搶救	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261227/s00001/1798356427788/%e5%b0%96%e6%b2%99%e5%98%b4%e6%b5%b7%e6%b8%af%e5%9f%8e%e5%b0%8d%e9%96%8b%e7%94%b7%e5%ad%90%e5%a2%ae%e6%b5%b7-%e6%b6%88%e9%98%b2%e6%95%91%e8%b5%b7%e9%80%81%e9%99%a2%e6%90%b6%e6%95%91	急症昏迷	A
 2026-12-27	寒流襲台急凍！北市低溫下探10度 32小時「6件內科OHCA」送醫	https://tw.news.yahoo.com/%E5%AF%92%E6%B5%81%E8%A5%B2%E5%8F%B0%E6%80%A5%E5%87%8D-%E5%8C%97%E5%B8%82%E4%BD%8E%E6%BA%AB%E4%B8%8B%E6%8E%A210%E5%BA%A6-32%E5%B0%8F%E6%99%82-6%E4%BB%B6%E5%85%A7%E7%A7%91ohca-%E9%80%81%E9%86%AB-014000352.html	急症昏迷	A
 2026-12-27	女大生提醒手電筒太亮遭扯髮拖行 影城拒報案：昏迷可代打119	https://tw.news.yahoo.com/%E5%A5%B3%E5%A4%A7%E7%94%9F%E6%8F%90%E9%86%92%E6%89%8B%E9%9B%BB%E7%AD%92%E5%A4%AA%E4%BA%AE%E9%81%AD%E6%89%AF%E9%AB%AE%E6%8B%96%E8%A1%8C-%E5%BD%B1%E5%9F%8E%E6%8B%92%E5%A0%B1%E6%A1%88-%E6%98%8F%E8%BF%B7%E5%8F%AF%E4%BB%A3%E6%89%93119-012613833.html	昏迷送院	A
+2026-12-27	入冬首波寒流發威急凍！ 全台4天累計228人「非創傷OHCA」	https://www.ettoday.net/news/20261227/3295362.htm	急症昏迷	A
 2026-12-26	秀茂坪的士落斜撞男途人 七旬翁彈飛數米昏迷倒地 六旬男司機涉危駕被捕	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261226/s00001/1798254176434/%e7%a7%80%e8%8c%82%e5%9d%aa%e7%9a%84%e5%a3%ab%e8%90%bd%e6%96%9c%e6%92%9e%e7%94%b7%e9%80%94%e4%ba%ba-%e4%b8%83%e6%97%ac%e7%bf%81%e5%bd%88%e9%a3%9b%e6%95%b8%e7%b1%b3%e6%98%8f%e8%bf%b7%e5%80%92%e5%9c%b0-%e5%85%ad%e6%97%ac%e7%94%b7%e5%8f%b8%e6%a9%9f%e6%b6%89%e5%8d%b1%e9%a7%95%e8%a2%ab%e6%8d%95	昏迷送院	A
 2026-12-26	快訊／台中后豐大橋驚傳墜橋！中年男倒冰冷大甲溪 命危送醫	https://www.ettoday.net/news/20261226/3295120.htm	急症昏迷	B
 2026-12-26	女看電影勸一句遭拖行暴打！母控秀泰拒報警「昏迷才叫救護車」	https://www.ettoday.net/news/20261226/3295265.htm	昏迷送院	B
