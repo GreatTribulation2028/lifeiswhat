@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-28 10:11:03",
+  "generated_at": "2026-12-28 13:10:14",
   "books_count": 66,
   "total_verses": 31107,
   "unique_strongs_cards": 13925,
-  "total_book_gz_bytes": 128830259,
+  "total_book_gz_bytes": 126784293,
   "total_dict_gz_bytes": 7338064,
   "books": [
     {
@@ -14,7 +14,7 @@
       "verses": 1533,
       "chapters": 50,
       "first": "gen_01_01",
-      "gz_bytes": 7578170
+      "gz_bytes": 7054824
     },
     {
       "num": "02",
@@ -194,7 +194,7 @@
       "verses": 2461,
       "chapters": 150,
       "first": "psa_01_01",
-      "gz_bytes": 6636608
+      "gz_bytes": 7457141
     },
     {
       "num": "20",
@@ -234,7 +234,7 @@
       "verses": 1292,
       "chapters": 66,
       "first": "isa_01_01",
-      "gz_bytes": 4887343
+      "gz_bytes": 5196787
     },
     {
       "num": "24",
@@ -404,7 +404,7 @@
       "verses": 1071,
       "chapters": 28,
       "first": "mat_01_01",
-      "gz_bytes": 5806746
+      "gz_bytes": 5024799
     },
     {
       "num": "41",
@@ -414,7 +414,7 @@
       "verses": 678,
       "chapters": 16,
       "first": "mrk_01_01",
-      "gz_bytes": 3982109
+      "gz_bytes": 3314912
     },
     {
       "num": "42",
@@ -424,7 +424,7 @@
       "verses": 1151,
       "chapters": 24,
       "first": "luk_01_01",
-      "gz_bytes": 6529935
+      "gz_bytes": 5564676
     },
     {
       "num": "43",
@@ -434,7 +434,7 @@
       "verses": 879,
       "chapters": 21,
       "first": "jhn_01_01",
-      "gz_bytes": 3334497
+      "gz_bytes": 3575937
     },
     {
       "num": "44",
@@ -444,7 +444,7 @@
       "verses": 1007,
       "chapters": 28,
       "first": "act_01_01",
-      "gz_bytes": 5704122
+      "gz_bytes": 4985952
     },
     {
       "num": "45",
@@ -454,7 +454,7 @@
       "verses": 436,
       "chapters": 16,
       "first": "rom_01_01",
-      "gz_bytes": 1557352
+      "gz_bytes": 1673047
     },
     {
       "num": "46",
@@ -664,7 +664,7 @@
       "verses": 405,
       "chapters": 22,
       "first": "rev_01_01",
-      "gz_bytes": 1822985
+      "gz_bytes": 1945826
     }
   ]
 }
