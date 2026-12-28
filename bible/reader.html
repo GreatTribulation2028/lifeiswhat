@@ -356,7 +356,7 @@ details.fold:has(details.ntfold),details.ntfold{position:relative}details.fold:h
     <div class="sgrp">
       <a href="index.html">🏠 首頁目錄</a>
       <a href="index.html" title="本節為本卷首節">‹ 上一節</a>
-      <span class="stitle" id="topTitle">載入中…</span>
+      <span class="stitle" id="topTitle">載入中…</span><select id="chJump" aria-label="跳章" style="font:inherit;font-size:12.5px;padding:3px 6px;border-radius:6px;border:1px solid rgba(128,128,128,.45);background:var(--bg);color:var(--ink);"></select><select id="vsJump" aria-label="跳節" style="font:inherit;font-size:12.5px;padding:3px 6px;border-radius:6px;border:1px solid rgba(128,128,128,.45);background:var(--bg);color:var(--ink);"></select>
       <a href="index.html" title="待續上線">下一節 ›</a>
     </div>
     <div class="sgrp">
@@ -972,6 +972,35 @@ bindDetails();
 
       document.getElementById('ntxMount').innerHTML =
         '<h2 class="ntitle">' + v.t + '</h2>' + navHtml + v.b + appHtml + navHtml;
+
+      // Wire Chapter & Verse Quick-Jump selectors
+      var chSel = document.getElementById('chJump');
+      var vsSel = document.getElementById('vsJump');
+      if(chSel && vsSel){
+        var chMap = {};
+        Object.keys(bk.verses).forEach(function(k){
+          var mm = k.match(/_(\d+)_(\d+)$/);
+          if(mm){
+            var c = parseInt(mm[1],10), vv = parseInt(mm[2],10);
+            if(!chMap[c]) chMap[c] = [];
+            chMap[c].push({v:vv, id:k});
+          }
+        });
+        var chNums = Object.keys(chMap).map(Number).sort(function(a,b){return a-b;});
+        var curM = vid.match(/_(\d+)_(\d+)$/);
+        var curC = curM ? parseInt(curM[1],10) : chNums[0];
+        chSel.innerHTML = chNums.map(function(c){ return '<option value="'+c+'"'+(c===curC?' selected':'')+'>第'+c+'章</option>'; }).join('');
+        function fillVs(c){
+          var arr = (chMap[c]||[]).sort(function(a,b){return a.v-b.v;});
+          vsSel.innerHTML = arr.map(function(o){ return '<option value="'+o.id+'"'+(o.id===vid?' selected':'')+'>第'+o.v+'節</option>'; }).join('');
+        }
+        fillVs(curC);
+        chSel.onchange = function(){
+          var arr = (chMap[parseInt(chSel.value,10)]||[]).sort(function(a,b){return a.v-b.v;});
+          if(arr.length) location.search = '?v=' + arr[0].id;
+        };
+        vsSel.onchange = function(){ if(vsSel.value) location.search = '?v=' + vsSel.value; };
+      }
 
       enhanceTogglesAndCopy();
       wireOfflineDownload(vid, v.t);

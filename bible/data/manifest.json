@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-28 09:50:50",
+  "generated_at": "2026-12-28 10:11:03",
   "books_count": 66,
-  "total_verses": 30957,
-  "unique_strongs_cards": 13918,
-  "total_book_gz_bytes": 128271629,
-  "total_dict_gz_bytes": 7336980,
+  "total_verses": 31107,
+  "unique_strongs_cards": 13925,
+  "total_book_gz_bytes": 128830259,
+  "total_dict_gz_bytes": 7338064,
   "books": [
     {
       "num": "01",
@@ -21,10 +21,10 @@
       "code": "exo",
       "name_zh": "出埃及記",
       "testament": "OT",
-      "verses": 1067,
-      "chapters": 35,
+      "verses": 1213,
+      "chapters": 40,
       "first": "exo_01_01",
-      "gz_bytes": 4917610
+      "gz_bytes": 5472548
     },
     {
       "num": "03",
@@ -431,10 +431,10 @@
       "code": "jhn",
       "name_zh": "約翰福音",
       "testament": "NT",
-      "verses": 878,
+      "verses": 879,
       "chapters": 21,
       "first": "jhn_01_01",
-      "gz_bytes": 3331320
+      "gz_bytes": 3334497
     },
     {
       "num": "44",
@@ -451,10 +451,10 @@
       "code": "rom",
       "name_zh": "羅馬書",
       "testament": "NT",
-      "verses": 433,
+      "verses": 436,
       "chapters": 16,
       "first": "rom_01_01",
-      "gz_bytes": 1556837
+      "gz_bytes": 1557352
     },
     {
       "num": "46",
