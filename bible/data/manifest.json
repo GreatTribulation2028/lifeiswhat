@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-28 20:02:12",
+  "generated_at": "2026-12-29 05:41:01",
   "books_count": 66,
   "total_verses": 31107,
   "unique_strongs_cards": 13925,
-  "total_book_gz_bytes": 129605109,
+  "total_book_gz_bytes": 129598343,
   "total_dict_gz_bytes": 7338064,
   "books": [
     {
@@ -14,7 +14,7 @@
       "verses": 1533,
       "chapters": 50,
       "first": "gen_01_01",
-      "gz_bytes": 7054824
+      "gz_bytes": 7054796
     },
     {
       "num": "02",
@@ -24,7 +24,7 @@
       "verses": 1213,
       "chapters": 40,
       "first": "exo_01_01",
-      "gz_bytes": 5106026
+      "gz_bytes": 5106009
     },
     {
       "num": "03",
@@ -44,7 +44,7 @@
       "verses": 1288,
       "chapters": 36,
       "first": "num_01_01",
-      "gz_bytes": 5312141
+      "gz_bytes": 5312102
     },
     {
       "num": "05",
@@ -54,7 +54,7 @@
       "verses": 959,
       "chapters": 34,
       "first": "deu_01_01",
-      "gz_bytes": 4366672
+      "gz_bytes": 4366567
     },
     {
       "num": "06",
@@ -64,7 +64,7 @@
       "verses": 658,
       "chapters": 24,
       "first": "jos_01_01",
-      "gz_bytes": 2937088
+      "gz_bytes": 2937000
     },
     {
       "num": "07",
@@ -74,7 +74,7 @@
       "verses": 618,
       "chapters": 21,
       "first": "jdg_01_01",
-      "gz_bytes": 2905546
+      "gz_bytes": 2905531
     },
     {
       "num": "08",
@@ -94,7 +94,7 @@
       "verses": 810,
       "chapters": 31,
       "first": "1sa_01_01",
-      "gz_bytes": 3880420
+      "gz_bytes": 3880411
     },
     {
       "num": "10",
@@ -104,7 +104,7 @@
       "verses": 695,
       "chapters": 24,
       "first": "2sa_01_01",
-      "gz_bytes": 3239001
+      "gz_bytes": 3238984
     },
     {
       "num": "11",
@@ -124,7 +124,7 @@
       "verses": 719,
       "chapters": 25,
       "first": "2ki_01_01",
-      "gz_bytes": 3043003
+      "gz_bytes": 3042347
     },
     {
       "num": "13",
@@ -134,7 +134,7 @@
       "verses": 942,
       "chapters": 29,
       "first": "1ch_01_01",
-      "gz_bytes": 3279269
+      "gz_bytes": 3279159
     },
     {
       "num": "14",
@@ -144,7 +144,7 @@
       "verses": 822,
       "chapters": 36,
       "first": "2ch_01_01",
-      "gz_bytes": 3479972
+      "gz_bytes": 3479830
     },
     {
       "num": "15",
@@ -194,7 +194,7 @@
       "verses": 2461,
       "chapters": 150,
       "first": "psa_01_01",
-      "gz_bytes": 7457141
+      "gz_bytes": 7457150
     },
     {
       "num": "20",
@@ -264,7 +264,7 @@
       "verses": 1273,
       "chapters": 48,
       "first": "ezk_01_01",
-      "gz_bytes": 5194600
+      "gz_bytes": 5195191
     },
     {
       "num": "27",
@@ -274,7 +274,7 @@
       "verses": 357,
       "chapters": 12,
       "first": "dan_01_01",
-      "gz_bytes": 1576182
+      "gz_bytes": 1576302
     },
     {
       "num": "28",
@@ -404,7 +404,7 @@
       "verses": 1071,
       "chapters": 28,
       "first": "mat_01_01",
-      "gz_bytes": 5024799
+      "gz_bytes": 5024729
     },
     {
       "num": "41",
@@ -414,7 +414,7 @@
       "verses": 678,
       "chapters": 16,
       "first": "mrk_01_01",
-      "gz_bytes": 3314912
+      "gz_bytes": 3314835
     },
     {
       "num": "42",
@@ -424,7 +424,7 @@
       "verses": 1151,
       "chapters": 24,
       "first": "luk_01_01",
-      "gz_bytes": 5564676
+      "gz_bytes": 5564595
     },
     {
       "num": "43",
@@ -434,7 +434,7 @@
       "verses": 879,
       "chapters": 21,
       "first": "jhn_01_01",
-      "gz_bytes": 3575937
+      "gz_bytes": 3574651
     },
     {
       "num": "44",
@@ -444,7 +444,7 @@
       "verses": 1007,
       "chapters": 28,
       "first": "act_01_01",
-      "gz_bytes": 4985952
+      "gz_bytes": 4985934
     },
     {
       "num": "45",
@@ -454,7 +454,7 @@
       "verses": 436,
       "chapters": 16,
       "first": "rom_01_01",
-      "gz_bytes": 1673047
+      "gz_bytes": 1671095
     },
     {
       "num": "46",
@@ -464,7 +464,7 @@
       "verses": 437,
       "chapters": 16,
       "first": "1co_01_01",
-      "gz_bytes": 1721672
+      "gz_bytes": 1721310
     },
     {
       "num": "47",
@@ -474,7 +474,7 @@
       "verses": 257,
       "chapters": 13,
       "first": "2co_01_01",
-      "gz_bytes": 1315122
+      "gz_bytes": 1315117
     },
     {
       "num": "48",
@@ -484,7 +484,7 @@
       "verses": 149,
       "chapters": 6,
       "first": "gal_01_01",
-      "gz_bytes": 610442
+      "gz_bytes": 610373
     },
     {
       "num": "49",
@@ -494,7 +494,7 @@
       "verses": 155,
       "chapters": 6,
       "first": "eph_01_01",
-      "gz_bytes": 605118
+      "gz_bytes": 605054
     },
     {
       "num": "50",
@@ -504,7 +504,7 @@
       "verses": 104,
       "chapters": 4,
       "first": "php_01_01",
-      "gz_bytes": 439929
+      "gz_bytes": 439878
     },
     {
       "num": "51",
@@ -514,7 +514,7 @@
       "verses": 95,
       "chapters": 4,
       "first": "col_01_01",
-      "gz_bytes": 386622
+      "gz_bytes": 386604
     },
     {
       "num": "52",
@@ -524,7 +524,7 @@
       "verses": 89,
       "chapters": 5,
       "first": "1th_01_01",
-      "gz_bytes": 379862
+      "gz_bytes": 379799
     },
     {
       "num": "53",
@@ -534,7 +534,7 @@
       "verses": 47,
       "chapters": 3,
       "first": "2th_01_01",
-      "gz_bytes": 182413
+      "gz_bytes": 182397
     },
     {
       "num": "54",
@@ -554,7 +554,7 @@
       "verses": 83,
       "chapters": 4,
       "first": "2ti_01_01",
-      "gz_bytes": 400368
+      "gz_bytes": 400365
     },
     {
       "num": "56",
@@ -584,7 +584,7 @@
       "verses": 303,
       "chapters": 13,
       "first": "heb_01_01",
-      "gz_bytes": 1294797
+      "gz_bytes": 1293819
     },
     {
       "num": "59",
@@ -594,7 +594,7 @@
       "verses": 108,
       "chapters": 5,
       "first": "jas_01_01",
-      "gz_bytes": 447587
+      "gz_bytes": 447551
     },
     {
       "num": "60",
@@ -604,7 +604,7 @@
       "verses": 105,
       "chapters": 5,
       "first": "1pe_01_01",
-      "gz_bytes": 442905
+      "gz_bytes": 442844
     },
     {
       "num": "61",
@@ -614,7 +614,7 @@
       "verses": 61,
       "chapters": 3,
       "first": "2pe_01_01",
-      "gz_bytes": 279515
+      "gz_bytes": 279495
     },
     {
       "num": "62",
@@ -624,7 +624,7 @@
       "verses": 105,
       "chapters": 5,
       "first": "1jn_01_01",
-      "gz_bytes": 422198
+      "gz_bytes": 423539
     },
     {
       "num": "63",
@@ -644,7 +644,7 @@
       "verses": 15,
       "chapters": 1,
       "first": "3jn_01_01",
-      "gz_bytes": 62113
+      "gz_bytes": 62109
     },
     {
       "num": "65",
@@ -664,7 +664,7 @@
       "verses": 405,
       "chapters": 22,
       "first": "rev_01_01",
-      "gz_bytes": 1945826
+      "gz_bytes": 1943459
     }
   ]
 }
