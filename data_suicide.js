@@ -1,11 +1,14 @@
-// 自殺 | 由 htnl_engine_v2.py 生成 | 共 5097 條
+// 自殺 | 由 htnl_engine_v2.py 生成 | 共 5100 條
 var DATA_SUICIDE = `
+2026-12-29	女中尉營區「全副武裝」墜樓亡 霸凌音檔曝光	https://www.ettoday.net/news/20261229/3296212.htm	跳樓墮樓	A
+2026-12-29	女中尉墜樓亡「部隊3舉動」起疑 母見遺體崩潰哭	https://www.ettoday.net/news/20261229/3296213.htm	跳樓墮樓	B
+2026-12-28	快訊／台中驚傳墜樓！31歲女撞陽台雨遮鐵架...頭部重創亡	https://www.ettoday.net/news/20261228/3295885.htm	跳樓墮樓	B
 2026-12-28	25歲台大醫離世 蘇一峰：輕生只會變一紙報告，不能解決問題	https://health.ettoday.net/news/3295667	其他方式	B
 2026-12-27	陸戰隊排長自縊 法院認定連長霸凌	https://news.ltn.com.tw/news/society/paper/1783829	上吊懸吊	A
 2026-12-27	男星遭兒子生母控告性侵！13年情史藏噩夢 女方控遭掐脖險輕生	https://tw.news.yahoo.com/%E7%94%B7%E6%98%9F%E9%81%AD%E5%85%92%E5%AD%90%E7%94%9F%E6%AF%8D%E6%8E%A7%E5%91%8A%E6%80%A7%E4%BE%B5-13%E5%B9%B4%E6%83%85%E5%8F%B2%E8%97%8F%E5%99%A9%E5%A4%A2-%E5%A5%B3%E6%96%B9%E6%8E%A7%E9%81%AD%E6%8E%90%E8%84%96%E9%9A%AA%E8%BC%95%E7%94%9F-010000528.html	其他方式	A
 2026-12-27	珍惜生命｜財困男尖沙咀酒店高處墮下不治	https://hk.news.yahoo.com/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD-%E8%B2%A1%E5%9B%B0%E7%94%B7%E5%B0%96%E6%B2%99%E5%92%80%E9%85%92%E5%BA%97%E9%AB%98%E8%99%95%E5%A2%AE%E4%B8%8B%E4%B8%8D%E6%B2%BB-030000442.html	跳樓墮樓	B
 2026-12-27	尖沙嘴酒店男子墮樓亡 死者為AI公司創辦人	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261227/s00001/1798385435897/%e5%b0%96%e6%b2%99%e5%98%b4%e9%85%92%e5%ba%97%e7%94%b7%e5%ad%90%e5%a2%ae%e6%a8%93%e4%ba%a1-%e6%ad%bb%e8%80%85%e7%82%baai%e5%85%ac%e5%8f%b8%e5%89%b5%e8%be%a6%e4%ba%ba	跳樓墮樓	A
-2026-12-27	AI公司創辦人 投資失利墮樓亡	https://news.mingpao.com/pns/%e6%b8%af%e8%81%9e/article/20261228/s00002/1798393930342/ai%e5%85%ac%e5%8f%b8%e5%89%b5%e8%be%a6%e4%ba%ba-%e6%8a%95%e8%b3%87%e5%a4%b1%e5%88%a9%e5%a2%ae%e6%a8%93%e4%ba%a1	跳樓墮樓	B
+2026-12-27	AI公司始創人投資失利蝕一億 尖沙咀酒店墮樓亡	http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3312281e394e75a3f17a0a091d0d75&url=https%3a%2f%2fhk.on.cc%2fhk%2fbkn%2fcnt%2fnews%2f20261227%2fbkn-20261227160440205-1227_00822_001.html&c=18248757322832535429&mkt=zh-hk	跳樓墮樓	B
 2026-12-26	近年進軍台灣 成人片男星墜樓死亡！年僅38歲	https://www.ettoday.net/news/20261226/3295247.htm	跳樓墮樓	B
 2026-12-26	台積電難複製、更無法武力奪取！法國自媒體：中國攻台猶如經濟自殺	https://ec.ltn.com.tw/article/breakingnews/5684679	其他方式	B
 2026-12-26	台大醫輕生搶救3天不治！家屬悲痛現身相驗 死因結果出爐	http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b306f1414a244ca946ee96e7eb9f081&url=https%3a%2f%2fwww.knews.com.tw%2fnews%2f8D9BFFF3A44D36567B7650974B19A440&c=3925391055182234531&mkt=zh-hk	其他方式	A

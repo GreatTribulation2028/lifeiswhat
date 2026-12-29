@@ -1,6 +1,21 @@
-// 火警 | 由 htnl_engine_v2.py 生成 | 共 2709 條
+// 火警 | 由 htnl_engine_v2.py 生成 | 共 2724 條
 var DATA_FIRE = `
+2026-12-29	純金元寶「燒光光」？他稱消災遇火災 法官不信	https://news.ltn.com.tw/news/society/breakingnews/5686377	fire	A
+2026-12-29	快訊／台中大肚民宅陷火海！38歲母、2歲女兒OHCA受困屋內 雙雙送醫搶救	https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E5%8F%B0%E4%B8%AD%E5%A4%A7%E8%82%9A%E6%B0%91%E5%AE%85%E9%99%B7%E7%81%AB%E6%B5%B7-38%E6%AD%B2%E6%AF%8D-2%E6%AD%B2%E5%A5%B3%E5%85%92ohca%E5%8F%97%E5%9B%B0%E5%B1%8B%E5%85%A7-%E9%9B%99%E9%9B%99%E9%80%81%E9%86%AB%E6%90%B6%E6%95%91-011200154.html	fire	A
+2026-12-29	影/全都在跟死神搏鬥！台中民宅大火「嫩媽、幼女重創命危」	https://tw.news.yahoo.com/%E5%85%A8%E9%83%BD%E5%9C%A8%E8%B7%9F%E6%AD%BB%E7%A5%9E%E6%90%8F%E9%AC%A5-%E5%8F%B0%E4%B8%AD%E6%B0%91%E5%AE%85%E5%A4%A7%E7%81%AB-%E5%AB%A9%E5%AA%BD-%E5%B9%BC%E5%A5%B3%E9%87%8D%E5%89%B5%E5%91%BD%E5%8D%B1-011130953.html	fire	A
+2026-12-29	台中火災冒濃煙 38歲媽媽、2歲女兒救出無生命跡象	https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E7%81%AB%E7%81%BD%E5%86%92%E6%BF%83%E7%85%99-38%E6%AD%B2%E5%AA%BD%E5%AA%BD-2%E6%AD%B2%E5%A5%B3%E5%85%92%E6%95%91%E5%87%BA%E7%84%A1%E7%94%9F%E5%91%BD%E8%B7%A1%E8%B1%A1-005627604.html	fire	A
+2026-12-29	台中大肚透天厝清晨火警 兩歲女嬰與母無生命跡象	https://news.ltn.com.tw/news/society/breakingnews/5686452	fire	A
+2026-12-29	台中大肚透天厝惡火！34歲母、2歲女受困一度OHCA…送醫搶救恢復心跳	https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E5%A4%A7%E8%82%9A%E9%80%8F%E5%A4%A9%E5%8E%9D%E6%83%A1%E7%81%AB-34%E6%AD%B2%E6%AF%8D-2%E6%AD%B2%E5%A5%B3%E5%8F%97%E5%9B%B0-%E5%BA%A6ohca-%E9%80%81%E9%86%AB%E6%90%B6%E6%95%91%E6%81%A2%E5%BE%A9%E5%BF%83%E8%B7%B3-014500552.html	fire	A
+2026-12-29	台中大肚區透天住宅起火 2樓救出母女命危送醫	https://news.ltn.com.tw/news/society/breakingnews/5686457	fire	A
+2026-12-29	南投路口驚見「禁止火燒車」標誌！神祕交通標誌矗立17年 真正用途曝	https://tw.news.yahoo.com/%E5%8D%97%E6%8A%95%E8%B7%AF%E5%8F%A3%E9%A9%9A%E8%A6%8B-%E7%A6%81%E6%AD%A2%E7%81%AB%E7%87%92%E8%BB%8A-%E6%A8%99%E8%AA%8C-%E7%A5%9E%E7%A5%95%E4%BA%A4%E9%80%9A%E6%A8%99%E8%AA%8C%E7%9F%97%E7%AB%8B17%E5%B9%B4-%E7%9C%9F%E6%AD%A3%E7%94%A8%E9%80%94%E6%9B%9D-014300591.html	fire	A
+2026-12-28	送葬車突爆炸！墨17歲少女70%燒傷「緊急剖腹產嬰」	https://www.ettoday.net/news/20261228/3295842.htm	fire	A
+2026-12-28	苗栗男一夜3度縱火！消防疲於奔命 警建請預防性羈押	https://www.ettoday.net/news/20261228/3296029.htm	fire	A
+2026-12-28	快訊／北市木柵民宅裝潢起火！ 工人滅火「手腳燒燙傷」送醫	https://www.ettoday.net/news/20261228/3295822.htm	fire	A
+2026-12-28	天水圍非法加油站昨大火 消防處與元朗防火委員會開會商討對策	https://news.rthk.hk/rthk/ch/component/k2/1883159-20261228.htm	fire	A
 2026-12-28	台東烤肉店大火受困四樓 96歲阿嬤5年內兩度遇火劫皆獲救	https://tw.news.yahoo.com/%E5%8F%B0%E6%9D%B1%E7%83%A4%E8%82%89%E5%BA%97%E5%A4%A7%E7%81%AB%E5%8F%97%E5%9B%B0%E5%9B%9B%E6%A8%93-96%E6%AD%B2%E9%98%BF%E5%AC%A45%E5%B9%B4%E5%85%A7%E5%85%A9%E5%BA%A6%E9%81%87%E7%81%AB%E5%8A%AB%E7%9A%86%E7%8D%B2%E6%95%91-005250982.html	fire	A
+2026-12-28	台南黃金海岸公園火燒車 7旬男喪命	https://news.ltn.com.tw/news/society/breakingnews/5686284	fire	A
+2026-12-28	台南親水公園旁「晚間火燒車」！1男困車內亡 遺體嚴重燒毀	https://www.ettoday.net/news/20261228/3296170.htm	fire	A
+2026-12-28	九龍灣麗晶花園單位疑拖板起火 一家三口不適送院	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261228/s00001/1798425375086/%e4%b9%9d%e9%be%8d%e7%81%a3%e9%ba%97%e6%99%b6%e8%8a%b1%e5%9c%92%e5%96%ae%e4%bd%8d%e7%96%91%e6%8b%96%e6%9d%bf%e8%b5%b7%e7%81%ab-%e4%b8%80%e5%ae%b6%e4%b8%89%e5%8f%a3%e4%b8%8d%e9%81%a9%e9%80%81%e9%99%a2	fire	A
 2026-12-28	下班抽菸釀鄰廠火災 公司須共賠361萬	https://news.ltn.com.tw/news/society/paper/1783917	fire	A
 2026-12-27	高雄路竹區透天厝起火 4人受困獲救其中1人送醫	https://www.cna.com.tw/news/asoc/202612270031.aspx	fire	A
 2026-12-27	高雄大樓地下室竄濃煙 消防21車灌救撲滅火勢	https://news.ltn.com.tw/news/society/breakingnews/5685346	fire	A

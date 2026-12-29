@@ -1,7 +1,18 @@
-// 治安 | 由 htnl_engine_v2.py 生成 | 共 4262 條
+// 治安 | 由 htnl_engine_v2.py 生成 | 共 4273 條
 var DATA_SOCIAL = `
+2026-12-29	美襲古巴引眾怒 歐洲多國爆發大規模示威	https://news.ltn.com.tw/news/world/breakingnews/5686436	social	A
+2026-12-28	飛鵝山道護土牆塌泥石 內地男黑工被壓埋慘死 居民急疏散	https://hk.news.yahoo.com/%E9%A3%9B%E9%B5%9D%E5%B1%B1%E9%81%93%E8%AD%B7%E5%9C%9F%E7%89%86%E5%A1%8C%E6%B3%A5%E7%9F%B3-%E5%85%A7%E5%9C%B0%E7%94%B7%E9%BB%91%E5%B7%A5%E8%A2%AB%E5%A3%93%E5%9F%8B%E6%85%98%E6%AD%BB-%E5%B1%85%E6%B0%91%E6%80%A5%E7%96%8F%E6%95%A3-131158203.html	social	A
+2026-12-28	飛鵝山道護土牆倒塌工人被泥石壓倒死亡 勞工處正調查意外原因	https://news.rthk.hk/rthk/ch/component/k2/1883157-20261228.htm	social	A
+2026-12-28	飛鵝山道芙蓉泌村疑有護土牆倒塌 一名男子被壓倒死亡	https://news.rthk.hk/rthk/ch/component/k2/1883141-20261228.htm	social	A
+2026-12-28	頭份男涉縱火燒自家房舍 波及鄰宅遭警逮捕送辦	https://news.ltn.com.tw/news/society/breakingnews/5686223	social	A
+2026-12-28	違例斜坡工程塌泥 黑工1死5被捕 福建人剛抵港 工權會：僱主聞訊收線失聯	https://news.mingpao.com/pns/%e6%b8%af%e8%81%9e/article/20261229/s00002/1798480743814/%e9%81%95%e4%be%8b%e6%96%9c%e5%9d%a1%e5%b7%a5%e7%a8%8b%e5%a1%8c%e6%b3%a5-%e9%bb%91%e5%b7%a51%e6%ad%bb5%e8%a2%ab%e6%8d%95-%e7%a6%8f%e5%bb%ba%e4%ba%ba%e5%89%9b%e6%8a%b5%e6%b8%af-%e5%b7%a5%e6%ac%8a%e6%9c%83-%e5%83%b1%e4%b8%bb%e8%81%9e%e8%a8%8a%e6%94%b6%e7%b7%9a%e5%a4%b1%e8%81%af	social	A
 2026-12-28	被網友罵「破麻」！河口湖命案死者井雲蓉遇害前2週才出庭 提告結果出爐	https://news.ltn.com.tw/news/society/breakingnews/5685418	social	A
+2026-12-28	荃灣海濱花園外牆瓷磚脫落 砸傷男子頭部	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261228/s00001/1798449391775/%e8%8d%83%e7%81%a3%e6%b5%b7%e6%bf%b1%e8%8a%b1%e5%9c%92%e5%a4%96%e7%89%86%e7%93%b7%e7%a3%9a%e8%84%ab%e8%90%bd-%e7%a0%b8%e5%82%b7%e7%94%b7%e5%ad%90%e9%a0%ad%e9%83%a8	social	A
+2026-12-28	竹東男遭刺傷丟包醫院不治 詹嫌羈押獲准	https://www.cna.com.tw/news/asoc/202612280179.aspx	social	A
+2026-12-28	日本處決2死囚 智障院舍19死案兇手伏法	https://news.mingpao.com/ins/%e5%9c%8b%e9%9a%9b/article/20261228/s00005/1798435437254/%e6%97%a5%e6%9c%ac%e8%99%95%e6%b1%ba2%e6%ad%bb%e5%9b%9a-%e6%99%ba%e9%9a%9c%e9%99%a2%e8%88%8d19%e6%ad%bb%e6%a1%88%e5%85%87%e6%89%8b%e4%bc%8f%e6%b3%95	social	A
 2026-12-28	快訊／日本今早執行死刑！2名死囚「正式伏法」 衝安養院屠殺19人	https://www.ettoday.net/news/20261228/3295674.htm	social	A
+2026-12-28	志願役士兵因債務被棒打臀部不治 嘉檢起訴鄰居傷害致死	https://www.cna.com.tw/news/asoc/202612280140.aspx	social	A
+2026-12-28	「九十二籤」爆炸品案脫罪被告與另一男子認串謀煽惑暴動 還押候判	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261228/s00001/1798453835443/%e3%80%8c%e4%b9%9d%e5%8d%81%e4%ba%8c%e7%b1%a4%e3%80%8d%e7%88%86%e7%82%b8%e5%93%81%e6%a1%88%e8%84%ab%e7%bd%aa%e8%a2%ab%e5%91%8a%e8%88%87%e5%8f%a6%e4%b8%80%e7%94%b7%e5%ad%90%e8%aa%8d%e4%b8%b2%e8%ac%80%e7%85%bd%e6%83%91%e6%9a%b4%e5%8b%95-%e9%82%84%e6%8a%bc%e5%80%99%e5%88%a4	social	A
 2026-12-27	美佛州公寓驚傳家庭砍殺案 釀1女3童喪命、3人重傷	https://news.ltn.com.tw/news/world/breakingnews/5684796	social	A
 2026-12-27	疑感情.債務糾紛 男2人攻擊！ 遭丟包醫院搶救不治	http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31c092688844119d4e43ff1cf1b759&url=https%3a%2f%2fwww.msn.com%2fzh-tw%2fnews%2fother%2f%25E7%2596%2591%25E6%2584%259F%25E6%2583%2585-%25E5%2582%25B5%25E5%258B%2599%25E7%25B3%25BE%25E7%25B4%259B-%25E7%2594%25B72%25E4%25BA%25BA%25E6%2594%25BB%25E6%2593%258A-%25E9%2581%25AD%25E4%25B8%259F%25E5%258C%2585%25E9%2586%25AB%25E9%2599%25A2%25E6%2590%25B6%25E6%2595%2591%25E4%25B8%258D%25E6%25B2%25BB%2far-AA2kpciN&c=15011268219950551618&mkt=zh-hk	social	A
 2026-12-27	新北7旬翁聖誕節失蹤！兒急報案苦尋 警追2天尋獲陳屍水溝	https://tw.news.yahoo.com/%E6%96%B0%E5%8C%977%E6%97%AC%E7%BF%81%E8%81%96%E8%AA%95%E7%AF%80%E5%A4%B1%E8%B9%A4-%E5%85%92%E6%80%A5%E5%A0%B1%E6%A1%88%E8%8B%A6%E5%B0%8B-%E8%AD%A6%E8%BF%BD2%E5%A4%A9%E5%B0%8B%E7%8D%B2%E9%99%B3%E5%B1%8D%E6%B0%B4%E6%BA%9D-004553431.html	social	A

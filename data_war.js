@@ -1,8 +1,25 @@
-// 戰爭 | 由 htnl_engine_v2.py 生成 | 共 1426 條
+// 戰爭 | 由 htnl_engine_v2.py 生成 | 共 1443 條
 var DATA_WAR = `
+2026-12-29	美軍空襲哈瓦那 古巴要求聯合國安理會開緊急會議	https://www.ettoday.net/news/20261229/3296200.htm	war	A
+2026-12-29	美軍空襲古巴 中俄要求聯合國安理會今召開緊急會議	https://www.ettoday.net/news/20261229/3296216.htm	war	A
+2026-12-29	美軍攻擊古巴 巴西總統憂衝突波及拉美擬致函聯合國	https://news.ltn.com.tw/news/world/breakingnews/5686410	war	A
+2026-12-29	我們做錯什麼？美空襲震醒哈瓦那居民 大罵川普去死	https://news.ltn.com.tw/news/world/breakingnews/5686363	war	B
+2026-12-29	川普稱空襲哈瓦那為首階段 未設古巴政權更迭期限	https://news.ltn.com.tw/news/world/breakingnews/5686365	war	A
+2026-12-29	古巴總統首度在空襲後於電視露面 稱無意攻擊美國	https://news.ltn.com.tw/news/world/breakingnews/5686376	war	A
+2026-12-29	俄飛彈闖芬蘭領空遭擊落 普丁認責致歉稱故障	https://news.ltn.com.tw/news/world/breakingnews/5686423	war	A
+2026-12-29	俄羅斯飛彈闖芬蘭領空遭擊落 普丁認責致歉稱故障	https://www.cna.com.tw/news/aopl/202612290018.aspx	war	A
+2026-12-28	首回應美軍襲擊！古巴副外長高喊「我們必將勝利」	https://www.ettoday.net/news/20261228/3296056.htm	war	A
 2026-12-28	降低軍援依賴！烏克蘭首度用「國產彈道飛彈」回擊俄國…最大射程250km	https://tw.news.yahoo.com/%E9%99%8D%E4%BD%8E%E8%BB%8D%E6%8F%B4%E4%BE%9D%E8%B3%B4-%E7%83%8F%E5%85%8B%E8%98%AD%E9%A6%96%E5%BA%A6%E7%94%A8-%E5%9C%8B%E7%94%A2%E5%BD%88%E9%81%93%E9%A3%9B%E5%BD%88-%E5%9B%9E%E6%93%8A%E4%BF%84%E5%9C%8B-%E6%9C%80%E5%A4%A7%E5%B0%84%E7%A8%8B250km-013800609.html	war	B
+2026-12-28	美軍空襲！哈瓦那港「濃煙竄天」畫面曝 居民驚：被爆炸聲嚇醒	https://www.ettoday.net/news/20261228/3296043.htm	war	A
+2026-12-28	美軍打擊目標疑曝光！川普連PO無人機設施、哈瓦那港空拍照	https://www.ettoday.net/news/20261228/3296024.htm	war	B
+2026-12-28	美軍「狂投32枚炸彈」轟古巴！ 川普：每一枚都命中	https://www.ettoday.net/news/20261228/3296071.htm	war	A
+2026-12-28	美國突襲古巴│ 特朗普稱襲擊前「接觸」古巴領導人	https://news.mingpao.com/ins/%e5%9c%8b%e9%9a%9b/article/20261228/s00005/1798453726956/%e7%be%8e%e5%9c%8b%e7%aa%81%e8%a5%b2%e5%8f%a4%e5%b7%b4-%e7%89%b9%e6%9c%97%e6%99%ae%e7%a8%b1%e8%a5%b2%e6%93%8a%e5%89%8d%e3%80%8c%e6%8e%a5%e8%a7%b8%e3%80%8d%e5%8f%a4%e5%b7%b4%e9%a0%98%e5%b0%8e%e4%ba%ba	war	A
+2026-12-28	美國突襲古巴 特朗普：美軍投32枚精準導彈 古巴譴責侵略	https://news.mingpao.com/ins/%e5%9c%8b%e9%9a%9b/article/20261228/s00005/1798442332006/%e7%be%8e%e5%9c%8b%e7%aa%81%e8%a5%b2%e5%8f%a4%e5%b7%b4-%e7%89%b9%e6%9c%97%e6%99%ae-%e7%be%8e%e8%bb%8d%e6%8a%9532%e6%9e%9a%e7%b2%be%e6%ba%96%e5%b0%8e%e5%bd%88-%e5%8f%a4%e5%b7%b4%e8%ad%b4%e8%b2%ac%e4%be%b5%e7%95%a5	war	A
+2026-12-28	澤連斯基稱讚烏克蘭單靠國產彈道及巡航導彈襲擊俄羅斯	https://www.bbc.com/zhongwen/articles/cq622e3yx0yyo/trad?at_medium=RSS&at_campaign=rss	war	A
 2026-12-28	澤連斯基稱烏克蘭首用國產彈道導彈打擊俄羅斯境內目標	https://news.rthk.hk/rthk/ch/component/k2/1883024-20261228.htm	war	A
+2026-12-28	古巴領空緊急封鎖！美軍發動軍事打擊 邁阿密飛哈瓦那航班全取消	https://www.ettoday.net/news/20261228/3296077.htm	war	A
 2026-12-28	俄羅斯稱繼續打擊烏克蘭軍工與能源設施及烏軍所用船隻	https://news.rthk.hk/rthk/ch/component/k2/1883025-20261228.htm	war	A
+2026-12-28	7萬加侖「運往古巴柴油」慘遭多明尼加攔截 美軍精準空襲哈瓦那	https://www.ettoday.net/news/20261228/3296027.htm	war	A
 2026-12-27	黎巴嫩總統斥以軍襲擊構成危險升級 真主黨證實高級指揮官身亡	https://news.rthk.hk/rthk/ch/component/k2/1883011-20261227.htm	war	A
 2026-12-27	黎巴嫩真主黨高層遭炸死 背後靠山伊朗怒轟以色列	https://news.ltn.com.tw/news/world/breakingnews/5685315	war	A
 2026-12-27	黎巴嫩真主黨支持者持續示威 堵塞貝魯特國際機場通道有航班暫停升降	https://news.google.com/rss/articles/CBMidkFVX3lxTFBPNjBxdVliMlZGRExCaThINXVQX1BtR2tTbW52SmZUV2w3OXlBNk93d1JITVg0UUhRX3l4RDY2TE02Mm81QlRQaHNqNVU0UG5aR1NhUmpjTFIxUkVzMEd0ai1oMUwxRUFZelVGR2lERnBwdm9vdVE?oc=5	war	A

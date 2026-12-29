@@ -1,5 +1,8 @@
-// 宗教 | 由 htnl_engine_v2.py 生成 | 共 145 條
+// 宗教 | 由 htnl_engine_v2.py 生成 | 共 148 條
 var DATA_RELIGION = `
+2026-12-29	王船還沒送走…宮廟「紫、粉衣陣頭互殘」畫面曝光！神轎被晾一旁	https://tw.news.yahoo.com/%E7%8E%8B%E8%88%B9%E9%82%84%E6%B2%92%E9%80%81%E8%B5%B0-%E5%AE%AE%E5%BB%9F-%E7%B4%AB-%E7%B2%89%E8%A1%A3%E9%99%A3%E9%A0%AD%E4%BA%92%E6%AE%98-%E7%95%AB%E9%9D%A2%E6%9B%9D%E5%85%89-013600546.html	religion	B
+2026-12-28	田山盛國闖濟南教會辱罵民眾、牧師 一審依妨害禮拜等3罪判刑	https://www.cna.com.tw/news/asoc/202612280157.aspx	religion	A
+2026-12-28	田山盛國闖濟南教會罵牧師「撒旦」 3罪判決出爐	https://www.ettoday.net/news/20261228/3295974.htm	religion	A
 2026-12-25	澤連斯基稱已向俄方提議從天主教聖誕至東正教聖誕不間斷停火	https://news.rthk.hk/rthk/ch/component/k2/1882774-20261225.htm	religion	A
 2026-12-18	自封「新時代摩西」！挪用信徒捐款住豪宅 美牧師涉斂財被捕	https://news.ltn.com.tw/news/world/breakingnews/5677438	religion	A
 2026-12-16	以色列總統通話教宗 嚴厲譴責西岸針對基督徒攻擊事件 | 民視新聞網	https://news.google.com/rss/articles/CBMiVkFVX3lxTFBReFdtM21SSFBJSWJ6cEpLYnJkR1N2RS1qWjdKYmhJVDNuMm56SXdwU0JsaEdLSmV4S19VeHgxbEMzVTltektZZnpVM2I5bzMwN212MWxn?oc=5	religion	A

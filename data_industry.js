@@ -1,5 +1,6 @@
-// 意外 | 由 htnl_engine_v2.py 生成 | 共 1124 條
+// 意外 | 由 htnl_engine_v2.py 生成 | 共 1125 條
 var DATA_INDUSTRY = `
+2026-12-28	飛鵝山護土牆工地塌山泥 一名工人當場死亡	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261228/s00001/1798452587404/%e9%a3%9b%e9%b5%9d%e5%b1%b1%e8%ad%b7%e5%9c%9f%e7%89%86%e5%b7%a5%e5%9c%b0%e5%a1%8c%e5%b1%b1%e6%b3%a5-%e4%b8%80%e5%90%8d%e5%b7%a5%e4%ba%ba%e7%95%b6%e5%a0%b4%e6%ad%bb%e4%ba%a1	industry	A
 2026-12-27	高雄新工處箱涵工程釀2死3傷！全面職安體檢 鎖定2高風險作業	https://www.ettoday.net/news/20261227/3295422.htm	industry	A
 2026-12-27	新莊工安意外 工人高處墜落送醫不治	https://news.ltn.com.tw/news/society/breakingnews/5685331	industry	A
 2026-12-27	搶救近5小時仍不治！新北33歲工人墜樓 工地主任遭送辦	http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31c092688844119d4e43ff1cf1b759&url=https%3a%2f%2fnews.ebc.net.tw%2fnews%2fsociety%2f587829&c=17976207825898624169&mkt=zh-hk	industry	B
