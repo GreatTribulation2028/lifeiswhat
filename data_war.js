@@ -1,13 +1,30 @@
-// 戰爭 | 由 htnl_engine_v2.py 生成 | 共 1443 條
+// 戰爭 | 由 htnl_engine_v2.py 生成 | 共 1463 條
 var DATA_WAR = `
-2026-12-29	美軍空襲哈瓦那 古巴要求聯合國安理會開緊急會議	https://www.ettoday.net/news/20261229/3296200.htm	war	A
+2026-12-30	美軍空襲古巴聯合國召開緊急會議 美大使提解除禁運4要求	https://news.ltn.com.tw/news/world/breakingnews/5687414	war	A
+2026-12-30	美軍兩架F-16戰機在亞利桑那機場跑道相撞	https://news.rthk.hk/rthk/ch/component/k2/1883344-20261230.htm	war	A
+2026-12-30	美空襲古巴 聯合國秘書長籲停止軍事行動	https://www.ettoday.net/news/20261230/3296821.htm	war	A
+2026-12-30	突襲古巴｜據報美國曾接以色列情報 稱古巴或藉伊朗無人機犯境 - i-CABLE	https://news.google.com/rss/articles/CBMi6gJBVV95cUxQVU9nUHdDbGhmNS1rRFc2VXN1Znh1ZjBYQVRXbUoxaHBKNGZJTHRsS1VnSDRiOGpHcjJha0w2QVVyZzlEdkEtMVl2N3NCV24xeUIySTZkZExBV0I2VVdqYi1xakxnLXREOFBJLV9iRUNDd3V1emo2Q3VjUERFb2lnS3h6RTYzX2FNbEotNTdJYS1Db1lUaTVzVkh1eXYzSzN1MTVXYWtmNFFBZ0NGS0U0WFhNVmd4NS1jWmJhZnZHcXJGZ3BBV25xRlRUVS1iZHJXVFdIY1JBZ0V3eGpZRzJOWmwwdERQRHJkQV9nVTVUZzJqdHNfUTkyTDMzcnNSbUhLQUlFZml3QlpsX1VKNG5qZFBGeGdodlRXcVJWdGpBcVJWcFBKVmJrdW9Tbnc0ZnhmZDlNYlBXdVNVcTBCa0pMQlFfS2FLbjZnbmtVdXVIaEhlNWxyZzd1V0RNUy1aMUpYcWZ2elFOVS1RZw?oc=5	war	A
+2026-12-30	法英罕見聯手與美國唱反調！聯合國譴責對古巴空襲	https://tw.news.yahoo.com/%E6%B3%95%E8%8B%B1%E7%BD%95%E8%A6%8B%E8%81%AF%E6%89%8B%E8%88%87%E7%BE%8E%E5%9C%8B%E5%94%B1%E5%8F%8D%E8%AA%BF-%E8%81%AF%E5%90%88%E5%9C%8B%E8%AD%B4%E8%B2%AC%E5%B0%8D%E5%8F%A4%E5%B7%B4%E7%A9%BA%E8%A5%B2-014057805.html	war	A
+2026-12-30	我國駐美F-16戰機相撞！起火燃燒驚悚畫面曝光 空軍證實：飛行員安全脫困	https://tw.news.yahoo.com/%E6%88%91%E5%9C%8B%E9%A7%90%E7%BE%8Ef-16%E6%88%B0%E6%A9%9F%E7%9B%B8%E6%92%9E-%E8%B5%B7%E7%81%AB%E7%87%83%E7%87%92%E9%A9%9A%E6%82%9A%E7%95%AB%E9%9D%A2%E6%9B%9D%E5%85%89-%E7%A9%BA%E8%BB%8D%E8%AD%89%E5%AF%A6-%E9%A3%9B%E8%A1%8C%E5%93%A1%E5%AE%89%E5%85%A8%E8%84%AB%E5%9B%B0-012400984.html	war	A
+2026-12-30	川普炸古原因是它？路透：以色列告知伊朗援古巴無人機 鎖定海湖莊園	https://news.google.com/rss/articles/CBMiT0FVX3lxTE5qdF9Bc3dzM1BIcE5WcUVnajFtbVh4ZzNzTE5CNEdXWTdYV2hMRm9Nb2lrVUtvVFVFSFJ4aE5ObEZWOXdxbWpjZ19TTnBLTTA?oc=5	war	A
+2026-12-29	路透：特朗普曾獲以色列情報 指古巴無人機構成威脅	https://news.google.com/rss/articles/CBMib0FVX3lxTFBxcGlHMWs5dTRPaTRycXN2QzhJQ2NreUxHdTNUeVlHQUtJQ1lJdEhrMy1VXzN4ZGY2bFBPNXduTERUcDUxblJEczZiaWdYTzFtS3c0RWdJeHBjeEItTE4za3U1RThkUmVzLXVoMy1vaw?oc=5	war	A
+2026-12-29	英相柏南遭跨黨派施壓後 稱英國無法支持美國打擊古巴	https://news.ltn.com.tw/news/world/breakingnews/5687367	war	A
+2026-12-29	英國《每日電訊報》：古巴前領導人勞爾令家人 若美軍來捕須將他殺死	https://news.mingpao.com/ins/%e5%9c%8b%e9%9a%9b/article/20261229/s00005/1798555475651/%e8%8b%b1%e5%9c%8b%e3%80%8a%e6%af%8f%e6%97%a5%e9%9b%bb%e8%a8%8a%e5%a0%b1%e3%80%8b-%e5%8f%a4%e5%b7%b4%e5%89%8d%e9%a0%98%e5%b0%8e%e4%ba%ba%e5%8b%9e%e7%88%be%e4%bb%a4%e5%ae%b6%e4%ba%ba-%e8%8b%a5%e7%be%8e%e8%bb%8d%e4%be%86%e6%8d%95%e9%a0%88%e5%b0%87%e4%bb%96%e6%ae%ba%e6%ad%bb	war	A
 2026-12-29	美軍空襲古巴 中俄要求聯合國安理會今召開緊急會議	https://www.ettoday.net/news/20261229/3296216.htm	war	A
+2026-12-29	美軍空中加油機仍在古巴附近 空襲後軍事威脅未歇	https://news.ltn.com.tw/news/world/breakingnews/5687336	war	A
 2026-12-29	美軍攻擊古巴 巴西總統憂衝突波及拉美擬致函聯合國	https://news.ltn.com.tw/news/world/breakingnews/5686410	war	A
+2026-12-29	美軍下波攻擊目標？川普揚言攻擊「伊朗鎬山」 疑地下藏核設施	https://www.ettoday.net/news/20261229/3296289.htm	war	A
+2026-12-29	美國多地舉行抗議示威反對軍事干涉古巴	https://news.rthk.hk/rthk/ch/component/k2/1883268-20261229.htm	war	A
+2026-12-29	普京承認導彈誤闖芬蘭領空 芬蘭總統：俄方罕見認錯	https://news.mingpao.com/ins/%e5%9c%8b%e9%9a%9b/article/20261229/s00005/1798508412016/%e6%99%ae%e4%ba%ac%e6%89%bf%e8%aa%8d%e5%b0%8e%e5%bd%88%e8%aa%a4%e9%97%96%e8%8a%ac%e8%98%ad%e9%a0%98%e7%a9%ba-%e8%8a%ac%e8%98%ad%e7%b8%bd%e7%b5%b1-%e4%bf%84%e6%96%b9%e7%bd%95%e8%a6%8b%e8%aa%8d%e9%8c%af	war	A
 2026-12-29	我們做錯什麼？美空襲震醒哈瓦那居民 大罵川普去死	https://news.ltn.com.tw/news/world/breakingnews/5686363	war	B
 2026-12-29	川普稱空襲哈瓦那為首階段 未設古巴政權更迭期限	https://news.ltn.com.tw/news/world/breakingnews/5686365	war	A
+2026-12-29	古巴行動范斯神隱 川普：他完全不反對空襲	https://news.ltn.com.tw/news/world/breakingnews/5687353	war	A
 2026-12-29	古巴總統首度在空襲後於電視露面 稱無意攻擊美國	https://news.ltn.com.tw/news/world/breakingnews/5686376	war	A
+2026-12-29	加薩7.5萬人死亡！成千上萬人下落不明 遺體埋瓦礫堆下	https://www.ettoday.net/news/20261229/3296556.htm	war	A
+2026-12-29	兩噸級無人機試飛 便偏遠地運貨	https://news.mingpao.com/pns/%e6%b8%af%e8%81%9e/article/20261230/s00002/1798566473056/%e5%85%a9%e5%99%b8%e7%b4%9a%e7%84%a1%e4%ba%ba%e6%a9%9f%e8%a9%a6%e9%a3%9b-%e4%be%bf%e5%81%8f%e9%81%a0%e5%9c%b0%e9%81%8b%e8%b2%a8	war	B
 2026-12-29	俄飛彈闖芬蘭領空遭擊落 普丁認責致歉稱故障	https://news.ltn.com.tw/news/world/breakingnews/5686423	war	A
 2026-12-29	俄羅斯飛彈闖芬蘭領空遭擊落 普丁認責致歉稱故障	https://www.cna.com.tw/news/aopl/202612290018.aspx	war	A
+2026-12-29	也門胡塞武裝稱紅海港口城市穆哈遭沙特空襲 至少30人死亡	https://news.rthk.hk/rthk/ch/component/k2/1883300-20261229.htm	war	A
 2026-12-28	首回應美軍襲擊！古巴副外長高喊「我們必將勝利」	https://www.ettoday.net/news/20261228/3296056.htm	war	A
 2026-12-28	降低軍援依賴！烏克蘭首度用「國產彈道飛彈」回擊俄國…最大射程250km	https://tw.news.yahoo.com/%E9%99%8D%E4%BD%8E%E8%BB%8D%E6%8F%B4%E4%BE%9D%E8%B3%B4-%E7%83%8F%E5%85%8B%E8%98%AD%E9%A6%96%E5%BA%A6%E7%94%A8-%E5%9C%8B%E7%94%A2%E5%BD%88%E9%81%93%E9%A3%9B%E5%BD%88-%E5%9B%9E%E6%93%8A%E4%BF%84%E5%9C%8B-%E6%9C%80%E5%A4%A7%E5%B0%84%E7%A8%8B250km-013800609.html	war	B
 2026-12-28	美軍空襲！哈瓦那港「濃煙竄天」畫面曝 居民驚：被爆炸聲嚇醒	https://www.ettoday.net/news/20261228/3296043.htm	war	A
@@ -19,7 +36,9 @@ var DATA_WAR = `
 2026-12-28	澤連斯基稱烏克蘭首用國產彈道導彈打擊俄羅斯境內目標	https://news.rthk.hk/rthk/ch/component/k2/1883024-20261228.htm	war	A
 2026-12-28	古巴領空緊急封鎖！美軍發動軍事打擊 邁阿密飛哈瓦那航班全取消	https://www.ettoday.net/news/20261228/3296077.htm	war	A
 2026-12-28	俄羅斯稱繼續打擊烏克蘭軍工與能源設施及烏軍所用船隻	https://news.rthk.hk/rthk/ch/component/k2/1883025-20261228.htm	war	A
+2026-12-28	以色列變天後・二｜不打伊朗後 輪到黎巴嫩、敘利亞、加沙倒楣？	https://news.google.com/rss/articles/CBMinANBVV95cUxOMi1WZHBEOEVlQUZUbTA0QmlfTEJJMUxYSnZoODREbmNVYUhFUXJjUGpFZkxwNndzdlJnUk4yTUd0WnYyTVdsUEZURTNRVUhnYXpOQk9FSnhRQXF6dlpieVQ3YUFidW9KenlFWkExUUNmdmFMZ2hkZTVRSGdoazUxU0JyMWhMR09zRUtBRjAycWh2cUdpam9CNEtSVnR4WkdGb1dhbTk5V0ZWekdwWHotNmFYUl9wN3h6MHFhanNEZWVBTE9PMFhhQ0NZdjlvSnJpY1NLZXVvYldjNnNaZVFrNzY3X1IxcHB2OTV2RTNVeURWeHJDdXYtM0hHQ0RQZ0hsT1k1Ui0xOWpmeWhiTEpVY0pmbHBlU3NYYjJ0eXFBdU1QU2NxdTdGSUtmT3I4dThrQktxVEFTam5UMmlwUkdxMVROZzFWeTRhUXdlaWtDdmZBQlBpM1lWbWVWSlBwUWZZZkxHN01DQTR0LWJ5bUpwa2xOZDFZTGFBTDZpeThBbW0wdnB2UURCdE1NVEtyb1hBd1d2LVdpZGpLM3dU?oc=5	war	B
 2026-12-28	7萬加侖「運往古巴柴油」慘遭多明尼加攔截 美軍精準空襲哈瓦那	https://www.ettoday.net/news/20261228/3296027.htm	war	A
+2026-12-28	120公分孩子剩10公分碎片能安葬！伊朗小學遭空襲釀168死 他哭訴：殘肢散落一地	https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHSEs5MVRFdVVlMTZqckVHLWE4SlotejdOb2NhM1NDbzdudV9Qazl3R09kT3R5X2xYQmoyajhmem42MHJSeV9BeW85Y3k2SFI2bkxv?oc=5	war	A
 2026-12-27	黎巴嫩總統斥以軍襲擊構成危險升級 真主黨證實高級指揮官身亡	https://news.rthk.hk/rthk/ch/component/k2/1883011-20261227.htm	war	A
 2026-12-27	黎巴嫩真主黨高層遭炸死 背後靠山伊朗怒轟以色列	https://news.ltn.com.tw/news/world/breakingnews/5685315	war	A
 2026-12-27	黎巴嫩真主黨支持者持續示威 堵塞貝魯特國際機場通道有航班暫停升降	https://news.google.com/rss/articles/CBMidkFVX3lxTFBPNjBxdVliMlZGRExCaThINXVQX1BtR2tTbW52SmZUV2w3OXlBNk93d1JITVg0UUhRX3l4RDY2TE02Mm81QlRQaHNqNVU0UG5aR1NhUmpjTFIxUkVzMEd0ai1oMUwxRUFZelVGR2lERnBwdm9vdVE?oc=5	war	A
@@ -28,6 +47,7 @@ var DATA_WAR = `
 2026-12-27	耶誕停火結束70分鐘！俄軍飛彈無人機狂轟烏克蘭10地 元旦前恐大空襲	https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wTHF0SlhWeFN5N1F4NFMyYVFHZEZ0OGo2U2FwRmFsVjJ0NXBaNFdSSXdHWEtPLXZpeUJWeEhGcVVWY3B6ME5HMHpkdHRwSnF60gFWQVVfeXFMTjVSdGVYTUJINUpkTXBxc1N3c2FiYzRsSGdDOGVfWVc4V2wzS25NWDd1c0IybFdhd280bm5wUEh2RENndVJHOFNJQWxtLVk3T29GZmhUV3c?oc=5	war	B
 2026-12-27	真主黨黎巴嫩首都機場外抗議 堆沙堤阻礙旅客進出	https://news.ltn.com.tw/news/world/breakingnews/5684738	war	A
 2026-12-27	真主黨證實參謀長身亡！以軍空襲貝魯特近郊 擊斃第3名軍事領袖	https://www.ettoday.net/news/20261227/3295439.htm	war	A
+2026-12-27	疑卸任前違法下令打擊伊朗 以國防部長要求調查內塔尼亞胡	https://news.google.com/rss/articles/CBMiigNBVV95cUxQTUtGeTZUVjNXQ2RBMzJTeXBTc24tNm50bGd1RzVacXdZU05WVmhKWFU1SnA4SWFHV0VmYXN1N0RNVHUyalFTaEIyNm9mbS04UHJ3eUZPZ0xLRnJzQ3N3ZjdGdGFWSEJhalNTZDJyQ2IzaEJNVEtndTRSOElWbVlwaFdtUDZiMVBDMWU5Y0p3a3d2bHNXQ0t1QkZLenY5b1ZhTzNsMW4tQVZJUTBBZi02bzdsTTd4cTNicWs2ZWZ3b0pleHRzVW5pV0hpV0ZmaGlsSnFqa1k2WUlhZXhmdkp4bDNqeHRQaUdTb3ZncWRTd3JJN3FzT0FNSUpGeWw4WWpRekJmaHZ2ZUJnX3lwWjBEUF9ERTkwdVdQajhiRTBNTmVvSTVyZWRhdHpmcDJmWmlqbVBNd0VxQWlCM3lGLTN2UmFjczBGeGI4RmhEMDlkaWJLRktJaWJsd1dSMkdONDE4cVJRaDZQc2NjdEJ1Nm52dVpCeS1ZTjZuY1ZlUU1uM2V0WXdfTnlZS0d3?oc=5	war	A
 2026-12-27	波蘭稱疑俄羅斯無人機闖領空墜毁 國防部長：迹象顯示受烏克蘭電子戰干擾	https://news.mingpao.com/ins/%e5%9c%8b%e9%9a%9b/article/20261227/s00005/1798336697137/%e6%b3%a2%e8%98%ad%e7%a8%b1%e7%96%91%e4%bf%84%e7%be%85%e6%96%af%e7%84%a1%e4%ba%ba%e6%a9%9f%e9%97%96%e9%a0%98%e7%a9%ba%e5%a2%9c%e6%af%81-%e5%9c%8b%e9%98%b2%e9%83%a8%e9%95%b7-%e8%bf%b9%e8%b1%a1%e9%a1%af%e7%a4%ba%e5%8f%97%e7%83%8f%e5%85%8b%e8%98%ad%e9%9b%bb%e5%ad%90%e6%88%b0%e5%b9%b2%e6%93%be	war	A
 2026-12-27	波蘭國防部長指疑似俄羅斯無人機在波蘭境內墜毀	https://news.rthk.hk/rthk/ch/component/k2/1882967-20261227.htm	war	A
 2026-12-27	沙烏地攔截「青年運動」飛彈！殘骸仍墜落首都利雅德 釀2死24傷	https://www.ettoday.net/news/20261227/3295345.htm	war	A
@@ -79,6 +99,7 @@ var DATA_WAR = `
 2026-12-25	耶誕停火破功！烏南札波羅熱遭無人機、飛彈攻擊 4人受傷	https://news.ltn.com.tw/news/world/breakingnews/5683952	war	A
 2026-12-25	美以劃定伊朗紅線 以軍籌劃打擊目標	https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kTHB4UEEyUnhwWDdDWWJJSmFZdERzX3NEdHIzY3pYZkZEclE3bWhzcjcwV0pZVHlRU1k1MUtMTDFTTGlRWnNuSEFUdy1TYmVkTWozNW5NUXJ2dk9f0gFiQVVfeXFMTUZ1dFFIaTdwTnhvcVZKUWNRejJ2Z1FFYU9lQ19ha1RNV0NKZE14WkE4cXBvNWw0bnl4NDlDWGZXcHU2bFR1N2s2TjBtc2h4UEdXamJ2a0xzVjR5STFFNDRuNEE?oc=5	war	A
 2026-12-25	死對頭案發日出境 大漢達達疑擁外籍軍團	https://news.ltn.com.tw/news/society/paper/1783573	war	A
+2026-12-25	新聞360》美軍打古巴比委內瑞拉難？川普開嗆雙線再轟伊朗？蘇紫雲揭閃電戰術！中共成變數！	https://news.google.com/rss/articles/CBMihgFBVV95cUxPUlhyLWVEekdoQTJ4TkRzQ1U0MGJrSnVMQWl0cUE4YWYtUVlSUkhfZmppdVQxeEdONkJqbmgtNnRYaXlGalA1N3lFWno5Y3FTZzlqOFlNSHU1RWZIQ1QteVd5WWp2MTlXalJlMWFqbzNjZGZVM3JBbmRLekx5REZSck1QUmlnUQ?oc=5	war	A
 2026-12-25	古巴備戰美國空襲 離美軍基地僅16公里居民：睡覺不敢睡太熟	https://news.ltn.com.tw/news/world/breakingnews/5684027	war	A
 2026-12-25	俄羅斯飛彈疑似侵犯芬蘭領空 歐盟譴責魯莽挑釁	https://news.ltn.com.tw/news/world/breakingnews/5684053	war	A
 2026-12-25	俄羅斯在聖誕節停火結束後數小時內再度空襲基輔 作者 Investing.com - Investing.com 香港	https://news.google.com/rss/articles/CBMiakFVX3lxTE9zSW5FM3llQVBTc1VTR2ZvQVlwWER0WEhKWmtPdFZONzRzYUZLaFBRU0RhM2hJTG4zdDVxTnF0b2hWWm1MRnpidXl2YXhVUGFxMW95LW4xazF2TFZEVTRfSU5YVmVpSWxmWXc?oc=5	war	A
@@ -141,7 +162,6 @@ var DATA_WAR = `
 2026-12-21	內塔尼亞胡稱卸任前夕下令空襲伊朗遭新政府取消 艾森科特陣營斥撒謊	https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ0ZrNnRiTzhRd0lRZUVlbVhGR2FNeEt2RVpwYjV2b1JjVXJnNG5idjFiaDNtZzBUTm9RY2ZHa3BpeWJFM0NkOVJ1aWx2anhLZm53OUk1WkJvNVFNNjVpdE1hS05oa253TDh4X1lsZGpRNWI2N2ZpSDFCc2xhRTBOQldjUy0zbjZJRDNVNEJxSGltU0RmRFNXempGcw?oc=5	war	A
 2026-12-21	俄烏戰爭｜澤連斯基確認獲歐盟100億歐元援助 - i-CABLE	https://news.google.com/rss/articles/CBMi1AJBVV95cUxOeWZfNHhtN01sWmYxSDAzMGExdFltc1E5OXZRQmJ6THY1SDVpV3JwN2F6cFhlTGthbXB2ZmlUalgycUEtbnU0QkwzeDhyN25QU3JHRjZ1R3lfYVExX3FvSzEyLTdhTXJzeEhfT1N0QkRIYVg2bW5EdDlFc1JjUjhFeG44cjE5OG9aZFRtS2hyYzVWTWl5amxxSXVyalpRSzJ5OU1iOHk1ZFFyVlB3eTluWnQzcXk2amVmd2NxWUNCQU1GUUZWYk5NUXhJZEVwVjVUNjZ2Sk9IZkVHc0JPVEJZdE1mb1p4ekNnekl5RFhtUW9udVdONXFpSHpHSURPQXVHQmJyLTZlWkU3TVpLdzNDeUFRbTY5OTFCYXY5RkFMZmNxbW90alBTZThNeVV0N0dNdnRMS2I3VmpFc1FYbG9XYkRkQzNiY1Q3dVdyUk5pdkVHSTZE?oc=5	war	A
 2026-12-21	伊朗官媒：伊朗頂尖導彈科學家死於汽車炸彈	https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdXJ3b2VqVjIxSUN4S2hvc0lTcF9BV2M4RHRPakNmZnZ5X1NrUkJVWXktTENEaXlhU2VWZ1JNb2M5Z2tyQXlDem5NUkR3X3Y0QjV2VXBFNUh3a2VSeTh1WEo4eTlweFRNbmxNdV9GdlA5c3RTWkMtVDJYMlh4Y3VTd1hZNVpGWDhyeURVY0QwZF8xQUZUVjFPUTVtZlM4ZFpzSFN1U0s1Vk95S2gzUUxsQTlJc01GYkJx?oc=5	war	A
-2026-12-21	【新聞直擊】下令打伊朗！內塔尼亞胡爆猛料 俄70節軍列遭轟！	https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UZFk1TDc4QTY4cXZPRmlzazFkQlBRblNiY09KM3JBNFUxaEZlcFJnMVJOMGxRZmFwOFNuUk9SWTNLWVhKemxsNG01MXNMYl9wVVlucThIakxQUmdSZnQtZtIBZkFVX3lxTFBQRlpjYkRod1ZOdHhMSy00RGZycC1abmsyNERpc1huYUoycEt5Y044UEpYNFVHTmJSYlFOM2UyTGF4bDJFUHhfdm1oUzB6VUlaaWhFUi01eE1uaW05bldFQmlEWloxQQ?oc=5	war	B
 2026-12-21	Benjamin Netanyahu控伊朗空襲遭取消 繼任總理政黨怒斥說謊	https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwSm9aUGZsdHFQazZHbDdiZVhrVVE3Z29fMzBLYU45M1plQ01LWWRRVUJtLVN4UnVmbXoxc1MyYXJENWM4R1JIdnRWSEFJZHhaNExCTjFxSm5fS1hXeEVRdw?oc=5	war	B
 2026-12-21	(影) 塞爾維亞軍工廠爆炸俄國幹的？傳普丁否認還嗆北約：別威脅核武國家 | Newtalk	https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tUHllRk52N0JKTEZ6TVhLRXgyMENhUUlqLTJsYkVVcHJFeWZqbXREZ3VhcmZXQjNjeVE1dkhGcmhZeVRHNmhXTVA5b3g1WC1CbHhXemxR?oc=5	war	B
 2026-12-20	自由說新聞》烏軍無人機反攻開轟！他酸普廷「躲碉堡保命」俄軍上戰場30分鐘陣亡	https://news.ltn.com.tw/news/world/breakingnews/5678354	war	B

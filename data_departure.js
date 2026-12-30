@@ -1,9 +1,12 @@
-// 離世 | 由 htnl_engine_v2.py 生成 | 共 2245 條
+// 離世 | 由 htnl_engine_v2.py 生成 | 共 2250 條
 var DATA_DEPARTURE = `
+2026-12-29	泰山逆子弒父！84歲翁遭打到頭部凹陷 搶救12小時不治	http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3463ad83d044829295f1a11a9861b7&url=https%3a%2f%2fnews.ebc.net.tw%2fnews%2fsociety%2f588249&c=2300010298226612725&mkt=zh-hk	自然離世	A
+2026-12-29	新北泰山逆子酒後施暴 84歲老父遭痛毆不治	http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3463ad83d044829295f1a11a9861b7&url=https%3a%2f%2fnews.ltn.com.tw%2fnews%2fNewTaipei%2fbreakingnews%2f5687491&c=4140870793194704030&mkt=zh-hk	自然離世	A
+2026-12-29	快訊／朋友聯繫不上人！找保全開門 驚見車行老闆「陳屍車內」	https://www.ettoday.net/news/20261229/3296659.htm		B
 2026-12-29	影/2026年末爆不幸！基隆機車高速「嵌入」遊覽車尾 騎士慘死	https://tw.news.yahoo.com/%E5%BD%B1-2026%E5%B9%B4%E6%9C%AB%E7%88%86%E4%B8%8D%E5%B9%B8-%E5%9F%BA%E9%9A%86%E6%A9%9F%E8%BB%8A%E9%AB%98%E9%80%9F-%E5%B5%8C%E5%85%A5-%E9%81%8A%E8%A6%BD%E8%BB%8A%E5%B0%BE-005301090.html	自然離世	A
+2026-12-29	「鴻茅藥酒跨省抓捕案」譚秦東 因病去世終年47歲	https://news.mingpao.com/ins/%e5%85%a9%e5%b2%b8/article/20261229/s00004/1798528993484/%e3%80%8c%e9%b4%bb%e8%8c%85%e8%97%a5%e9%85%92%e8%b7%a8%e7%9c%81%e6%8a%93%e6%8d%95%e6%a1%88%e3%80%8d%e8%ad%9a%e7%a7%a6%e6%9d%b1-%e5%9b%a0%e7%97%85%e5%8e%bb%e4%b8%96%e7%b5%82%e5%b9%b447%e6%ad%b2	自然離世	B
 2026-12-29	《全明星》林玉書離世享年33歲！昔含淚退賽捲霸凌風波 去年才赴維也納讀碩士	https://tw.news.yahoo.com/%E5%85%A8%E6%98%8E%E6%98%9F-%E6%9E%97%E7%8E%89%E6%9B%B8%E9%9B%A2%E4%B8%96%E4%BA%AB%E5%B9%B433%E6%AD%B2-%E6%98%94%E5%90%AB%E6%B7%9A%E9%80%80%E8%B3%BD%E6%8D%B2%E9%9C%B8%E5%87%8C%E9%A2%A8%E6%B3%A2-%E5%8E%BB%E5%B9%B4%E6%89%8D%E8%B5%B4%E7%B6%AD%E4%B9%9F%E7%B4%8D%E8%AE%80%E7%A2%A9%E5%A3%AB-013200030.html	自然離世	B
 2026-12-28	快訊／女星林玉書陳屍民宅「享年33歲」 檢警相驗無外力介入	https://www.ettoday.net/news/20261228/3296088.htm		A
-2026-12-28	台大年輕醫師離世 蘇一峰揭「醫界師徒制」：恐整天被罵	https://tw.news.yahoo.com/%E5%8F%B0%E5%A4%A7%E5%B9%B4%E8%BC%95%E9%86%AB%E5%B8%AB%E9%9B%A2%E4%B8%96-%E8%98%87-%E5%B3%B0%E6%8F%AD-%E9%86%AB%E7%95%8C%E5%B8%AB%E5%BE%92%E5%88%B6-%E6%81%90%E6%95%B4%E5%A4%A9%E8%A2%AB%E7%BD%B5-012945453.html	自然離世	B
 2026-12-28	25歲台大醫離世 蘇一峰憶當年：盡量照顧學弟妹	https://health.ettoday.net/news/3295642	自然離世	B
 2026-12-27	蘆洲老翁離家兩天 警過濾監視器赫見陳屍水溝	https://news.ltn.com.tw/news/society/breakingnews/5684779		A
 2026-12-27	聖誕節淪死亡悲劇！ 奈及利亞24小時內2起踩踏至少39死	https://www.ettoday.net/news/20261227/3295576.htm	自然離世	A
@@ -12,6 +15,8 @@ var DATA_DEPARTURE = `
 2026-12-27	洪水橋一名70歲男子被發現倒斃在公園長椅	https://news.rthk.hk/rthk/ch/component/k2/1883017-20261227.htm		A
 2026-12-27	日本幼稚園130人玩雪！「3歲男童」脫隊無人知 尋獲時陳屍水溝	https://www.ettoday.net/news/20261227/3295499.htm		A
 2026-12-27	新北翁失聯2天！最後身影轉進小巷…離奇陳屍「加蓋水溝中」	https://www.ettoday.net/news/20261227/3295339.htm		A
+2026-12-27	感情糾紛？ 男渾身是血遭丟包新竹台大分院搶救不治｜#鏡新聞	https://news.google.com/rss/articles/CBMiggNBVV95cUxOQzdoWTkza3gtS3ZMS05CbW9ucUFEcl9HQUlOd0JOdTVVX3E0c2RoRU13WlZrejRlSk5lSnZISHRhSmN1bUFfMWtKT1FjMDI2b29jbGZQVGJVMzVsaUx6T2JrZnFtaFhFM3hEU2ZLS3B3ZUtGWDBWX0xtLW5iMUQtZFNBdklTOWJ2eTNJeVZhcndDZklWbENra2dRRTBfOTFRai1vM2VVdFJLRFZHUUVnY1hVckNMdnNjbFhoUGdoYVRPbHRJdHhUT3FxblNoUHFCbWFEM05FZmU5NXJZdUlRV2JWQnNWbXFlUUNsbXdVT01LejhtUW1jeDZOY0JZRmNZSXppQUdEeHJzdXJuUjk2eFhsMGFadHJ2T2U2R3E4YWtaNl84UVA5ZEh5eEZRd0JxSGFldWR1dlZhbU9aRXhrazJMdnVzRzRYUU5DUXZBZFMyTmZVZmlPTkJIcC1odGYxcGFvbk9uWk5yQlN6NmduSVJMbGJ1NFg0NGVmMXlRd1lfUQ?oc=5	自然離世	A
+2026-12-27	感情糾紛？ 男渾身是血遭丟包新竹台大分院搶救不治	https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VLW5HT3pxUy1vM2JtUEI1Rm13MFUwMUlWTEJBajhhalVTYklYb19lNGxqUG1rdWFyTmdha3JWcjZLeTBvaURtamdRbWZTelBfdlMzaW1wYnA?oc=5	自然離世	A
 2026-12-27	尼泊爾直升機撞纜線墜毀 機上4人全罹難 尋獲遺體	https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xNVA4Q3ViMW91anl1NXN4ZnJpT2dXZWdJVDFiYWREalNZMlI1SUlnbGY4em52bW9DbTM4UkJjeUpvd3FQQjl5SHlNYmFPRHczZXBVcjdUN3hvZ2hyMVhfOGNFSmRrZkHSAWdBVV95cUxNMTVQOEN1YjFvdWp5dTVzeGZyaU9nV2VnSVQxYmFkRGpTWTJSNUlJZ2xmOHpudm1vQ20zOFJCY3lKb3dxUEI5eUh5TWJhT0R3M2VwVXI3VDd4b2docjFYXzhjRUpka2ZB?oc=5		A
 2026-12-27	失智父徒步外出再也沒回家！兒苦尋2天 五股巷弄水溝驚見遺體	https://tw.news.yahoo.com/%E5%A4%B1%E6%99%BA%E7%88%B6%E5%BE%92%E6%AD%A5%E5%A4%96%E5%87%BA%E5%86%8D%E4%B9%9F%E6%B2%92%E5%9B%9E%E5%AE%B6-%E5%85%92%E8%8B%A6%E5%B0%8B2%E5%A4%A9-%E4%BA%94%E8%82%A1%E5%B7%B7%E5%BC%84%E6%B0%B4%E6%BA%9D%E9%A9%9A%E8%A6%8B%E9%81%BA%E9%AB%94-000200883.html		B
 2026-12-26	發明倉頡輸入法 「中文電腦之父」朱邦復去世 享年89	https://news.mingpao.com/pns/%e6%b8%af%e8%81%9e/article/20261227/s00002/1798307527789/%e7%99%bc%e6%98%8e%e5%80%89%e9%a0%a1%e8%bc%b8%e5%85%a5%e6%b3%95-%e3%80%8c%e4%b8%ad%e6%96%87%e9%9b%bb%e8%85%a6%e4%b9%8b%e7%88%b6%e3%80%8d%e6%9c%b1%e9%82%a6%e5%be%a9%e5%8e%bb%e4%b8%96-%e4%ba%ab%e5%b9%b489	自然離世	B

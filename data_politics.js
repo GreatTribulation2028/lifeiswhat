@@ -1,5 +1,6 @@
-// 政治 | 由 htnl_engine_v2.py 生成 | 共 186 條
+// 政治 | 由 htnl_engine_v2.py 生成 | 共 187 條
 var DATA_POLITICS = `
+2026-12-29	伊朗主張 制裁撤除與封鎖解除前不願談判	https://news.google.com/rss/articles/CBMiWEFVX3lxTE42R19fZERpWkV6dkRPSG5tck14RjExOUYxZURwaHZSVDZicms2dVlQVDVGYUtWSG1EY2pwdi1YWmlyNld4RmRpMzVSa0JjWkNjNzNxT3drUW4?oc=5	politics	A
 2026-12-28	美攻擊古巴 哥倫比亞總統力挺：不能坐視共產獨裁政權	https://www.cna.com.tw/news/aopl/202612280313.aspx	politics	A
 2026-12-28	川普拒簽但不否決、痛批「荒謬」仍放行！美國對中晶片管制新法1月1日生效，禁售輝達Blackwell	https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E6%8B%92%E7%B0%BD%E4%BD%86%E4%B8%8D%E5%90%A6%E6%B1%BA-%E7%97%9B%E6%89%B9-%E8%8D%92%E8%AC%AC-%E4%BB%8D%E6%94%BE%E8%A1%8C-%E7%BE%8E%E5%9C%8B%E5%B0%8D%E4%B8%AD%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E6%96%B0%E6%B3%951%E6%9C%881%E6%97%A5%E7%94%9F%E6%95%88-010801538.html	politics	A
 2026-12-26	孟加拉前總理哈希納擬週一返國 血腥鎮壓示威面臨死刑	https://news.ltn.com.tw/news/world/breakingnews/5684138	politics	A

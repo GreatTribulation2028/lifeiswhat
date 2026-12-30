@@ -1,7 +1,11 @@
-// 天象 | 由 htnl_engine_v2.py 生成 | 共 185 條
+// 天象 | 由 htnl_engine_v2.py 生成 | 共 189 條
 var DATA_CELESTIAL = `
+2026-12-30	SpaceX布局月球通訊網路「Lunarlink」 申請部署605顆衛星	https://www.ettoday.net/news/20261230/3296839.htm	celestial	A
+2026-12-30	2027首場滿月1月登場！狼月亮度增3成 木星、火星也來助陣	https://news.google.com/rss/articles/CBMiYkFVX3lxTE44RVNCNFpsYWJtLWcxM2JaNVA0NEZCOGZuZlhFWVFleGMtc21mMW1PTTdmNEtPZ0c4TGVERll4d1FiUTJmY25iaVFXUXAzajJ6MUJLNE9XT1BscDhqNnAtV2hB?oc=5	celestial	A
 2026-12-27	新店大鵬華城社區 查獲疑似北斗衛星接收器	https://news.ltn.com.tw/news/life/paper/1783835	celestial	A
 2026-12-27	吉利星座07組衛星成功發射	https://news.mingpao.com/ins/%e5%85%a9%e5%b2%b8/article/20261227/s00004/1798336935040/%e5%90%89%e5%88%a9%e6%98%9f%e5%ba%a707%e7%b5%84%e8%a1%9b%e6%98%9f%e6%88%90%e5%8a%9f%e7%99%bc%e5%b0%84	celestial	A
+2026-12-26	影音／今年最大"超級月亮"現身！9年來距地球最近 亮度升30％	https://news.google.com/rss/articles/CBMiT0FVX3lxTE5rUVczS3h3MW9ka1Nudmo3TGtOT0VBbmxUeFdreWJLZ2gtZjc2aDNIZndNUTFyUkd5aGVQMWNwN3VZa3pBT0FIZVRVT0RWYTg?oc=5	celestial	A
+2026-12-26	239年一遇「超級月亮」今晚降臨距離地球僅約35.7萬公里- 東張+	https://news.google.com/rss/articles/CBMipwNBVV95cUxOLTFXYWltQXZ0UkdmbFdJbXRnSmNQMkVvLVpDLVJjWmJrakJuSTVLRGphTEJJZmQtRlh4c2l0VlhrZXBwdndaRFNBQmkyRVdkUmZOeWVNZnVNd0hqNVl6Q29TRWpoYnhiekJRbjRVcTE5LUtQbVNBY1l6cUxOY18xRmN1WFluMWhOU2VoMjFBZ2dzeUhRWUJvYTctc1paWUhwVFE5X1pwdHdtZFhOUmczODFILTBCVnVodE9EV3FXcnp1RDNUZTVfX0FYcGpNa2RXSG5CMHp1Yl9EZ0dZU25oVEVsdjZQNURLRFAyRjh1T2x1R2oxdTUzNVBWZWRjSkJwQXpnMUw0SmF6dDlpMndldUozbG55LVY0RHRWYS0yZVNBSWg4OUdYTlBrbGpzVGdPc1h3TGFyaURkc1VHMm1sQWFEcGVNbzJkSFYwS2ltWVBCVXdJUVdjcmgwY0hFN09FWW1yQmpUODZWUEpjdFJBQVdIWnc4YnpZWkZLa3phNGFuQjlsNkQwTWpiZXFhUTQ0ajR3OU5BenVUT2pEeTIxb2Z4MGNEd28?oc=5	celestial	A
 2026-12-25	看天象變成數衛星！SpaceX擬發射100萬顆上太空 天文學家好崩潰	https://ec.ltn.com.tw/article/breakingnews/5683388	celestial	A
 2026-12-25	最年輕登月太空人：外星人是惡魔！美國副總統著迷UFO檔案…也這樣說	https://tw.news.yahoo.com/%E6%9C%80%E5%B9%B4%E8%BC%95%E7%99%BB%E6%9C%88%E5%A4%AA%E7%A9%BA%E4%BA%BA-%E5%A4%96%E6%98%9F%E4%BA%BA%E6%98%AF%E6%83%A1%E9%AD%94-%E7%BE%8E%E5%9C%8B%E5%89%AF%E7%B8%BD%E7%B5%B1%E8%91%97%E8%BF%B7ufo%E6%AA%94%E6%A1%88-%E4%B9%9F%E9%80%99%E6%A8%A3%E8%AA%AA-010800138.html	celestial	A
 2026-12-24	平安夜黑龍江伊春「超級月亮」現身天宇	https://news.mingpao.com/ins/%e5%85%a9%e5%b2%b8/article/20261224/s00004/1798126231704/%e5%b9%b3%e5%ae%89%e5%a4%9c%e9%bb%91%e9%be%8d%e6%b1%9f%e4%bc%8a%e6%98%a5%e3%80%8c%e8%b6%85%e7%b4%9a%e6%9c%88%e4%ba%ae%e3%80%8d%e7%8f%be%e8%ba%ab%e5%a4%a9%e5%ae%87	celestial	A

@@ -1,5 +1,11 @@
-// AI安全 | 由 htnl_engine_v2.py 生成 | 共 480 條
+// AI安全 | 由 htnl_engine_v2.py 生成 | 共 486 條
 var DATA_TECH = `
+2026-12-30	新加坡財富平台Endowus平安夜遭駭，證實客戶個資外洩	https://tw.stock.yahoo.com/news/%E6%96%B0%E5%8A%A0%E5%9D%A1%E8%B2%A1%E5%AF%8C%E5%B9%B3%E5%8F%B0endowus%E5%B9%B3%E5%AE%89%E5%A4%9C%E9%81%AD%E9%A7%AD-%E8%AD%89%E5%AF%A6%E5%AE%A2%E6%88%B6%E5%80%8B%E8%B3%87%E5%A4%96%E6%B4%A9-013520991.html	tech	A
+2026-12-30	MyData爆資安事件 45.8萬戶籍資料恐外洩	https://ec.ltn.com.tw/article/paper/1784153	tech	A
+2026-12-30	Google爆重大資安事件！ 駭客盜走2款Gemini模型程式碼	https://www.ettoday.net/news/20261230/3296835.htm	tech	A
+2026-12-30	Google爆資安漏洞！2款Gemini程式碼失竊 FBI介入調查	https://tw.news.yahoo.com/google%E7%88%86%E8%B3%87%E5%AE%89%E6%BC%8F%E6%B4%9E-2%E6%AC%BEgemini%E7%A8%8B%E5%BC%8F%E7%A2%BC%E5%A4%B1%E7%AB%8A-fbi%E4%BB%8B%E5%85%A5%E8%AA%BF%E6%9F%A5-011626026.html	tech	A
+2026-12-29	韓3大出入境網站遭駭！近40萬筆外籍人士個資外流 法務部急道歉	https://www.ettoday.net/news/20261229/3296691.htm	tech	A
+2026-12-29	明德醫院疑遭黑客入侵 泄逾1100人資料	https://news.mingpao.com/pns/%e6%b8%af%e8%81%9e/article/20261230/s00002/1798566470920/%e6%98%8e%e5%be%b7%e9%86%ab%e9%99%a2%e7%96%91%e9%81%ad%e9%bb%91%e5%ae%a2%e5%85%a5%e4%be%b5-%e6%b3%84%e9%80%be1100%e4%ba%ba%e8%b3%87%e6%96%99	tech	A
 2026-12-28	馬來亞銀行新加坡遭網絡攻擊，逾22萬新元被非法轉走 作者 Investing.com - Investing.com 香港	https://news.google.com/rss/articles/CBMicEFVX3lxTE5nQnJMeXpBQlQwdWVqZXgtdjJOQmVtSC1VVk5xUGhPRFRScXRtZF9hc1ZLNHVWTEc1dGxiTzk1OXAzYXBMMTZNUGFHdWVYTXVSUmNGV1JObjdDZ0RGS0NpVmJsZzJyRUhYYmJQdlVXNEk?oc=5	tech	A
 2026-12-28	科技業資安風暴炸鍋！7天5家大廠遭駭 華邦電凌晨急發重訊	https://tw.stock.yahoo.com/news/%E7%A7%91%E6%8A%80%E6%A5%AD%E8%B3%87%E5%AE%89%E9%A2%A8%E6%9A%B4%E7%82%B8%E9%8D%8B-7%E5%A4%A95%E5%AE%B6%E5%A4%A7%E5%BB%A0%E9%81%AD%E9%A7%AD-%E8%8F%AF%E9%82%A6%E9%9B%BB%E5%87%8C%E6%99%A8%E6%80%A5%E7%99%BC%E9%87%8D%E8%A8%8A-011651190.html	tech	A
 2026-12-27	駭客入侵中國50家支付系統 企業被盜轉人民幣數百萬	https://www.cna.com.tw/news/acn/202612270144.aspx	tech	A

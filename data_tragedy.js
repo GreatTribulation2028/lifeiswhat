@@ -1,5 +1,9 @@
-// 遇溺 | 由 htnl_engine_v2.py 生成 | 共 925 條
+// 遇溺 | 由 htnl_engine_v2.py 生成 | 共 929 條
 var DATA_TRAGEDY = `
+2026-12-30	快訊／泰山家暴悲劇！逆子酒後痛毆84歲老父 傷重送醫不治身亡	https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E6%B3%B0%E5%B1%B1%E5%AE%B6%E6%9A%B4%E6%82%B2%E5%8A%87-%E9%80%86%E5%AD%90%E9%85%92%E5%BE%8C%E7%97%9B%E6%AF%8684%E6%AD%B2%E8%80%81%E7%88%B6-%E5%82%B7%E9%87%8D%E9%80%81%E9%86%AB%E4%B8%8D%E6%B2%BB%E8%BA%AB%E4%BA%A1-010500336.html	tragedy	A
+2026-12-30	台中女墜橋溺斃！家屬控護欄僅90公分求國賠409萬 法院判決理由曝光	https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E5%A5%B3%E5%A2%9C%E6%A9%8B%E6%BA%BA%E6%96%83-%E5%AE%B6%E5%B1%AC%E6%8E%A7%E8%AD%B7%E6%AC%84%E5%83%8590%E5%85%AC%E5%88%86%E6%B1%82%E5%9C%8B%E8%B3%A0409%E8%90%AC-%E6%B3%95%E9%99%A2%E5%88%A4%E6%B1%BA%E7%90%86%E7%94%B1%E6%9B%9D%E5%85%89-014500284.html	tragedy	A
+2026-12-29	泰山人倫悲劇！47歲醉男狂毆父親命危 母勸架也遭推倒骨折	https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBOEhia01IWi12bDZkY1E2RFo0a0hadkJGeXlGaER2Qk5BSDJ0TkREd2d4aGRzS2MtT0hoVjNFeGlZNzVxREJwUWNDVVJlczZZZVZCTmhB?oc=5	tragedy	B
+2026-12-29	台中女橋下溺斃…家屬控護欄太低求國賠409萬 二審維持免賠	https://www.ettoday.net/news/20261229/3296589.htm	tragedy	A
 2026-12-26	美國佛州倫常慘劇四死三傷 行兇男子圖自殺情況危殆	https://news.google.com/rss/articles/CBMi2wJBVV95cUxPSllfa19kaEY0cXZaOEdsY3pScWdRMnhHVnJsX3RjTkhiM3RjNlpNd0ZWS00zbHN1UUhZV1dUOXRaVTcxazR3ckVMZGRSdUZiM0N0MTR4dm9tcTJYTF9QS0JyOERYMXpPdGtKdHp0VGV5Z0Etb25GeUFhcVNZZ3N2dG9DQ2VvZy1VNlMyc25oRkk0MVFaOUN1WHdITDRTOXRFTFJlOXE5QUlLVjRlYW91ZnNMZjNnaFhnZGdEUkJuZ0F0TGdSUHdFaWtacUZVSXdveEdraEJ4UXZpUy1zQ0JhMXNLcnJ0cENzN2Z6YjRJd1V3aFJwSDZLVU1LTXljZFhkazRIXzBQMG5Pa1RfcmNQN3Q0UUd4UnBJM0NpcmJVN2dSaVloMEg4d0h6RnhxQ0NkaHRidnk1WVRJaXVQR1k4b2xLSkx6SWNSQS1xSTZ0ZklKUVlGVV9ncy1Wbw?oc=5	tragedy	B
 2026-12-26	搶領耶誕救濟食物！奈及利亞爆踩踏慘劇 釀19死12傷	https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iOFRmMm1TVEZsRVNZMEJjR2cxbnRqUWYwRkp5VEZQcktpYXVKQWF0NmtpZVZPR3k3Z0hjZFR4dzlLSWZvV1lneDB3aTFKN0E?oc=5	tragedy	A
 2026-12-26	彰化知名餐廳魚池傳憾事！74歲老闆與前員工落水溺斃	https://news.google.com/rss/articles/CBMiVkFVX3lxTE91NURPTGxvRmhMSUpwaEhXUXVqZlY4bWgwclVCZDBaczVJT29xODB2OEZxMlBlZTdhcGtuQVpXSmNoZVlycnNnRGN5UGhCTWNPOFJ5b1JB?oc=5	tragedy	A

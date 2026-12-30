@@ -1,8 +1,9 @@
-// 自殺 | 由 htnl_engine_v2.py 生成 | 共 5100 條
+// 自殺 | 由 htnl_engine_v2.py 生成 | 共 5102 條
 var DATA_SUICIDE = `
 2026-12-29	女中尉營區「全副武裝」墜樓亡 霸凌音檔曝光	https://www.ettoday.net/news/20261229/3296212.htm	跳樓墮樓	A
 2026-12-29	女中尉墜樓亡「部隊3舉動」起疑 母見遺體崩潰哭	https://www.ettoday.net/news/20261229/3296213.htm	跳樓墮樓	B
 2026-12-28	快訊／台中驚傳墜樓！31歲女撞陽台雨遮鐵架...頭部重創亡	https://www.ettoday.net/news/20261228/3295885.htm	跳樓墮樓	B
+2026-12-28	台中南屯驚傳墜樓！女子6樓重摔頭部受創 搶救不治	http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3463ad83d044829295f1a11a9861b7&url=https%3a%2f%2fwww.ftnn.com.tw%2fnews%2f609001&c=16140662022062742232&mkt=zh-hk	跳樓墮樓	B
 2026-12-28	25歲台大醫離世 蘇一峰：輕生只會變一紙報告，不能解決問題	https://health.ettoday.net/news/3295667	其他方式	B
 2026-12-27	陸戰隊排長自縊 法院認定連長霸凌	https://news.ltn.com.tw/news/society/paper/1783829	上吊懸吊	A
 2026-12-27	男星遭兒子生母控告性侵！13年情史藏噩夢 女方控遭掐脖險輕生	https://tw.news.yahoo.com/%E7%94%B7%E6%98%9F%E9%81%AD%E5%85%92%E5%AD%90%E7%94%9F%E6%AF%8D%E6%8E%A7%E5%91%8A%E6%80%A7%E4%BE%B5-13%E5%B9%B4%E6%83%85%E5%8F%B2%E8%97%8F%E5%99%A9%E5%A4%A2-%E5%A5%B3%E6%96%B9%E6%8E%A7%E9%81%AD%E6%8E%90%E8%84%96%E9%9A%AA%E8%BC%95%E7%94%9F-010000528.html	其他方式	A
@@ -4112,6 +4113,7 @@ var DATA_SUICIDE = `
 2021-12-04	18歲仔玉桂山涼亭上吊 當場證實死亡	https://www.stheadline.com/article/2193359/18%E6%AD%B2%E4%BB%94%E7%8E%89%E6%A1%82%E5%B1%B1%E6%B6%BC%E4%BA%AD%E4%B8%8A%E5%90%8A-%E7%95%B6%E5%A0%B4%E8%AD%89%E5%AF%A6%E6%AD%BB%E4%BA%A1	上吊懸吊	A
 2021-12-02	中國四川女校長騙數千萬元投入網遊 事發後自殺	https://www.ntdtv.com/b5/2021/12/02/a103282879.html	其他方式	B
 2021-12-02	​致電丈夫關機 妻子報警揭自殺悲劇 41歲男子疑燒炭亡 車內留兩封遺書	https://www.exmoo.com/article/188727.html	燒炭一氧化碳	B
+2021-11-30	更新｜何文田豪宅女子墮樓送院不治	http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3463b1ae544f82985d7911a8157744&url=https%3a%2f%2fwww.am730.com.hk%2farticle%2f296110&c=6553220672476281819&mkt=zh-hk	跳樓墮樓	B
 2021-11-30	天瑞邨單位傳異味 消防破門揭38歲男子燒炭亡	https://hk.on.cc/hk/bkn/cnt/news/20211130/bkn-20211130070531381-1130_00822_001.html	燒炭一氧化碳	A
 2021-11-30	大陸經濟學家宋清輝12歲兒子跳樓身亡	https://www.epochtimes.com/b5/21/11/30/n13407266.htm	跳樓墮樓	B
 2021-11-30	台南歸仁路旁「轎車燒炭」白煙狂噴 破窗驚見1醫師陳屍後座	https://www.ettoday.net/news/20211130/2134760.htm	燒炭一氧化碳	A

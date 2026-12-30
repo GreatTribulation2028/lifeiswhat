@@ -1,6 +1,10 @@
-// 昏迷 | 由 htnl_engine_v2.py 生成 | 共 1284 條
+// 昏迷 | 由 htnl_engine_v2.py 生成 | 共 1288 條
 var DATA_COMA = `
+2026-12-30	透天厝失火 母與2歲娃熟睡命危	https://news.ltn.com.tw/news/society/paper/1784151	急症昏迷	A
+2026-12-29	西區卑路乍街再輝大廈 外傭單位內突暈倒 送院時昏迷	http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3463b1ae544f82985d7911a8157744&url=https%3a%2f%2fwww.hk01.com%2f%25E7%25AA%2581%25E7%2599%25BC%2f60426975%2f%25E8%25A5%25BF%25E5%258D%2580%25E5%258D%2591%25E8%25B7%25AF%25E4%25B9%258D%25E8%25A1%2597%25E5%2586%258D%25E8%25BC%259D%25E5%25A4%25A7%25E5%25BB%2588-%25E5%25A4%2596%25E5%2582%25AD%25E5%2596%25AE%25E4%25BD%258D%25E5%2585%25A7%25E7%25AA%2581%25E6%259A%2588%25E5%2580%2592-%25E9%2580%2581%25E9%2599%25A2%25E6%2599%2582%25E6%2598%258F%25E8%25BF%25B7&c=17754995253961176451&mkt=zh-hk	昏迷送院	B
+2026-12-29	快訊／亂拳揍父害命危…母急勸架反被推斷手！47歲逆子落網	https://www.ettoday.net/news/20261229/3296663.htm	急症昏迷	A
 2026-12-28	撼違例掉頭私家車 鐵騎士遭拋飛昏迷	https://news.mingpao.com/pns/%e6%b8%af%e8%81%9e/article/20261229/s00002/1798480748525/%e6%92%bc%e9%81%95%e4%be%8b%e6%8e%89%e9%a0%ad%e7%a7%81%e5%ae%b6%e8%bb%8a-%e9%90%b5%e9%a8%8e%e5%a3%ab%e9%81%ad%e6%8b%8b%e9%a3%9b%e6%98%8f%e8%bf%b7	昏迷送院	A
+2026-12-27	秀茂坪中年婦食麵鯁喉昏迷送院救治- 香港	https://news.google.com/rss/articles/CBMid0FVX3lxTFBFNVVtb2pWUWZQWEpReUNXZFpKZDNNY2FtV0R1NU85Nk02QkcxRDhsVlBTZ2F6d1p2bW9iWEpkd0IwOG15Z1R1QTcxd1RGa2dydWZXS0JaYl92b2k4ZXJHcS1BekFPSmVPcVdpTXNCTTE0Xzh2MEI0?oc=5	昏迷送院	B
 2026-12-27	注意保暖！台中昨至今再添5人「非創傷性OHCA」 36小時內25起	https://www.ettoday.net/news/20261227/3295437.htm	急症昏迷	A
 2026-12-27	尖沙嘴海港城對開男子墮海 消防救起送院搶救	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261227/s00001/1798356427788/%e5%b0%96%e6%b2%99%e5%98%b4%e6%b5%b7%e6%b8%af%e5%9f%8e%e5%b0%8d%e9%96%8b%e7%94%b7%e5%ad%90%e5%a2%ae%e6%b5%b7-%e6%b6%88%e9%98%b2%e6%95%91%e8%b5%b7%e9%80%81%e9%99%a2%e6%90%b6%e6%95%91	急症昏迷	A
 2026-12-27	寒流襲台急凍！北市低溫下探10度 32小時「6件內科OHCA」送醫	https://tw.news.yahoo.com/%E5%AF%92%E6%B5%81%E8%A5%B2%E5%8F%B0%E6%80%A5%E5%87%8D-%E5%8C%97%E5%B8%82%E4%BD%8E%E6%BA%AB%E4%B8%8B%E6%8E%A210%E5%BA%A6-32%E5%B0%8F%E6%99%82-6%E4%BB%B6%E5%85%A7%E7%A7%91ohca-%E9%80%81%E9%86%AB-014000352.html	急症昏迷	A
