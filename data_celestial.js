@@ -1,8 +1,10 @@
-// 天象 | 由 htnl_engine_v2.py 生成 | 共 190 條
+// 天象 | 由 htnl_engine_v2.py 生成 | 共 192 條
 var DATA_CELESTIAL = `
+2026-12-31	台達電創辦人鄭崇華逝 從15人小廠走向全球 小行星「Chengbruce」留名星空	https://news.google.com/rss/articles/CBMinwNBVV95cUxOQ0JxYmNUTkxkb1FxUk51UkV5RmZyN083Z1c1QWk3NzFsZ3lSZUluaVZqZmNTbzd2akRMNE5VZG5Xc293cUVqRVZlcTF1MHhoYWVqdW9iYmJ4LTN5eXhzZWxtV0FyOFFscDlEZmpMbUdpUmh4UTlMSEhOZ0dIcVFWMWg1SENtNU4zdnVfTnpjcG5BenowSzJiQmlxa2ZoTGlXNXY1ZTJOck9DcG9yajVST25JcVlpYU1uTlc0b1Z5Zm81Um9NYzc0N18zRGJxTHJWbkY4Nmh5dUQ5Uk9nbUE4TlpsenFGdC13VjZWYWU0NHBHVllBSTNvTVhhUnNyMWVSdXdnNkY4WngzVHk2eGNBcGZIUUlFU01pQ1FPVWRRb2RURkh6ME92NmNiM3RLVEVSZHhFMUhVUmhCc3NQa3Y1WU9YcXJ5VWhwRmhWTDRZLWItTExqbHc2aFMxbGlqNldTWXpHYWU4THhHLUFNQU1yYWRveTFXSGt2U0JrLXo4UzRqNW0tUldRZWxkSVFhNGwwbTRTV25iNjRSWGxvcEM4?oc=5	celestial	A
 2026-12-31	2億多年前星光抵達地球 嘉市天文協會團隊跨海捕獲超新星	https://tw.news.yahoo.com/2%E5%84%84%E5%A4%9A%E5%B9%B4%E5%89%8D%E6%98%9F%E5%85%89%E6%8A%B5%E9%81%94%E5%9C%B0%E7%90%83-%E5%98%89%E5%B8%82%E5%A4%A9%E6%96%87%E5%8D%94%E6%9C%83%E5%9C%98%E9%9A%8A%E8%B7%A8%E6%B5%B7%E6%8D%95%E7%8D%B2%E8%B6%85%E6%96%B0%E6%98%9F-012916130.html	celestial	B
 2026-12-30	SpaceX布局月球通訊網路「Lunarlink」 申請部署605顆衛星	https://www.ettoday.net/news/20261230/3296839.htm	celestial	A
 2026-12-30	2027首場滿月1月登場！狼月亮度增3成 木星、火星也來助陣	https://news.google.com/rss/articles/CBMiYkFVX3lxTE44RVNCNFpsYWJtLWcxM2JaNVA0NEZCOGZuZlhFWVFleGMtc21mMW1PTTdmNEtPZ0c4TGVERll4d1FiUTJmY25iaVFXUXAzajJ6MUJLNE9XT1BscDhqNnAtV2hB?oc=5	celestial	A
+2026-12-29	天空出現火焰尾巴直衝地面 天文專家揭真相"飛機凝結尾" | 民視新聞網	https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vWGRFa0pOY1Y1akdGWEVCQ3dpSnNLVkYwWlJfaDlLUjZaR1BHcHFvWm51MEc2ajVmcFRBelVBOEVJZi1SMzhjV3d4NjR2THp1YllVZG53?oc=5	celestial	A
 2026-12-27	新店大鵬華城社區 查獲疑似北斗衛星接收器	https://news.ltn.com.tw/news/life/paper/1783835	celestial	A
 2026-12-27	吉利星座07組衛星成功發射	https://news.mingpao.com/ins/%e5%85%a9%e5%b2%b8/article/20261227/s00004/1798336935040/%e5%90%89%e5%88%a9%e6%98%9f%e5%ba%a707%e7%b5%84%e8%a1%9b%e6%98%9f%e6%88%90%e5%8a%9f%e7%99%bc%e5%b0%84	celestial	A
 2026-12-26	影音／今年最大"超級月亮"現身！9年來距地球最近 亮度升30％	https://news.google.com/rss/articles/CBMiT0FVX3lxTE5rUVczS3h3MW9ka1Nudmo3TGtOT0VBbmxUeFdreWJLZ2gtZjc2aDNIZndNUTFyUkd5aGVQMWNwN3VZa3pBT0FIZVRVT0RWYTg?oc=5	celestial	A

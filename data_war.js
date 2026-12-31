@@ -1,14 +1,20 @@
-// 戰爭 | 由 htnl_engine_v2.py 生成 | 共 1480 條
+// 戰爭 | 由 htnl_engine_v2.py 生成 | 共 1494 條
 var DATA_WAR = `
 2026-12-31	美空襲古巴前獲無人機情資 傳為政權內部異議者提供	https://news.ltn.com.tw/news/world/breakingnews/5688519	war	B
+2026-12-31	美國軍事打擊古巴引國際反彈，川普簽署死亡賭注法案嚴管預測市場-財經焦點情報站	https://news.google.com/rss/articles/CBMiggFBVV95cUxNVnN4R2FKMGtiQklnUEJZMnp1QUFFeHdSNzdlZUFhc0RWT1JnaHZDQ2ZGekJqMlE5NjJyQmg5MDRETjhGdUtVTUZ6eEtZQWEtWktlSmRmOGdNb2FNUEdIOElNemF4T3EwNnoxdUJMc21XOUFwcDdUaVRvV3BqWXo4ZDV3?oc=5	war	A
 2026-12-31	納坦雅胡拒搬離官邸 以色列新總理被迫住飯店	https://www.ettoday.net/news/20261231/3297479.htm	war	B
 2026-12-31	川普稱普丁希望結束戰爭 俄烏跨年停火前再爆新一輪攻擊	https://www.ettoday.net/news/20261231/3297459.htm	war	A
 2026-12-31	川普稱普丁希望結束戰爭 俄烏互控發動新一波攻擊	https://news.ltn.com.tw/news/world/breakingnews/5688498	war	A
+2026-12-31	厄瓜多軍機衝出跑道「撞上建築物」爆炸！ 烈焰濃煙竄天	https://www.ettoday.net/news/20261231/3297660.htm	war	A
 2026-12-31	俄美領袖通話 普京重申尋求持久全面和平解決烏克蘭問題	https://news.rthk.hk/rthk/ch/component/k2/1883454-20261231.htm	war	A
+2026-12-31	俄羅斯警告馬斯克！星鏈若助烏克蘭打俄軍 恐成「合法目標」	https://www.ettoday.net/news/20261231/3297603.htm	war	A
 2026-12-31	俄烏再次交換被俘人員 首日各移交350人	https://news.rthk.hk/rthk/ch/component/k2/1883449-20261231.htm	war	A
 2026-12-31	俄國防部通報稱於特別軍事行動交火線臨時停火	https://news.rthk.hk/rthk/ch/component/k2/1883480-20261231.htm	war	A
+2026-12-31	以軍在敘南部開展軍事行動致一人死亡	https://news.google.com/rss/articles/CBMiYkFVX3lxTE55aXZrNjN4Q005c2VpY3hCd19aSTFpd0tkX0N2aDVadVpqQzR5dUE2UmpvcGdBVWs0QWpoOW9HXzd5S2JzbG1PSjRXZFdCaXJ5RjNTYWxPT0E3V3p4QnlMU1l3?oc=5	war	A
 2026-12-30	路透社：特朗普曾獲以色列情報 稱伊朗無人機運抵古巴 可襲海湖莊園等美國目標	https://news.mingpao.com/ins/%e5%9c%8b%e9%9a%9b/article/20261230/s00005/1798600251809/%e8%b7%af%e9%80%8f%e7%a4%be-%e7%89%b9%e6%9c%97%e6%99%ae%e6%9b%be%e7%8d%b2%e4%bb%a5%e8%89%b2%e5%88%97%e6%83%85%e5%a0%b1-%e7%a8%b1%e4%bc%8a%e6%9c%97%e7%84%a1%e4%ba%ba%e6%a9%9f%e9%81%8b%e6%8a%b5%e5%8f%a4%e5%b7%b4-%e5%8f%af%e8%a5%b2%e6%b5%b7%e6%b9%96%e8%8e%8a%e5%9c%92%e7%ad%89%e7%be%8e%e5%9c%8b%e7%9b%ae%e6%a8%99	war	A
+2026-12-30	若美軍入侵盼家人結束其生命 勞爾卡斯特羅寧死不被俘	https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ERktHalVRdUluVi1JYnJLYlFmWjRvLXc2M1FOc29JU2pGX2kwODdqZEJIUmJha0pCN0dYUDI5UVV6N2NFRHhqTmVhSTM3OFM3SkU0?oc=5	war	A
 2026-12-30	與普廷通話討論戰事 川普宣布俄烏將換俘1404人	https://news.ltn.com.tw/news/world/breakingnews/5688453	war	A
+2026-12-30	美軍襲古巴｜特朗普稱行動中無人死亡：美國對古巴的耐心非無止境	https://news.google.com/rss/articles/CBMiogNBVV95cUxONTJFTzhlc2hLMEZHZzJJRF9fc2xNSDdfZzF1UjVoaHo5WXNBQ0ZKV3VTckJmd0g2eHQwbTNZTDdMMGRGVUoyd1ZjNkNvNFBiUmNPU3c3QlMwbHcyME9yOER0ZTlrN194cWs1QmpudWdwdF9hN3htbThpNmtuRFZsd3JLNWhfcUUwUVlad3dXdzdEWElQMm9JbVFDTGExNEhoRkNPaUVOTUFLYVNYT2NMVDRtcmNUcGZXQzBWd0lPSE1wZEt0bDlfSHZGMmlBQmNnd0NneGNxaWVMZjJuR3dRRmNJM2l2bXE0SVZ1ZVpNaFgwVmdqR0RhZ0tKcThudFlnaGNnaHVRc2xSeHpoTXFvZFUxSzQwUFc0bGZNZFNDWG05c3poTm1nU3BhNmFQRjZpYmVESTI0d1RMTF9JZGlpZEtkOGxlQW44WWc3bkIxd0lNMTlJenUtWXJTUjZrWndqNC1SSDhUTmdiYXR0RHU1YlNHcHZNNnV4ekZVb25rYnNtczBKSGtRcFlCYVA0NWc2Sl9rRURnSWRTOG9oUHppTzNn?oc=5	war	A
 2026-12-30	美軍空襲古巴聯合國召開緊急會議 美大使提解除禁運4要求	https://news.ltn.com.tw/news/world/breakingnews/5687414	war	A
 2026-12-30	美軍兩架F-16戰機在亞利桑那機場跑道相撞	https://news.rthk.hk/rthk/ch/component/k2/1883344-20261230.htm	war	A
 2026-12-30	美空襲古巴 聯合國秘書長籲停止軍事行動	https://www.ettoday.net/news/20261230/3296821.htm	war	A
@@ -19,11 +25,15 @@ var DATA_WAR = `
 2026-12-30	我國駐美F-16戰機相撞！起火燃燒驚悚畫面曝光 空軍證實：飛行員安全脫困	https://tw.news.yahoo.com/%E6%88%91%E5%9C%8B%E9%A7%90%E7%BE%8Ef-16%E6%88%B0%E6%A9%9F%E7%9B%B8%E6%92%9E-%E8%B5%B7%E7%81%AB%E7%87%83%E7%87%92%E9%A9%9A%E6%82%9A%E7%95%AB%E9%9D%A2%E6%9B%9D%E5%85%89-%E7%A9%BA%E8%BB%8D%E8%AD%89%E5%AF%A6-%E9%A3%9B%E8%A1%8C%E5%93%A1%E5%AE%89%E5%85%A8%E8%84%AB%E5%9B%B0-012400984.html	war	A
 2026-12-30	川普炸古原因是它？路透：以色列告知伊朗援古巴無人機 鎖定海湖莊園	https://news.google.com/rss/articles/CBMiT0FVX3lxTE5qdF9Bc3dzM1BIcE5WcUVnajFtbVh4ZzNzTE5CNEdXWTdYV2hMRm9Nb2lrVUtvVFVFSFJ4aE5ObEZWOXdxbWpjZ19TTnBLTTA?oc=5	war	A
 2026-12-30	古巴總統駁川普空襲理由 稱無人機不構成美國威脅	https://news.ltn.com.tw/news/world/breakingnews/5688469	war	A
+2026-12-30	俄軍空襲烏克蘭基輔大停電 停火協議生效前重創能源設施	https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oelZ4T2FWVENTbVBxbVkteWs3eVF4TW5FdXlka29SNGE2bHZjcmxOc0twaDJ6Q3h2cHphYTFnVnB4cFFnT2FrWUt5QkZCVEZEdVlBUzMyMEQwVDJ4aE1jLQ?oc=5	war	A
 2026-12-30	俄軍發射逾50枚飛彈攻烏 克利福洛停電數百礦工受困	https://www.cna.com.tw/news/aopl/202612300300.aspx	war	A
 2026-12-30	俄烏在新年停火協議生效前互相發動致命攻擊	https://news.rthk.hk/rthk/ch/component/k2/1883433-20261230.htm	war	A
 2026-12-30	俄方稱大規模打擊烏軍工和能源設施 烏方稱襲擊致大範圍停電	https://news.rthk.hk/rthk/ch/component/k2/1883418-20261230.htm	war	A
+2026-12-30	俄军空袭引发大停电 乌克兰223名矿工受困井下 - 国际 - 即时国际	https://news.google.com/rss/articles/CBMihAFBVV95cUxPWXVhRkd4YVVwcEJfb0RtSlk3RW0xSTNGUEIwalQxbXVuNjVJcHBnWHBuTnVDbGFjNV9sa1JRY09ldHMyYnpBcGZBNEtvXzZDRzVkZmNMZFpiNlBaelN4QmNkSGItRGNZckZGanVNQTVGV05SZGJ6NC10RWhZR3pzVTFULTc?oc=5	war	A
 2026-12-30	以哈戰爭逾3年 加沙逾7.5人死於軍事行動	https://news.mingpao.com/ins/%e5%9c%8b%e9%9a%9b/article/20261230/s00005/1798642035490/%e4%bb%a5%e5%93%88%e6%88%b0%e7%88%ad%e9%80%be3%e5%b9%b4-%e5%8a%a0%e6%b2%99%e9%80%be7-5%e4%ba%ba%e6%ad%bb%e6%96%bc%e8%bb%8d%e4%ba%8b%e8%a1%8c%e5%8b%95	war	A
 2026-12-30	今晨國際頭條／我2架F-16在美驚傳相撞 川普空襲古巴時機遭質疑	https://www.ettoday.net/news/20261230/3296859.htm	war	A
+2026-12-30	也門胡塞武裝稱沙特襲擊紅海港口城市穆哈已致37人死亡- 國際	https://news.google.com/rss/articles/CBMid0FVX3lxTE9ieGIyUGlWSTNGdzNaLW5rbUx4VWl0WGlRaWhCNTVKeHIxWjNDNHNuRVVxYjI4TFhjYlM1N0V6WEZWcjVNTWFCaVJfSkJkUGVLUWhTQXdPbWhxbW9GYmhzZmRkYjRZSjFBem5RUnpoYnFoWnFMY0lF?oc=5	war	B
+2026-12-30	也門塔伊茲市遭導彈攻擊 2死逾50傷	https://news.google.com/rss/articles/CBMibEFVX3lxTE9sNEJqU3lOTnNjUVQtZGJhVk00YTVWSmhRU0NFdEtsYjhiRnJjcWJMSUtGSXo0S0FhSzlsN2VRUHdkOGRJYWFUU2lXdWZsSDMtVlY2Y2plNlY0cU14T1AxaWRWcEZUTHlHOEpiTg?oc=5	war	A
 2026-12-30	中俄在聯合國譴責美國空襲古巴，美方為行動辯護	https://www.bbc.com/zhongwen/articles/cmvggezz7wn5o/trad?at_medium=RSS&at_campaign=rss	war	A
 2026-12-29	英相柏南遭跨黨派施壓後 稱英國無法支持美國打擊古巴	https://news.ltn.com.tw/news/world/breakingnews/5687367	war	A
 2026-12-29	英國《每日電訊報》：古巴前領導人勞爾令家人 若美軍來捕須將他殺死	https://news.mingpao.com/ins/%e5%9c%8b%e9%9a%9b/article/20261229/s00005/1798555475651/%e8%8b%b1%e5%9c%8b%e3%80%8a%e6%af%8f%e6%97%a5%e9%9b%bb%e8%a8%8a%e5%a0%b1%e3%80%8b-%e5%8f%a4%e5%b7%b4%e5%89%8d%e9%a0%98%e5%b0%8e%e4%ba%ba%e5%8b%9e%e7%88%be%e4%bb%a4%e5%ae%b6%e4%ba%ba-%e8%8b%a5%e7%be%8e%e8%bb%8d%e4%be%86%e6%8d%95%e9%a0%88%e5%b0%87%e4%bb%96%e6%ae%ba%e6%ad%bb	war	A
@@ -32,16 +42,20 @@ var DATA_WAR = `
 2026-12-29	美軍攻擊古巴 巴西總統憂衝突波及拉美擬致函聯合國	https://news.ltn.com.tw/news/world/breakingnews/5686410	war	A
 2026-12-29	美軍下波攻擊目標？川普揚言攻擊「伊朗鎬山」 疑地下藏核設施	https://www.ettoday.net/news/20261229/3296289.htm	war	A
 2026-12-29	美國多地舉行抗議示威反對軍事干涉古巴	https://news.rthk.hk/rthk/ch/component/k2/1883268-20261229.htm	war	A
+2026-12-29	网传美军空袭古巴视频 实为塞国工厂爆炸 - 国内 - 求真	https://news.google.com/rss/articles/CBMie0FVX3lxTE5TY3FsREJpZWxXVm40YjBPRml4dEl4aUF2YzRjRXc5QXdsMWFfaUtyOEtoZnMtNjNYWldKUVFmd1NpWFgxa2FKdm84MHEtMENMXzJYamNNUVRhR3ZsUk16Vzc5NEJhMVdVWnlWYWx5RFBaTHNyRnBDMVY2Yw?oc=5	war	B
 2026-12-29	普京承認導彈誤闖芬蘭領空 芬蘭總統：俄方罕見認錯	https://news.mingpao.com/ins/%e5%9c%8b%e9%9a%9b/article/20261229/s00005/1798508412016/%e6%99%ae%e4%ba%ac%e6%89%bf%e8%aa%8d%e5%b0%8e%e5%bd%88%e8%aa%a4%e9%97%96%e8%8a%ac%e8%98%ad%e9%a0%98%e7%a9%ba-%e8%8a%ac%e8%98%ad%e7%b8%bd%e7%b5%b1-%e4%bf%84%e6%96%b9%e7%bd%95%e8%a6%8b%e8%aa%8d%e9%8c%af	war	A
 2026-12-29	我們做錯什麼？美空襲震醒哈瓦那居民 大罵川普去死	https://news.ltn.com.tw/news/world/breakingnews/5686363	war	B
 2026-12-29	川普稱空襲哈瓦那為首階段 未設古巴政權更迭期限	https://news.ltn.com.tw/news/world/breakingnews/5686365	war	A
 2026-12-29	古巴行動范斯神隱 川普：他完全不反對空襲	https://news.ltn.com.tw/news/world/breakingnews/5687353	war	A
 2026-12-29	古巴總統首度在空襲後於電視露面 稱無意攻擊美國	https://news.ltn.com.tw/news/world/breakingnews/5686376	war	A
 2026-12-29	加薩7.5萬人死亡！成千上萬人下落不明 遺體埋瓦礫堆下	https://www.ettoday.net/news/20261229/3296556.htm	war	A
+2026-12-29	加沙衞生部門：以色列軍事行動已造成7.5萬人死亡- 國際	https://news.google.com/rss/articles/CBMid0FVX3lxTFBhekotM2FwRkRMc0c0WGxObGozV0FUVHlxUnVLelc3ei1aTWdfTTMxUExCR3JKTkRPaU9NeHBLbzF0U3h1cVRaTDJtNjRmMFdmUkx0LUN6ZXJVMHMyQ01BRGNacDA5b2hUWG5LdjNTdElOdWxoNXF3?oc=5	war	A
 2026-12-29	兩噸級無人機試飛 便偏遠地運貨	https://news.mingpao.com/pns/%e6%b8%af%e8%81%9e/article/20261230/s00002/1798566473056/%e5%85%a9%e5%99%b8%e7%b4%9a%e7%84%a1%e4%ba%ba%e6%a9%9f%e8%a9%a6%e9%a3%9b-%e4%be%bf%e5%81%8f%e9%81%a0%e5%9c%b0%e9%81%8b%e8%b2%a8	war	B
 2026-12-29	俄飛彈闖芬蘭領空遭擊落 普丁認責致歉稱故障	https://news.ltn.com.tw/news/world/breakingnews/5686423	war	A
 2026-12-29	俄羅斯飛彈闖芬蘭領空遭擊落 普丁認責致歉稱故障	https://www.cna.com.tw/news/aopl/202612290018.aspx	war	A
+2026-12-29	伊朗加大襲擊力度，海員單月死亡人數創3月以來新高	https://news.google.com/rss/articles/CBMi2AJBVV95cUxQb3JDZl93MGdVSjlpdHJ1Y21yd3BpcWFWQ01WYUV5aGJzMXdzelpQNVRQaXJjSWlKWFdnTnJuRFlkNUpvUXJUdE9IbHc3WW1EYXAwY0M3S0JlMHJqbVFIOFc3bnlPbGlzY3A3NllpWmJHZzlpRHp2RFp0R2VJVDBKcmEyYnhNQnVndUVieXBRNUp6SzFqOW5jRVo0S1d6U1FBUkNVUWZPRTMydmpfRThlNl9uMzNnbGxXaUhCM1ZRdFRsbGZxOHBka0tvN09SOHJqMXJWTlNIX1VMUFpTTFJ3d2cyclJ6SzEzYThFNFItbV9qRDFibWxfVEd0MXkwZjE4VW9NdFpuNTYta09CbTJtbkYtcGtFNFFqVWhib0d6cmw3c3p4OEF0ZFNDa1E4Nng3LUlWSjR3ek1ZYWxnMXFmNFFIbU1veXJwdEV4YUIyNE43S3pzcV9KaQ?oc=5	war	A
 2026-12-29	也門胡塞武裝稱紅海港口城市穆哈遭沙特空襲 至少30人死亡	https://news.rthk.hk/rthk/ch/component/k2/1883300-20261229.htm	war	A
+2026-12-28	黎巴嫩真主党否认遇袭 称贝鲁特爆炸系工业意外 - 国际 - 即时国际	https://news.google.com/rss/articles/CBMihAFBVV95cUxPS2ZzRnFQazcydzdkdWR4MlhOMF9EWEFfRi12ZklXV2d3NVlnaVN0a2Y3UDh3YWJKTEtiOGUxZWk0RGlBdWlHcmRoN3NIMm9kdGdFN1htal9pU1ppRFF4MTByMkRfcHdwMnBfVW1oSVVzQ1RpNVZFTjNibVNGbDdreFZFaTA?oc=5	war	A
 2026-12-28	首回應美軍襲擊！古巴副外長高喊「我們必將勝利」	https://www.ettoday.net/news/20261228/3296056.htm	war	A
 2026-12-28	降低軍援依賴！烏克蘭首度用「國產彈道飛彈」回擊俄國…最大射程250km	https://tw.news.yahoo.com/%E9%99%8D%E4%BD%8E%E8%BB%8D%E6%8F%B4%E4%BE%9D%E8%B3%B4-%E7%83%8F%E5%85%8B%E8%98%AD%E9%A6%96%E5%BA%A6%E7%94%A8-%E5%9C%8B%E7%94%A2%E5%BD%88%E9%81%93%E9%A3%9B%E5%BD%88-%E5%9B%9E%E6%93%8A%E4%BF%84%E5%9C%8B-%E6%9C%80%E5%A4%A7%E5%B0%84%E7%A8%8B250km-013800609.html	war	B
 2026-12-28	美軍空襲！哈瓦那港「濃煙竄天」畫面曝 居民驚：被爆炸聲嚇醒	https://www.ettoday.net/news/20261228/3296043.htm	war	A

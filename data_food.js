@@ -1,7 +1,7 @@
 // 糧食 | 由 htnl_engine_v2.py 生成 | 共 218 條
 var DATA_FOOD = `
 2026-12-31	美國攻擊古巴 巴西譴責並關注糧食安全	https://news.ltn.com.tw/news/world/breakingnews/5688633	food	A
-2026-12-27	尼日利亞派食物再發生人踩人 至少20人亡	https://news.mingpao.com/ins/%e5%9c%8b%e9%9a%9b/article/20261227/s00005/1798332741577/%e5%b0%bc%e6%97%a5%e5%88%a9%e4%ba%9e%e6%b4%be%e9%a3%9f%e7%89%a9%e5%86%8d%e7%99%bc%e7%94%9f%e4%ba%ba%e8%b8%a9%e4%ba%ba-%e8%87%b3%e5%b0%9120%e4%ba%ba%e4%ba%a1	food	A
+2026-12-27	尼日利亞派食物再發生人踩人 至少20人亡 (09:05) - 20261227 - 國際	https://news.google.com/rss/articles/CBMi3wJBVV95cUxQbUwxVnNveTd2VThVRmFJeGphMXppbV9WQmRzT2RCQ0hNN2d5NTNmazM1SXc5eDlUWl9aTVJJUTVETVRrbEV5eVZTLXlBRk5NdDhJOHFWTGR4S1Z1S2RvMzBTSGxGY0xMMnhZVU1rbmRGX1dQekRzdHVZNUxRamczYUJHSGxwdjRyQzlNQ0l4amMta3FRTU1rc3pGYl9RRmJOckZyaUtvLXhobGNJeGl4dzVmQ2hvdGdiNHZ4VkRyOVhGeGZFMFpRZkZJWWQ2ckhORVZoVkFtczktMkkzWXdDVi13QklUWmYyR0dnQm85TzQxNWZCUG9hc0lYc2JMQWZ0RW5HUHBQZFpyZGZXc1pWMWZjNThlcnpKaFAwVkotOTU3cHdrNTNyblJJT0RDd0d3WXZTVVo0U0pVbjNaS1k2Vzdmbk5KdmZPNVVpTmtEa1p2N2hwRTdWX2lPNVNXd2M?oc=5	food	A
 2026-12-27	奈及利亞耶誕節食物發放再傳踩踏 至少20名婦女喪生	https://news.ltn.com.tw/news/world/breakingnews/5684732	food	A
 2026-12-26	奈及利亞耶誕節食物發放活動發生踩踏 至少19死12傷	https://news.ltn.com.tw/news/world/breakingnews/5684112	food	A
 2026-12-24	台灣米288公噸援贈索馬利蘭 緩解乾旱缺糧	https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzV3YzT2R5c1phR1ZrLWZQTzdfRTFEZm9mRFlYVXp3c1JnMWRteDhMQ0JuNzI3UTAxN25MLXk0OVo5OG83dWNSQ2VPS3FEd0NmWVVr?oc=5	food	B

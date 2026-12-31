@@ -1,5 +1,6 @@
-// 中暑 | 由 htnl_engine_v2.py 生成 | 共 77 條
+// 中暑 | 由 htnl_engine_v2.py 生成 | 共 78 條
 var DATA_HEATSTROKE = `
+2026-12-28	體溫飆破40度？醫師教熱中暑急救	https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjZ3BoTzQ5cUZwMVRNaFN5eW91cjZpNEZtallPVTlCNTY3dmlKNlpxeURBbFhTVEQzZktYMGRwTUJGRGxfbWpWbDI4NloxUy1tekRKSg?oc=5	中暑	A
 2026-12-23	討論牆 | MLB教士隊5比0完封紅人 主審熱衰竭退場比賽一度中斷	https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wUmFyTERZOWVDbWdJb1NIcGFkdG9OcHFGSkJjZkV3TzVUd2lJbmVrMG10c1JkYVoxZWczNDJmcE5mUzhscDlrTG1vcldmZjkyRFVhc1VOM01ScFUtMzk1NV9jWWQ?oc=5	嚴重熱射病	A
 2026-12-19	討論牆 | 天氣溫高炎熱注意防中暑 西半部午後局部陣雨	https://news.google.com/rss/articles/CBMiY0FVX3lxTE83ak00ZXF1WVphWEZzY1FaQVFzejAteHhjRTltT2s2clZyWW9Zc25CX0FqODloM1ZIczVjMFVudGZHSzczcjEzRlNqMXJCOTlaV210aXNvWXUyd3VGZlhNbXhhMA?oc=5	中暑	B
 2026-12-18	討論牆 | 美籍女遊客阿塱壹古道疑似熱衰竭 海巡消防接力救援脫困	https://news.google.com/rss/articles/CBMiZEFVX3lxTE90Um9OY0cxUW93RUtrWWotSDVkc1p0SzBXNmhTRml6Q3lxQnE4am1rVWp6dEQ5VFQ1MENRZDFrM3IxdUtSd3ptM3I5enp4cU9uTTY5VTIxWmdkU2VCUDdxQm9HcmM?oc=5	嚴重熱射病	A
