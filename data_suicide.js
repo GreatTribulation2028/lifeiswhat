@@ -1,5 +1,7 @@
-// 自殺 | 由 htnl_engine_v2.py 生成 | 共 5102 條
+// 自殺 | 由 htnl_engine_v2.py 生成 | 共 5104 條
 var DATA_SUICIDE = `
+2026-12-31	快訊／高雄校園驚傳墜樓意外！10歲男童2樓摔落...昏迷搶救中	https://www.ettoday.net/news/20261231/3297539.htm	跳樓墮樓	B
+2026-12-29	馬鞍山男子墮樓 昏迷送院搶救不治	http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35b5221c774bb79a8c78d3b005f003&url=https%3a%2f%2fhk.on.cc%2fhk%2fbkn%2fcnt%2fnews%2f20261230%2fbkn-20261230091952562-1230_00822_001.html&c=18048954204297426535&mkt=zh-hk	跳樓墮樓	B
 2026-12-29	女中尉營區「全副武裝」墜樓亡 霸凌音檔曝光	https://www.ettoday.net/news/20261229/3296212.htm	跳樓墮樓	A
 2026-12-29	女中尉墜樓亡「部隊3舉動」起疑 母見遺體崩潰哭	https://www.ettoday.net/news/20261229/3296213.htm	跳樓墮樓	B
 2026-12-28	快訊／台中驚傳墜樓！31歲女撞陽台雨遮鐵架...頭部重創亡	https://www.ettoday.net/news/20261228/3295885.htm	跳樓墮樓	B

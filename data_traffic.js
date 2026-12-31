@@ -1,6 +1,20 @@
-// 交通 | 由 htnl_engine_v2.py 生成 | 共 3430 條
+// 交通 | 由 htnl_engine_v2.py 生成 | 共 3444 條
 var DATA_TRAFFIC = `
+2026-12-31	桑托斯門將翻船一家4口罹難 內馬爾借私人直升機搜救仍傳噩耗	https://sports.ettoday.net/news/3297494	traffic	B
+2026-12-30	高屏大橋機車道6車連環撞！ 追撞牽單車翁 騎士意識不清	https://news.ltn.com.tw/news/society/breakingnews/5688395	traffic	A
+2026-12-30	馬鞍山私家車失控撼交通燈 48歲男司機涉酒駕被捕	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261230/s00001/1798596810485/%e9%a6%ac%e9%9e%8d%e5%b1%b1%e7%a7%81%e5%ae%b6%e8%bb%8a%e5%a4%b1%e6%8e%a7%e6%92%bc%e4%ba%a4%e9%80%9a%e7%87%88-48%e6%ad%b2%e7%94%b7%e5%8f%b8%e6%a9%9f%e6%b6%89%e9%85%92%e9%a7%95%e8%a2%ab%e6%8d%95	traffic	A
+2026-12-30	觀塘兩小巴交匯處首尾相撞 兩途人受傷送院	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261230/s00001/1798630901548/%e8%a7%80%e5%a1%98%e5%85%a9%e5%b0%8f%e5%b7%b4%e4%ba%a4%e5%8c%af%e8%99%95%e9%a6%96%e5%b0%be%e7%9b%b8%e6%92%9e-%e5%85%a9%e9%80%94%e4%ba%ba%e5%8f%97%e5%82%b7%e9%80%81%e9%99%a2	traffic	A
+2026-12-30	衝燈撞鐵騎一死一傷 司機認危駕囚20月	https://news.mingpao.com/pns/%e6%b8%af%e8%81%9e/article/20261231/s00002/1798652286956/%e8%a1%9d%e7%87%88%e6%92%9e%e9%90%b5%e9%a8%8e%e4%b8%80%e6%ad%bb%e4%b8%80%e5%82%b7-%e5%8f%b8%e6%a9%9f%e8%aa%8d%e5%8d%b1%e9%a7%95%e5%9b%9a20%e6%9c%88	traffic	A
+2026-12-30	快訊／鶯歌砂石車右切擦撞機車 女騎士摔倒遭輾搶救不治	https://www.ettoday.net/news/20261230/3297115.htm	traffic	A
+2026-12-30	快訊／內湖巷弄內貨車碰撞！男子遭捲車底輾斷腿 傷重不治	https://www.ettoday.net/news/20261230/3297268.htm	traffic	A
+2026-12-30	彰化救護車載亡者返家...失控撞違停聯結車！車門瞬間削落釀2傷	https://www.ettoday.net/news/20261230/3297108.htm	traffic	A
+2026-12-30	垃圾車司機倒車撞斃老婦 判囚14個月及停牌5年	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261230/s00001/1798625520521/%e5%9e%83%e5%9c%be%e8%bb%8a%e5%8f%b8%e6%a9%9f%e5%80%92%e8%bb%8a%e6%92%9e%e6%96%83%e8%80%81%e5%a9%a6-%e5%88%a4%e5%9b%9a14%e5%80%8b%e6%9c%88%e5%8f%8a%e5%81%9c%e7%89%8c5%e5%b9%b4	traffic	A
+2026-12-30	台中左轉小貨車與直行機車碰撞 騎士傷重不治	https://www.cna.com.tw/news/asoc/202612300215.aspx	traffic	A
+2026-12-30	南方澳漁港特斯拉暴衝！78歲駕駛撞吞機車 繫船柱救命阻墜海	https://www.ettoday.net/news/20261230/3297177.htm	traffic	A
+2026-12-30	北市內湖死亡車禍 老翁受困車底送醫不治	https://www.cna.com.tw/news/asoc/202612300222.aspx	traffic	A
 2026-12-30	兩架F-16土桑機場滑行相撞 美FAA調查	https://news.ltn.com.tw/news/world/breakingnews/5687476	traffic	A
+2026-12-30	內湖康樂街死亡車禍！遭左轉小貨車撞上 過馬路79歲翁送醫不治	https://news.ltn.com.tw/news/society/breakingnews/5688350	traffic	A
+2026-12-30	七人車司機闖紅燈釀一死一傷車禍 判囚20個月及停牌5年	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261230/s00001/1798619278667/%e4%b8%83%e4%ba%ba%e8%bb%8a%e5%8f%b8%e6%a9%9f%e9%97%96%e7%b4%85%e7%87%88%e9%87%80%e4%b8%80%e6%ad%bb%e4%b8%80%e5%82%b7%e8%bb%8a%e7%a6%8d-%e5%88%a4%e5%9b%9a20%e5%80%8b%e6%9c%88%e5%8f%8a%e5%81%9c%e7%89%8c5%e5%b9%b4	traffic	A
 2026-12-29	高雄保母摀口鼻、壓頭灌食虐2歲女童！媽崩潰：根本想殺我女兒	https://www.ettoday.net/news/20261229/3296797.htm	traffic	A
 2026-12-29	驚險一瞬曝光！屏南工業區曳引車互撞 1車頭「折甘蔗」1車噴飛側翻	https://news.ltn.com.tw/news/society/breakingnews/5687278	traffic	A
 2026-12-29	驚悚瞬間！台中公車猛撞護欄釀22傷 疑「進站未抓準車距」闖禍	https://www.ettoday.net/news/20261229/3296605.htm	traffic	A

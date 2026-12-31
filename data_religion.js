@@ -1,5 +1,7 @@
-// 宗教 | 由 htnl_engine_v2.py 生成 | 共 148 條
+// 宗教 | 由 htnl_engine_v2.py 生成 | 共 150 條
 var DATA_RELIGION = `
+2026-12-30	蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿	https://www.bbc.com/zhongwen/articles/cm7998yzp207o/trad?at_medium=RSS&at_campaign=rss	religion	A
+2026-12-30	34信徒遭斬首！聖戰士血洗莫三比克教堂 屍體滿地慘況曝	https://www.ettoday.net/news/20261230/3297189.htm	religion	A
 2026-12-29	王船還沒送走…宮廟「紫、粉衣陣頭互殘」畫面曝光！神轎被晾一旁	https://tw.news.yahoo.com/%E7%8E%8B%E8%88%B9%E9%82%84%E6%B2%92%E9%80%81%E8%B5%B0-%E5%AE%AE%E5%BB%9F-%E7%B4%AB-%E7%B2%89%E8%A1%A3%E9%99%A3%E9%A0%AD%E4%BA%92%E6%AE%98-%E7%95%AB%E9%9D%A2%E6%9B%9D%E5%85%89-013600546.html	religion	B
 2026-12-28	田山盛國闖濟南教會辱罵民眾、牧師 一審依妨害禮拜等3罪判刑	https://www.cna.com.tw/news/asoc/202612280157.aspx	religion	A
 2026-12-28	田山盛國闖濟南教會罵牧師「撒旦」 3罪判決出爐	https://www.ettoday.net/news/20261228/3295974.htm	religion	A

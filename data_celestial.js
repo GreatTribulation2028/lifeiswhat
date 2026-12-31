@@ -1,5 +1,6 @@
-// 天象 | 由 htnl_engine_v2.py 生成 | 共 189 條
+// 天象 | 由 htnl_engine_v2.py 生成 | 共 190 條
 var DATA_CELESTIAL = `
+2026-12-31	2億多年前星光抵達地球 嘉市天文協會團隊跨海捕獲超新星	https://tw.news.yahoo.com/2%E5%84%84%E5%A4%9A%E5%B9%B4%E5%89%8D%E6%98%9F%E5%85%89%E6%8A%B5%E9%81%94%E5%9C%B0%E7%90%83-%E5%98%89%E5%B8%82%E5%A4%A9%E6%96%87%E5%8D%94%E6%9C%83%E5%9C%98%E9%9A%8A%E8%B7%A8%E6%B5%B7%E6%8D%95%E7%8D%B2%E8%B6%85%E6%96%B0%E6%98%9F-012916130.html	celestial	B
 2026-12-30	SpaceX布局月球通訊網路「Lunarlink」 申請部署605顆衛星	https://www.ettoday.net/news/20261230/3296839.htm	celestial	A
 2026-12-30	2027首場滿月1月登場！狼月亮度增3成 木星、火星也來助陣	https://news.google.com/rss/articles/CBMiYkFVX3lxTE44RVNCNFpsYWJtLWcxM2JaNVA0NEZCOGZuZlhFWVFleGMtc21mMW1PTTdmNEtPZ0c4TGVERll4d1FiUTJmY25iaVFXUXAzajJ6MUJLNE9XT1BscDhqNnAtV2hB?oc=5	celestial	A
 2026-12-27	新店大鵬華城社區 查獲疑似北斗衛星接收器	https://news.ltn.com.tw/news/life/paper/1783835	celestial	A

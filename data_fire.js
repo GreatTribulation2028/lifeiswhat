@@ -1,20 +1,27 @@
-// 火警 | 由 htnl_engine_v2.py 生成 | 共 2733 條
+// 火警 | 由 htnl_engine_v2.py 生成 | 共 2740 條
 var DATA_FIRE = `
+2026-12-30	鼻酸！34歲母跟1歲嬰火警雙亡 家屬奔殯儀館送「點點童衣」	https://www.ettoday.net/news/20261230/3297351.htm	fire	A
 2026-12-30	起火影片曝！我駐美F-16戰機驚傳相撞 機身噴滿泡沫	https://www.ettoday.net/news/20261230/3296876.htm	fire	A
+2026-12-30	葵涌邨單位床上行動電源起火 200人疏散無人傷	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261230/s00001/1798596048053/%e8%91%b5%e6%b6%8c%e9%82%a8%e5%96%ae%e4%bd%8d%e5%ba%8a%e4%b8%8a%e8%a1%8c%e5%8b%95%e9%9b%bb%e6%ba%90%e8%b5%b7%e7%81%ab-200%e4%ba%ba%e7%96%8f%e6%95%a3%e7%84%a1%e4%ba%ba%e5%82%b7	fire	A
 2026-12-30	美亞利桑那2架F-16停機坪相撞起火 黑煙竄天[影]	https://www.cna.com.tw/news/aopl/202612300020.aspx	fire	A
 2026-12-30	美亞利桑那2架F-16停機坪相撞起火 飛行員隸屬單位待查	https://news.ltn.com.tw/news/world/breakingnews/5687465	fire	A
+2026-12-30	快訊／民宅惡火！母與1歲女兒搶救1天傷重不治 客廳起火釀悲劇	https://www.ettoday.net/news/20261230/3297113.htm	fire	A
 2026-12-30	快訊／國1「火燒車」快改道 紫爆回堵8公里	https://www.ettoday.net/news/20261230/3296836.htm	fire	A
+2026-12-30	屯門康景花園一個發脹外置充電器短路起火 無人受傷	https://news.rthk.hk/rthk/ch/component/k2/1883437-20261230.htm	fire	A
+2026-12-30	大肚透天火警母女不治 搶救後仍傷重家屬痛哭	http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35b51f99764fa99a4bb8a5a06c7045&url=https%3a%2f%2fwww.cdns.com.tw%2farticles%2f1513034&c=9277660887244117210&mkt=zh-hk	fire	A
+2026-12-30	土瓜灣炮仗街火警已救熄 一人不適	https://news.rthk.hk/rthk/ch/component/k2/1883431-20261230.htm	fire	A
+2026-12-30	土瓜灣炮仗街有單位起火 消防正灌救 約20人疏散	https://news.rthk.hk/rthk/ch/component/k2/1883429-20261230.htm	fire	A
 2026-12-30	國道彰化路段火燒車！ 南下車流回堵	https://news.ltn.com.tw/news/society/breakingnews/5687497	fire	A
+2026-12-30	台中民宅惡火奪2命 34歲母與1歲女搶救1天均不治	http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35b51f99764fa99a4bb8a5a06c7045&url=https%3a%2f%2fnews.nextapple.com%2flocal%2f20261230%2f8DBD9315F10B2DD4067D4EB328D0ED71&c=6493534503595337529&mkt=zh-hk	fire	A
 2026-12-30	今年截至上月84宗外置充電器火警較去年增42％ 事主猶有餘悸	https://news.rthk.hk/rthk/ch/component/k2/1883339-20261230.htm	fire	A
+2026-12-30	34歲母與1歲嬰火警雙亡！家屬奔殯儀館相驗 親送「點點童衣」惹淚	https://tw.news.yahoo.com/34%E6%AD%B2%E6%AF%8D%E8%88%871%E6%AD%B2%E5%AC%B0%E7%81%AB%E8%AD%A6%E9%9B%99%E4%BA%A1-%E5%AE%B6%E5%B1%AC%E5%A5%94%E6%AE%AF%E5%84%80%E9%A4%A8%E7%9B%B8%E9%A9%97-%E8%A6%AA%E9%80%81-%E9%BB%9E%E9%BB%9E%E7%AB%A5%E8%A1%A3-%E6%83%B9%E6%B7%9A-223500501.html	fire	A
 2026-12-30	2架駐美F-16戰機例行訓練地面滑行碰撞起火! 空軍證實：機體受損人員均安	https://tw.news.yahoo.com/2%E6%9E%B6%E9%A7%90%E7%BE%8Ef-16%E6%88%B0%E6%A9%9F%E4%BE%8B%E8%A1%8C%E8%A8%93%E7%B7%B4%E5%9C%B0%E9%9D%A2%E6%BB%91%E8%A1%8C%E7%A2%B0%E6%92%9E%E8%B5%B7%E7%81%AB-%E7%A9%BA%E8%BB%8D%E8%AD%89%E5%AF%A6-%E6%A9%9F%E9%AB%94%E5%8F%97%E6%90%8D%E4%BA%BA%E5%93%A1%E5%9D%87%E5%AE%89-012145665.html	fire	A
 2026-12-29	純金元寶「燒光光」？他稱消災遇火災 法官不信	https://news.ltn.com.tw/news/society/breakingnews/5686377	fire	A
 2026-12-29	紅色火災危險警告已取消	https://news.rthk.hk/rthk/ch/component/k2/1883303-20261229.htm	fire	A
-2026-12-29	快訊／台中大肚民宅陷火海！38歲母、2歲女兒OHCA受困屋內 雙雙送醫搶救	https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E5%8F%B0%E4%B8%AD%E5%A4%A7%E8%82%9A%E6%B0%91%E5%AE%85%E9%99%B7%E7%81%AB%E6%B5%B7-38%E6%AD%B2%E6%AF%8D-2%E6%AD%B2%E5%A5%B3%E5%85%92ohca%E5%8F%97%E5%9B%B0%E5%B1%8B%E5%85%A7-%E9%9B%99%E9%9B%99%E9%80%81%E9%86%AB%E6%90%B6%E6%95%91-011200154.html	fire	A
 2026-12-29	影/全都在跟死神搏鬥！台中民宅大火「嫩媽、幼女重創命危」	https://tw.news.yahoo.com/%E5%85%A8%E9%83%BD%E5%9C%A8%E8%B7%9F%E6%AD%BB%E7%A5%9E%E6%90%8F%E9%AC%A5-%E5%8F%B0%E4%B8%AD%E6%B0%91%E5%AE%85%E5%A4%A7%E7%81%AB-%E5%AB%A9%E5%AA%BD-%E5%B9%BC%E5%A5%B3%E9%87%8D%E5%89%B5%E5%91%BD%E5%8D%B1-011130953.html	fire	A
 2026-12-29	屯門一艘貨船冒煙起火 消防救熄無人受傷	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261229/s00001/1798513427493/%e5%b1%af%e9%96%80%e4%b8%80%e8%89%98%e8%b2%a8%e8%88%b9%e5%86%92%e7%85%99%e8%b5%b7%e7%81%ab-%e6%b6%88%e9%98%b2%e6%95%91%e7%86%84%e7%84%a1%e4%ba%ba%e5%8f%97%e5%82%b7	fire	A
 2026-12-29	台中火災冒濃煙 38歲媽媽、2歲女兒救出無生命跡象	https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E7%81%AB%E7%81%BD%E5%86%92%E6%BF%83%E7%85%99-38%E6%AD%B2%E5%AA%BD%E5%AA%BD-2%E6%AD%B2%E5%A5%B3%E5%85%92%E6%95%91%E5%87%BA%E7%84%A1%E7%94%9F%E5%91%BD%E8%B7%A1%E8%B1%A1-005627604.html	fire	A
 2026-12-29	台中大肚透天厝清晨火警 兩歲女嬰與母無生命跡象	https://news.ltn.com.tw/news/society/breakingnews/5686452	fire	A
-2026-12-29	台中大肚透天厝惡火！34歲母、2歲女受困一度OHCA…送醫搶救恢復心跳	https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E5%A4%A7%E8%82%9A%E9%80%8F%E5%A4%A9%E5%8E%9D%E6%83%A1%E7%81%AB-34%E6%AD%B2%E6%AF%8D-2%E6%AD%B2%E5%A5%B3%E5%8F%97%E5%9B%B0-%E5%BA%A6ohca-%E9%80%81%E9%86%AB%E6%90%B6%E6%95%91%E6%81%A2%E5%BE%A9%E5%BF%83%E8%B7%B3-014500552.html	fire	A
 2026-12-29	台中大肚區透天住宅起火 2樓救出母女命危送醫	https://news.ltn.com.tw/news/society/breakingnews/5686457	fire	A
 2026-12-29	南投路口驚見「禁止火燒車」標誌！神祕交通標誌矗立17年 真正用途曝	https://tw.news.yahoo.com/%E5%8D%97%E6%8A%95%E8%B7%AF%E5%8F%A3%E9%A9%9A%E8%A6%8B-%E7%A6%81%E6%AD%A2%E7%81%AB%E7%87%92%E8%BB%8A-%E6%A8%99%E8%AA%8C-%E7%A5%9E%E7%A5%95%E4%BA%A4%E9%80%9A%E6%A8%99%E8%AA%8C%E7%9F%97%E7%AB%8B17%E5%B9%B4-%E7%9C%9F%E6%AD%A3%E7%94%A8%E9%80%94%E6%9B%9D-014300591.html	fire	A
 2026-12-28	送葬車突爆炸！墨17歲少女70%燒傷「緊急剖腹產嬰」	https://www.ettoday.net/news/20261228/3295842.htm	fire	A

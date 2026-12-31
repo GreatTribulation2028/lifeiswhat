@@ -1,5 +1,14 @@
-// 離世 | 由 htnl_engine_v2.py 生成 | 共 2250 條
+// 離世 | 由 htnl_engine_v2.py 生成 | 共 2259 條
 var DATA_DEPARTURE = `
+2026-12-31	質疑藥酒虛假宣傳醫生病逝 中國民間掀悼念潮	https://news.ltn.com.tw/news/world/breakingnews/5688650	病逝離世	B
+2026-12-31	診所醫師遭爆勾結葬儀社「盲簽」 2年多開逾3千張死亡證明	https://tw.news.yahoo.com/%E8%A8%BA%E6%89%80%E9%86%AB%E5%B8%AB%E9%81%AD%E7%88%86%E5%8B%BE%E7%B5%90%E8%91%AC%E5%84%80%E7%A4%BE-%E7%9B%B2%E7%B0%BD-2%E5%B9%B4%E5%A4%9A%E9%96%8B%E9%80%BE3%E5%8D%83%E5%BC%B5%E6%AD%BB%E4%BA%A1%E8%AD%89%E6%98%8E-003424819.html	自然離世	A
+2026-12-31	提案「兩蔣遺體火化安葬」連署8天就達標！主管機關須限期回應	https://tw.news.yahoo.com/%E6%8F%90%E6%A1%88-%E5%85%A9%E8%94%A3%E9%81%BA%E9%AB%94%E7%81%AB%E5%8C%96%E5%AE%89%E8%91%AC-%E9%80%A3%E7%BD%B28%E5%A4%A9%E5%B0%B1%E9%81%94%E6%A8%99-%E4%B8%BB%E7%AE%A1%E6%A9%9F%E9%97%9C%E9%A0%88%E9%99%90%E6%9C%9F%E5%9B%9E%E6%87%89-013500551.html		A
+2026-12-31	巴甲山度士門將迪奧真尼斯證實在海上事故中遇難 終年25歲	https://news.rthk.hk/rthk/ch/component/k2/1883456-20261231.htm	自然離世	A
+2026-12-31	「疑未驗屍」濫開死亡證明 資深醫師吳茂仁50萬交保	https://tw.news.yahoo.com/%E7%96%91%E6%9C%AA%E9%A9%97%E5%B1%8D-%E6%BF%AB%E9%96%8B%E6%AD%BB%E4%BA%A1%E8%AD%89%E6%98%8E-%E8%B3%87%E6%B7%B1%E9%86%AB%E5%B8%AB%E5%90%B3%E8%8C%82%E4%BB%8150%E8%90%AC%E4%BA%A4%E4%BF%9D-005521700.html	自然離世	A
+2026-12-31	「兩蔣遺體火化及安葬」 公民提案連署8天達標	https://www.ettoday.net/news/20261231/3297473.htm		A
+2026-12-30	譚秦東去世：鴻茅藥酒舊案再引中國網民悼念與反思	https://www.bbc.com/zhongwen/articles/c6y883zynr5lo/trad?at_medium=RSS&at_campaign=rss	自然離世	B
+2026-12-30	獲准安樂死！罕病男等不到居家照護 預定「25歲生日當天」離世	https://www.ettoday.net/news/20261230/3297249.htm	自然離世	B
+2026-12-30	入伍才9天陸軍新兵陳屍涼亭！第一次放假就出事 家屬悲痛認屍	https://www.ettoday.net/news/20261230/3297092.htm		A
 2026-12-29	泰山逆子弒父！84歲翁遭打到頭部凹陷 搶救12小時不治	http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3463ad83d044829295f1a11a9861b7&url=https%3a%2f%2fnews.ebc.net.tw%2fnews%2fsociety%2f588249&c=2300010298226612725&mkt=zh-hk	自然離世	A
 2026-12-29	新北泰山逆子酒後施暴 84歲老父遭痛毆不治	http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3463ad83d044829295f1a11a9861b7&url=https%3a%2f%2fnews.ltn.com.tw%2fnews%2fNewTaipei%2fbreakingnews%2f5687491&c=4140870793194704030&mkt=zh-hk	自然離世	A
 2026-12-29	快訊／朋友聯繫不上人！找保全開門 驚見車行老闆「陳屍車內」	https://www.ettoday.net/news/20261229/3296659.htm		B
@@ -23,12 +32,12 @@ var DATA_DEPARTURE = `
 2026-12-26	田中魚池驚傳雙屍案 74歲餐廳老闆與女員工同溺身亡	https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zVEhTQ24zVlczZGNnSUlEdEZJdmV6YzFjb2VsY0kwNkxDc3U4QU1iSG1iWkc0WXBONWtMX1lpQW1LelE3S2hOZ0NuLU9xN2VFSlBjbTdEd0djOVo3a3UtcndUQ3BVRlM20gFuQVVfeXFMTXg4RWpVeS1kZUtCUTNHU1d3Ny1PVnpQVkVnVkR1NFl3eWlsVGVJSlRZQUxSYkx0bHRNTGM3QTFaRFQ1ZEhVNzl3S0VPZF8yRG51LS1POHFyU0pVOVd1dTQ3X0xwUUtvYnZpUmNpTWc?oc=5	自然離世	A
 2026-12-26	日本年增38萬人罹癌病逝 肝癌死亡率靠疫苗治療大降	https://news.google.com/rss/articles/CBMi0wJBVV95cUxOc2x3U0ZyRHNhdTUtQkdtSy1NaU1UYUFYZVI0YXpNbmNRWXRCMHFmMll2N2xFeDBfVFItbl9xYnQ5dzByX3VlZjZ2SUZWdWtfbmRTejh5NjJMZWw5VDk5aHlYeWZPb3JGOFhIZWZYNFhrSzJIZjRNR0Y5NlYzMkJVS3VhcmdDZm9fWVU5SElpTkdoQVhDZUpodHY5RTFZUVVxN3UyeWM2aDNOV3gteDNNZ2tZaHdhS2Zod3dxRklkd1ZwRlhLVjNEb0ZUY0FQVTcwdWtQbXBUWjZkb09zOWNXbkVrdUxrYmZxLXM1Q1hidkZveEJVa3VvUzdNZlBiY2JhdzU5b1VZRjg1RFZNUjZLTGkxbGVBaGNxcV9qVnV4bDltT0tWX3VXM3FRaS16Z1Jja3piMlk0N0pwY3JhcURfVm5CdF9jRWctSG5vblllNGtHUWM?oc=5	病逝離世	B
 2026-12-26	控傳產老董半套店染性病！岳父過世不奔喪 正宮離婚分千萬財產	https://www.ettoday.net/news/20261226/3295114.htm	自然離世	B
-2026-12-26	台大醫院男宿悲劇！25歲醫師全身血搶救不治 警介入查死因	https://news.google.com/rss/articles/CBMiT0FVX3lxTE9rYVRXMUNpUWtKMnRmZUlrdG1YUHRmdEdyNWd5RjI3eXRnWHBhRmtQaWk4dS1YNk9rZTRITFlBTmZFeXkwTlp3UndBZXU5c3M?oc=5	自然離世	A
 2026-12-26	台大醫院年輕醫師搶救3天不治！原因待查，院方：全力協助家屬並釐清經過	http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33121eabe54c4bac0a2b6d5169a7e6&url=https%3a%2f%2fwww.gvm.com.tw%2farticle%2f135626&c=13261871880115357938&mkt=zh-hk	自然離世	A
 2026-12-26	台大醫院住院醫師頸部血流不止 搶救3日不治亡	http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b306f1414a244ca946ee96e7eb9f081&url=https%3a%2f%2fhk.on.cc%2fhk%2fbkn%2fcnt%2fnews%2f20261227%2fbkn-20261227040551252-1227_00822_001.html&c=12249307424235543110&mkt=zh-hk	自然離世	A
 2026-12-26	台大醫院25歲住院醫師搶救不治警將相驗釐清死因| 社會萬象| 社會	https://news.google.com/rss/articles/CBMickFVX3lxTFBEaUNHYlM2bUxwWVdmUU1XbURrR3R2b2VIdDdtZm1wLUdHRVpLT24tZ19rdzdsNEFDNkw3b1VJa2l5dHBfeGZjdHhhNnJWZVUzM25iTVEwbzJ0NFZ5UmFWUlNKV1dZVzV2R1FORHF2UWpvQQ?oc=5	自然離世	A
 2026-12-26	台大醫師搶救3天仍不治！檢今相驗釐死因 家屬悲痛現身	https://www.ettoday.net/news/20261226/3295188.htm	自然離世	A
 2026-12-26	倉頡輸入法發明人朱邦復逝世 享年89歲	https://hk.news.yahoo.com/%E5%80%89%E9%A0%A1%E8%BC%B8%E5%85%A5%E6%B3%95%E7%99%BC%E6%98%8E%E4%BA%BA%E6%9C%B1%E9%82%A6%E5%BE%A9%E9%80%9D%E4%B8%96-%E4%BA%AB%E5%B9%B489%E6%AD%B2-085150245.html	自然離世	B
+2026-12-26	住院醫師搶救3天不治 台大醫院「震驚、不捨與哀傷」：積極審慎釐清事件	http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35b51f99764fa99a4bb8a5a06c7045&url=https%3a%2f%2fwww.taisounds.com%2fnews%2fcontent%2f92%2f317462&c=10510009217291761541&mkt=zh-hk	自然離世	A
 2026-12-25	黃大仙七旬翁失蹤8日 於獅子山尋回證實不治	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261225/s00001/1798178769921/%e9%bb%83%e5%a4%a7%e4%bb%99%e4%b8%83%e6%97%ac%e7%bf%81%e5%a4%b1%e8%b9%a48%e6%97%a5-%e6%96%bc%e7%8d%85%e5%ad%90%e5%b1%b1%e5%b0%8b%e5%9b%9e%e8%ad%89%e5%af%a6%e4%b8%8d%e6%b2%bb	自然離世	A
 2026-12-25	輔大副教授呂誌翼太平山拍照墜谷身亡 師生淚悼：生命中一道溫暖的光	https://tw.news.yahoo.com/%E8%BC%94%E5%A4%A7%E5%89%AF%E6%95%99%E6%8E%88%E5%91%82%E8%AA%8C%E7%BF%BC%E5%A4%AA%E5%B9%B3%E5%B1%B1%E6%8B%8D%E7%85%A7%E5%A2%9C%E8%B0%B7%E8%BA%AB%E4%BA%A1-%E5%B8%AB%E7%94%9F%E6%B7%9A%E6%82%BC-%E7%94%9F%E5%91%BD%E4%B8%AD-%E9%81%93%E6%BA%AB%E6%9A%96%E7%9A%84%E5%85%89-011541340.html	自然離世	B
 2026-12-25	湛江15歲少年醫院檢查期間疑突發躁動 跌落牀不治 院方允依規追責	https://news.mingpao.com/ins/%e5%85%a9%e5%b2%b8/article/20261225/s00004/1798188891521/%e6%b9%9b%e6%b1%9f15%e6%ad%b2%e5%b0%91%e5%b9%b4%e9%86%ab%e9%99%a2%e6%aa%a2%e6%9f%a5%e6%9c%9f%e9%96%93%e7%96%91%e7%aa%81%e7%99%bc%e8%ba%81%e5%8b%95-%e8%b7%8c%e8%90%bd%e7%89%80%e4%b8%8d%e6%b2%bb-%e9%99%a2%e6%96%b9%e5%85%81%e4%be%9d%e8%a6%8f%e8%bf%bd%e8%b2%ac	自然離世	B

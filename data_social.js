@@ -1,14 +1,31 @@
-// 治安 | 由 htnl_engine_v2.py 生成 | 共 4298 條
+// 治安 | 由 htnl_engine_v2.py 生成 | 共 4316 條
 var DATA_SOCIAL = `
+2026-12-31	高雄男機車毒駕被逮 妻子被載也連坐開罰	https://news.ltn.com.tw/news/society/breakingnews/5688599	social	A
+2026-12-31	追到高爾夫球場！伊朗官媒發布「暗殺川普」影片 梅蘭妮亞也曾遭威脅	https://news.ltn.com.tw/news/world/breakingnews/5688533	social	A
+2026-12-31	台南貴賓犬疑遭虐待後失蹤！飼主稱送人又改口「已死亡棄屍」 法院裁定3萬交保	https://tw.news.yahoo.com/%E5%8F%B0%E5%8D%97%E8%B2%B4%E8%B3%93%E7%8A%AC%E7%96%91%E9%81%AD%E8%99%90%E5%BE%85%E5%BE%8C%E5%A4%B1%E8%B9%A4-%E9%A3%BC%E4%B8%BB%E7%A8%B1%E9%80%81%E4%BA%BA%E5%8F%88%E6%94%B9%E5%8F%A3-%E5%B7%B2%E6%AD%BB%E4%BA%A1%E6%A3%84%E5%B1%8D-%E6%B3%95%E9%99%A2%E8%A3%81%E5%AE%9A3%E8%90%AC%E4%BA%A4%E4%BF%9D-013100499.html	social	A
+2026-12-30	香港黑工命案 意外曝光公司董事疑涉柬國詐騙園	https://www.cna.com.tw/news/acn/202612300054.aspx	social	A
+2026-12-30	香港港鐵車站發現可疑行李 28歲日籍留學生疑不忿早前被捕犯案	https://news.ltn.com.tw/news/society/breakingnews/5688433	social	A
 2026-12-30	頭份男多處刀傷陳屍社區花圃 警封鎖現場調查	https://news.ltn.com.tw/news/society/breakingnews/5687533	social	A
+2026-12-30	逆子打死老父「大哥現身相驗」！頭凹陷骨折慘死 住院母全知情	https://www.ettoday.net/news/20261230/3297291.htm	social	B
 2026-12-30	警旺角反黑巡18處所 拘一名被通緝女子	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261230/s00001/1798591942221/%e8%ad%a6%e6%97%ba%e8%a7%92%e5%8f%8d%e9%bb%91%e5%b7%a118%e8%99%95%e6%89%80-%e6%8b%98%e4%b8%80%e5%90%8d%e8%a2%ab%e9%80%9a%e7%b7%9d%e5%a5%b3%e5%ad%90	social	A
+2026-12-30	警元朗打擊非法電動可移動工具 拘捕13人	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261230/s00001/1798612279457/%e8%ad%a6%e5%85%83%e6%9c%97%e6%89%93%e6%93%8a%e9%9d%9e%e6%b3%95%e9%9b%bb%e5%8b%95%e5%8f%af%e7%a7%bb%e5%8b%95%e5%b7%a5%e5%85%b7-%e6%8b%98%e6%8d%9513%e4%ba%ba	social	A
 2026-12-30	苗栗驚傳殺人棄屍案 男遭刺頸.斷腳筋身亡	https://tw.news.yahoo.com/%E8%8B%97%E6%A0%97%E9%A9%9A%E5%82%B3%E6%AE%BA%E4%BA%BA%E6%A3%84%E5%B1%8D%E6%A1%88-%E7%94%B7%E9%81%AD%E5%88%BA%E9%A0%B8-%E6%96%B7%E8%85%B3%E7%AD%8B%E8%BA%AB%E4%BA%A1-012105244.html	social	A
 2026-12-30	苗栗頭份驚傳殺人棄屍 20多歲男大生遭刺頸斷腳筋倒社區身亡	https://news.ltn.com.tw/news/society/breakingnews/5687536	social	A
 2026-12-30	苗栗頭份男子陳屍社區花圃 身上多處刀傷 警封鎖現場調查	https://tw.news.yahoo.com/%E8%8B%97%E6%A0%97%E9%A0%AD%E4%BB%BD%E7%94%B7%E5%AD%90%E9%99%B3%E5%B1%8D%E7%A4%BE%E5%8D%80%E8%8A%B1%E5%9C%83-%E8%BA%AB%E4%B8%8A%E5%A4%9A%E8%99%95%E5%88%80%E5%82%B7-%E8%AD%A6%E5%B0%81%E9%8E%96%E7%8F%BE%E5%A0%B4%E8%AA%BF%E6%9F%A5-012615082.html	social	A
 2026-12-30	苗栗殺人棄屍！割頸數刀、腳筋挑斷 21歲男全身血遭丟民宅前	https://tw.news.yahoo.com/%E8%8B%97%E6%A0%97%E6%AE%BA%E4%BA%BA%E6%A3%84%E5%B1%8D-%E5%89%B2%E9%A0%B8%E6%95%B8%E5%88%80-%E8%85%B3%E7%AD%8B%E6%8C%91%E6%96%B7-20%E5%A4%9A%E6%AD%B2%E7%94%B7%E5%85%A8%E8%BA%AB%E8%A1%80%E9%81%AD%E4%B8%9F%E9%A6%AC%E8%B7%AF-005824416.html	social	A
+2026-12-30	細漢達達遭狙殺1／6告別式 家屬悲慟聲明：未涉不法沒跟人結怨	https://www.ettoday.net/news/20261230/3297362.htm	social	A
+2026-12-30	科大生涉預告隨機殺死校內女性 官裁定錄影會面可呈堂 明年5月再訊	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261230/s00001/1798612251125/%e7%a7%91%e5%a4%a7%e7%94%9f%e6%b6%89%e9%a0%90%e5%91%8a%e9%9a%a8%e6%a9%9f%e6%ae%ba%e6%ad%bb%e6%a0%a1%e5%85%a7%e5%a5%b3%e6%80%a7-%e5%ae%98%e8%a3%81%e5%ae%9a%e9%8c%84%e5%bd%b1%e6%9c%83%e9%9d%a2%e5%8f%af%e5%91%88%e5%a0%82-%e6%98%8e%e5%b9%b45%e6%9c%88%e5%86%8d%e8%a8%8a	social	A
 2026-12-30	疑遭仇家刺頸砍斷腳筋！苗栗21歲男倒臥血泊死狀慘 清晨被棄屍民宅旁	https://tw.news.yahoo.com/%E7%96%91%E9%81%AD%E4%BB%87%E5%AE%B6%E5%88%BA%E9%A0%B8%E7%A0%8D%E6%96%B7%E8%85%B3%E7%AD%8B-%E8%8B%97%E6%A0%9720%E6%AD%B2%E7%94%B7%E5%80%92%E8%87%A5%E8%A1%80%E6%B3%8A%E6%AD%BB%E7%8B%80%E6%85%98-%E6%B8%85%E6%99%A8%E8%A2%AB%E6%A3%84%E5%B1%8D%E6%B0%91%E5%AE%85%E6%97%81-011500880.html	social	A
+2026-12-30	疑不滿駕電動單車被捕 日男九龍塘站放詐彈落網	https://news.mingpao.com/pns/%e6%b8%af%e8%81%9e/article/20261231/s00002/1798653828744/%e7%96%91%e4%b8%8d%e6%bb%bf%e9%a7%95%e9%9b%bb%e5%8b%95%e5%96%ae%e8%bb%8a%e8%a2%ab%e6%8d%95-%e6%97%a5%e7%94%b7%e4%b9%9d%e9%be%8d%e5%a1%98%e7%ab%99%e6%94%be%e8%a9%90%e5%bd%88%e8%90%bd%e7%b6%b2	social	A
+2026-12-30	男子不滿分手持刀刺死女友 判無期徒刑定讞	https://www.cna.com.tw/news/asoc/202612300164.aspx	social	A
+2026-12-30	港鐵九龍塘站可疑行李藏兩鋰電池 消息指警方拘捕日籍留學生	https://news.rthk.hk/rthk/ch/component/k2/1883412-20261230.htm	social	A
+2026-12-30	泰山逆子涉打死84歲老父 收押禁見	https://news.ltn.com.tw/news/society/breakingnews/5688424	social	A
 2026-12-30	泰山人倫命案 老翁遭兒子毆傷送醫搶救仍不治	https://news.ltn.com.tw/news/society/breakingnews/5687514	social	A
 2026-12-30	快訊／苗栗頭份驚悚命案！男全身多處刀傷陳屍民宅旁	https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E8%8B%97%E6%A0%97%E9%A0%AD%E4%BB%BD%E9%A9%9A%E6%82%9A%E5%91%BD%E6%A1%88-%E7%94%B7%E5%85%A8%E8%BA%AB%E5%A4%9A%E8%99%95%E5%88%80%E5%82%B7%E9%99%B3%E5%B1%8D%E6%B0%91%E5%AE%85%E6%97%81-010642509.html	social	A
+2026-12-30	引發玉山森林大火！NCC前專委二審加重判刑 2山友改判無罪	https://www.ettoday.net/news/20261230/3297352.htm	social	A
+2026-12-30	川普轟古巴真正原因？傳以色列密報「伊朗運無人機」恐襲海湖莊園	https://www.ettoday.net/news/20261230/3296989.htm	social	B
+2026-12-30	元朗村屋檢值200萬元毒品及製毒工具 警拘5人	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261230/s00001/1798613948989/%e5%85%83%e6%9c%97%e6%9d%91%e5%b1%8b%e6%aa%a2%e5%80%bc200%e8%90%ac%e5%85%83%e6%af%92%e5%93%81%e5%8f%8a%e8%a3%bd%e6%af%92%e5%b7%a5%e5%85%b7-%e8%ad%a6%e6%8b%985%e4%ba%ba	social	A
+2026-12-30	「代辦外勞簽證」騙17人共60萬 「中介」4人被捕	https://news.mingpao.com/pns/%e6%b8%af%e8%81%9e/article/20261231/s00002/1798652285785/%e3%80%8c%e4%bb%a3%e8%be%a6%e5%a4%96%e5%8b%9e%e7%b0%bd%e8%ad%89%e3%80%8d%e9%a8%9917%e4%ba%ba%e5%85%b160%e8%90%ac-%e3%80%8c%e4%b8%ad%e4%bb%8b%e3%80%8d4%e4%ba%ba%e8%a2%ab%e6%8d%95	social	A
 2026-12-29	飛鵝山斜坡倒塌事故 警方拘17人包括一人涉誤殺另通緝兩人	https://news.rthk.hk/rthk/ch/component/k2/1883272-20261229.htm	social	A
 2026-12-29	被指損毀跑馬地墳墓後⽅⼟地 八旬翁獲撤控	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261229/s00001/1798539124192/%e8%a2%ab%e6%8c%87%e6%90%8d%e6%af%80%e8%b7%91%e9%a6%ac%e5%9c%b0%e5%a2%b3%e5%a2%93%e5%be%8c-%e5%9c%b0-%e5%85%ab%e6%97%ac%e7%bf%81%e7%8d%b2%e6%92%a4%e6%8e%a7	social	A
 2026-12-29	菲律賓破獲AI深偽詐騙據點 逮6名台籍嫌犯	https://www.cna.com.tw/news/asoc/202612290173.aspx	social	A
@@ -20,6 +37,7 @@ var DATA_SOCIAL = `
 2026-12-29	德國4樓公寓突爆炸倒塌 至少2死6被埋失蹤	https://www.ettoday.net/news/20261229/3296790.htm	social	A
 2026-12-29	屋宇署：芙蓉泌村斜坡屬違例工程 暫認為事故涉人為倒塌	https://news.rthk.hk/rthk/ch/component/k2/1883281-20261229.htm	social	A
 2026-12-29	夫婦於海港城室內遊樂場盜鑽石手鏈 同日被捕	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261229/s00001/1798515375309/%e5%a4%ab%e5%a9%a6%e6%96%bc%e6%b5%b7%e6%b8%af%e5%9f%8e%e5%ae%a4%e5%85%a7%e9%81%8a%e6%a8%82%e5%a0%b4%e7%9b%9c%e9%91%bd%e7%9f%b3%e6%89%8b%e9%8f%88-%e5%90%8c%e6%97%a5%e8%a2%ab%e6%8d%95	social	A
+2026-12-29	台灣新北發生倫理案 84歲老父遭兒子毆打重傷不治	http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35b51f99764fa99a4bb8a5a06c7045&url=https%3a%2f%2fwww.hkcna.hk%2fhk%2fcontent%2fs6b33b099e4b0a99eedc7241e.html&c=1504881025363798281&mkt=zh-hk	social	A
 2026-12-29	只為了手機！美16歲少女聖誕節「持刀刺死父親」 母妹也被砍傷	https://www.ettoday.net/news/20261229/3296522.htm	social	A
 2026-12-29	16歲少女聖誕夜持刀弒父！母親、12歲妹妹也遭砍 只因手機使用問題 | 國際 | CTWANT	https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJQnFtQmszUml2MGtDQVY2VS1aVXV0V3ltS0docE5SN1J3Rm13eUJtMFQ2Si1KMkYya0FNNE9JRkE1U0ZsMzlfdXY3YXRqUknSAVRBVV95cUxQc2x0dXZva0YxTHFVTFFyU3QweEE5YnRKVEN1dVdvbmlCRVJnRHdRdGNVRS1VY1QyZ3cwR2pSemtGemkyR2FBaUcyczlfaFF1cDlvNEM?oc=5	social	A
 2026-12-28	飛鵝山道護土牆塌泥石 內地男黑工被壓埋慘死 居民急疏散	https://hk.news.yahoo.com/%E9%A3%9B%E9%B5%9D%E5%B1%B1%E9%81%93%E8%AD%B7%E5%9C%9F%E7%89%86%E5%A1%8C%E6%B3%A5%E7%9F%B3-%E5%85%A7%E5%9C%B0%E7%94%B7%E9%BB%91%E5%B7%A5%E8%A2%AB%E5%A3%93%E5%9F%8B%E6%85%98%E6%AD%BB-%E5%B1%85%E6%B0%91%E6%80%A5%E7%96%8F%E6%95%A3-131158203.html	social	A

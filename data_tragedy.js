@@ -1,5 +1,6 @@
-// 遇溺 | 由 htnl_engine_v2.py 生成 | 共 929 條
+// 遇溺 | 由 htnl_engine_v2.py 生成 | 共 930 條
 var DATA_TRAGEDY = `
+2026-12-30	新北泰山人倫悲劇！兒子毆打8旬父「母勸架也骨折」，送醫搶救…凌晨宣告不治	http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35b51f99764fa99a4bb8a5a06c7045&url=https%3a%2f%2fwww.storm.mg%2flifestyle%2f11195845&c=8560798977292506212&mkt=zh-hk	tragedy	B
 2026-12-30	快訊／泰山家暴悲劇！逆子酒後痛毆84歲老父 傷重送醫不治身亡	https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E6%B3%B0%E5%B1%B1%E5%AE%B6%E6%9A%B4%E6%82%B2%E5%8A%87-%E9%80%86%E5%AD%90%E9%85%92%E5%BE%8C%E7%97%9B%E6%AF%8684%E6%AD%B2%E8%80%81%E7%88%B6-%E5%82%B7%E9%87%8D%E9%80%81%E9%86%AB%E4%B8%8D%E6%B2%BB%E8%BA%AB%E4%BA%A1-010500336.html	tragedy	A
 2026-12-30	台中女墜橋溺斃！家屬控護欄僅90公分求國賠409萬 法院判決理由曝光	https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E5%A5%B3%E5%A2%9C%E6%A9%8B%E6%BA%BA%E6%96%83-%E5%AE%B6%E5%B1%AC%E6%8E%A7%E8%AD%B7%E6%AC%84%E5%83%8590%E5%85%AC%E5%88%86%E6%B1%82%E5%9C%8B%E8%B3%A0409%E8%90%AC-%E6%B3%95%E9%99%A2%E5%88%A4%E6%B1%BA%E7%90%86%E7%94%B1%E6%9B%9D%E5%85%89-014500284.html	tragedy	A
 2026-12-29	泰山人倫悲劇！47歲醉男狂毆父親命危 母勸架也遭推倒骨折	https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBOEhia01IWi12bDZkY1E2RFo0a0hadkJGeXlGaER2Qk5BSDJ0TkREd2d4aGRzS2MtT0hoVjNFeGlZNzVxREJwUWNDVVJlczZZZVZCTmhB?oc=5	tragedy	B

@@ -1,6 +1,9 @@
-// 昏迷 | 由 htnl_engine_v2.py 生成 | 共 1288 條
+// 昏迷 | 由 htnl_engine_v2.py 生成 | 共 1291 條
 var DATA_COMA = `
+2026-12-31	全台419人「非創傷命危」 3原因導致跨年急診潮	https://www.ettoday.net/news/20261231/3297476.htm	急症昏迷	A
 2026-12-30	透天厝失火 母與2歲娃熟睡命危	https://news.ltn.com.tw/news/society/paper/1784151	急症昏迷	A
+2026-12-30	小西灣女子海中載浮載沉 救回岸上昏迷送院	http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35b5221c774bb79a8c78d3b005f003&url=https%3a%2f%2fhk.on.cc%2fhk%2fbkn%2fcnt%2fnews%2f20261231%2fbkn-20261231074311566-1231_00822_001.html&c=15079140969417280112&mkt=zh-hk	昏迷送院	B
+2026-12-30	6歲男童染甲流併發腦病變 情况危殆	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261230/s00001/1798625717194/6%e6%ad%b2%e7%94%b7%e7%ab%a5%e6%9f%93%e7%94%b2%e6%b5%81%e4%bd%b5%e7%99%bc%e8%85%a6%e7%97%85%e8%ae%8a-%e6%83%85%e5%86%b5%e5%8d%b1%e6%ae%86	急症昏迷	B
 2026-12-29	西區卑路乍街再輝大廈 外傭單位內突暈倒 送院時昏迷	http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3463b1ae544f82985d7911a8157744&url=https%3a%2f%2fwww.hk01.com%2f%25E7%25AA%2581%25E7%2599%25BC%2f60426975%2f%25E8%25A5%25BF%25E5%258D%2580%25E5%258D%2591%25E8%25B7%25AF%25E4%25B9%258D%25E8%25A1%2597%25E5%2586%258D%25E8%25BC%259D%25E5%25A4%25A7%25E5%25BB%2588-%25E5%25A4%2596%25E5%2582%25AD%25E5%2596%25AE%25E4%25BD%258D%25E5%2585%25A7%25E7%25AA%2581%25E6%259A%2588%25E5%2580%2592-%25E9%2580%2581%25E9%2599%25A2%25E6%2599%2582%25E6%2598%258F%25E8%25BF%25B7&c=17754995253961176451&mkt=zh-hk	昏迷送院	B
 2026-12-29	快訊／亂拳揍父害命危…母急勸架反被推斷手！47歲逆子落網	https://www.ettoday.net/news/20261229/3296663.htm	急症昏迷	A
 2026-12-28	撼違例掉頭私家車 鐵騎士遭拋飛昏迷	https://news.mingpao.com/pns/%e6%b8%af%e8%81%9e/article/20261229/s00002/1798480748525/%e6%92%bc%e9%81%95%e4%be%8b%e6%8e%89%e9%a0%ad%e7%a7%81%e5%ae%b6%e8%bb%8a-%e9%90%b5%e9%a8%8e%e5%a3%ab%e9%81%ad%e6%8b%8b%e9%a3%9b%e6%98%8f%e8%bf%b7	昏迷送院	A
