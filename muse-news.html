@@ -1,121 +1,96 @@
-<!DOCTYPE html>
-<html lang="zh-Hant">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1.0">
-<meta name="theme-color" content="#060a12">
-<title>MUSE要聞｜每日要聞記錄</title>
-<meta name="description" content="MUSE要聞：每日報thread要聞存檔，暗色浮光點版，按日期累計更新。">
-<style>
-:root{--bg:#060a12;--bg2:#0a1020;--card:rgba(13,20,38,.92);--line:rgba(212,169,83,.28);--gold:#d4a953;--gold2:#f0d9a0;--cyan:#3fb6e8;--rose:#ff8fa3;--text:#c9d4e6;--dim:#8fa0b8;--ink:#0b1220}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:radial-gradient(1100px 600px at 80% -10%,#16233f 0,var(--bg) 55%),var(--bg);color:var(--text);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;font-size:18px;line-height:1.85;min-height:100vh;overflow-x:hidden}
-#lights{position:fixed;inset:0;z-index:0;pointer-events:none}
-.wrap{position:relative;z-index:1;max-width:1080px;margin:0 auto;padding:28px 18px 70px}
-.top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:26px}
-.nav{display:flex;flex-wrap:wrap;gap:10px}
-.btn{display:inline-block;color:var(--cyan);border:1px solid rgba(63,182,232,.5);border-radius:999px;padding:7px 16px;text-decoration:none;font-size:15px;background:rgba(10,16,32,.75)}
-.btn.gold{color:var(--gold2);border-color:var(--line)}
-.btn:hover{background:rgba(63,182,232,.14)}
-h1{font-size:clamp(38px,7vw,64px);letter-spacing:.08em;color:var(--gold2);line-height:1.2;text-shadow:0 0 26px rgba(212,169,83,.35)}
-.sub{color:var(--dim);margin:10px 0 4px;font-size:17px}
-.meta{color:var(--gold);font-size:15px;letter-spacing:.06em}
-.tools{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 8px}
-input[type=search]{flex:1 1 260px;background:var(--ink);color:var(--text);border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:17px;outline:none}
-input[type=search]::placeholder{color:#66788f}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
-.chip{cursor:pointer;background:rgba(10,16,32,.8);color:var(--dim);border:1px solid rgba(143,160,184,.35);border-radius:999px;padding:5px 14px;font-size:15px}
-.chip.on{color:var(--gold2);border-color:var(--gold)}
-.day{margin-top:38px}
-.day h2{color:var(--gold2);font-size:28px;letter-spacing:.05em;border-bottom:1px solid var(--line);padding-bottom:8px}
-.day .count{color:var(--dim);font-size:15px;margin:6px 0 16px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid rgba(143,160,184,.18);border-radius:16px;padding:18px 18px 14px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
-.card h3{color:var(--gold2);font-size:19px;line-height:1.5;margin-bottom:10px}
-.card .id{color:var(--cyan);font-size:13px;letter-spacing:.08em;margin-bottom:6px}
-.card p{white-space:pre-line;margin-bottom:12px;color:var(--text)}
-.src{display:inline-block;color:var(--cyan);text-decoration:none;border:1px solid rgba(63,182,232,.45);border-radius:999px;padding:3px 13px;font-size:14px}
-.src:hover{background:rgba(63,182,232,.14)}
-.empty,.err{color:var(--rose);border:1px solid rgba(255,143,163,.4);border-radius:14px;padding:18px;margin-top:24px;background:rgba(20,12,22,.7)}
-footer{margin-top:52px;color:var(--dim);font-size:14px;border-top:1px solid rgba(143,160,184,.2);padding-top:16px}
-@media(max-width:640px){body{font-size:17px}.grid{grid-template-columns:1fr}}
-</style>
-</head>
-<body>
-<canvas id="lights" aria-hidden="true"></canvas>
-<div class="wrap">
-  <div class="top">
-    <div class="nav">
-      <a class="btn" href="index.html">← 返回首頁</a>
-      <a class="btn" href="tg.html">📡 TG 死亡記錄</a>
-    </div>
-    <div class="meta" id="updated">載入中…</div>
-  </div>
-  <h1>MUSE要聞</h1>
-  <p class="sub">每日要聞，逐格記錄。事實、演變、影響，一頁睇晒。</p>
-  <p class="meta">報thread 自動更新 · 按日期累計 · 新一日加喺最前</p>
-  <div class="tools">
-    <input type="search" id="q" placeholder="搜尋要聞關鍵字…" aria-label="搜尋要聞">
-  </div>
-  <div class="chips" id="chips"></div>
-  <main id="main"><p class="sub">載入要聞中…</p></main>
-  <footer>資料來源：每日報thread存檔，經 muse-news-update.py 自動產生 muse-news-data.json，本頁即時讀取顯示。每格來源連結見格內「來源」。</footer>
-</div>
-<script>
-(function(){
-"use strict";
-var c=document.getElementById("lights"),x=c.getContext("2d"),W,H,pts=[];
-var cols=["212,169,83","63,182,232","255,143,163","240,217,160"];
-var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-function size(){W=c.width=innerWidth;H=c.height=innerHeight;
-  var n=Math.min(130,Math.floor(W*H/14000));pts=[];
-  for(var i=0;i<n;i++)pts.push({x:Math.random()*W,y:Math.random()*H,r:.8+Math.random()*2.2,s:.12+Math.random()*.45,ph:Math.random()*6.28,col:cols[i%cols.length]});}
-function draw(t){x.clearRect(0,0,W,H);
-  for(var i=0;i<pts.length;i++){var p=pts[i];
-    if(!reduce){p.y-=p.s;p.x+=Math.sin(t/1600+p.ph)*.18;if(p.y<-6){p.y=H+6;p.x=Math.random()*W;}}
-    var a=.25+.55*Math.abs(Math.sin(t/900+p.ph));
-    x.beginPath();x.arc(p.x,p.y,p.r,0,6.29);
-    x.fillStyle="rgba("+p.col+","+a.toFixed(3)+")";
-    x.shadowColor="rgba("+p.col+",.9)";x.shadowBlur=12;x.fill();x.shadowBlur=0;}
-  if(!reduce)requestAnimationFrame(draw);}
-size();addEventListener("resize",function(){size();if(reduce)draw(0);});requestAnimationFrame(draw);
-
-function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(m){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m];});}
-var DATA=null,curDate="all";
-function render(){
-  var q=(document.getElementById("q").value||"").trim().toLowerCase(),html="",shown=0;
-  (DATA.days||[]).forEach(function(day){
-    if(curDate!=="all"&&day.date!==curDate)return;
-    var cells=(day.cells||[]).filter(function(cell){
-      return !q||(cell.id+" "+cell.title+" "+cell.body).toLowerCase().indexOf(q)>-1;});
-    if(!cells.length)return;
-    shown+=cells.length;
-    html+='<section class="day"><h2>'+esc(day.date_label||day.date)+'</h2><div class="count">共 '+cells.length+' 格</div><div class="grid">';
-    cells.forEach(function(cell){
-      html+='<article class="card"><div class="id">'+esc(cell.id)+'</div><h3>'+esc(cell.title)+'</h3><p>'+esc(cell.body)+'</p>';
-      if(cell.url&&/^https?:\/\//.test(cell.url))html+='<a class="src" href="'+esc(cell.url)+'" target="_blank" rel="noopener">來源 ↗</a>';
-      html+='</article>';});
-    html+='</div></section>';});
-  document.getElementById("main").innerHTML=html||'<div class="empty">冇符合嘅要聞。</div>';
-}
-fetch("muse-news-data.json?v="+Date.now(),{cache:"no-store"}).then(function(r){
-  if(!r.ok)throw new Error("HTTP "+r.status);return r.json();
-}).then(function(d){
-  DATA=d;
-  document.getElementById("updated").textContent="更新："+(d.updated_at||"—");
-  var chips='<button class="chip on" data-d="all">全部日期</button>';
-  (d.days||[]).forEach(function(day){chips+='<button class="chip" data-d="'+esc(day.date)+'">'+esc(day.date_label||day.date)+'</button>';});
-  var box=document.getElementById("chips");box.innerHTML=chips;
-  box.addEventListener("click",function(e){var b=e.target.closest(".chip");if(!b)return;
-    curDate=b.getAttribute("data-d");
-    box.querySelectorAll(".chip").forEach(function(n){n.classList.toggle("on",n===b);});render();});
-  document.getElementById("q").addEventListener("input",render);
-  render();
-}).catch(function(e){
-  document.getElementById("main").innerHTML='<div class="err">要聞資料載入失敗（'+esc(e.message)+'）。請稍後再試。</div>';
-});
-})();
-</script>
-</body>
-</html>
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MUSE要聞</title>
+<style>body{background:#0b0e14;color:#e8e8e8;font-family:system-ui,sans-serif;max-width:860px;margin:auto;padding:20px;line-height:1.7}h1{color:#ff7a3c}article{background:#151a24;border:1px solid #2a3348;border-radius:12px;padding:16px;margin:14px 0}a{color:#6ec3ff;word-break:break-all}nav a{margin-right:12px}</style><style>body{background:radial-gradient(ellipse at top,#1a1033,#050510 60%);}body::before{content:"";position:fixed;inset:0;background:repeating-linear-gradient(0deg,transparent,transparent 2px,rgba(255,180,0,.03) 3px);pointer-events:none;animation:scan 8s linear infinite;}@keyframes scan{to{transform:translateY(100px)}}h1{text-shadow:0 0 18px #f90;}</style></head>
+<body><h1>MUSE要聞</h1><nav><a href="index.html">← 災情報告分類</a><a href="#2026-12-31">2026-12-31</a></nav>
+<p>一次一頁，日期時間累計。最新在前。</p>
+<section id="2027-01-01"><h2>2027-01-01 07:48（星期五）・44格・新list演變版</h2>
+<article><h3>TH-20270101-01｜🌦️天氣🌦️</h3><p><br>冷鋒除夕夜至元旦早上過境。<br>今日市區16至21度，大致多雲。<br>初時一兩陣微雨，日間乾燥。<br><br>明日14至19度。<br>周日13至17度，早上相當清涼。<br>下周四市區最低11度，新界多區穿10度。<br><br>天氣一冷，長者同露宿者最先受壓。<br>流感同心血管病亦易跟住升。<br><br><a href="https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60427251">https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60427251</a></p></article>
+<article><h3>TH-20270101-02｜⚔️戰爭⚔️</h3><p><br>俄烏48小時新年停火生效。<br>俄方指烏方違反420次。<br>包括257次無人機攻擊。<br><br>雙方除夕再各換350名戰俘。<br>本周合共交換1,400人。<br>停火至1月2日，長久停火未有進展。<br><br>停火若破，能源同糧食價格先受壓。<br>平民安全仍未有保障。<br><br><a href="https://www.metroradio.com.hk/news/details.aspx?NewsId=20261231191836">https://www.metroradio.com.hk/news/details.aspx?NewsId=20261231191836</a></p></article>
+<article><h3>TH-20270101-03｜🌍天災🌍</h3><p><br>印尼東爪哇外海除夕6.0級地震。<br>震源深67公里，建築受損。<br>巴里、龍目、日惹有震感。<br><br>當地災害部門稱未有傷亡報告。<br>未有海嘯警告。<br><br>餘震未停，損壞建築仍有倒塌風險。<br>沿岸地區要繼續留意官方警告。<br><br><a href="https://www.thehindu.com/news/international/article71875295.ece">https://www.thehindu.com/news/international/article71875295.ece</a></p></article>
+<article><h3>TH-20270101-04｜🦠瘟疫🦠</h3><p><br>剛果民主共和國伊波拉疫情擴大。<br>確診逾14,000宗，死亡7,184人。<br>波及8省，前線醫護297人感染。<br><br>12月28日單日新增55宗、43死。<br>Bundibugyo型至今未有核准疫苗。<br><br>醫護感染，治療人手會越嚟越少。<br>疫情擴省，封鎖同物資壓力會加大。<br><br><a href="https://healthobserverbd.com/en/news/world-health-news-2026-12-31">https://healthobserverbd.com/en/news/world-health-news-2026-12-31</a></p></article>
+<article><h3>TH-20270101-05｜💊醫藥💊</h3><p><br>美國回收5批70%乙醇產品。<br>產品可能含有甲醇。<br>大量接觸可致失明、昏迷、死亡。<br><br>香港衞生署12月31日公布消息。<br>涉事產品在香港未有註冊。<br><br>假酒精入市，飲用者未必即時知中毒。<br>視力受損，往往已經太遲。<br><br><a href="https://drugoffice.gov.hk/eps/news/showNews/Alcohol/consumer/2026-12-31/en/59252.html">https://drugoffice.gov.hk/eps/news/showNews/Alcohol/consumer/2026-12-31/en/59252.html</a></p></article>
+<article><h3>TH-20270101-06｜💉疫苗針劑💉</h3><p><br>香港已入冬季流感季節。<br>12月20至26日陽性比率11.38%。<br>前一周為9.18%。<br><br>公立醫院入院率每萬人0.62宗。<br>兒童嚴重個案34宗、5死。<br>衞生署呼籲高危人士接種。<br><br>陽性率升，醫院床位壓力會跟住升。<br>長者同兒童要最先留意病徵。<br><br><a href="https://www.info.gov.hk/gia/general/202612/31/P2026123100308.htm">https://www.info.gov.hk/gia/general/202612/31/P2026123100308.htm</a></p></article>
+<article><h3>TH-20270101-07｜🩹疫苗貼片🩹</h3><p><br>HD-MAP流感貼片一期試驗。<br>12月7日論文，150名成人參加。<br><br>第22日抗體為肌肉注射1.2至3倍。<br>研究支持繼續開發，未批准使用。<br>針劑＞貼片＞晶片。<br><br>貼片若批，接種會由針筒走向貼身。<br>下一步，身體同藥物距離再近一步。<br><br><a href="https://www.mdpi.com/2076-393X/14/12/1061">https://www.mdpi.com/2076-393X/14/12/1061</a></p></article>
+<article><h3>TH-20270101-08｜😷新冠😷</h3><p><br>新冠變種PJ.2.1繼續擴散。<br>美國CDC數據：45州感染上升。<br>未有州份錄得下降。<br><br>該變種約佔美國測序個案42%。<br>世衞列作監視下變種。<br>未有證據顯示病情較嚴重。<br><br>感染面擴大，醫療系統負擔會加重。<br>變種越傳，出現新變種機會越高。<br><br><a href="https://www.healthandme.com/health-news/article-156742324">https://www.healthandme.com/health-news/article-156742324</a></p></article>
+<article><h3>TH-20270101-09｜🌐各大型疫情🌐</h3><p><br>台灣M痘今年至12月30日99宗。<br>本土85宗，境外移入14宗。<br>較2025年同期64宗增近五成。<br><br>Ib型累計75宗，佔近九成。<br>已成社區主要流行株。<br><br>本土佔多，代表社區傳播已企穩。<br>高風險群組要更早檢測同治療。<br><br><a href="https://www.cdc.gov.tw/Bulletin/Detail/6oHyKT7fK62tPdFdou8aBw?typeid=48">https://www.cdc.gov.tw/Bulletin/Detail/6oHyKT7fK62tPdFdou8aBw?typeid=48</a></p></article>
+<article><h3>TH-20270101-10HK｜💻駭客活動💻</h3><p>💻 Cyberattack💻網絡攻擊A💻本土HK<br><br>港安醫院兩分院系統遭未授權存取。<br>司徒拔道涉646,600人。<br>荃灣涉965,000人，合共約161萬。<br><br>病人個人資料及醫療紀錄外洩。<br>醫衞局暫停其全部機構連接醫健通。<br>事件12月31日晚公布。<br><br>醫療資料外洩，詐騙可扮醫院打嚟。<br>病人私隱一出，收唔返。<br><br><a href="https://www.info.gov.hk/gia/general/202612/31/P2026123100761.htm">https://www.info.gov.hk/gia/general/202612/31/P2026123100761.htm</a></p></article>
+<article><h3>TH-20270101-10A｜💻駭客活動💻</h3><p>💻 Cyberattack💻網絡攻擊A💻本土<br><br>台灣MyData平台資料外洩。<br>458,986戶戶籍資料可能被讀取。<br>駭客疑用AI繞過身分驗證。<br><br>經戶籍資料庫API取得資料。<br>當局將寄紙本通知受影響住戶。<br><br>戶籍資料外洩，冒充身份更易。<br>AI繞驗證，紙本防線亦受考驗。<br><br><a href="https://www.cna.com.tw/news/aipl/202612310160.aspx">https://www.cna.com.tw/news/aipl/202612310160.aspx</a></p></article>
+<article><h3>TH-20270101-10B｜💻駭客活動💻</h3><p>💻 Cyberattack💻網絡攻擊B💻全球<br><br>12月31日全球多宗網絡攻擊。<br>Zoho兩名員工帳戶被攻陷。<br>客戶紀錄被複製。<br><br>法國SYNLAB近400間化驗所受襲。<br>健康、地址、銀行資料被盜。<br><br>員工帳戶一破，客戶資料成批外流。<br>化驗同銀行資料結合，詐騙更逼真。<br><br><a href="https://blog.dansec.red/posts/2026-12-31-cybersecurity-news/">https://blog.dansec.red/posts/2026-12-31-cybersecurity-news/</a></p></article>
+<article><h3>TH-20270101-10C｜💻駭客活動💻</h3><p>💻 Cyberattack💻網絡攻擊C💻最大件事<br><br>12月最大宗按紀錄量計DoorDash。<br>外洩數據含2.739億個電郵地址。<br>公司未確認該數字。<br><br>12月30日另有兩宗醫療外洩。<br>Baylor約877萬人，Oscar約810萬人。<br><br>電郵成億外洩，釣魚攻擊會大增。<br>醫療資料被盜，勒索同冒充跟住嚟。<br><br><a href="https://www.pryv.ai/guides/data-breaches-december-2026-list-us">https://www.pryv.ai/guides/data-breaches-december-2026-list-us</a></p></article>
+<article><h3>TH-20270101-11｜🌾糧水能源⛽</h3><p><br>美國戰略石油儲備跌至2.557億桶。<br>為1982年有周度紀錄以來最低。<br>一周減少370萬桶。<br><br>12月31日早上布蘭特油86.58美元。<br>WTI原油78.49美元。<br><br>儲備越薄，油價越易被戰爭推爆。<br>一爆，運輸、食物、電費一齊貴。<br><br><a href="https://gulfnews.com/business/energy/1.500801143">https://gulfnews.com/business/energy/1.500801143</a></p></article>
+<article><h3>TH-20270101-12｜🕯️猝死・自殺🕯️</h3><p><br>香港除夕暈倒不治至少3宗。<br>尋短相關死亡至少3宗。<br>死因有待驗屍確定。<br><br>數字為報道候選下限。<br>平實記錄。<br><br><a href="https://hk.on.cc/hk/bkn/cnt/news/20261231/bkn-20261231161421119-1231_00822_001.html">https://hk.on.cc/hk/bkn/cnt/news/20261231/bkn-20261231161421119-1231_00822_001.html</a></p></article>
+<article><h3>TH-20270101-13｜🥇金銀銅🥉</h3><p><br>12月31日美東早上9時19分：<br>金3,582.10美元，升1.62%。<br>銀42.71美元，升5.78%。<br><br>銅期貨每磅6.0010美元，升9.52%。<br>美國1月1日起徵15%精煉銅關稅。<br><br>金銀銅齊升，避險同工業成本一齊升。<br>銅貴，電線、電車、基建都貴。<br><br><a href="https://cranesfinancialnews.com/2026/12/silver-price-dec-31-2026/">https://cranesfinancialnews.com/2026/12/silver-price-dec-31-2026/</a></p></article>
+<article><h3>TH-20270101-14｜⏳七年大災難⏳</h3><p><br>⏳今日Day 2222，黃昏後。<br>從起點，2020年12月01日，由瘟疫和受管制的藥物起計，<br>距2027年2月16日觀察期仲有46日。<br><br>弓＞原文toxon＞意會詞toxic<br>針劑＞貼片＞晶片<br>獸的印＞獸的名＞獸的數目<br><br>日子逼近，拼圖要逐格對照。<br>唔好等到出事，先至警醒。<br><br><a href="https://greattribulation2028.github.io/lifeiswhat/">https://greattribulation2028.github.io/lifeiswhat/</a></p></article>
+<article><h3>TH-20270101-15｜🧊第一號圖式🔥</h3><p><br>🔥第一號：雹火。<br>南非元旦警告。<br>多省嚴重雷暴，大量小冰雹。<br><br>多地極高火險，極熱。<br><br>雹火同場，農作物同房屋一齊受損。<br>極熱跟住，山火風險再升。<br><br><a href="https://www.citizen.co.za/news/south-africa/weather/weather-forecast-1-january-2027/">https://www.citizen.co.za/news/south-africa/weather/weather-forecast-1-january-2027/</a></p></article>
+<article><h3>TH-20270101-16｜🌊第二號圖式🩸</h3><p><br>🌊第二號：海變血。<br>汶萊Muara外海40公里現紅潮。<br>含產毒生物，警告勿食死魚貝類。<br><br>12月30日漁業署公布，持續監測。<br><br>紅潮擴散，漁獲同海鮮安全受壓。<br>靠海食飯嘅人，收入先受影響。<br><br><a href="https://dailybrunei.com/red-tide-detected-off-muara-waters-public-advised-against-seafood-consumption/">https://dailybrunei.com/red-tide-detected-off-muara-waters-public-advised-against-seafood-consumption/</a></p></article>
+<article><h3>TH-20270101-17｜💧第三號圖式☠️</h3><p><br>💧第三號：水變苦。<br>泰北賽河砷超標，14村停自來水。<br>12月29日社區樣本超標25倍。<br><br>疑上游礦場污染，源頭未止。<br><br>水源有毒，村民有水都唔敢飲。<br>污染源未止，農田同身體慢慢受害。<br><br><a href="https://espresso.cafecito.tech/chiang-rai-village-tap-water-cuts-after-sai-river-arsenic-spike/">https://espresso.cafecito.tech/chiang-rai-village-tap-water-cuts-after-sai-river-arsenic-spike/</a></p></article>
+<article><h3>TH-20270101-18｜🌑第四號圖式🌫️</h3><p><br>🌑第四號：天地黑暗。<br>清邁除夕山火煙罩全城。<br>50站PM2.5全超標，最高155。<br><br>機場天際線隱沒煙霧中。<br><br>煙罩全城，呼吸道病人最先辛苦。<br>白天變暗，農作物同太陽能受影響。<br><br><a href="https://thai.news/news/thailand/chiang-mai-wildfire-haze-pm25-all-50-stations-dec-31">https://thai.news/news/thailand/chiang-mai-wildfire-haze-pm25-all-50-stations-dec-31</a></p></article>
+<article><h3>TH-20270101-19｜🦗第五號圖式🦗</h3><p><br>🦗提醒：蝗虫。受苦五個月。<br>澳洲東部內陸中密度，局部成群。<br>昆士蘭1500公頃若蟲帶。<br><br>夏日中高風險，已局部爆發。<br><br>蝗群擴大，先食農作物。<br>糧價跟住升，窮人先捱唔住。<br><br><a href="http://www.ftalliance.com.au/newsdetails/42023">http://www.ftalliance.com.au/newsdetails/42023</a></p></article>
+<article><h3>TH-20270101-20｜🧠人腦機🧠</h3><p><br>Neuralink 12月30日放片。<br>頸下癱瘓20年，意念移游標作畫寫名。<br><br>仍屬試驗，未獲商業批准。<br><br>意念控制成熟，身體同機器連得更深。<br>下一步，思想數據私隱成新戰場。<br><br><a href="https://elonnn.com/news/neuralink-audrey-crews-art-thought-cursor-20-years/">https://elonnn.com/news/neuralink-audrey-crews-art-thought-cursor-20-years/</a></p></article>
+<article><h3>TH-20270101-21｜🧬DNA基因🧬</h3><p><br>首款體內CRISPR療法料2027年3月批。<br>一針入肝改基因，發作減87%。<br><br>有患者兩年多無發作。<br><br>一針改基因，治療走向改寫身體。<br>效果長，副作用亦可能跟一世。<br><br><a href="https://jandan.net/p/124729">https://jandan.net/p/124729</a></p></article>
+<article><h3>TH-20270101-22｜⚡算力基建與能源⚡</h3><p><br>馬斯克稱逾120萬Blackwell運行中。<br>其中GB300佔100萬塊。<br><br>算力競賽，瓶頸轉向電力。<br><br>算力越大，電力需求越大。<br>電唔夠，民生同AI會爭電。<br><br><a href="https://ec.ltn.com.tw/article/breakingnews/5688555">https://ec.ltn.com.tw/article/breakingnews/5688555</a></p></article>
+<article><h3>TH-20270101-23｜✋獸的印✋</h3><p><br>美國TSA推手機數碼身份。<br>PreCheck會員掃QR過安檢。<br><br>65機場免證人臉通道同步擴。<br>身份綁身體，屬獸的印。<br><br>身份綁手機，下一步綁身體。<br>無數碼身份，入閘會越嚟越難。<br><br><a href="https://www.kcau9.com/news/national-news/tsa-launches-digital-id-for-precheck-eases-touchless-id-access/">https://www.kcau9.com/news/national-news/tsa-launches-digital-id-for-precheck-eases-touchless-id-access/</a></p></article>
+<article><h3>TH-20270101-24｜🔬獸的名🔬</h3><p><br>luciferase研發層：LNP動物試驗用。<br>最終針劑官方成份表：無luciferase。<br><br>兩層分開，唔混講。<br>成份先係獸的名核查位。<br><br>成份分層唔清，公眾信任會崩。<br>核查要睇最終成份，唔好混講。<br><br><a href="https://medicalxpress.com/news/2021-11-covid-vaccines-lucifer-protein.pdf">https://medicalxpress.com/news/2021-11-covid-vaccines-lucifer-protein.pdf</a></p></article>
+<article><h3>TH-20270101-25｜💳獸的數目💳</h3><p><br>日本手背NFC身份晶片。<br>2027年1月起植入。<br>只存密鑰與ID，支付未開通。<br><br>數字身份屬印與數目。<br><br>晶片入身，身份再唔使攞出嚟。<br>下一步，支付同准入可綁埋一齊。<br><br><a href="https://www.rfidnews.co.uk/2026/12/22/nfc-hand-implants-january-2027/">https://www.rfidnews.co.uk/2026/12/22/nfc-hand-implants-january-2027/</a></p></article>
+<article><h3>TH-20270101-26｜🌊超級厄爾尼諾🌊</h3><p><br>厄瓜多爾雨災死111人。<br>384,967人受影響，191,735人無家。<br><br>90日全國緊急狀態持續。<br><br>雨災之後，疫病同糧食問題跟住嚟。<br>無家者越多，社會壓力越大。<br><br><a href="https://english.news.cn/20261230/5971ffe50fe24331bda487560816ab07/c.html">https://english.news.cn/20261230/5971ffe50fe24331bda487560816ab07/c.html</a></p></article>
+<article><h3>TH-20270101-27｜🌍全球經濟🌍</h3><p><br>OECD預計2027年全球增長3.3%。<br>美國2026年第三季增長4.3%。<br>但11月美國職位減少6,000個。<br><br>工資升3.0%，物價升3.7%。<br>歐洲增長近1%，能源貴17.9%。<br><br>增長有，物價升得更快。<br>人工追唔上，普通家庭越做越窮。<br><br><a href="https://www.capitalstreetfx.com/daily-blog/what-could-happen-in-2027-growth-inflation-interest-rates-and-politics/">https://www.capitalstreetfx.com/daily-blog/what-could-happen-in-2027-growth-inflation-interest-rates-and-politics/</a></p></article>
+<article><h3>TH-20270101-28｜📉經濟衰退📉</h3><p><br>美國銀行預計2027年軟著陸。<br>59%基金經理預計軟著陸。<br>只有4%預計硬著陸。<br><br>聯儲局利率4%至4.25%。<br>2027年可能再加息兩次。<br><br>利率高企，借貸同樓市繼續受壓。<br>軟著陸失敗，失業會突然升。<br><br><a href="https://www.fxbrokertrust.com/insights/fed-hikes-and-recessions-three-clues-for-2027">https://www.fxbrokertrust.com/insights/fed-hikes-and-recessions-three-clues-for-2027</a></p></article>
+<article><h3>TH-20270101-29｜🏙️本土經濟🏙️</h3><p><br>香港首三季GDP升5.1%。<br>全年增長預測上調至4.8%。<br>11月通脹升至2.2%。<br><br>元旦起港燈電費升7.9%。<br>中電電費升1.8%。<br>1月3日起巴士加價7.3%至9%。<br><br>電費車費齊升，基層開支即刻重。<br>通脹再升，人工購買力再跌。<br><br><a href="https://www.zaobao.com.sg/news/china/story20261231-10230321">https://www.zaobao.com.sg/news/china/story20261231-10230321</a></p></article>
+<article><h3>TH-20270101-30｜🪙加密幣🪙</h3><p><br>比特幣約49,000美元。<br>CryptoQuant估計2027年高位84,000美元。<br>樂觀可到99,000，悲觀74,000。<br><br>最大風險是抗量子升級拖延。<br><br>幣價波動，散戶最易高追低沽。<br>抗量子拖延，資產安全風險加大。<br><br><a href="https://www.theblock.co/news/markets/2026-12-31-cryptoquant-bitcoin-458106">https://www.theblock.co/news/markets/2026-12-31-cryptoquant-bitcoin-458106</a></p></article>
+<article><h3>TH-20270101-31｜🤖AI發展🤖</h3><p><br>美國三州AI法例元旦生效。<br>紐約及伊利諾伊管最強模型開發商。<br>嚴重事故須72小時內報告。<br><br>即時死亡或重傷風險須24小時內通報。<br>科羅拉多管影響就業住屋貸款的AI。<br><br>法例生效，AI公司要為事故負責。<br>監管越嚴，開發速度同成本受壓。<br><br><a href="https://ainews.easydayai.eu/articles/state-ai-laws-new-york-illinois-colorado-1-january-2027">https://ainews.easydayai.eu/articles/state-ai-laws-new-york-illinois-colorado-1-january-2027</a></p></article>
+<article><h3>TH-20270101-32｜🧠AGI／ASI🧠</h3><p><br>截至12月30日，未有公認AGI。<br>State of AI預計AGI在2027年出現。<br>Gary Marcus認為2027年不會出現。<br><br>AI Futures Project估計機會35%至65%。<br>預測唔等於已實現。<br><br>AGI未到，預測已經推動投資同軍備。<br>真到嗰日，工作同權力格局大變。<br><br><a href="https://www.aicaver.com/answers/how-close-are-we-to-agi/">https://www.aicaver.com/answers/how-close-are-we-to-agi/</a></p></article>
+<article><h3>TH-20270101-33｜⚖️Muse要聞⚖️</h3><p><br>Muse12月平均每日用戶920萬。<br>11月為534萬，10月為274萬。<br><br>Meta計劃2027年上半年推企業版。<br>價格及客戶名單未公布。<br><br>用戶暴增，AI助手走入日常。<br>企業版推出，工作方式再被改寫。<br><br><a href="https://theinference.org/article/meta-s-muse-agent-more-than-tripled-to-9-2-million-daily-users-in-december">https://theinference.org/article/meta-s-muse-agent-more-than-tripled-to-9-2-million-daily-users-in-december</a></p></article>
+<article><h3>TH-20270101-MS01｜📉民生01香港失業率📉</h3><p><br>最新一期失業率：3.8%<br>就業不足率：1.9%<br>失業人數：145,900人<br><br>就業不足人數：72,400人<br>總就業人數：3,650,000人<br><br>失業企穩，唔等於搵工容易。<br>青年同基層仍最受壓。<br><br><a href="https://www.thestandard.com.hk/finance/article/351668/HK-unemployment-rate-holds-steady-at-38pc">https://www.thestandard.com.hk/finance/article/351668/HK-unemployment-rate-holds-steady-at-38pc</a></p></article>
+<article><h3>TH-20270101-MS02｜🏦民生02企業破產倒閉🏦</h3><p><br>首11個月公司清盤呈請：962宗<br>去年全年：831宗<br>按年增加：約16%<br><br>首11個月個人破產呈請：8,747宗<br><br>清盤升，員工欠薪同供應商爛帳跟住嚟。<br>小店倒閉，社區經濟慢慢空心。<br><br><a href="https://www.threads.com/@icable.news/post/DhFE9agAUzX">https://www.threads.com/@icable.news/post/DhFE9agAUzX</a></p></article>
+<article><h3>TH-20270101-MS03A｜💰民生03A銀行存款貸款💰</h3><p><br>11月存款總額按月升：0.2%<br>港元存款按月跌：0.2%<br>外幣存款按月升：0.4%<br><br>貸款總額按月升：0.2%<br>港元貸存比率：70.3%<br><br>存款微升，資金仍偏向外幣。<br>貸款慢，企業擴張意欲弱。<br><br><a href="https://www.info.gov.hk/gia/general/202612/31/P2026123100488.htm">https://www.info.gov.hk/gia/general/202612/31/P2026123100488.htm</a></p></article>
+<article><h3>TH-20270101-MS03B｜📊民生03B銀行壞帳撥備盈利📊</h3><p><br>首三季除稅前溢利升：17.8%<br>淨息差：1.52%<br>特定分類貸款比率：1.75%<br><br>內地相關貸款比率：1.83%<br>總資本比率：23.8%<br><br>壞帳比率升，銀行會收緊借貸。<br>中小企借唔到錢，倒閉風險升。<br><br><a href="https://www.nashnova.com/feed/special/hong-kong-retail-banks-21222">https://www.nashnova.com/feed/special/hong-kong-retail-banks-21222</a></p></article>
+<article><h3>TH-20270101-MS03C｜🚨民生03C銀行事故🚨</h3><p><br>渣打技術故障影響同業結算。<br>銀行動用貼現窗：353億港元<br>翌日已全數償還。<br><br>渣打稱與網絡安全無關。<br>金管局要求徹查及提交報告。<br><br>結算一停，銀行要即刻借錢補位。<br>系統故障擴大，市民提款信心受壓。<br><br><a href="https://hkut.news.blog/2026/12/31/stanchart-glitch-triggers-record-35-3b-hkma-tap-as-expert-dismisses-liquidity-fears/">https://hkut.news.blog/2026/12/31/stanchart-glitch-triggers-record-35-3b-hkma-tap-as-expert-dismisses-liquidity-fears/</a></p></article>
+<article><h3>TH-20270101-MS04｜💸民生04拖糧欠薪💸</h3><p><br>尾糧法定期限：7日<br>小額申索每人上限：15,000元<br>勞工處分區辦事處：10間<br><br>先保存合約、糧單及入帳紀錄。<br>再向勞工處申請免費調停。<br><br>欠薪拖得越耐，工人越難追返。<br>證據齊全，先有機會追回血汗錢。<br><br><a href="https://kongerguide.com/posts/hk-unpaid-wages-labour-tribunal-guide/">https://kongerguide.com/posts/hk-unpaid-wages-labour-tribunal-guide/</a></p></article>
+<article><h3>TH-20270101-MS05｜🍜民生05民生綜合🍜</h3><p><br>香港通脹率：2.2%<br>食物通脹率：0.3%<br>青年失業率：8.5%<br><br>職位空缺：45,347個<br>最低工資：43.1港元<br><br>物價升，空缺多，青年仍難入行。<br>最低工資追唔上生活，基層最辛苦。<br><br><a href="https://tradingeconomics.com/hong-kong/indicators">https://tradingeconomics.com/hong-kong/indicators</a></p></article>
+<article><h3>TH-20270101-34｜🍞熱饅頭🍞</h3><p><br>20270101-06:13（星期五）<br><br>亞洲元旦清晨，街市檔主一個人開檔。<br>天未光，手凍，菜籃仍要逐籃搬。<br><br>新一年未必即刻輕鬆。<br>　神陪伴，也扶住疲倦的人。<br>一步一步，行落去。</p></article>
+</section>
+<section id="2026-12-31"><h2>2026-12-31 07:35（星期四）・44格</h2><article><h3>TH-20261231-01｜天氣</h3><p>跟進：天文台12月30日更新預報。<br>冷鋒除夕夜至元旦初時過華南沿岸。<br><br>今日市區20至24度。<br>一兩陣微雨，部分地區能見度低。<br>晚上轉北風4級。<br><br>元旦市區16至21度，顯著轉涼。<br>1月7日市區最低調低至11度。<br>打鼓嶺料低見7度。<br><br><a href="https://www.hk01.com/天氣/60427251/除夕夜冷鋒襲港-大文台調低下周四市區氣溫至11度-新界有區7度">https://www.hk01.com/天氣/60427251/除夕夜冷鋒襲港-大文台調低下周四市區氣溫至11度-新界有區7度</a></p></article>
+<article><h3>TH-20261231-02｜戰爭</h3><p>俄烏新年停火已經開始。<br>12月30日晚21:01 GMT生效。至1月1日同一時間。<br><br>烏軍總參謀部稱涵蓋所有武器。範圍包括烏克蘭全境同黑海水域。<br><br>停火前雙方互襲，逾20人死亡。<br>俄軍再射逾50枚導彈、約350架無人機。<br>烏克蘭逾40萬戶停電。<br><br>同日雙方各交換350名戰俘。<br>今日再換350人，兩日共1,400人。長久停火仍未有進展。<br><br><a href="https://www.vanguardngr.com/2026/12/russia-ukraine-new-year-ceasefire-begins-after-deadly-strikes/">https://www.vanguardngr.com/2026/12/russia-ukraine-new-year-ceasefire-begins-after-deadly-strikes/</a></p></article>
+<article><h3>TH-20261231-03｜天災</h3><p>台灣宜蘭近海今晨地震。<br>時間12月31日05:41。<br>黎克特制4.2級，深度11公里。<br><br>震央在宜蘭縣政府南南東方38.3公里。<br>宜蘭最大震度4級。<br>花蓮3級，新北2級。<br><br>中央氣象署發第084號報告。<br>報告未提傷亡或海嘯威脅。<br><br><a href="https://today.line.me/tw/v3/article/x26gek6">https://today.line.me/tw/v3/article/x26gek6</a></p></article>
+<article><h3>TH-20261231-04｜瘟疫</h3><p>香港流感未有新報道（未知）。<br>以下係12月30日企位事實。<br><br>衞生防護中心稱香港已入冬季流感季。<br>6歲男童染甲型H1流感併發腦病變。<br>未接種疫苗，情況危殆。<br><br>自6月下旬流感季起計。<br>兒童嚴重流感累計34宗，5宗死亡。<br>10月起14宗入面，13宗未接種疫苗。<br><br><a href="https://www.info.gov.hk/gia/general/202612/30/P2026123000514.htm">https://www.info.gov.hk/gia/general/202612/30/P2026123000514.htm</a></p></article>
+<article><h3>TH-20261231-05｜醫藥</h3><p>南非藥物回收擴大。<br>Arya Enalapril 5、10、20毫克回收。<br>用於心衰竭同高血壓。<br><br>監管機構列為第一級回收。指可能構成生命威脅。檢查發現生產規範不合規。<br><br>藥物真偽、生產紀錄同標籤有疑點。<br>Arya Pharma全部藥物要撤出南非市場。<br>暫未發現嚴重不良反應。<br><br>當局叫病人交回藥物。慢性病藥唔好未問醫生就停。<br><br><a href="https://www.sanews.gov.za/node/86576">https://www.sanews.gov.za/node/86576</a></p></article>
+<article><h3>TH-20261231-06｜疫苗針劑</h3><p>流感疫苗針劑未有新批核報道（未知）。以下係企位跟進。<br><br>歐洲藥品管理局委員會12月10日。<br>對Moderna mFlusiva俾正面意見。<br>建議批俾50歲或以上人士。<br><br>呢支係mRNA流感疫苗，預充注射器。<br>試驗顯示保護優於標準劑量疫苗。<br>常見反應包括注射位痛、疲倦、頭痛。<br><br>歐盟委員會正式批核仍未公布。正面意見唔等於已上市。<br><br><a href="https://www.ema.europa.eu/en/medicines/human/EPAR/mflusiva">https://www.ema.europa.eu/en/medicines/human/EPAR/mflusiva</a></p></article>
+<article><h3>TH-20261231-07｜疫苗貼片</h3><p>疫苗貼片未有新報道（未知）。<br><br>企位事實：截至2026年末。<br>全球仍未有微針疫苗獲批上市。<br>流感貼片仍要更大規模試驗。<br><br>貼片未取代針劑。<br>市面美容微針貼唔係疫苗。<br><br><a href="https://www.healthdailyadvice.com/news/what-are-microneedle-patches/">https://www.healthdailyadvice.com/news/what-are-microneedle-patches/</a></p></article>
+<article><h3>TH-20261231-08｜新冠</h3><p>美國聖迭戈Scripps Health12月30日公布，<br>流感同新冠同時急升。<br>係幾年來首次同時爆發。<br><br>過去7日流感陽性樣本882個，<br>多過去年同期422個一倍。<br>流感住院逼近10年紀錄。<br><br>呢個係單一醫療系統數字。<br>唔代表全美國疫情水平。<br><br><a href="https://www.scripps.org/news_items/8277-scripps-sees-jump-in-respiratory-illnesses-as-new-year-approaches">https://www.scripps.org/news_items/8277-scripps-sees-jump-in-respiratory-illnesses-as-new-year-approaches</a></p></article>
+<article><h3>TH-20261231-09｜各大型疫情</h3><p>跟進：剛果伊波拉再擴散。聯合國引剛果當局12月28日報告。<br>北基伍Kamango新增受影響衛生區。<br><br>單日新增55宗確診。伊圖里18宗，北基伍37宗。<br>同日43宗確診死亡。<br><br>累計逾14,000宗確診。<br>死亡7,184人，約半數感染者死亡。<br>官方數字只係定義以內下限。<br><br>伊圖里仍係疫情中心。8,870宗、4,261人死亡。<br><br><a href="https://news.un.org/en/story/2026/12/1169090">https://news.un.org/en/story/2026/12/1169090</a></p></article>
+<article><h3>TH-20261231-10HK｜駭客活動 Cyberattack 網絡攻擊A-本土HK(綜合)</h3><p>跟進：金管局12月30日公布掃描結果。<br>12月中要求全港銀行掃描互聯網端點。其後接獲十多宗網安事故通報。<br><br>約80%直接針對銀行系統。同以往主要源於第三方供應商被入侵唔同。<br>一宗涉及數份舊電子銀行帳單外洩。<br><br>兩宗未經授權交易及時偵測。已撤回或啟動追討。<br>一名公司客戶自身系統被入侵，損失較大。<br><br>CrowdStrike數據指2026年7至11月。<br>AI輔助入侵激增91倍。必要時銀行或短暫停部分服務修補。。。<br><br><a href="https://www.hkma.gov.hk/chi/news-and-media/insight/2026/12/20261230/">https://www.hkma.gov.hk/chi/news-and-media/insight/2026/12/20261230/</a></p></article>
+<article><h3>TH-20261231-10A｜駭客活動 Cyberattack 網絡攻擊A-本土</h3><p>跟進：明德國際醫院資料外洩。12月27日伺服器被未授權存取。<br>初步調查約1,170人資料被存取。<br><br>可能包括姓名、身份證或護照號碼。電話、出生日期、地址同電郵。<br>醫院稱1,180人身份證號碼受影響。<br><br>醫療紀錄同付款資料未受影響。私隱公署稱接報有駭客入侵伺服器。<br>醫院稱未確認成因或係咪駭客。<br><br>衞生署要求四星期內交詳細報告。<br>醫健通連接已暫停，未有恢復日期。。。<br><br><a href="https://hongkongfp.com/2026/12/30/matilda-international-hospital-hit-by-data-breach-affecting-more-than-1100-people/">https://hongkongfp.com/2026/12/30/matilda-international-hospital-hit-by-data-breach-affecting-more-than-1100-people/</a></p></article>
+<article><h3>TH-20261231-10B｜駭客活動 Cyberattack 網絡攻擊B-全球</h3><p>斯洛伐克政府辦公室12月29日晚公布。<br>資訊系統遭網絡攻擊。部分服務預防性關閉。<br><br>基本市民服務未受影響，照常運作。<br>官方未公布邊啲系統受襲。未公布攻擊者身份。<br><br>手法同工具同監察中攻擊相似。<br>目標包括公共行政同關鍵基建。<br>當局加強保安、監察網絡，防擴散。<br><br>資料有冇被盜，官方未講。。。<br><br><a href="https://www.channelnewsasia.com/business/slovak-government-office-hit-cyberattack-basic-services-unaffected-6741936">https://www.channelnewsasia.com/business/slovak-government-office-hit-cyberattack-basic-services-unaffected-6741936</a></p></article>
+<article><h3>TH-20261231-10C｜駭客活動 Cyberattack 網絡攻擊C-最大件事</h3><p>美國醫療保險Oscar Health披露。<br>三宗資料外洩共影響逾810萬人。德州申報總數8,103,237人。<br><br>第一宗：11月22至23日。員工帳戶被未授權使用，複製會員資料。<br>第二宗：11月24日發現假醫療供應者帳戶。<br><br>第三宗：約12月12日發現。供應者、經紀同會員登入憑證被盜。<br>有人登入平台，部份下載會員資料。<br><br>外洩包括姓名、地址、出生日期。部份有社會安全號碼、診斷同索償資料。<br>12月23日起通知受影響人士。。。<br><br><a href="https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/">https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/</a></p></article>
+<article><h3>TH-20261231-11｜糧水能源</h3><p>國際油價12月30日收市重挫約3%。<br>布蘭特跌2.62%，收每桶87.03美元。<br>WTI跌3.26%，收76.36美元。<br><br>美國商業原油庫存單周增約500萬桶。<br>至4.283億桶，遠高市場預期。庫存上升壓過地緣供應憂慮。<br><br>美國戰略石油儲備同周減370萬桶。<br>至2.557億桶。係1982年有周度紀錄以來低點。<br><br>應急緩衝變薄。油價卻因庫存同供應過剩預期下跌。<br><br><a href="https://tw.tradingview.com/news/cnyes:3182be53eacdf:0/">https://tw.tradingview.com/news/cnyes:3182be53eacdf:0/</a></p></article>
+<article><h3>TH-20261231-12｜猝死・自殺</h3><p>香港12月30日，<br>自殺1宗、候選1宗。<br>猝死候選搜尋未見。<br><br>平實記錄。<br><br><a href="https://www.hk01.com/突發/60427504/珍惜生命-西環均益大廈男子燒炭亡-妻子揭發報案惜太遲">https://www.hk01.com/突發/60427504/珍惜生命-西環均益大廈男子燒炭亡-妻子揭發報案惜太遲</a></p></article>
+<article><h3>TH-20261231-13｜金銀銅</h3><p>12月30日紐約尾市口徑，<br>現貨金每盎司3,525.20美元，<br>跌0.66%。<br>現貨銀40.4805美元，跌1.72%。<br><br>COMEX銅期貨每磅5.4910美元，<br>升1.02%。<br>金銀跌、銅升，<br>同一來源同一時點。<br><br><a href="https://cointime.cloud/en/news/108629.html">https://cointime.cloud/en/news/108629.html</a></p></article>
+<article><h3>TH-20261231-14｜七年大災難</h3><p>今日Day 2221，黃昏後。<br>從起點，2020年12月01日，由瘟疫和受管制的藥物起計，<br>距2027年2月16日觀察期仲有47日。<br><br>弓＞原文toxon＞意會詞toxic<br>針劑＞貼片＞晶片<br>獸的印＞獸的名＞獸的數目<br><br><a href="https://greattribulation2028.github.io/lifeiswhat/">https://greattribulation2028.github.io/lifeiswhat/</a></p></article>
+<article><h3>TH-20261231-15｜第一號圖式</h3><p>第一號：雹火。澳洲多地熱浪強風，<br>山火風險急升。<br>悉尼西部12月30日，<br>氣溫逼近42度。<br><br>維多利亞省部分地區，<br>實施全面禁火令。<br>強風吹倒數百棵樹，<br>至少3.7萬戶斷電。<br><br><a href="https://hk.on.cc/hk/bkn/cnt/intnews/20261230/bkn-20261230160408217-1230_00992_001.html">https://hk.on.cc/hk/bkn/cnt/intnews/20261230/bkn-20261230160408217-1230_00992_001.html</a></p></article>
+<article><h3>TH-20261231-16｜第二號圖式</h3><p>第二號：海變血。<br>紅海沿岸吉贊煉油廠，<br>12月30日一艘油輪，<br>被不明投射物擊中。<br><br>船員安全，<br>未發現環境影響。<br>襲擊者未核實，<br>紅海港口受威脅。<br><br><a href="https://theprint.in/world/tanker-hit-by-projectile-at-saudi-aramco-refinery-ukmto-says/3140146/">https://theprint.in/world/tanker-hit-by-projectile-at-saudi-aramco-refinery-ukmto-says/3140146/</a></p></article>
+<article><h3>TH-20261231-17｜第三號圖式</h3><p>第三號：水變苦。<br>智利銅礦污染河流後，<br>礦公司12月30日公布，<br>1億美元緊急救濟基金。<br>支援農民企業個人。<br><br>河流供應首都飲用水。<br>礦場停工至1月15日。<br>自11月25日起至少17次溢漏。<br><br><a href="https://www.northernminer.com/news/anglo-pledges-100m-in-chile-copper-spill-relief/1003903945/">https://www.northernminer.com/news/anglo-pledges-100m-in-chile-copper-spill-relief/1003903945/</a></p></article>
+<article><h3>TH-20261231-18｜第四號圖式</h3><p>第四號：天地黑暗。<br>加州12月30日強風暴，<br>洛杉磯取消除夕慶祝。<br>大雨閃電預報持續。<br><br>內華達山脈暴風雪，<br>降雪每小時最高3英寸。<br>總雪量料6至12英尺，<br>山區社區或被切斷一星期。<br><br><a href="https://www.live-feeds.com/feed/thousands-without-power-as-heavy-rain-snow-and-wind-pass-through-california">https://www.live-feeds.com/feed/thousands-without-power-as-heavy-rain-snow-and-wind-pass-through-california</a></p></article>
+<article><h3>TH-20261231-19｜第五號圖式</h3><p>提醒：蝗虫。受苦五個月。<br>澳洲東部內陸12月公報，<br>蝗蟲維持中等密度。<br>新南威爾士部分地區，<br>已見局部蝗群。<br><br>昆士蘭中部持續有蝗，<br>夏季繁殖條件有利。<br>已局部爆發，監測中。<br><br><a href="https://www.ftalliance.com.au/newsdetails/42023">https://www.ftalliance.com.au/newsdetails/42023</a></p></article>
+<article><h3>TH-20261231-20｜人腦機</h3><p>密歇根一名68歲女子，<br>植入腦機介面後，<br>可將想像字句，<br>即時轉成語音。<br><br>裝置含421個微電極，<br>屬臨床試驗研究用。<br>未獲批作一般醫療，<br>跟進期長達6年。<br><br><a href="https://denkstrom.org/en/goodnews/paradromics-participant-speaks-using-brain-implant/">https://denkstrom.org/en/goodnews/paradromics-participant-speaks-using-brain-implant/</a></p></article>
+<article><h3>TH-20261231-21｜DNA基因</h3><p>愛荷華州立大學團隊，<br>以CRISPR編輯3個基因。<br>熱帶玉米在長日照下，<br>開花時間對齊溫帶玉米。<br><br>研究12月30日報道，<br>仍屬育種早期階段。<br>未成商業品種，<br>產量未見報告。<br><br><a href="https://agfarmnews.com/news/crispr-breakthrough-opens-new-future-for-corn-breeding">https://agfarmnews.com/news/crispr-breakthrough-opens-new-future-for-corn-breeding</a></p></article>
+<article><h3>TH-20261231-22｜算力基建與能源</h3><p>NRG12月30日簽約，<br>為德州AI數據中心，<br>建1.2吉瓦燃氣電廠。<br>投資約32億美元。<br><br>數據中心用約1吉瓦，<br>餘200兆瓦供電網。<br>首機組料2029年底投運，<br>未建成、未供電。<br><br><a href="https://www.reuters.com/business/energy/nrg-invest-32-billion-texas-gas-plant-ai-data-center-deal-2026-12-30/">https://www.reuters.com/business/energy/nrg-invest-32-billion-texas-gas-plant-ai-data-center-deal-2026-12-30/</a></p></article>
+<article><h3>TH-20261231-23｜獸的印</h3><p>拉脫維亞Handwave公布，掌紋支付平台已處理真實付款。<br>2026年11月起，里加總部員工以掌紋付款，經真實銀行整合完成。<br><br>計劃在波羅的海推行，15個銀行／支付服務商試點，<br>由2026年底至2027年第一季。夥伴名稱尚未公布。<br><br>用戶以手機登記，把支付卡、會員計劃及身份，<br>綁定掌紋。公司聲稱一次掃掌，<br>可完成付款、會員及年齡驗證，結帳少於4秒。<br><br>身體本身，正變成支付憑證。<br><br><a href="https://www.fintechpro.com/news/handwave-palm-payments-live-15-baltic-pilots-2027">https://www.fintechpro.com/news/handwave-palm-payments-live-15-baltic-pilots-2027</a></p></article>
+<article><h3>TH-20261231-24｜獸的名</h3><p>未有新報道（未知）：12月30至31日，<br>未見luciferase新成份披露。<br><br>12月29日ACS論文，<br>以藻類表達食物相關蛋白，<br>用NanoLuc活性作研發報告工具。<br><br>研發檢測有luciferase，<br>不等於最終針劑官方成份表，<br>含有luciferase。兩層必須分開。<br><br><a href="https://pubs.acs.org/asbcd6/article/doi/10.1021/acssynbio.5c00549/5502390/Chlamydomonas-reinhardtii-as-a-Sustainable">https://pubs.acs.org/asbcd6/article/doi/10.1021/acssynbio.5c00549/5502390/Chlamydomonas-reinhardtii-as-a-Sustainable</a></p></article>
+<article><h3>TH-20261231-25｜獸的數目</h3><p>晶片方面未有新報道（未知）：人體晶片植入，未見新推進。<br><br>企位事實：中國數字人民幣身份DCID，<br>已於12月14日在App上線，分批開放。<br><br>用戶拍實體身份證，再做人臉掃描開通。<br>憑證加密存於手機，機構查驗須每次取得同意。<br><br>互通規則2027年3月1日生效，<br>鼓勵DCID用於金融身份查驗。數位身份屬印與數目。<br>身份與數位貨幣，正綁在同一入口。<br><br><a href="https://www.asiafintech.com/2026/12/15/china-e-cny-dcid-digital-identity-launch/">https://www.asiafintech.com/2026/12/15/china-e-cny-dcid-digital-identity-launch/</a></p></article>
+<article><h3>TH-20261231-26｜超級厄爾尼諾</h3><p>中國氣象局12月30日表示，<br>超強厄爾尼諾已進入峰值狀態。<br>預計峰值持續至2027年1月，2月起逐步衰減。<br><br>赤道中東太平洋，自2026年5月進入厄爾尼諾，<br>9月形成超強事件。<br><br>中國冬春季，階段性強降溫、強降雪偏多，<br>部分地區低溫雨雪冰凍。<br>西南部分地區乾旱風險高，森林草原火險亦高。<br><br><a href="http://www.cma.gov.cn/2011xwzx/2011xmtjj/202612/t20261230_8218428.html">http://www.cma.gov.cn/2011xwzx/2011xmtjj/202612/t20261230_8218428.html</a></p></article>
+<article><h3>TH-20261231-27｜全球經濟</h3><p>聯儲局12月8至9日會議紀要，<br>12月30日晚公布。幾乎所有官員認為，<br>2027年再加息可能合適。<br><br>官員分歧只在次數：未來或再加兩至三次，<br>每次0.25厘。少數官員甚至準備，加幅大過0.25厘。<br><br>美國11月核心PCE通脹3.4%，<br>遠高於2%目標。多數官員認為，通脹回落進展已停滯。<br><br>借貸成本，2027年仍難放鬆。<br><br><a href="https://www.koreatimes.co.kr/world/20261231/fed-minutes-signal-more-rate-hikes-heightened-inflation-concerns">https://www.koreatimes.co.kr/world/20261231/fed-minutes-signal-more-rate-hikes-heightened-inflation-concerns</a></p></article>
+<article><h3>TH-20261231-28｜經濟衰退</h3><p>日經12月30日調查顯示，<br>經濟學家預計中國增長，<br>2027年放緩至4.4%。<br><br>壓力來自地緣緊張、<br>出口減弱，以及內需疲弱。<br><br>這是增長放緩預測，不等於已確認衰退。<br>世界第二大經濟體減速，<br>壓力會傳到貿易夥伴。<br><br><a href="https://asia.nikkei.com/economy/china-s-gdp-growth-to-decelerate-to-4.4-in-2027-economists-say">https://asia.nikkei.com/economy/china-s-gdp-growth-to-decelerate-to-4.4-in-2027-economists-say</a></p></article>
+<article><h3>TH-20261231-29｜本土經濟</h3><p>香港2026年回顧數字分裂。首三季GDP增長5.1%，<br>政府全年預測上調至4.8%。<br><br>但截至12月29日，恒指全年累跌約12.2%，恒生科技指數累跌約36.3%。<br><br>9至11月失業率3.8%，<br>失業人數145,900人。20至24歲青年失業率，<br>9至11月仍達13.4%。<br><br>就業不足72,400人，人數按年升18.9%。<br>增長在出口與新股，寒意落在市民荷包。<br><br><a href="https://www.hk01.com/財經忯訊/60427427/青年失業率15-gdp升5-市民無感-3個失業1個齋等半年-2026回顧">https://www.hk01.com/財經忯訊/60427427/青年失業率15-gdp升5-市民無感-3個失業1個齋等半年-2026回顧</a></p></article>
+<article><h3>TH-20261231-30｜加密幣</h3><p>12月31日早上6時，<br>OKX行情顯示，<br>比特幣突破49,000 USDT，<br>報49,040.9 USDT。<br><br>24小時升2.17%，<br>今早重上49,000關口。<br><br>價格只屬單一交易所快照，<br>不同平台數字會有差異。<br><br><a href="https://news.cnyes.com/news/id/6709776">https://news.cnyes.com/news/id/6709776</a></p></article>
+<article><h3>TH-20261231-31｜AI發展</h3><p>小米12月30日發布，通用機器人基座模型，<br>Xiaomi-Robotics-2。<br><br>公司稱模型可在未見場景，<br>以自然語言完成200多項任務。兩台機器人在汽車工廠，<br>連續20小時摺疊3,294個料箱。<br><br>小米計劃開源模型，並提供API。<br>計劃不等於已經開源。<br><br>至尊魔戒【印度級】ASI／，快將出現。<br><br><a href="https://worldattention.com/stories/xiaomi-robotics-2-embodied-ai-model-launch-and-open-source-announcement-26584a8195">https://worldattention.com/stories/xiaomi-robotics-2-embodied-ai-model-launch-and-open-source-announcement-26584a8195</a></p></article>
+<article><h3>TH-20261231-32｜AGI／ASI</h3><p>三個2026年底AGI日期，<br>今日到期。追蹤頁12月30日更新指，<br>未有獨立測試證實任何一個。<br><br>馬斯克12月25日寫道，數碼超級智能將在2027年，<br>超越幾乎所有人類。這是預測，不是已實現事實。<br><br>Metaculus一般AI估計，<br>12月30日讀數為2030年5月。<br>實驗室日期與預測社群，仍差數年。<br><br><a href="https://felloai.com/when-will-agi-happen/">https://felloai.com/when-will-agi-happen/</a></p></article>
+<article><h3>TH-20261231-33｜Muse要聞</h3><p>德國下薩克森消費者組織，<br>12月28日向Meta發正式警告，<br>挑戰Muse條款。<br><br>爭議包括用戶要保證，取得第三方同意，<br>以及收費、年齡估計，用戶內容與Meta干預權。<br>報道亦指muse.ai，缺乏德國要求的法律聲明。<br><br>這是消費者組織警告，不是法院裁決。<br>截至12月30日早上，未見Meta公開回應。<br><br><a href="https://www.notebookcheck.net/Meta-Muse-terms-challenged-in-Germany-What-users-should-know.1491864.0.html">https://www.notebookcheck.net/Meta-Muse-terms-challenged-in-Germany-What-users-should-know.1491864.0.html</a></p></article>
+<article><h3>TH-20261231-MS01｜民生01香港失業率</h3><p>失業率未有新報道（未知）：<br>最新企位9至11月，<br>12月17日統計處公布，<br>失業率維持3.8%。<br><br>青年組別失業率13.4%，<br>屬20至24歲、9至11月。<br>就業不足共72,400人，<br>按年升18.9%。<br><br><a href="https://www.hk01.com/財經快訊/60427427/青年失業率15-gdp升5-市民無感-3個失業1個齋等半年-2026回顧">https://www.hk01.com/財經快訊/60427427/青年失業率15-gdp升5-市民無感-3個失業1個齋等半年-2026回顧</a></p></article>
+<article><h3>TH-20261231-MS02｜民生02企業破產+倒閉清單</h3><p>滙豐12月參與清盤呈請，<br>追討內房貸款逾2億美元。<br>綠地香港涉1.48億美元，<br>旭輝涉6,800萬美元。<br><br>呈請不等於已頒清盤令。<br>銀行稱定期審查貸款組合，<br>不評論進行中法律程序。<br><br><a href="https://www.hk01.com/財經快訊/60427193/滙豐據報追討逾2億美元內房債-綠地香港及旭輝遭提清盤">https://www.hk01.com/財經快訊/60427193/滙豐據報追討逾2億美元內房債-綠地香港及旭輝遭提清盤</a></p></article>
+<article><h3>TH-20261231-MS03A｜民生03A銀行存款貸款</h3><p>存款貸款未有新報道（未知）：<br>最新企位第三季末，<br>金管局12月30日公布。<br>存款按季升2.7%。<br><br>港元存款升1.9%，<br>美元存款升3.9%。<br>貸款按季升1.2%，<br>貸存比率52.1%。<br><br><a href="https://hk.on.cc/hk/bkn/cnt/finance/20261230/bkn-20261230191157328-1230_00842_001.html">https://hk.on.cc/hk/bkn/cnt/finance/20261230/bkn-20261230191157328-1230_00842_001.html</a></p></article>
+<article><h3>TH-20261231-MS03B｜民生03B銀行壞帳撥備盈利</h3><p>壞帳盈利未有新報道（未知）：<br>最新企位首3季，<br>屬金管局12月30日數字。<br>稅前經營溢利升17.8%。<br><br>淨息差擴至1.52%。<br>特定分類貸款比率1.75%，<br>9月底口徑。<br>內地相關貸款升至1.83%。<br><br><a href="https://www.thestandard.com.hk/finance/article/352690/Hong-Kong-banks-pretax-profits-rise-178pc">https://www.thestandard.com.hk/finance/article/352690/Hong-Kong-banks-pretax-profits-rise-178pc</a></p></article>
+<article><h3>TH-20261231-MS03C｜民生03C銀行分行裁員事故</h3><p>渣打12月28日系統故障，<br>同業結算交收延誤。<br>貼現窗拆出353億元，<br>1998年以來單日最多。<br><br>銀行翌日已償還353億，<br>結餘回落至542億元。<br>金管局要求徹查，<br>盡快提交報告。<br><br><a href="https://finance.mingpao.com/fin/daily/20261230/1798567510004/渣打系統故障-導致貼現窗放款破紀錄-單日拆借353億-金管局促徹查盡快交報告">https://finance.mingpao.com/fin/daily/20261230/1798567510004/渣打系統故障-導致貼現窗放款破紀錄-單日拆借353億-金管局促徹查盡快交報告</a></p></article>
+<article><h3>TH-20261231-MS04｜民生04拖糧欠薪</h3><p>西貢蠔涌拖糧未解決：<br>12月23日工人再追薪，<br>兩人危站天台拉橫額。<br>之後未有新報道（未知）。<br><br>近100工人被拖糧4個月，<br>涉約500萬元。<br>部分爭議薪金延至明年1月，<br>工人不滿時間過長。<br><br><a href="https://www.hk01.com/突發/60424909/西貢蠔涌地盤欠薪-工人今日再追薪-危站天台拉橫額">https://www.hk01.com/突發/60424909/西貢蠔涌地盤欠薪-工人今日再追薪-危站天台拉橫額</a></p></article>
+<article><h3>TH-20261231-MS05｜民生05民生綜合</h3><p>灣仔沾麵店魚雷，<br>今日12月31日結業。<br>開業約1年，<br>係品牌唯一海外分店。<br><br>桂花小幸最後分店，<br>12月結業，全線退場。<br>洪水橋德福海鮮酒家，<br>減租談判失敗結業。<br><br><a href="https://longbridge.com/zh-HK/news/310012431">https://longbridge.com/zh-HK/news/310012431</a></p></article>
+<article><h3>TH-20261231-34｜熱饅頭</h3><p>20261231-07:35（星期四）<br><br>除夕清晨，亞洲許多城市，<br>有人趕最後一班車回家。<br>一位夜班清潔工收工，<br>手握熱飲，慢慢行。<br><br>「我總不撇下你，也不丟棄你。」<br>神陪人走過一年尾聲，<br>扶住疲倦的心，不放手。</p></article>
+</section>
+<canvas id="dots" style="position:fixed;inset:0;pointer-events:none;z-index:0"></canvas><script>const c=document.getElementById("dots"),x=c.getContext("2d");let W,H,ps=[];function rs(){W=c.width=innerWidth;H=c.height=innerHeight}rs();addEventListener("resize",rs);for(let i=0;i<70;i++)ps.push({x:Math.random()*2000,y:Math.random()*1200,r:Math.random()*2+.5,s:Math.random()*.3+.05,o:Math.random()*.6+.2});(function loop(){x.clearRect(0,0,W,H);ps.forEach(p=>{p.y-=p.s;p.x+=Math.sin(p.y*.01)*.2;if(p.y<0){p.y=H;p.x=Math.random()*W}x.beginPath();x.arc(p.x%W,p.y,p.r,0,7);x.fillStyle="rgba(255,190,80,"+p.o+")";x.fill()});requestAnimationFrame(loop)})()</script></body></html>

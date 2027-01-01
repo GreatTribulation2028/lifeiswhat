@@ -359,10 +359,10 @@ a:hover{color:#fff;text-shadow:0 0 12px var(--glow)}
 <nav class="catnav">
   <div class="catnav-head">
     <span class="catnav-label">災情報告分類</span>
-    <span class="catnav-meta">21 類 · 32,473 條（中暑 78 條、昏迷 1,293 條） · rules v3.20-SD+r2+r3+r4</span>
+    <span class="catnav-meta">21 類 · 32,473 條（中暑 78 條、昏迷 1,293 條） · rules v3.20-SD+ollie-1412+r2+r3+r4</span>
     <a class="catnav-ai" href="ai-self-talk.html">AI 自我與交流（語音講解）</a>
 <a class="home-btn" href="tg.html" style="color:#3fb6e8;border-color:rgba(63,182,232,.45)">📡 TG 死亡記錄</a>
-<a class="home-btn" href="muse-news.html" style="color:#f0d9a0;border-color:rgba(212,169,83,.55)">📰 MUSE要聞</a>
+<a href="muse-news.html" style="display:inline-block;padding:8px 16px;margin-left:10px;background:#14101f;color:#ffb347;border:1px solid #7a4a1f;border-radius:8px;text-decoration:none;font-weight:700;box-shadow:0 0 10px rgba(255,140,0,.25)">MUSE要聞</a>
   </div>
   <div class="catnav-grid">
     <a class="cc" href="category.html?cat=departure" style="--c:#ff8fa3"><span class="cc-i">🕯️</span><span class="cc-n">離世</span><span class="cc-c">2,284</span></a>
@@ -546,7 +546,7 @@ var SUBKW_GROUPS=[
 {icon:'🏃',name:'倒斃 / 路倒 / 當場不治',kws:['倒斃','路倒','到院前死亡','暈倒不治','昏倒不治','倒地不治','送院不治','搶救不治','急救無效']}
 ];
 function isSuddenDeath(t){return ALL_SUDDEN_KW.some(function(k){return(t||'').includes(k)})}
-/* ★ 標題顏色：要求「各自不同地 RANDOM」
+/* ★ 標題顏色：Ollie 要求「各自不同地 RANDOM」
    舊版只有 4 種顏色（心臟/腦/核心/其他），所以啲新聞睇落全部一樣色。
    而家用標題 hash 做種子，產生 8 種色 → 每條新聞都有自己個色，
    而且同一條新聞每次 refresh 都係同一個色（唔會亂跳）。 */
