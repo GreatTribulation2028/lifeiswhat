@@ -1,5 +1,7 @@
-// 政治 | 由 htnl_engine_v2.py 生成 | 共 188 條
+// 政治 | 由 htnl_engine_v2.py 生成 | 共 190 條
 var DATA_POLITICS = `
+2027-01-01	快訊／川普再揮關稅大刀！ 加拿大汽車關稅提高至35%	https://www.ettoday.net/news/20270101/3298103.htm	politics	A
+2026-12-31	特朗普簽署禁令 預測市場不得開設「死亡賭注」 (23:42) - 20261231 - 國際	https://news.google.com/rss/articles/CBMijANBVV95cUxQaXZNRzdXVERyZ1JwLTlxMVhWeGpTeFdVYS1IUU1Ndll2RnJqaExwV2tCWDN0bHZJb2dPSEdDNVNSMklFd2dHMG1SUkphdkFOazRvek1fZEVTMkJIaEZYR3NPWTR4MzY3dHVmM0dKNDdITTk3cjgySVBIS1I3dVA3VVRIMk53WXBzTkVFMG9VR0plQjJhYmNYcTU2MUx0VkFqakwxTW0xWmFfbjBsNHlrNGZ5TUw2eWFfbUJITlJNOWUwUmlwbEE5UEgxYjdmc3lybkhOOVEzdExaRWhLWUtGUm8wdHVEVWIxV29sZENjX0J0MnVESm9vc2s4RXlhZl9JZGxFTmFVdm5iQVVGWEphZnY2MG5rNU1fVGJ3ZEYyWVVMbmFvY0ZWdW5VVDAzX1ZJa1NtMERqcXY5WEFGTE1EdC1hakxmcFBwbXpnSmFWdVlGbTlXLUpJd3F4TVhCcUFKWUdEanNDZmNxZUdPay1LV2twdkhlUERHbFdsX09yS3BjblA3T1dRQ3gxMlk?oc=5	politics	A
 2026-12-31	古巴否認與美國談判 國家主席：特朗普指控荒謬 不會向美投降屈膝	https://news.mingpao.com/ins/%e5%9c%8b%e9%9a%9b/article/20261231/s00005/1798685367292/%e5%8f%a4%e5%b7%b4%e5%90%a6%e8%aa%8d%e8%88%87%e7%be%8e%e5%9c%8b%e8%ab%87%e5%88%a4-%e5%9c%8b%e5%ae%b6%e4%b8%bb%e5%b8%ad-%e7%89%b9%e6%9c%97%e6%99%ae%e6%8c%87%e6%8e%a7%e8%8d%92%e8%ac%ac-%e4%b8%8d%e6%9c%83%e5%90%91%e7%be%8e%e6%8a%95%e9%99%8d%e5%b1%88%e8%86%9d	politics	A
 2026-12-29	伊朗主張 制裁撤除與封鎖解除前不願談判	https://news.google.com/rss/articles/CBMiWEFVX3lxTE42R19fZERpWkV6dkRPSG5tck14RjExOUYxZURwaHZSVDZicms2dVlQVDVGYUtWSG1EY2pwdi1YWmlyNld4RmRpMzVSa0JjWkNjNzNxT3drUW4?oc=5	politics	A
 2026-12-28	美攻擊古巴 哥倫比亞總統力挺：不能坐視共產獨裁政權	https://www.cna.com.tw/news/aopl/202612280313.aspx	politics	A

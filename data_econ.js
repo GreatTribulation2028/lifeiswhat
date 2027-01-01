@@ -1,8 +1,9 @@
-// 經濟 | 由 htnl_engine_v2.py 生成 | 共 1623 條
+// 經濟 | 由 htnl_engine_v2.py 生成 | 共 1624 條
 var DATA_ECON = `
+2027-01-01	廣州法院宣告恆大地產破產	https://www.bbc.com/zhongwen/articles/ck5yy4y22745o/trad?at_medium=RSS&at_campaign=rss	econ	A
+2027-01-01	廣州中級人民法院裁定中國恆大地產集團破產	https://news.rthk.hk/rthk/ch/component/k2/1883663-20270101.htm	econ	A
 2026-12-31	聯儲局會議紀錄：通脹上行風險仍高 幾乎所有官員支持加息	https://news.rthk.hk/rthk/ch/component/k2/1883459-20261231.htm	econ	A
 2026-12-31	控Meta裁員納AI評分 前員工提告歧視求復職遭駁回	https://www.cna.com.tw/news/aopl/202612310159.aspx	econ	B
-2026-12-30	餐廳老闆與退休女員工「魚池內雙亡」 驗屍結果曝：生前落水	https://www.ettoday.net/news/20261230/3297130.htm	econ	A
 2026-12-30	謠言終結站》LINE「稅務審查」壓縮檔 藏病毒勿開啟	https://news.ltn.com.tw/news/politics/paper/1784146	econ	B
 2026-12-30	稱患長期病遭歧視 匯豐前客服入稟索償	https://news.mingpao.com/pns/%e6%b8%af%e8%81%9e/article/20261231/s00002/1798653829120/%e7%a8%b1%e6%82%a3%e9%95%b7%e6%9c%9f%e7%97%85%e9%81%ad%e6%ad%a7%e8%a6%96-%e5%8c%af%e8%b1%90%e5%89%8d%e5%ae%a2%e6%9c%8d%e5%85%a5%e7%a8%9f%e7%b4%a2%e5%84%9f	econ	A
 2026-12-30	滙豐前客服指患長期病遭歧視 入稟索償	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261230/s00001/1798611598061/%e6%bb%99%e8%b1%90%e5%89%8d%e5%ae%a2%e6%9c%8d%e6%8c%87%e6%82%a3%e9%95%b7%e6%9c%9f%e7%97%85%e9%81%ad%e6%ad%a7%e8%a6%96-%e5%85%a5%e7%a8%9f%e7%b4%a2%e5%84%9f	econ	B

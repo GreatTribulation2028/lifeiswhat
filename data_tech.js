@@ -1,5 +1,7 @@
-// AI安全 | 由 htnl_engine_v2.py 生成 | 共 488 條
+// AI安全 | 由 htnl_engine_v2.py 生成 | 共 490 條
 var DATA_TECH = `
+2027-01-01	法國政府身分證網站遭駭！ 1.2億筆資料外流	https://www.ettoday.net/news/20270101/3298100.htm	tech	A
+2027-01-01	3.5億支iPhone恐遭駭！駭客新工具曝光 免點連結秒入侵	https://tw.news.yahoo.com/3-5%E5%84%84%E6%94%AFiphone%E6%81%90%E9%81%AD%E9%A7%AD-%E9%A7%AD%E5%AE%A2%E6%96%B0%E5%B7%A5%E5%85%B7%E6%9B%9D%E5%85%89-%E5%85%8D%E9%BB%9E%E9%80%A3%E7%B5%90%E7%A7%92%E5%85%A5%E4%BE%B5-075245062.html	tech	A
 2026-12-31	數發部近46萬戶個資疑外洩 國民黨喊：各地消保官協助集體求償！	https://tw.news.yahoo.com/%E6%95%B8%E7%99%BC%E9%83%A8%E8%BF%9146%E8%90%AC%E6%88%B6%E5%80%8B%E8%B3%87%E7%96%91%E5%A4%96%E6%B4%A9-%E5%9C%8B%E6%B0%91%E9%BB%A8%E5%96%8A-%E5%90%84%E5%9C%B0%E6%B6%88%E4%BF%9D%E5%AE%98%E5%8D%94%E5%8A%A9%E9%9B%86%E9%AB%94%E6%B1%82%E5%84%9F-013400629.html	tech	A
 2026-12-31	思傑系統傳遭駭客鎖定 調查伺服器漏洞與資料外洩風險	https://tw.stock.yahoo.com/news/%E6%80%9D%E5%82%91%E7%B3%BB%E7%B5%B1%E5%82%B3%E9%81%AD%E9%A7%AD%E5%AE%A2%E9%8E%96%E5%AE%9A-%E8%AA%BF%E6%9F%A5%E4%BC%BA%E6%9C%8D%E5%99%A8%E6%BC%8F%E6%B4%9E%E8%88%87%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9%E9%A2%A8%E9%9A%AA-013905299.html	tech	A
 2026-12-30	新加坡財富平台Endowus平安夜遭駭，證實客戶個資外洩	https://tw.stock.yahoo.com/news/%E6%96%B0%E5%8A%A0%E5%9D%A1%E8%B2%A1%E5%AF%8C%E5%B9%B3%E5%8F%B0endowus%E5%B9%B3%E5%AE%89%E5%A4%9C%E9%81%AD%E9%A7%AD-%E8%AD%89%E5%AF%A6%E5%AE%A2%E6%88%B6%E5%80%8B%E8%B3%87%E5%A4%96%E6%B4%A9-013520991.html	tech	A

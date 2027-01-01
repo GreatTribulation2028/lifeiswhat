@@ -1,6 +1,9 @@
-// 糧食 | 由 htnl_engine_v2.py 生成 | 共 218 條
+// 糧食 | 由 htnl_engine_v2.py 生成 | 共 221 條
 var DATA_FOOD = `
 2026-12-31	美國攻擊古巴 巴西譴責並關注糧食安全	https://news.ltn.com.tw/news/world/breakingnews/5688633	food	A
+2026-12-30	地緣衝突疊加極端天氣！農作物價格料創五年來最大年度漲幅，2027年食品通脹恐再加速作者智通財經 - Investing.com 香港	https://news.google.com/rss/articles/CBMicEFVX3lxTE4zOE0yb1UzZlRqQWoyeEk1YXFlUmdnUnNDYS1yUmtLUi1WUm9LSi1BQmN3SFR3LUg4OVJZQlRzcUZFYWxxclp4bzNMYmg1NkN1V2JDZ3J2NHF2d0diTkdZUVQ4SFhyMklWSnpfQzlaeDA?oc=5	food	A
+2026-12-29	超強聖嬰破70年紀錄！WMO警告：全球高溫乾旱洪災糧食危機	https://news.google.com/rss/articles/CBMiTkFVX3lxTE5vNUhLNXFnU3U3eHBqeXV4bmduMi1GamprTTNTbUowOHdtY0ZmZnI1bnlOZ0tHaDQ5WmZTQmlDaDV5OHRzRkJkOFZaRTNLUQ?oc=5	food	B
+2026-12-29	討論牆 | 超強聖嬰破70年紀錄 WMO：將面臨高溫乾旱洪災糧食危機	https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UWk1vR2VHbGZnU3MxMlJfY1VxOFBLeDFvMERwaEhQZkx4SWRwMW9FNEdfUTJZcE5nUnd3emRNd2ZCV1BtYTJvWmJicTgzd1JuNk5YYmt3VjBENzMtd0FwSGVRMkM?oc=5	food	B
 2026-12-27	尼日利亞派食物再發生人踩人 至少20人亡 (09:05) - 20261227 - 國際	https://news.google.com/rss/articles/CBMi3wJBVV95cUxQbUwxVnNveTd2VThVRmFJeGphMXppbV9WQmRzT2RCQ0hNN2d5NTNmazM1SXc5eDlUWl9aTVJJUTVETVRrbEV5eVZTLXlBRk5NdDhJOHFWTGR4S1Z1S2RvMzBTSGxGY0xMMnhZVU1rbmRGX1dQekRzdHVZNUxRamczYUJHSGxwdjRyQzlNQ0l4amMta3FRTU1rc3pGYl9RRmJOckZyaUtvLXhobGNJeGl4dzVmQ2hvdGdiNHZ4VkRyOVhGeGZFMFpRZkZJWWQ2ckhORVZoVkFtczktMkkzWXdDVi13QklUWmYyR0dnQm85TzQxNWZCUG9hc0lYc2JMQWZ0RW5HUHBQZFpyZGZXc1pWMWZjNThlcnpKaFAwVkotOTU3cHdrNTNyblJJT0RDd0d3WXZTVVo0U0pVbjNaS1k2Vzdmbk5KdmZPNVVpTmtEa1p2N2hwRTdWX2lPNVNXd2M?oc=5	food	A
 2026-12-27	奈及利亞耶誕節食物發放再傳踩踏 至少20名婦女喪生	https://news.ltn.com.tw/news/world/breakingnews/5684732	food	A
 2026-12-26	奈及利亞耶誕節食物發放活動發生踩踏 至少19死12傷	https://news.ltn.com.tw/news/world/breakingnews/5684112	food	A
