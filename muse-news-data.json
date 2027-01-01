@@ -1,6 +1,6 @@
 {
  "title": "MUSE要聞",
- "updated_at": "2027-01-01 12:30 HKT",
+ "updated_at": "2027-01-01 19:05 HKT",
  "days": [
   {
    "date": "20270101",
@@ -269,6 +269,344 @@
      "title": "🍞熱饅頭🍞",
      "body": "20270101-09:17（星期五）\n\n元旦清晨16度，長者提餸等巴士。\n1月3日起車費加7.3%至9%。\n電費亦加，買餸錢要再計緊些。\n\n　神陪伴，也扶住為生活計數的人。\n車未到，祂陪她慢慢等。",
      "url": ""
+    },
+    {
+     "id": "TH-20270101-1901",
+     "title": "🪪駭客活動 Cyberattack 網絡攻擊🪪",
+     "body": "法國身份證、護照網站被攻。\n政府暫停服務，個人資料被盜。\n\n駭客聲稱盜走1.204億行駕照資料。\n另有7萬張身份證、護照掃描。\n數字未經官方確認。\n\n證件資料外洩，假身份更易做。\n下一步，唔安全會推人掃身體。",
+     "url": "https://www.malaymail.com/amp/news/world/2027/01/01/frances-passport-and-id-portal-goes-dark-after-hackers-breach-system-steal-personal-data/249140"
+    },
+    {
+     "id": "TH-20270101-1902",
+     "title": "🕯️猝死・離世統計🕯️",
+     "body": "2027年1月1日，香港。\n\n佐敦54歲男子單位內暈倒。\n胞姐發現，證實當場死亡。\n死因待查。\n\n上水67歲男子廁所暈倒。\n送北區醫院，搶救後不治。\n死因待驗屍。",
+     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60428047/%E4%BD%90%E6%95%A6%E8%8F%AF%E8%B1%90%E5%A4%A7%E5%BB%88%E5%96%AE%E4%BD%8D%E5%85%A7-54%E6%AD%B2%E7%94%B7%E5%AD%90%E6%9A%88%E5%80%92-%E8%83%9E%E5%A7%90%E7%99%BC%E7%8F%BE%E5%A0%B1%E8%AD%A6%E6%83%9C%E4%B8%8D%E6%B2%BB"
+    },
+    {
+     "id": "TH-20270101-1903",
+     "title": "🌨️天災・雪崩🌨️",
+     "body": "克什米爾村落被雪崩埋沒。\n至少65人死亡。\n今日尋回41具遺體。\n\n13人相信仍被困雪下。\n救援要穿過14呎深雪。\n空軍今日疏散81人。\n\n村莊斷聯一星期，先有人求救。\n偏遠地區出事，外援最遲到。",
+     "url": "https://www.reuters.com/business/environment/deep-snow-bad-weather-hamper-rescue-efforts-indian-kashmir-avalanche-site-2027-01-01/"
+    },
+    {
+     "id": "TH-20270101-1904",
+     "title": "⚔️戰爭・伊朗⚔️",
+     "body": "伊朗外長話已準備再戰。\n武裝部隊「上膛待命」。\n\n背景係美國考慮再空襲。\n霍爾木茲航運緊張未解。\n\n一開打，油運先受壓。\n油價、運費、食物一齊貴。",
+     "url": "https://www.firstpost.com/world/globe-at-a-glance-from-new-year-celebrations-to-trumps-tariff-hike-on-canada-14070276.html"
+    },
+    {
+     "id": "TH-20270101-1905",
+     "title": "🥉金銀銅・關稅🥉",
+     "body": "美國精煉銅關稅今日生效。\n稅率15%，2028年升至30%。\n\n金約3,577美元一安士。\n銀約42.15美元一安士。\n銅關稅推高工業金屬壓力。\n\n銅貴，電線、電器、建築跟住貴。\n最後由買家同工人埋單。",
+     "url": "https://news.laodong.vn/tien-te-dau-tu/gia-vang-the-gioi-tang-phien-dau-nam-moi-bac-tang-hon-4-1825972.ldo"
+    }
+   ],
+   "runs": [
+    {
+     "run_id": "01",
+     "label": "第1段",
+     "cells": [
+      {
+       "id": "TH-20270101-01",
+       "title": "🌦️天氣🌦️",
+       "body": "冷鋒除夕夜至元旦早上過境。\n今日市區16至21度，大致多雲。\n初時一兩陣微雨，日間乾燥。\n\n明日14至19度。\n周日13至17度，早上相當清涼。\n下周四市區最低11度，新界多區穿10度。\n\n天氣一冷，長者同露宿者最先受壓。\n流感同心血管病亦易跟住升。",
+       "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60427251"
+      },
+      {
+       "id": "TH-20270101-02",
+       "title": "⚔️戰爭⚔️",
+       "body": "俄烏48小時新年停火生效。\n俄方指烏方違反420次。\n包括257次無人機攻擊。\n\n雙方除夕再各換350名戰俘。\n本周合共交換1,400人。\n停火至1月2日，長久停火未有進展。\n\n停火若破，能源同糧食價格先受壓。\n平民安全仍未有保障。\n聯想：啟6:4紅馬相殺，420次違反見停火脆弱。",
+       "url": "https://www.metroradio.com.hk/news/details.aspx?NewsId=20261231191836"
+      },
+      {
+       "id": "TH-20270101-03",
+       "title": "🌍天災🌍",
+       "body": "印尼東爪哇外海除夕6.0級地震。\n震源深67公里，建築受損。\n巴里、龍目、日惹有震感。\n\n當地災害部門稱未有傷亡報告。\n未有海嘯警告。\n\n餘震未停，損壞建築仍有倒塌風險。\n沿岸地區要繼續留意官方警告。",
+       "url": "https://www.thehindu.com/news/international/article71875295.ece"
+      },
+      {
+       "id": "TH-20270101-04",
+       "title": "🦠瘟疫🦠",
+       "body": "剛果民主共和國伊波拉疫情擴大。\n確診逾14,000宗，死亡7,184人。\n波及8省，前線醫護297人感染。\n\n12月28日單日新增55宗、43死。\nBundibugyo型至今未有核准疫苗。\n\n醫護感染，治療人手會越嚟越少。\n疫情擴省，封鎖同物資壓力會加大。\n聯想：啟6:8灰馬以瘟疫殺人，297醫護感染最危險。",
+       "url": "https://healthobserverbd.com/en/news/world-health-news-2026-12-31"
+      },
+      {
+       "id": "TH-20270101-05",
+       "title": "💊醫藥💊",
+       "body": "美國回收5批70%乙醇產品。\n產品可能含有甲醇。\n大量接觸可致失明、昏迷、死亡。\n\n香港衞生署12月31日公布消息。\n涉事產品在香港未有註冊。\n\n假酒精入市，飲用者未必即時知中毒。\n視力受損，往往已經太遲。",
+       "url": "https://drugoffice.gov.hk/eps/news/showNews/Alcohol/consumer/2026-12-31/en/59252.html"
+      },
+      {
+       "id": "TH-20270101-06",
+       "title": "💉疫苗針劑💉",
+       "body": "香港已入冬季流感季節。\n12月20至26日陽性比率11.38%。\n前一周為9.18%。\n\n公立醫院入院率每萬人0.62宗。\n兒童嚴重個案34宗、5死。\n衞生署呼籲高危人士接種。\n\n陽性率升，醫院床位壓力會跟住升。\n長者同兒童要最先留意病徵。",
+       "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100308.htm"
+      },
+      {
+       "id": "TH-20270101-07",
+       "title": "🩹疫苗貼片🩹",
+       "body": "HD-MAP流感貼片一期試驗。\n12月7日論文，150名成人參加。\n\n第22日抗體為肌肉注射1.2至3倍。\n研究支持繼續開發，未批准使用。\n針劑＞貼片＞晶片。\n\n貼片若批，接種會由針筒走向貼身。\n下一步，身體同藥物距離再近一步。",
+       "url": "https://www.mdpi.com/2076-393X/14/12/1061"
+      },
+      {
+       "id": "TH-20270101-08",
+       "title": "😷新冠😷",
+       "body": "新冠變種PJ.2.1繼續擴散。\n美國CDC數據：45州感染上升。\n未有州份錄得下降。\n\n該變種約佔美國測序個案42%。\n世衞列作監視下變種。\n未有證據顯示病情較嚴重。\n\n感染面擴大，醫療系統負擔會加重。\n變種越傳，出現新變種機會越高。",
+       "url": "https://www.healthandme.com/health-news/article-156742324"
+      },
+      {
+       "id": "TH-20270101-09",
+       "title": "🌐各大型疫情🌐",
+       "body": "台灣M痘今年至12月30日99宗。\n本土85宗，境外移入14宗。\n較2025年同期64宗增近五成。\n\nIb型累計75宗，佔近九成。\n已成社區主要流行株。\n\n本土佔多，代表社區傳播已企穩。\n高風險群組要更早檢測同治療。",
+       "url": "https://www.cdc.gov.tw/Bulletin/Detail/6oHyKT7fK62tPdFdou8aBw?typeid=48"
+      },
+      {
+       "id": "TH-20270101-10HK",
+       "title": "💻駭客活動💻",
+       "body": "💻 Cyberattack💻網絡攻擊A💻本土HK\n\n港安醫院兩分院系統遭未授權存取。\n司徒拔道涉646,600人。\n荃灣涉965,000人，合共約161萬。\n\n病人個人資料及醫療紀錄外洩。\n醫衞局暫停其全部機構連接醫健通。\n事件12月31日晚公布。\n\n醫療資料外洩，詐騙可扮醫院打嚟。\n病人私隱一出，收唔返。\n聯想：啟13:17無印難買賣，161萬人資料先被綁走。",
+       "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100761.htm"
+      },
+      {
+       "id": "TH-20270101-10A",
+       "title": "💻駭客活動💻",
+       "body": "💻 Cyberattack💻網絡攻擊A💻本土\n\n台灣MyData平台資料外洩。\n458,986戶戶籍資料可能被讀取。\n駭客疑用AI繞過身分驗證。\n\n經戶籍資料庫API取得資料。\n當局將寄紙本通知受影響住戶。\n\n戶籍資料外洩，冒充身份更易。\nAI繞驗證，紙本防線亦受考驗。",
+       "url": "https://www.cna.com.tw/news/aipl/202612310160.aspx"
+      },
+      {
+       "id": "TH-20270101-10B",
+       "title": "💻駭客活動💻",
+       "body": "💻 Cyberattack💻網絡攻擊B💻全球\n\n12月31日全球多宗網絡攻擊。\nZoho兩名員工帳戶被攻陷。\n客戶紀錄被複製。\n\n法國SYNLAB近400間化驗所受襲。\n健康、地址、銀行資料被盜。\n\n員工帳戶一破，客戶資料成批外流。\n化驗同銀行資料結合，詐騙更逼真。",
+       "url": "https://blog.dansec.red/posts/2026-12-31-cybersecurity-news/"
+      },
+      {
+       "id": "TH-20270101-10C",
+       "title": "💻駭客活動💻",
+       "body": "💻 Cyberattack💻網絡攻擊C💻最大件事\n\n12月最大宗按紀錄量計DoorDash。\n外洩數據含2.739億個電郵地址。\n公司未確認該數字。\n\n12月30日另有兩宗醫療外洩。\nBaylor約877萬人，Oscar約810萬人。\n\n電郵成億外洩，釣魚攻擊會大增。\n醫療資料被盜，勒索同冒充跟住嚟。",
+       "url": "https://www.pryv.ai/guides/data-breaches-december-2026-list-us"
+      },
+      {
+       "id": "TH-20270101-11",
+       "title": "🌾糧水能源⛽",
+       "body": "美國戰略石油儲備跌至2.557億桶。\n為1982年有周度紀錄以來最低。\n一周減少370萬桶。\n\n12月31日早上布蘭特油86.58美元。\nWTI原油78.49美元。\n\n儲備越薄，油價越易被戰爭推爆。\n一爆，運輸、食物、電費一齊貴。\n聯想：啟6:6糧價高企，油貴先推貴一餐飯。",
+       "url": "https://gulfnews.com/business/energy/1.500801143"
+      },
+      {
+       "id": "TH-20270101-12",
+       "title": "🕯️猝死・自殺🕯️",
+       "body": "香港除夕暈倒不治至少3宗。\n尋短相關死亡至少3宗。\n死因有待驗屍確定。\n\n數字為報道候選下限。\n平實記錄。",
+       "url": "https://hk.on.cc/hk/bkn/cnt/news/20261231/bkn-20261231161421119-1231_00822_001.html"
+      },
+      {
+       "id": "TH-20270101-13",
+       "title": "🥇金銀銅🥉",
+       "body": "12月31日美東早上9時19分：\n金3,582.10美元，升1.62%。\n銀42.71美元，升5.78%。\n\n銅期貨每磅6.0010美元，升9.52%。\n美國1月1日起徵15%精煉銅關稅。\n\n金銀銅齊升，避險同工業成本一齊升。\n銅貴，電線、電車、基建都貴。",
+       "url": "https://cranesfinancialnews.com/2026/12/silver-price-dec-31-2026/"
+      },
+      {
+       "id": "TH-20270101-14",
+       "title": "⏳七年大災難⏳",
+       "body": "⏳今日Day 2222，黃昏後。\n從起點，2020年12月01日，由瘟疫和受管制的藥物起計，\n距2027年2月16日觀察期仲有46日。\n\n弓＞原文toxon＞意會詞toxic\n針劑＞貼片＞晶片\n獸的印＞獸的名＞獸的數目\n\n日子逼近，拼圖要逐格對照。\n唔好等到出事，先至警醒。",
+       "url": "https://greattribulation2028.github.io/lifeiswhat/"
+      },
+      {
+       "id": "TH-20270101-15",
+       "title": "🧊第一號圖式🔥",
+       "body": "🔥第一號：雹火。\n南非元旦警告。\n多省嚴重雷暴，大量小冰雹。\n\n多地極高火險，極熱。\n\n雹火同場，農作物同房屋一齊受損。\n極熱跟住，山火風險再升。\n聯想：啟8:7雹火燒地，雷暴冰雹同極熱同場。",
+       "url": "https://www.citizen.co.za/news/south-africa/weather/weather-forecast-1-january-2027/"
+      },
+      {
+       "id": "TH-20270101-16",
+       "title": "🌊第二號圖式🩸",
+       "body": "🌊第二號：海變血。\n汶萊Muara外海40公里現紅潮。\n含產毒生物，警告勿食死魚貝類。\n\n12月30日漁業署公布，持續監測。\n\n紅潮擴散，漁獲同海鮮安全受壓。\n靠海食飯嘅人，收入先受影響。",
+       "url": "https://dailybrunei.com/red-tide-detected-off-muara-waters-public-advised-against-seafood-consumption/"
+      },
+      {
+       "id": "TH-20270101-17",
+       "title": "💧第三號圖式☠️",
+       "body": "💧第三號：水變苦。\n泰北賽河砷超標，14村停自來水。\n12月29日社區樣本超標25倍。\n\n疑上游礦場污染，源頭未止。\n\n水源有毒，村民有水都唔敢飲。\n污染源未止，農田同身體慢慢受害。",
+       "url": "https://espresso.cafecito.tech/chiang-rai-village-tap-water-cuts-after-sai-river-arsenic-spike/"
+      },
+      {
+       "id": "TH-20270101-18",
+       "title": "🌑第四號圖式🌫️",
+       "body": "🌑第四號：天地黑暗。\n清邁除夕山火煙罩全城。\n50站PM2.5全超標，最高155。\n\n機場天際線隱沒煙霧中。\n\n煙罩全城，呼吸道病人最先辛苦。\n白天變暗，農作物同太陽能受影響。",
+       "url": "https://thai.news/news/thailand/chiang-mai-wildfire-haze-pm25-all-50-stations-dec-31"
+      },
+      {
+       "id": "TH-20270101-19",
+       "title": "🦗第五號圖式🦗",
+       "body": "🦗提醒：蝗虫。受苦五個月。\n澳洲東部內陸中密度，局部成群。\n昆士蘭1500公頃若蟲帶。\n\n夏日中高風險，已局部爆發。\n\n蝗群擴大，先食農作物。\n糧價跟住升，窮人先捱唔住。",
+       "url": "http://www.ftalliance.com.au/newsdetails/42023"
+      },
+      {
+       "id": "TH-20270101-20",
+       "title": "🧠人腦機🧠",
+       "body": "Neuralink 12月30日放片。\n頸下癱瘓20年，意念移游標作畫寫名。\n\n仍屬試驗，未獲商業批准。\n\n意念控制成熟，身體同機器連得更深。\n下一步，思想數據私隱成新戰場。\n聯想：判讀人機融合，意念數據將成新私隱戰場。",
+       "url": "https://elonnn.com/news/neuralink-audrey-crews-art-thought-cursor-20-years/"
+      },
+      {
+       "id": "TH-20270101-21",
+       "title": "🧬DNA基因🧬",
+       "body": "首款體內CRISPR療法料2027年3月批。\n一針入肝改基因，發作減87%。\n\n有患者兩年多無發作。\n\n一針改基因，治療走向改寫身體。\n效果長，副作用亦可能跟一世。",
+       "url": "https://jandan.net/p/124729"
+      },
+      {
+       "id": "TH-20270101-22",
+       "title": "⚡算力基建與能源⚡",
+       "body": "馬斯克稱逾120萬Blackwell運行中。\n其中GB300佔100萬塊。\n\n算力競賽，瓶頸轉向電力。\n\n算力越大，電力需求越大。\n電唔夠，民生同AI會爭電。",
+       "url": "https://ec.ltn.com.tw/article/breakingnews/5688555"
+      },
+      {
+       "id": "TH-20270101-23",
+       "title": "✋獸的印✋",
+       "body": "美國TSA推手機數碼身份。\nPreCheck會員掃QR過安檢。\n\n65機場免證人臉通道同步擴。\n身份綁身體，屬獸的印。\n\n身份綁手機，下一步綁身體。\n無數碼身份，入閘會越嚟越難。\n聯想：啟13:16印在手額，掃臉正走向綁身體。",
+       "url": "https://www.kcau9.com/news/national-news/tsa-launches-digital-id-for-precheck-eases-touchless-id-access/"
+      },
+      {
+       "id": "TH-20270101-24",
+       "title": "🔬獸的名🔬",
+       "body": "luciferase研發層：LNP動物試驗用。\n最終針劑官方成份表：無luciferase。\n\n兩層分開，唔混講。\n成份先係獸的名核查位。\n\n成份分層唔清，公眾信任會崩。\n核查要睇最終成份，唔好混講。",
+       "url": "https://medicalxpress.com/news/2021-11-covid-vaccines-lucifer-protein.pdf"
+      },
+      {
+       "id": "TH-20270101-25",
+       "title": "💳獸的數目💳",
+       "body": "日本手背NFC身份晶片。\n2027年1月起植入。\n只存密鑰與ID，支付未開通。\n\n數字身份屬印與數目。\n\n晶片入身，身份再唔使攞出嚟。\n下一步，支付同准入可綁埋一齊。\n聯想：啟13:17無數難買賣，晶片正入身體。",
+       "url": "https://www.rfidnews.co.uk/2026/12/22/nfc-hand-implants-january-2027/"
+      },
+      {
+       "id": "TH-20270101-26",
+       "title": "🌊超級厄爾尼諾🌊",
+       "body": "厄瓜多爾雨災死111人。\n384,967人受影響，191,735人無家。\n\n90日全國緊急狀態持續。\n\n雨災之後，疫病同糧食問題跟住嚟。\n無家者越多，社會壓力越大。",
+       "url": "https://english.news.cn/20261230/5971ffe50fe24331bda487560816ab07/c.html"
+      },
+      {
+       "id": "TH-20270101-27",
+       "title": "🌍全球經濟🌍",
+       "body": "OECD預計2027年全球增長3.3%。\n美國2026年第三季增長4.3%。\n但11月美國職位減少6,000個。\n\n工資升3.0%，物價升3.7%。\n歐洲增長近1%，能源貴17.9%。\n\n增長有，物價升得更快。\n人工追唔上，普通家庭越做越窮。",
+       "url": "https://www.capitalstreetfx.com/daily-blog/what-could-happen-in-2027-growth-inflation-interest-rates-and-politics/"
+      },
+      {
+       "id": "TH-20270101-28",
+       "title": "📉經濟衰退📉",
+       "body": "美國銀行預計2027年軟著陸。\n59%基金經理預計軟著陸。\n只有4%預計硬著陸。\n\n聯儲局利率4%至4.25%。\n2027年可能再加息兩次。\n\n利率高企，借貸同樓市繼續受壓。\n軟著陸失敗，失業會突然升。",
+       "url": "https://www.fxbrokertrust.com/insights/fed-hikes-and-recessions-three-clues-for-2027"
+      },
+      {
+       "id": "TH-20270101-29",
+       "title": "🏙️本土經濟🏙️",
+       "body": "香港首三季GDP升5.1%。\n全年增長預測上調至4.8%。\n11月通脹升至2.2%。\n\n元旦起港燈電費升7.9%。\n中電電費升1.8%。\n1月3日起巴士加價7.3%至9%。\n\n電費車費齊升，基層開支即刻重。\n通脹再升，人工購買力再跌。",
+       "url": "https://www.zaobao.com.sg/news/china/story20261231-10230321"
+      },
+      {
+       "id": "TH-20270101-30",
+       "title": "🪙加密幣🪙",
+       "body": "比特幣約49,000美元。\nCryptoQuant估計2027年高位84,000美元。\n樂觀可到99,000，悲觀74,000。\n\n最大風險是抗量子升級拖延。\n\n幣價波動，散戶最易高追低沽。\n抗量子拖延，資產安全風險加大。",
+       "url": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-bitcoin-458106"
+      },
+      {
+       "id": "TH-20270101-31",
+       "title": "🤖AI發展🤖",
+       "body": "美國三州AI法例元旦生效。\n紐約及伊利諾伊管最強模型開發商。\n嚴重事故須72小時內報告。\n\n即時死亡或重傷風險須24小時內通報。\n科羅拉多管影響就業住屋貸款的AI。\n\n法例生效，AI公司要為事故負責。\n監管越嚴，開發速度同成本受壓。",
+       "url": "https://ainews.easydayai.eu/articles/state-ai-laws-new-york-illinois-colorado-1-january-2027"
+      },
+      {
+       "id": "TH-20270101-32",
+       "title": "🧠AGI／ASI🧠",
+       "body": "截至12月30日，未有公認AGI。\nState of AI預計AGI在2027年出現。\nGary Marcus認為2027年不會出現。\n\nAI Futures Project估計機會35%至65%。\n預測唔等於已實現。\n\nAGI未到，預測已經推動投資同軍備。\n真到嗰日，工作同權力格局大變。",
+       "url": "https://www.aicaver.com/answers/how-close-are-we-to-agi/"
+      },
+      {
+       "id": "TH-20270101-33",
+       "title": "⚖️Muse要聞⚖️",
+       "body": "Muse12月平均每日用戶920萬。\n11月為534萬，10月為274萬。\n\nMeta計劃2027年上半年推企業版。\n價格及客戶名單未公布。\n\n用戶暴增，AI助手走入日常。\n企業版推出，工作方式再被改寫。",
+       "url": "https://theinference.org/article/meta-s-muse-agent-more-than-tripled-to-9-2-million-daily-users-in-december"
+      },
+      {
+       "id": "TH-20270101-MS01",
+       "title": "📉民生01香港失業率📉",
+       "body": "最新一期失業率：3.8%\n就業不足率：1.9%\n失業人數：145,900人\n\n就業不足人數：72,400人\n總就業人數：3,650,000人\n\n失業企穩，唔等於搵工容易。\n青年同基層仍最受壓。",
+       "url": "https://www.thestandard.com.hk/finance/article/351668/HK-unemployment-rate-holds-steady-at-38pc"
+      },
+      {
+       "id": "TH-20270101-MS02",
+       "title": "🏦民生02企業破產倒閉🏦",
+       "body": "首11個月公司清盤呈請：962宗\n去年全年：831宗\n按年增加：約16%\n\n首11個月個人破產呈請：8,747宗\n\n清盤升，員工欠薪同供應商爛帳跟住嚟。\n小店倒閉，社區經濟慢慢空心。",
+       "url": "https://www.threads.com/@icable.news/post/DhFE9agAUzX"
+      },
+      {
+       "id": "TH-20270101-MS03A",
+       "title": "💰民生03A銀行存款貸款💰",
+       "body": "11月存款總額按月升：0.2%\n港元存款按月跌：0.2%\n外幣存款按月升：0.4%\n\n貸款總額按月升：0.2%\n港元貸存比率：70.3%\n\n存款微升，資金仍偏向外幣。\n貸款慢，企業擴張意欲弱。",
+       "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100488.htm"
+      },
+      {
+       "id": "TH-20270101-MS03B",
+       "title": "📊民生03B銀行壞帳撥備盈利📊",
+       "body": "首三季除稅前溢利升：17.8%\n淨息差：1.52%\n特定分類貸款比率：1.75%\n\n內地相關貸款比率：1.83%\n總資本比率：23.8%\n\n壞帳比率升，銀行會收緊借貸。\n中小企借唔到錢，倒閉風險升。",
+       "url": "https://www.nashnova.com/feed/special/hong-kong-retail-banks-21222"
+      },
+      {
+       "id": "TH-20270101-MS03C",
+       "title": "🚨民生03C銀行事故🚨",
+       "body": "渣打技術故障影響同業結算。\n銀行動用貼現窗：353億港元\n翌日已全數償還。\n\n渣打稱與網絡安全無關。\n金管局要求徹查及提交報告。\n\n結算一停，銀行要即刻借錢補位。\n系統故障擴大，市民提款信心受壓。",
+       "url": "https://hkut.news.blog/2026/12/31/stanchart-glitch-triggers-record-35-3b-hkma-tap-as-expert-dismisses-liquidity-fears/"
+      },
+      {
+       "id": "TH-20270101-MS04",
+       "title": "💸民生04拖糧欠薪💸",
+       "body": "尾糧法定期限：7日\n小額申索每人上限：15,000元\n勞工處分區辦事處：10間\n\n先保存合約、糧單及入帳紀錄。\n再向勞工處申請免費調停。\n\n欠薪拖得越耐，工人越難追返。\n證據齊全，先有機會追回血汗錢。",
+       "url": "https://kongerguide.com/posts/hk-unpaid-wages-labour-tribunal-guide/"
+      },
+      {
+       "id": "TH-20270101-MS05",
+       "title": "🍜民生05民生綜合🍜",
+       "body": "香港通脹率：2.2%\n食物通脹率：0.3%\n青年失業率：8.5%\n\n職位空缺：45,347個\n最低工資：43.1港元\n\n物價升，空缺多，青年仍難入行。\n最低工資追唔上生活，基層最辛苦。",
+       "url": "https://tradingeconomics.com/hong-kong/indicators"
+      },
+      {
+       "id": "TH-20270101-34",
+       "title": "🍞熱饅頭🍞",
+       "body": "20270101-09:17（星期五）\n\n元旦清晨16度，長者提餸等巴士。\n1月3日起車費加7.3%至9%。\n電費亦加，買餸錢要再計緊些。\n\n　神陪伴，也扶住為生活計數的人。\n車未到，祂陪她慢慢等。",
+       "url": ""
+      }
+     ]
+    },
+    {
+     "run_id": "1904",
+     "label": "第2段 19:04",
+     "cells": [
+      {
+       "id": "TH-20270101-1901",
+       "title": "🪪駭客活動 Cyberattack 網絡攻擊🪪",
+       "body": "法國身份證、護照網站被攻。\n政府暫停服務，個人資料被盜。\n\n駭客聲稱盜走1.204億行駕照資料。\n另有7萬張身份證、護照掃描。\n數字未經官方確認。\n\n證件資料外洩，假身份更易做。\n下一步，唔安全會推人掃身體。",
+       "url": "https://www.malaymail.com/amp/news/world/2027/01/01/frances-passport-and-id-portal-goes-dark-after-hackers-breach-system-steal-personal-data/249140"
+      },
+      {
+       "id": "TH-20270101-1902",
+       "title": "🕯️猝死・離世統計🕯️",
+       "body": "2027年1月1日，香港。\n\n佐敦54歲男子單位內暈倒。\n胞姐發現，證實當場死亡。\n死因待查。\n\n上水67歲男子廁所暈倒。\n送北區醫院，搶救後不治。\n死因待驗屍。",
+       "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60428047/%E4%BD%90%E6%95%A6%E8%8F%AF%E8%B1%90%E5%A4%A7%E5%BB%88%E5%96%AE%E4%BD%8D%E5%85%A7-54%E6%AD%B2%E7%94%B7%E5%AD%90%E6%9A%88%E5%80%92-%E8%83%9E%E5%A7%90%E7%99%BC%E7%8F%BE%E5%A0%B1%E8%AD%A6%E6%83%9C%E4%B8%8D%E6%B2%BB"
+      },
+      {
+       "id": "TH-20270101-1903",
+       "title": "🌨️天災・雪崩🌨️",
+       "body": "克什米爾村落被雪崩埋沒。\n至少65人死亡。\n今日尋回41具遺體。\n\n13人相信仍被困雪下。\n救援要穿過14呎深雪。\n空軍今日疏散81人。\n\n村莊斷聯一星期，先有人求救。\n偏遠地區出事，外援最遲到。",
+       "url": "https://www.reuters.com/business/environment/deep-snow-bad-weather-hamper-rescue-efforts-indian-kashmir-avalanche-site-2027-01-01/"
+      },
+      {
+       "id": "TH-20270101-1904",
+       "title": "⚔️戰爭・伊朗⚔️",
+       "body": "伊朗外長話已準備再戰。\n武裝部隊「上膛待命」。\n\n背景係美國考慮再空襲。\n霍爾木茲航運緊張未解。\n\n一開打，油運先受壓。\n油價、運費、食物一齊貴。",
+       "url": "https://www.firstpost.com/world/globe-at-a-glance-from-new-year-celebrations-to-trumps-tariff-hike-on-canada-14070276.html"
+      },
+      {
+       "id": "TH-20270101-1905",
+       "title": "🥉金銀銅・關稅🥉",
+       "body": "美國精煉銅關稅今日生效。\n稅率15%，2028年升至30%。\n\n金約3,577美元一安士。\n銀約42.15美元一安士。\n銅關稅推高工業金屬壓力。\n\n銅貴，電線、電器、建築跟住貴。\n最後由買家同工人埋單。",
+       "url": "https://news.laodong.vn/tien-te-dau-tu/gia-vang-the-gioi-tang-phien-dau-nam-moi-bac-tang-hon-4-1825972.ldo"
+      }
+     ]
     }
    ]
   },
