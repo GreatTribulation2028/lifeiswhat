@@ -62,6 +62,7 @@ Thread1＝每日新聞格，按類別揀最啱嘅 Thread2 聯想入段尾。<br>
 Thread3＝Thread2 五十一套細化版，本身可獨立成帖。<br>
 新聞真適配嗰日反轉：<b>先出細化正文，最後只加一句新聞標題聯想＋連結</b>。<br>
 三件唔齊（經文錨＋當日名數＋影響邊啲人）唔出，唔硬砌。熱饅頭 G 組按時事配當日真圖。</section>
+<section class="rule" id="todayBox"><b>今日精選5篇（候Post睇，未出帖）</b><div id="todayFeed">載入中…</div></section>
 <div class="status"><span id="dateLabel">載入中…</span><span id="countLabel"></span></div>
 <section class="feed" id="feed"><div class="empty">載入 Thread3 中…</div></section>
 <footer>資料：Thread3細化51正本 MD，thread3-build.py 自動產生 thread3-data.json，本頁即時讀取。每日報thread後更新要聞；Thread3適配出帖同步記入本頁資料。</footer>
@@ -121,6 +122,10 @@ var g=document.getElementById("groups");
 g.innerHTML=GROUPS.map(function(v,i){return '<button class="pill'+(i===0?" active":"")+'" data-g="'+v[0]+'">'+esc(v[1])+"</button>";}).join("");
 g.addEventListener("click",function(e){var b=e.target.closest(".pill");if(!b)return;cur=b.getAttribute("data-g");
  g.querySelectorAll(".pill").forEach(function(n){n.classList.toggle("active",n===b);});if(DATA)render();});
+fetch("thread3-today.json?v="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json();}).then(function(d){
+ document.getElementById("todayFeed").innerHTML='<div class="meta">'+esc(d.date)+'｜'+esc(d.status)+'｜類別唔重複</div>'+(d.items||[]).map(function(it){
+  return '<article class="report"><div class="tags"><span class="tag">['+esc(it.category)+']</span><span class="id">'+esc(it.id)+'</span></div><h2 class="title">'+esc(it.title)+'</h2><div class="body">'+esc(it.body)+'</div></article>';}).join("");
+}).catch(function(e){document.getElementById("todayFeed").textContent="今日精選載入失敗（"+e.message+"）。";});
 fetch("thread3-data.json?v="+Date.now(),{cache:"no-store"}).then(function(r){
  if(!r.ok)throw new Error("HTTP "+r.status);return r.json();
 }).then(function(d){DATA=d;render();}).catch(function(e){
