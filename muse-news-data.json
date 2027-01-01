@@ -1,6 +1,6 @@
 {
  "title": "MUSE要聞",
- "updated_at": "2027-01-01 12:29 HKT",
+ "updated_at": "2027-01-01 12:30 HKT",
  "days": [
   {
    "date": "20270101",
@@ -268,6 +268,276 @@
      "id": "TH-20270101-34",
      "title": "🍞熱饅頭🍞",
      "body": "20270101-09:17（星期五）\n\n元旦清晨16度，長者提餸等巴士。\n1月3日起車費加7.3%至9%。\n電費亦加，買餸錢要再計緊些。\n\n　神陪伴，也扶住為生活計數的人。\n車未到，祂陪她慢慢等。",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "date": "20261231",
+   "date_label": "2026年12月31日",
+   "cells": [
+    {
+     "id": "TH-20261231-01",
+     "title": "🌦️天氣🌦️",
+     "body": "天文台12月30：冷鋒除夕夜至元旦初時過華南沿岸。\n今日市區20至24度，微雨，晚上北風4級。\n\n🌡️元旦市區16至21度，轉涼。\n1月7日最低11度，打鼓嶺7度。",
+     "url": "https://www.hk01.com/天氣/60427251/除夕夜冷鋒襲港-大文台調低下周四市區氣溫至11度-新界有區7度"
+    },
+    {
+     "id": "TH-20261231-02",
+     "title": "⚔️戰爭⚔️",
+     "body": "俄烏新年停火12月30日晚21:01 GMT起，至1月1日同一時間。\n烏軍總參謀部：所有武器、烏全境、黑海。\n\n停火前互襲逾20死。\n🚀俄射逾50導彈、約350無人機，烏逾40萬戶停電。\n\n各換350戰俘，今日再換350，兩日共1,400。\n長久停火無進展。",
+     "url": "https://www.vanguardngr.com/2026/12/russia-ukraine-new-year-ceasefire-begins-after-deadly-strikes/"
+    },
+    {
+     "id": "TH-20261231-03",
+     "title": "🫨天災🫨",
+     "body": "🫨台灣宜蘭近海地震，12月31日05:41。\n黎克特制4.2級，深度11公里。\n震央宜蘭縣政府南南東方38.3公里。\n\n震度宜蘭4級、花蓮3級、新北2級。\n中央氣象署084號報告，未提傷亡／海嘯。",
+     "url": "https://today.line.me/tw/v3/article/x26gek6"
+    },
+    {
+     "id": "TH-20261231-04",
+     "title": "🦠瘟疫🦠",
+     "body": "香港流感無新報道（未知），12月30日企位：\n衞生防護中心稱入冬季流感季。\n\n⚠️6歲男童甲型H1併發腦病變，未接種，危殆。\n\n6月下旬起兒童嚴重流感34宗、5死。\n10月起14宗，13宗未接種。",
+     "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000514.htm"
+    },
+    {
+     "id": "TH-20261231-05",
+     "title": "💊醫藥💊",
+     "body": "💊南非回收擴大，心衰竭／高血壓藥：\nArya Enalapril 5、10、20毫克。\n監管機構列第一級，可能致命；生產規範不合規。\n\n真偽、紀錄、標籤有疑點，Arya Pharma全部撤出南非。\n未見嚴重不良反應，病人交回；慢性病藥未問醫生勿停。",
+     "url": "https://www.sanews.gov.za/node/86576"
+    },
+    {
+     "id": "TH-20261231-06",
+     "title": "💉疫苗針劑💉",
+     "body": "流感針劑無新批核報道（未知），企位：\n歐洲藥品管理局委員會12月10日正面意見，\nModerna mFlusiva建議50歲或以上。\n\n💉mRNA預充針，試驗保護優於標準劑量。\n常見反應：注射位痛、疲倦、頭痛。\n\n歐盟正式批核未公布，未上市。",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mflusiva"
+    },
+    {
+     "id": "TH-20261231-07",
+     "title": "🩹疫苗貼片🩹",
+     "body": "疫苗貼片無新報道（未知）。\n\n截至2026年末，全球無微針疫苗獲批上市。\n流感貼片需更大試驗，未取代針劑。\n\n🩹美容微針貼唔係疫苗。",
+     "url": "https://www.healthdailyadvice.com/news/what-are-microneedle-patches/"
+    },
+    {
+     "id": "TH-20261231-08",
+     "title": "😷新冠😷",
+     "body": "美國聖迭戈Scripps Health 12月30日：\n流感、新冠急升，幾年來首次同時爆發。\n\n📊過去7日流感陽性882，多過去年同期422一倍。\n住院近10年紀錄。\n\n單一系統數字，不代表全美國。",
+     "url": "https://www.scripps.org/news_items/8277-scripps-sees-jump-in-respiratory-illnesses-as-new-year-approaches"
+    },
+    {
+     "id": "TH-20261231-09",
+     "title": "🌍各大型疫情🌍",
+     "body": "剛果伊波拉擴散，聯合國引當局12月28日報告：\n📍北基伍Kamango新增衛生區。\n\n單日新增55（伊圖里18、北基伍37），43確診死亡。\n\n累計逾14,000、死7,184，約半數，官方數屬下限。\n伊圖里中心8,870宗、4,261死。",
+     "url": "https://news.un.org/en/story/2026/12/1169090"
+    },
+    {
+     "id": "TH-20261231-10HK",
+     "title": "💻駭客活動💻",
+     "body": "💻 Cyberattack💻網絡攻擊A💻本土HK\n\n跟進：金管局12月30日公布結果。\n\n🏦 12月中要求銀行掃描端點。\n接獲十多宗網安事故。\n\n📊 約80%直接針對銀行。\n唔同以往源於第三方。\n🧾 一宗舊電子帳單外洩。\n\n兩宗未經授權交易及時偵測。\n已撤回或追討。\n\n⚠️ 一名公司客戶被入侵，損失較大。\n\n🤖 CrowdStrike：\n7至11月AI入侵激增91倍。\n必要時或短暫停服務修補。。。",
+     "url": "https://www.hkma.gov.hk/chi/news-and-media/insight/2026/12/20261230/"
+    },
+    {
+     "id": "TH-20261231-10A",
+     "title": "💻駭客活動💻",
+     "body": "💻 Cyberattack💻網絡攻擊A💻本土\n\n明德國際醫院12月27日伺服器未授權存取，約1,170人資料。\n可能含姓名、身份證／護照、電話、出生日期、地址、電郵。\n\n醫院稱1,180人身份證受影響；醫療、付款未受影響。\n私隱公署稱接報入侵，醫院未確認係咪駭客。\n\n衞生署要求四星期交報告，醫健通暫停無恢復日期。。。",
+     "url": "https://hongkongfp.com/2026/12/30/matilda-international-hospital-hit-by-data-breach-affecting-more-than-1100-people/"
+    },
+    {
+     "id": "TH-20261231-10B",
+     "title": "💻駭客活動💻",
+     "body": "💻 Cyberattack💻網絡攻擊B💻全球\n\n⚠️斯洛伐克政府辦公室12月29日晚公布\n系統遭攻擊，部分服務預防關閉\n基本服務未受影響\n\n系統、攻擊者、資料被盜與否未公布\n手法同監察中攻擊相似\n目標公共行政、關鍵基建，加強保安監察。。。",
+     "url": "https://www.channelnewsasia.com/business/slovak-government-office-hit-cyberattack-basic-services-unaffected-6741936"
+    },
+    {
+     "id": "TH-20261231-10C",
+     "title": "💻駭客活動💻",
+     "body": "💻 Cyberattack💻網絡攻擊C💻最大件事\n\n⚠️美國醫療保險Oscar Health三宗外洩\n德州申報\n8,103,237人\n\n11月22至23日盜用員工帳戶複製資料；11月24日假醫療供應者帳戶\n約12月12日供應者經紀會員憑證被盜，部份下載資料\n姓名地址出生日期，部份社會安全號碼診斷索償\n12月23日起通知。。。",
+     "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/"
+    },
+    {
+     "id": "TH-20261231-11",
+     "title": "⛽糧水能源⛽",
+     "body": "⚠️12月30日油價收市重挫約3%\n布蘭特-2.62%，每桶87.03美元\nWTI-3.26%，76.36美元\n\n美國商業原油周增約500萬桶\n至4.283億桶，遠超預期\n戰略石油儲備周減370萬桶，至2.557億桶\n1982年周度紀錄以來低點\n庫存供應過剩壓油價，緩衝變薄",
+     "url": "https://tw.tradingview.com/news/cnyes:3182be53eacdf:0/"
+    },
+    {
+     "id": "TH-20261231-12",
+     "title": "🕯️猝死・自殺🕯️",
+     "body": "香港12月30日\n自殺1宗\n候選1宗\n猝死候選搜尋未見\n\n🕯️平實記錄。",
+     "url": "https://www.hk01.com/突發/60427504/珍惜生命-西環均益大廈男子燒炭亡-妻子揭發報案惜太遲"
+    },
+    {
+     "id": "TH-20261231-13",
+     "title": "🪙金銀銅🪙",
+     "body": "12月30日紐約尾市口徑\n📉現貨金-0.66%，每盎司3,525.20美元\n📉現貨銀-1.72%，40.4805美元\n\n📈COMEX銅期貨+1.02%，每磅5.4910美元\n同源同時點",
+     "url": "https://cointime.cloud/en/news/108629.html"
+    },
+    {
+     "id": "TH-20261231-14",
+     "title": "⏳七年大災難⏳",
+     "body": "⏳今日Day 2221，黃昏後。\n從起點，2020年12月01日，由瘟疫和受管制的藥物起計，\n距2027年2月16日觀察期仲有47日。\n\n弓＞原文toxon＞意會詞toxic\n針劑＞貼片＞晶片\n獸的印＞獸的名＞獸的數目",
+     "url": "https://greattribulation2028.github.io/lifeiswhat/"
+    },
+    {
+     "id": "TH-20261231-15",
+     "title": "🔥第一號圖式🔥",
+     "body": "🔥第一號：雹火。\n澳洲熱浪強風，山火風險急升\n悉尼西部12月30日逼近42度\n\n維多利亞部分全面禁火令\n強風吹倒數百棵樹，至少3.7萬戶斷電",
+     "url": "https://hk.on.cc/hk/bkn/cnt/intnews/20261230/bkn-20261230160408217-1230_00992_001.html"
+    },
+    {
+     "id": "TH-20261231-16",
+     "title": "🌊第二號圖式🌊",
+     "body": "🌊第二號：海變血。\n紅海吉贊煉油廠油輪\n12月30日被不明投射物擊中\n\n船員安全，未發現環境影響\n襲擊者未核實，港口受威脅",
+     "url": "https://theprint.in/world/tanker-hit-by-projectile-at-saudi-aramco-refinery-ukmto-says/3140146/"
+    },
+    {
+     "id": "TH-20261231-17",
+     "title": "💧第三號圖式💧",
+     "body": "💧第三號：水變苦。\n智利銅礦污染供首都飲用水河流\n12月30日礦公司公布緊急救濟基金\n1億美元\n\n支援農民企業個人\n停工至1月15日\n11月25日起至少17次溢漏",
+     "url": "https://www.northernminer.com/news/anglo-pledges-100m-in-chile-copper-spill-relief/1003903945/"
+    },
+    {
+     "id": "TH-20261231-18",
+     "title": "🌑第四號圖式🌑",
+     "body": "🌑第四號：天地黑暗。\n加州強風暴12月30日，洛杉磯取消除夕慶祝\n大雨閃電預報持續\n\n內華達山脈暴風雪每小時最高3英寸\n總雪6至12英尺，山區或切斷一星期",
+     "url": "https://www.live-feeds.com/feed/thousands-without-power-as-heavy-rain-snow-and-wind-pass-through-california"
+    },
+    {
+     "id": "TH-20261231-19",
+     "title": "🦗第五號圖式🦗",
+     "body": "🦗提醒：蝗虫。受苦五個月。\n澳洲東部內陸12月公報中等密度\n新南威爾士部分已見局部蝗群\n\n昆士蘭中部持續有蝗，夏季繁殖有利\n已局部爆發，監測中。",
+     "url": "https://www.ftalliance.com.au/newsdetails/42023"
+    },
+    {
+     "id": "TH-20261231-20",
+     "title": "🧠人腦機🧠",
+     "body": "密歇根68歲女子\n植入腦機介面\n想像即時轉語音\n\n⚡421個微電極\n臨床試驗用\n未獲批一般醫療\n跟進6年",
+     "url": "https://denkstrom.org/en/goodnews/paradromics-participant-speaks-using-brain-implant/"
+    },
+    {
+     "id": "TH-20261231-21",
+     "title": "🌽DNA基因🌽",
+     "body": "愛荷華州立大學\nCRISPR編輯3基因\n熱帶玉米長日照\n開花對齊溫帶玉米\n\n🧬12月30日報道\n育種早期\n未成商業品種\n產量未報告",
+     "url": "https://agfarmnews.com/news/crispr-breakthrough-opens-new-future-for-corn-breeding"
+    },
+    {
+     "id": "TH-20261231-22",
+     "title": "⚡算力基建與能源⚡",
+     "body": "NRG12月30日簽約\n德州AI數據中心\n1.2吉瓦燃氣電廠\n約32億美元\n\n中心用約1吉瓦\n餘200兆瓦供電網\n⚡首機組料2029年底投運\n未建成未供電",
+     "url": "https://www.reuters.com/business/energy/nrg-invest-32-billion-texas-gas-plant-ai-data-center-deal-2026-12-30/"
+    },
+    {
+     "id": "TH-20261231-23",
+     "title": "✋獸的印✋",
+     "body": "拉脫維亞Handwave公布\n掌紋支付已處理真實付款\n2026年11月里加員工試用\n真實銀行整合完成\n\n✋波羅的海15個銀行／支付試點\n2026年底至2027年第一季\n手機綁卡、會員、身份於掌紋\n一掃結帳少於4秒",
+     "url": "https://www.fintechpro.com/news/handwave-palm-payments-live-15-baltic-pilots-2027"
+    },
+    {
+     "id": "TH-20261231-24",
+     "title": "🔬獸的名🔬",
+     "body": "未有新報道（未知）12月30至31日\n未見luciferase披露\n\n12月29日ACS論文\n藻類表達食物蛋白\nNanoLuc作研發工具\n\n🔬研發有luciferase\n≠最終官方成份表\n兩層分開",
+     "url": "https://pubs.acs.org/asbcd6/article/doi/10.1021/acssynbio.5c00549/5502390/Chlamydomonas-reinhardtii-as-a-Sustainable"
+    },
+    {
+     "id": "TH-20261231-25",
+     "title": "💳獸的數目💳",
+     "body": "晶片未有新報道（未知）\n人體植入未推進\n中國數字人民幣身份DCID\n12月14日App分批上線\n\n拍身份證人臉開通\n憑證加密存手機每次同意\n2027年3月1日互通生效\n💳身份貨幣綁同一入口",
+     "url": "https://www.asiafintech.com/2026/12/15/china-e-cny-dcid-digital-identity-launch/"
+    },
+    {
+     "id": "TH-20261231-26",
+     "title": "🌊超級厄爾尼諾🌊",
+     "body": "中國氣象局12月30日\n超強厄爾尼諾峰值\n至2027年1月\n2月起衰減\n\n赤道中東太平洋\n2026年5月進入，9月超強\n中國冬春強降溫降雪偏多\n🌊部分雨雪冰凍，西南乾旱火險高",
+     "url": "http://www.cma.gov.cn/2011xwzx/2011xmtjj/202612/t20261230_8218428.html"
+    },
+    {
+     "id": "TH-20261231-27",
+     "title": "💵全球經濟💵",
+     "body": "聯儲局12月8至9日紀要\n12月30日晚公布\n幾乎所有官員指\n2027年或再加息\n\n或加兩至三次每次0.25厘\n少數備更大加幅\n11月核心PCE通脹3.4%\n💵遠高2%目標多數指停滯",
+     "url": "https://www.koreatimes.co.kr/world/20261231/fed-minutes-signal-more-rate-hikes-heightened-inflation-concerns"
+    },
+    {
+     "id": "TH-20261231-28",
+     "title": "📉經濟衰退📉",
+     "body": "日經12月30日調查\n經濟學家預計中國\n2027年增長放緩至4.4%\n\n地緣緊張\n出口減內需弱\n📉放緩≠已確認衰退\n第二大經濟體壓力外傳",
+     "url": "https://asia.nikkei.com/economy/china-s-gdp-growth-to-decelerate-to-4.4-in-2027-economists-say"
+    },
+    {
+     "id": "TH-20261231-29",
+     "title": "🏙️本土經濟🏙️",
+     "body": "🏙️香港2026年數字分裂\n首三季GDP升5.1%\n政府全年預測4.8%\n12月29日恒指累跌約12.2%\n\n恒生科技累跌約36.3%\n9至11月失業3.8% 145,900人\n20至24歲失業13.4%\n就業不足72,400按年升18.9%",
+     "url": "https://www.hk01.com/財經忯訊/60427427/青年失業率15-gdp升5-市民無感-3個失業1個齋等半年-2026回顧"
+    },
+    {
+     "id": "TH-20261231-30",
+     "title": "🪙加密幣🪙",
+     "body": "12月31日早上6時\nOKX顯示\n比特幣破49,000 USDT\n報49,040.9 USDT\n\n24小時升2.17%\n重上49,000關\n🪙單一交易所快照\n各平台數字有差",
+     "url": "https://news.cnyes.com/news/id/6709776"
+    },
+    {
+     "id": "TH-20261231-31",
+     "title": "🤖AI發展🤖",
+     "body": "小米12月30日Xiaomi-Robotics-2\n基座模型\n\n公司稱未見場景自然語言\n200多任務\n兩台工廠20小時摺\n3,294料箱\n\n計劃開源API≠已開源\n🔥至尊魔戒【印度級】ASI快現",
+     "url": "https://worldattention.com/stories/xiaomi-robotics-2-embodied-ai-model-launch-and-open-source-announcement-26584a8195"
+    },
+    {
+     "id": "TH-20261231-32",
+     "title": "🧠AGI／ASI🧠",
+     "body": "三個2026年底AGI今日到期\n追蹤12月30日未獨立證實\n\n馬斯克12月25日超級智能\n2027年超越幾乎人類\n⚠️預測≠已實現\n\nMetaculus一般AI12月30日\n2030年5月，差數年",
+     "url": "https://felloai.com/when-will-agi-happen/"
+    },
+    {
+     "id": "TH-20261231-33",
+     "title": "⚖️Muse要聞⚖️",
+     "body": "德國下薩克森消費者組織\n12月28日警告Meta\n挑戰Muse條款\n\n爭議第三方同意、收費\n年齡估計、用戶內容、干預權\nmuse.ai缺法律聲明\n\n⚠️警告≠法院裁決\n12月30日早未見Meta回應",
+     "url": "https://www.notebookcheck.net/Meta-Muse-terms-challenged-in-Germany-What-users-should-know.1491864.0.html"
+    },
+    {
+     "id": "TH-20261231-MS01",
+     "title": "📉民生01香港失業率📉",
+     "body": "📉民生01香港失業率📉無新報道（未知）\n9至11月12月17日統計處\n失業率\n3.8%\n\n青年20-24歲\n⚠️13.4%\n就業不足72,400按年+18.9%",
+     "url": "https://www.hk01.com/財經快訊/60427427/青年失業率15-gdp升5-市民無感-3個失業1個齋等半年-2026回顧"
+    },
+    {
+     "id": "TH-20261231-MS02",
+     "title": "🏦民生02企業破產+倒閉清單🏦",
+     "body": "滙豐12月呈請追債\n內房債\n逾2億美元\n\n綠地香港1.48億美元\n旭輝6,800萬美元\n⚠️呈請≠清盤令\n\n銀行不評論程序",
+     "url": "https://www.hk01.com/財經快訊/60427193/滙豐據報追討逾2億美元內房債-綠地香港及旭輝遭提清盤"
+    },
+    {
+     "id": "TH-20261231-MS03A",
+     "title": "💰民生03A銀行存款貸款💰",
+     "body": "💰民生03A銀行存款貸款💰無新報道（未知）\nQ3末金管局12月30日\n存款+2.7%\n\n港元+1.9%\n美元+3.9%\n貸款+1.2%\n📊貸存52.1%",
+     "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261230/bkn-20261230191157328-1230_00842_001.html"
+    },
+    {
+     "id": "TH-20261231-MS03B",
+     "title": "📊民生03B銀行壞帳撥備盈利📊",
+     "body": "📊民生03B銀行壞帳撥備盈利📊無新報道（未知）\n首3季金管局12月30日\n稅前+17.8%\n\n淨息差1.52%\n特定貸款9月底1.75%\n⚠️內地貸款1.83%",
+     "url": "https://www.thestandard.com.hk/finance/article/352690/Hong-Kong-banks-pretax-profits-rise-178pc"
+    },
+    {
+     "id": "TH-20261231-MS03C",
+     "title": "🚨民生03C銀行分行裁員事故🚨",
+     "body": "渣打12月28日故障\n結算延誤\n貼現窗353億元\n\n1998年來單日最多\n翌日還清結餘542億元\n⚠️金管局促徹查報告",
+     "url": "https://finance.mingpao.com/fin/daily/20261230/1798567510004/渣打系統故障-導致貼現窗放款破紀錄-單日拆借353億-金管局促徹查盡快交報告"
+    },
+    {
+     "id": "TH-20261231-MS04",
+     "title": "💸民生04拖糧欠薪💸",
+     "body": "西貢蠔涌未解決\n12月23日再追薪兩人天台危站\n💸民生04拖糧欠薪💸無新報道（未知）\n\n近100人拖糧4月\n涉約500萬元\n⚠️部分延明年1月不滿",
+     "url": "https://www.hk01.com/突發/60424909/西貢蠔涌地盤欠薪-工人今日再追薪-危站天台拉橫額"
+    },
+    {
+     "id": "TH-20261231-MS05",
+     "title": "🍜民生05民生綜合🍜",
+     "body": "灣仔沾麵魚雷12月31日結業\n約1年唯一海外分店\n\n桂花小幸12月全線退場\n⚠️洪水橋德福海鮮酒家結業",
+     "url": "https://longbridge.com/zh-HK/news/310012431"
+    },
+    {
+     "id": "TH-20261231-34",
+     "title": "🍞熱饅頭🍞",
+     "body": "20261231-07:35（星期四）\n\n除夕清晨，亞洲許多城市\n有人趕最後一班車回家\n夜班清潔工收工，手握熱飲慢慢行\n\n「我總不撇下你，也不丟棄你。」\n　神陪人走過一年尾聲\n扶住疲倦的心，不放手\n\n配圖公司機：F:\\_muse\\05_Threads\\daily_20261231_熱饅頭.webp",
      "url": ""
     }
    ]
