@@ -3,117 +3,207 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-<meta name="theme-color" content="#060a12">
-<title>MUSE要聞｜每日要聞記錄</title>
-<meta name="description" content="MUSE要聞：每日報thread要聞存檔，暗色浮光點版，按日期累計更新。">
+<meta name="theme-color" content="#0B0E14">
+<title>MUSE要聞｜災情報告與時代觀測</title>
+<meta name="description" content="MUSE要聞：每日報thread要聞，暗黑情報終端版，萬年曆、21類膠囊、一條一行。">
 <style>
-:root{--bg:#060a12;--bg2:#0a1020;--card:rgba(13,20,38,.92);--line:rgba(212,169,83,.28);--gold:#d4a953;--gold2:#f0d9a0;--cyan:#3fb6e8;--rose:#ff8fa3;--text:#c9d4e6;--dim:#8fa0b8;--ink:#0b1220}
+:root{--bg:#0B0E14;--surface:#131822;--hover:#1C2333;--line:#232B3E;--text:#F3F4F6;--sub:#9CA3AF;--orange:#F97316;--cyan:#06B6D4;--red:#EF4444;--gold:#d4a953;--max:820px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:radial-gradient(1100px 600px at 80% -10%,#16233f 0,var(--bg) 55%),var(--bg);color:var(--text);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;font-size:18px;line-height:1.85;min-height:100vh;overflow-x:hidden}
+body{background:radial-gradient(900px 500px at 85% -10%,#16233f 0,var(--bg) 55%),var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.7;padding-bottom:90px;min-height:100vh}
 #lights{position:fixed;inset:0;z-index:0;pointer-events:none}
-.wrap{position:relative;z-index:1;max-width:1080px;margin:0 auto;padding:28px 18px 70px}
-.top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:26px}
-.nav{display:flex;flex-wrap:wrap;gap:10px}
-.btn{display:inline-block;color:var(--cyan);border:1px solid rgba(63,182,232,.5);border-radius:999px;padding:7px 16px;text-decoration:none;font-size:15px;background:rgba(10,16,32,.75)}
-.btn.gold{color:var(--gold2);border-color:var(--line)}
-.btn:hover{background:rgba(63,182,232,.14)}
-h1{font-size:clamp(38px,7vw,64px);letter-spacing:.08em;color:var(--gold2);line-height:1.2;text-shadow:0 0 26px rgba(212,169,83,.35)}
-.sub{color:var(--dim);margin:10px 0 4px;font-size:17px}
-.meta{color:var(--gold);font-size:15px;letter-spacing:.06em}
-.tools{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 8px}
-input[type=search]{flex:1 1 260px;background:var(--ink);color:var(--text);border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:17px;outline:none}
+.topbar{position:sticky;top:0;z-index:100;background:rgba(11,14,20,.93);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:10px 16px}
+.inner{max-width:var(--max);margin:0 auto;display:flex;flex-direction:column;gap:10px}
+.row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.brand{display:flex;align-items:center;gap:8px;font-size:17px;font-weight:700;color:var(--orange)}
+.badge{font-size:12px;background:rgba(249,115,22,.15);color:var(--orange);padding:2px 8px;border-radius:4px;border:1px solid rgba(249,115,22,.3)}
+.btn{background:var(--surface);border:1px solid var(--line);color:var(--text);padding:6px 11px;border-radius:6px;font-size:13px;cursor:pointer;display:inline-flex;align-items:center;gap:4px;text-decoration:none}
+.btn:hover{background:var(--hover);border-color:#3B4764}
+.btn.today{background:rgba(6,182,212,.15);border-color:var(--cyan);color:var(--cyan);font-weight:600}
+.btn.gold{color:#f0d9a0;border-color:rgba(212,169,83,.5)}
+.group{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+input[type=date]{background:var(--surface);border:1px solid var(--line);color:var(--text);padding:5px 10px;border-radius:6px;font-size:13px;color-scheme:dark;cursor:pointer}
+input[type=search]{flex:1 1 180px;background:var(--surface);border:1px solid var(--line);color:var(--text);padding:6px 11px;border-radius:6px;font-size:13px;outline:none}
 input[type=search]::placeholder{color:#66788f}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
-.chip{cursor:pointer;background:rgba(10,16,32,.8);color:var(--dim);border:1px solid rgba(143,160,184,.35);border-radius:999px;padding:5px 14px;font-size:15px}
-.chip.on{color:var(--gold2);border-color:var(--gold)}
-.day{margin-top:38px}
-.day h2{color:var(--gold2);font-size:28px;letter-spacing:.05em;border-bottom:1px solid var(--line);padding-bottom:8px}
-.day .count{color:var(--dim);font-size:15px;margin:6px 0 16px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid rgba(143,160,184,.18);border-radius:16px;padding:18px 18px 14px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
-.card h3{color:var(--gold2);font-size:19px;line-height:1.5;margin-bottom:10px}
-.card .id{color:var(--cyan);font-size:13px;letter-spacing:.08em;margin-bottom:6px}
-.card p{white-space:pre-line;margin-bottom:12px;color:var(--text)}
-.src{display:inline-block;color:var(--cyan);text-decoration:none;border:1px solid rgba(63,182,232,.45);border-radius:999px;padding:3px 13px;font-size:14px}
-.src:hover{background:rgba(63,182,232,.14)}
-.empty,.err{color:var(--rose);border:1px solid rgba(255,143,163,.4);border-radius:14px;padding:18px;margin-top:24px;background:rgba(20,12,22,.7)}
-footer{margin-top:52px;color:var(--dim);font-size:14px;border-top:1px solid rgba(143,160,184,.2);padding-top:16px}
-@media(max-width:640px){body{font-size:17px}.grid{grid-template-columns:1fr}}
+.scroller{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.scroller::-webkit-scrollbar{display:none}
+.pill{flex-shrink:0;background:var(--surface);border:1px solid var(--line);color:var(--sub);padding:5px 12px;border-radius:20px;font-size:13px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.pill.active{background:rgba(249,115,22,.18);border-color:var(--orange);color:var(--text);font-weight:600}
+.count{font-size:11px;background:rgba(243,244,246,.08);padding:1px 6px;border-radius:10px;color:var(--cyan)}
+main{position:relative;z-index:1;max-width:var(--max);margin:20px auto;padding:0 16px}
+.status{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:12px;font-size:13px;color:var(--sub)}
+.feed{background:rgba(19,24,34,.94);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.report{padding:18px 20px;border-bottom:1px solid var(--line)}
+.report:last-child{border-bottom:none}
+.report:hover{background:rgba(243,244,246,.02)}
+.head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:6px;font-size:12px}
+.tag{color:var(--orange);font-weight:600}
+.id{color:var(--cyan);font-family:monospace}
+h2.title{font-size:17px;font-weight:600;line-height:1.5}
+.actions{display:flex;gap:6px;flex-shrink:0}
+.btn-sm{padding:4px 10px;font-size:12px}
+.body{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line);font-size:15px;color:#D1D5DB;white-space:pre-line}
+.src{display:inline-block;margin-top:12px;color:var(--cyan);text-decoration:none;border:1px solid rgba(6,182,212,.45);border-radius:999px;padding:3px 13px;font-size:14px}
+.report.collapsed .body,.report.collapsed .src{display:none}
+.empty{padding:40px;text-align:center;color:var(--sub)}
+.bottomnav{display:flex;justify-content:space-between;gap:8px;margin-top:16px}
+footer{margin-top:28px;color:var(--sub);font-size:13px;border-top:1px solid var(--line);padding-top:14px}
+.fab{position:fixed;bottom:24px;right:20px;width:44px;height:44px;border-radius:50%;background:var(--surface);border:1px solid var(--cyan);color:var(--cyan);cursor:pointer;font-size:18px;z-index:99;opacity:0;pointer-events:none;transition:opacity .2s}
+.fab.show{opacity:1;pointer-events:auto}
+@media(max-width:600px){.report{padding:16px}.head{flex-direction:column}.actions{width:100%;justify-content:flex-end}}
 </style>
 </head>
 <body>
 <canvas id="lights" aria-hidden="true"></canvas>
-<div class="wrap">
-  <div class="top">
-    <div class="nav">
-      <a class="btn" href="index.html">← 返回首頁</a>
-      <a class="btn" href="tg.html">📡 TG 死亡記錄</a>
+<header class="topbar"><div class="inner">
+  <div class="row">
+    <div class="brand">📡 MUSE要聞 <span class="badge">時代觀測・紀錄儀</span></div>
+    <div class="group">
+      <a class="btn btn-sm" href="index.html">災情報告分類</a>
+      <a class="btn btn-sm" href="tg.html">TG 死亡記錄</a>
+      <button class="btn btn-sm gold" id="copyAll">📑 複製當日全部</button>
     </div>
-    <div class="meta" id="updated">載入中…</div>
   </div>
-  <h1>MUSE要聞</h1>
-  <p class="sub">每日要聞，逐格記錄。事實、演變、影響，一頁睇晒。</p>
-  <p class="meta">報thread 自動更新 · 按日期累計 · 新一日加喺最前</p>
-  <div class="tools">
-    <input type="search" id="q" placeholder="搜尋要聞關鍵字…" aria-label="搜尋要聞">
+  <div class="row">
+    <div class="group">
+      <button class="btn" id="prevDay" title="前一天">◀</button>
+      <input type="date" id="datePicker" aria-label="選擇日期">
+      <button class="btn" id="nextDay" title="後一天">▶</button>
+      <button class="btn today" id="todayBtn">今日</button>
+    </div>
+    <div class="group">
+      <button class="btn" id="expandAll">📂 全展開</button>
+      <button class="btn" id="collapseAll">📁 全摺疊</button>
+    </div>
   </div>
-  <div class="chips" id="chips"></div>
-  <main id="main"><p class="sub">載入要聞中…</p></main>
-  <footer>資料來源：每日報thread存檔，經 muse-news-update.py 自動產生 muse-news-data.json，本頁即時讀取顯示。每格來源連結見格內「來源」。</footer>
-</div>
+  <div class="row"><input type="search" id="q" placeholder="關鍵字即時過濾：心臟、火災、地名…" aria-label="搜尋要聞"></div>
+  <nav class="scroller" id="cats" aria-label="21類分類"></nav>
+</div></header>
+<main>
+  <div class="status"><span id="dateLabel">載入中…</span><span id="countLabel"></span></div>
+  <section class="feed" id="feed"><div class="empty">載入要聞中…</div></section>
+  <div class="bottomnav">
+    <button class="btn" id="prevDay2">◀ 前一日紀錄</button>
+    <button class="btn" id="nextDay2">後一日紀錄 ▶</button>
+  </div>
+  <footer id="foot">資料：每日報thread存檔，muse-news-update.py 自動產生 muse-news-data.json，本頁即時讀取。膠囊數字＝災情報告21類總庫（32,473條，截圖口徑）；篩選只篩當日MUSE要聞格。</footer>
+</main>
+<button class="fab" id="topBtn" title="返回頂部">↑</button>
 <script>
 (function(){
 "use strict";
+/* 浮光點（保留） */
 var c=document.getElementById("lights"),x=c.getContext("2d"),W,H,pts=[];
-var cols=["212,169,83","63,182,232","255,143,163","240,217,160"];
+var cols=["212,169,83","6,182,212","249,115,22","240,217,160"];
 var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-function size(){W=c.width=innerWidth;H=c.height=innerHeight;
-  var n=Math.min(130,Math.floor(W*H/14000));pts=[];
-  for(var i=0;i<n;i++)pts.push({x:Math.random()*W,y:Math.random()*H,r:.8+Math.random()*2.2,s:.12+Math.random()*.45,ph:Math.random()*6.28,col:cols[i%cols.length]});}
-function draw(t){x.clearRect(0,0,W,H);
-  for(var i=0;i<pts.length;i++){var p=pts[i];
-    if(!reduce){p.y-=p.s;p.x+=Math.sin(t/1600+p.ph)*.18;if(p.y<-6){p.y=H+6;p.x=Math.random()*W;}}
-    var a=.25+.55*Math.abs(Math.sin(t/900+p.ph));
-    x.beginPath();x.arc(p.x,p.y,p.r,0,6.29);
-    x.fillStyle="rgba("+p.col+","+a.toFixed(3)+")";
-    x.shadowColor="rgba("+p.col+",.9)";x.shadowBlur=12;x.fill();x.shadowBlur=0;}
-  if(!reduce)requestAnimationFrame(draw);}
+function size(){W=c.width=innerWidth;H=c.height=innerHeight;var n=Math.min(90,Math.floor(W*H/18000));pts=[];
+ for(var i=0;i<n;i++)pts.push({x:Math.random()*W,y:Math.random()*H,r:.8+Math.random()*2,s:.1+Math.random()*.4,ph:Math.random()*6.28,col:cols[i%4]});}
+function draw(t){x.clearRect(0,0,W,H);for(var i=0;i<pts.length;i++){var p=pts[i];
+ if(!reduce){p.y-=p.s;p.x+=Math.sin(t/1600+p.ph)*.15;if(p.y<-6){p.y=H+6;p.x=Math.random()*W;}}
+ var a=.2+.5*Math.abs(Math.sin(t/900+p.ph));x.beginPath();x.arc(p.x,p.y,p.r,0,6.29);
+ x.fillStyle="rgba("+p.col+","+a.toFixed(3)+")";x.shadowColor="rgba("+p.col+",.9)";x.shadowBlur=10;x.fill();x.shadowBlur=0;}
+ if(!reduce)requestAnimationFrame(draw);}
 size();addEventListener("resize",function(){size();if(reduce)draw(0);});requestAnimationFrame(draw);
 
-function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(m){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m];});}
-var DATA=null,curDate="all";
-function render(){
-  var q=(document.getElementById("q").value||"").trim().toLowerCase(),html="",shown=0;
-  (DATA.days||[]).forEach(function(day){
-    if(curDate!=="all"&&day.date!==curDate)return;
-    var cells=(day.cells||[]).filter(function(cell){
-      return !q||(cell.id+" "+cell.title+" "+cell.body).toLowerCase().indexOf(q)>-1;});
-    if(!cells.length)return;
-    shown+=cells.length;
-    html+='<section class="day"><h2>'+esc(day.date_label||day.date)+'</h2><div class="count">共 '+cells.length+' 格</div><div class="grid">';
-    cells.forEach(function(cell){
-      html+='<article class="card"><div class="id">'+esc(cell.id)+'</div><h3>'+esc(cell.title)+'</h3><p>'+esc(cell.body)+'</p>';
-      if(cell.url&&/^https?:\/\//.test(cell.url))html+='<a class="src" href="'+esc(cell.url)+'" target="_blank" rel="noopener">來源 ↗</a>';
-      html+='</article>';});
-    html+='</div></section>';});
-  document.getElementById("main").innerHTML=html||'<div class="empty">冇符合嘅要聞。</div>';
+var CATS=[["離世","🕯️",2284],["自殺","🏷️",5193],["經濟","💰",1623],["猝死","💀",3461],["交通","🚗",3483],["火警","🔥",2888],["治安與社會","🚨",4405],["醫藥與疫情","🏥",1690],["戰爭","⚔️",1494],["AI安全與科技","🤖",488],["工業意外","⚡",1143],["天災","🌋",1279],["悲劇與過溺","🌊",936],["糧食","🌾",218],["政治","🏛️",188],["宗教","⛪",151],["天象","🪐",192],["藥物副作用","💊",46],["七年大災難","🔥",28],["中暑","🥵",78],["昏迷","😵",1293]];
+function tagsOf(cell){
+ var t=cell.title||"",tags=[];
+ function add(v){if(tags.indexOf(v)<0)tags.push(v);}
+ if(/猝死|自殺/.test(t)){add("猝死");add("自殺");add("離世");}
+ if(/戰爭/.test(t))add("戰爭");
+ if(/天災|厄爾尼諾/.test(t))add("天災");
+ if(/天氣|厄爾尼諾/.test(t))add("天象");
+ if(/瘟疫|醫藥|疫苗|新冠|疫情/.test(t))add("醫藥與疫情");
+ if(/駭客/.test(t)){add("AI安全與科技");add("治安與社會");}
+ if(/糧水|糧食/.test(t))add("糧食");
+ if(/金銀銅|經濟|加密幣|民生/.test(t))add("經濟");
+ if(/七年大災難|號筒|獸的/.test(t))add("七年大災難");
+ if(/人腦機|DNA|算力|AI發展|AGI|Muse/.test(t))add("AI安全與科技");
+ if(/熱饅頭/.test(t))add("治安與社會");
+ if(!tags.length)add("治安與社會");
+ return tags;
 }
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(m){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m];});}
+function ymd(d){return d.getFullYear()+String(d.getMonth()+1).padStart(2,"0")+String(d.getDate()).padStart(2,"0");}
+function iso(yyyymmdd){return yyyymmdd.slice(0,4)+"-"+yyyymmdd.slice(4,6)+"-"+yyyymmdd.slice(6,8);}
+var DATA=null,curCat="ALL",curDate="",visible=[];
+var picker=document.getElementById("datePicker"),feed=document.getElementById("feed");
+function dayObj(){return (DATA.days||[]).filter(function(d){return d.date===curDate;})[0]||null;}
+function render(){
+ var day=dayObj(),q=(document.getElementById("q").value||"").trim().toLowerCase();
+ document.getElementById("dateLabel").textContent="📅 觀測日期："+(day?(day.date_label||iso(curDate)):iso(curDate)+"（未有紀錄）")+"　更新："+(DATA.updated_at||"—");
+ visible=day?(day.cells||[]).filter(function(cell){
+   return (curCat==="ALL"||tagsOf(cell).indexOf(curCat)>-1)&&
+     (!q||(cell.id+" "+cell.title+" "+cell.body).toLowerCase().indexOf(q)>-1);
+ }):[];
+ document.getElementById("countLabel").textContent="顯示 "+visible.length+" 格"+(curCat==="ALL"?"":"（"+curCat+"）");
+ if(!visible.length){feed.innerHTML='<div class="empty">該日期與分類下暫無紀錄。撳「今日」或換日期／分類。</div>';return;}
+ feed.innerHTML=visible.map(function(cell,i){
+  var tags=tagsOf(cell).map(function(v){return '<span class="tag">['+esc(v)+']</span>';}).join("");
+  var src=(cell.url&&/^https?:\/\//.test(cell.url))?'<a class="src" href="'+esc(cell.url)+'" target="_blank" rel="noopener">來源 ↗</a>':"";
+  return '<article class="report" id="row-'+i+'"><div class="head"><div>'+
+   '<div class="tags">'+tags+'<span class="id">'+esc(cell.id)+'</span></div>'+
+   '<h2 class="title">'+esc(cell.title)+'</h2></div>'+
+   '<div class="actions"><button class="btn btn-sm" data-copy="'+i+'">📋 複製</button>'+
+   '<button class="btn btn-sm" data-toggle="'+i+'">收合</button></div></div>'+
+   '<div class="body">'+esc(cell.body)+'</div>'+src+'</article>';
+ }).join("");
+}
+function setDate(yyyymmdd){curDate=yyyymmdd;picker.value=iso(yyyymmdd);render();}
+function shift(days){var p=picker.value.split("-");var d=new Date(+p[0],+p[1]-1,+p[2]+days);setDate(ymd(d));}
+function jumpToday(){
+ var today=ymd(new Date()),dates=(DATA.days||[]).map(function(d){return d.date;});
+ setDate(dates.indexOf(today)>-1?today:(dates[0]||today));
+}
+function copyText(text,btn){
+ function done(){if(!btn)return;var o=btn.innerHTML;btn.innerHTML="✅ 已複製";setTimeout(function(){btn.innerHTML=o;},1600);}
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done).catch(function(){fallback();});}
+ else fallback();
+ function fallback(){var ta=document.createElement("textarea");ta.value=text;document.body.appendChild(ta);ta.select();
+  try{document.execCommand("copy");done();}catch(e){}ta.remove();}
+}
+feed.addEventListener("click",function(e){
+ var cp=e.target.closest("[data-copy]"),tg=e.target.closest("[data-toggle]");
+ if(cp){var cell=visible[+cp.getAttribute("data-copy")];
+   copyText(cell.id+"｜"+cell.title+"\n"+cell.body+(cell.url?"\n"+cell.url:""),cp);}
+ if(tg){var row=document.getElementById("row-"+tg.getAttribute("data-toggle"));
+   row.classList.toggle("collapsed");tg.textContent=row.classList.contains("collapsed")?"展開":"收合";}
+});
+function toggleAll(collapse){document.querySelectorAll(".report").forEach(function(row){
+ row.classList.toggle("collapsed",collapse);
+ var b=row.querySelector("[data-toggle]");if(b)b.textContent=collapse?"展開":"收合";});}
+document.getElementById("expandAll").onclick=function(){toggleAll(false);};
+document.getElementById("collapseAll").onclick=function(){toggleAll(true);};
+document.getElementById("copyAll").onclick=function(){
+ if(!visible.length)return;
+ var txt="📡 【MUSE要聞】"+iso(curDate)+"\n====================\n\n"+
+  visible.map(function(cell,i){return (i+1)+". "+cell.id+"｜"+cell.title+"\n"+cell.body+(cell.url?"\n"+cell.url:"");}).join("\n\n");
+ copyText(txt,this);
+};
+picker.onchange=function(){if(this.value)setDate(this.value.replace(/-/g,""));};
+document.getElementById("prevDay").onclick=function(){shift(-1);};
+document.getElementById("nextDay").onclick=function(){shift(1);};
+document.getElementById("prevDay2").onclick=function(){shift(-1);window.scrollTo({top:0,behavior:"smooth"});};
+document.getElementById("nextDay2").onclick=function(){shift(1);window.scrollTo({top:0,behavior:"smooth"});};
+document.getElementById("todayBtn").onclick=jumpToday;
+document.getElementById("q").addEventListener("input",render);
+var topBtn=document.getElementById("topBtn");
+addEventListener("scroll",function(){topBtn.classList.toggle("show",scrollY>250);});
+topBtn.onclick=function(){window.scrollTo({top:0,behavior:"smooth"});};
+
+var cats=document.getElementById("cats");
+cats.innerHTML='<button class="pill active" data-cat="ALL">全部類別 <span class="count">32,473</span></button>'+
+ CATS.map(function(v){return '<button class="pill" data-cat="'+esc(v[0])+'">'+v[1]+" "+esc(v[0])+' <span class="count">'+v[2].toLocaleString("en-US")+"</span></button>";}).join("");
+cats.addEventListener("click",function(e){var b=e.target.closest(".pill");if(!b)return;
+ curCat=b.getAttribute("data-cat");
+ cats.querySelectorAll(".pill").forEach(function(n){n.classList.toggle("active",n===b);});
+ if(DATA)render();});
+
 fetch("muse-news-data.json?v="+Date.now(),{cache:"no-store"}).then(function(r){
-  if(!r.ok)throw new Error("HTTP "+r.status);return r.json();
-}).then(function(d){
-  DATA=d;
-  document.getElementById("updated").textContent="更新："+(d.updated_at||"—");
-  var chips='<button class="chip on" data-d="all">全部日期</button>';
-  (d.days||[]).forEach(function(day){chips+='<button class="chip" data-d="'+esc(day.date)+'">'+esc(day.date_label||day.date)+'</button>';});
-  var box=document.getElementById("chips");box.innerHTML=chips;
-  box.addEventListener("click",function(e){var b=e.target.closest(".chip");if(!b)return;
-    curDate=b.getAttribute("data-d");
-    box.querySelectorAll(".chip").forEach(function(n){n.classList.toggle("on",n===b);});render();});
-  document.getElementById("q").addEventListener("input",render);
-  render();
-}).catch(function(e){
-  document.getElementById("main").innerHTML='<div class="err">要聞資料載入失敗（'+esc(e.message)+'）。請稍後再試。</div>';
+ if(!r.ok)throw new Error("HTTP "+r.status);return r.json();
+}).then(function(d){DATA=d;jumpToday();}).catch(function(e){
+ feed.innerHTML='<div class="empty">要聞資料載入失敗（'+esc(e.message)+'）。請稍後再試。</div>';
 });
 })();
 </script>
