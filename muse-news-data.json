@@ -1,7 +1,681 @@
 {
  "title": "MUSE要聞",
- "updated_at": "2027-01-01 20:11 HKT",
+ "updated_at": "2027-01-02 02:03 HKT",
  "days": [
+  {
+   "date": "20270102",
+   "date_label": "2027年1月2日",
+   "runs": [
+    {
+     "run_id": "01",
+     "label": "第1段 02:02",
+     "cells": [
+      {
+       "id": "TH-20270102-01",
+       "title": "🌦️天氣🌦️",
+       "body": "今日多雲，12至17度。\n降雨機率0%，北風17公里。\n1月6日晚低至10度。\n1月7日晚低至9度。\n\n天一冷，長者先受壓。\n露宿者夜晚最難捱。",
+       "url": "https://weather.com/hk/hong-kong-sar/city/hong-kong/tenday"
+      },
+      {
+       "id": "TH-20270102-02",
+       "title": "⚔️戰爭⚔️",
+       "body": "以軍元旦襲加沙多處。\n至少18人死，2名兒童。\n圖法區一民宅7人死。\n\n新總理上台三周，\n單日死亡最多。\n✅ 刀劍 ➔ ⏳ 飢荒 ➔ ⬜ 新瘟疫",
+       "url": "https://www.zaobao.com.sg/news/world/story20270101-10235453"
+      },
+      {
+       "id": "TH-20270102-03",
+       "title": "🌍天災🌍",
+       "body": "克什米爾雪崩，\n死亡升至72人，10人失蹤。\n雪崩在12月27日，\n元旦再尋獲41具遺體。\n\n路一斷，救援先慢。\n山區家庭最先孤立。",
+       "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece"
+      },
+      {
+       "id": "TH-20270102-04",
+       "title": "🦠瘟疫🦠",
+       "body": "世衛：新疆烏魯木齊，\nMERS累計3人確診，1人死。\n1名家人陽性，無症狀。\n人傳人仍待調查。\n\n中國2015年以來，\n首度通報MERS。",
+       "url": "https://www.cna.com.tw/news/aopl/202701010129.aspx"
+      },
+      {
+       "id": "TH-20270102-05",
+       "title": "💊醫藥💊",
+       "body": "印度一支注射液列黑名單。\n禁購2年，至2028年。\n驗出微粒、劑量不符，\n細菌內毒素不合格。\n\n與19歲護理學生，\n術後死亡有關。",
+       "url": "https://n.yam.com/Article/20270101445093"
+      },
+      {
+       "id": "TH-20270102-06",
+       "title": "💉疫苗針劑💉",
+       "body": "台灣加強型流感疫苗，\n1月5日起擴大接種。\n對象65歲以上未接種長者。\n庫存約10萬劑，已打7萬人。\n\n未見嚴重不良事件。\n保護力高約25%至30%。",
+       "url": "https://www.cna.com.tw/news/ahel/202701010142.aspx"
+      },
+      {
+       "id": "TH-20270102-07",
+       "title": "🩹疫苗貼片🩹",
+       "body": "今日未有新報道。\n破傷風微針貼片研究，\n預計招募30人。\n狀態仍未招募。\n\n登記更新在11月12日。\n唔當新進展。",
+       "url": "https://www.patlynk.com/trial/NCT07624669"
+      },
+      {
+       "id": "TH-20270102-08",
+       "title": "😷新冠😷",
+       "body": "香港今日未有新數字。\n台灣監測：香港疫情低點。\n全球陽性率上升，\n變異株PJ.2.1及XFG。\n\n台灣第51週1,030人次。\n按週跌13%。",
+       "url": "https://today.line.me/tw/v3/article/LXo9E3G"
+      },
+      {
+       "id": "TH-20270102-09",
+       "title": "🌐各大型疫情🌐",
+       "body": "香港上週新增5宗，\n外地傳入登革熱。\n2026全年55宗，\n53宗傳入，2宗本地。\n\n全球去年340萬宗。\n死亡逾2,200人。",
+       "url": "https://www.info.gov.hk/gia/general/202701/01/P2026123100577.htm"
+      },
+      {
+       "id": "TH-20270102-10HK",
+       "title": "💻駭客活動💻",
+       "body": "港安兩院資料外洩。\n司徒拔道646,600人。\n荃灣965,000人。\n合共逾161萬人。\n\n醫衞局暫停其醫健通連接。\n病人先防假冒來電。",
+       "url": "https://thecollectivehk.com/%E8%B3%AF%E6%96%99%E5%A4%96%E6%B4%A9%EF%BD%9C2027-%E9%A6%96%E5%AE%97%E5%A4%96%E6%B4%A9%E3%80%80%E6%B8%AF%E5%AE%89%E5%85%A9%E9%86%AB%E9%99%A2-161-%E8%90%AC%E4%BA%BA%E7%97%85%E6%AD%B7%E3%80%81%E8%BA%AB/"
+      },
+      {
+       "id": "TH-20270102-10A",
+       "title": "💻駭客活動💻",
+       "body": "勒索組織聲稱，\n入侵加拿大Rogers。\n20.9GB，約400萬筆。\n\nRogers未確認。\n屬攻擊者聲稱，未核實。",
+       "url": "https://newscast.tech/rogers-blackledger-ransomware-claim-4-million"
+      },
+      {
+       "id": "TH-20270102-10B",
+       "title": "💻駭客活動💻",
+       "body": "同一組織聲稱取得，\nCEVA Logistics資料。\n7,563,482行CSV。\n\n未經機構確認。\n數字大，唔等於真。",
+       "url": "https://intel.rosettalab.dev/threat/2027-01-01"
+      },
+      {
+       "id": "TH-20270102-10C",
+       "title": "💻駭客活動💻",
+       "body": "資料一外洩，\n騙徒就有齊身份。\n姓名、病歷、證件，\n拼埋就可假冒。\n\n下一步，假醫院來電，\n先到病人手上。",
+       "url": "https://thecollectivehk.com/%E8%B3%AF%E6%96%99%E5%A4%96%E6%B4%A9%EF%BD%9C2027-%E9%A6%96%E5%AE%97%E5%A4%96%E6%B4%A9%E3%80%80%E6%B8%AF%E5%AE%89%E5%85%A9%E9%86%AB%E9%99%A2-161-%E8%90%AC%E4%BA%BA%E7%97%85%E6%AD%B7%E3%80%81%E8%BA%AB/"
+      },
+      {
+       "id": "TH-20270102-11",
+       "title": "🌾糧水能源⛽",
+       "body": "香港兩電元旦加價。\n中電每度143.2仙，升1.8%。\n港燈176.2仙，升7.9%。\n\n電費一升，\n小店同基層先捱。\n一餐飯，跟住貴。",
+       "url": "https://www.scmp.com/news/hong-kong/society/article/3379967/hongkongers-face-wave-fee-increases-2027-power-parking-bus-fares"
+      },
+      {
+       "id": "TH-20270102-12",
+       "title": "🕯️猝死・自殺🕯️",
+       "body": "元旦佐敦54歲男子，\n單位內暈倒，當場死亡。\n有心臟病等病史，死因待查。\n上水67歲男子浴室倒下，\n送院證實死亡。\n\n自殺新確認，今日未搜到。",
+       "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60428047/%E4%BD%90%E6%95%A6%E8%8F%AF%E8%B1%90%E5%A4%A7%E5%BB%88%E5%96%AE%E4%BD%8D%E5%85%A7-54%E6%AD%B2%E7%94%B7%E5%AD%90%E6%9A%88%E5%80%92-%E8%83%9E%E5%A7%90%E7%99%BC%E7%8F%BE%E5%A0%B1%E8%AD%A6%E6%83%9C%E4%B8%8D%E6%B2%BB"
+      },
+      {
+       "id": "TH-20270102-13",
+       "title": "🥇金銀銅🥉",
+       "body": "12月31日結算：\n金3,596.70美元，升1.79%。\n銀42.736美元，升5.34%。\n銅6.0310美元，升10.06%。\n\n美國15%銅關稅，\n元旦生效。",
+       "url": "https://caminocompany.com/blog/camino-metals-report-jan-1-2027"
+      },
+      {
+       "id": "TH-20270102-14",
+       "title": "⏳七年大災難⏳",
+       "body": "今日Day 2223，黃昏後。\n從起點，2020年12月01日，\n由瘟疫和受管制的藥物起計，\n距2027年2月16日觀察期，\n仲有45日。\n\n弓＞原文toxon＞意會詞toxic\n針劑＞貼片＞晶片\n獸的印＞獸的名＞獸的數目",
+       "url": "https://greattribulation2028.github.io/lifeiswhat/seals.html"
+      },
+      {
+       "id": "TH-20270102-15",
+       "title": "🧊第一號圖式🔥",
+       "body": "法國68省橙色警報。\n西部陣風130公里。\n局部冰雹，18人傷，4人重傷。\n\n雹同風一齊嚟，\n農作物同屋頂先傷。",
+       "url": "https://www.letemps.ch/en/world/france/winds-of-135-km-h-on-the-chasseral-storm-eric-reaches-switzerland-after-sweeping-across-france"
+      },
+      {
+       "id": "TH-20270102-16",
+       "title": "🌊第二號圖式🩸",
+       "body": "今日未有新報道。\n海變血圖式，\n未搜到元旦新事件。\n\n未有報道，唔等於冇。\n繼續睇紅潮、魚死、封港。",
+       "url": "https://greattribulation2028.github.io/lifeiswhat/seals.html"
+      },
+      {
+       "id": "TH-20270102-17",
+       "title": "💧第三號圖式☠️",
+       "body": "今日未有新報道。\n水變苦圖式，\n未搜到元旦新事件。\n\n唔係冇水飲，\n係有水，唔敢飲。",
+       "url": "https://greattribulation2028.github.io/lifeiswhat/thread3.html"
+      },
+      {
+       "id": "TH-20270102-18",
+       "title": "🌑第四號圖式🌫️",
+       "body": "今日未有新報道。\n天變黑圖式，\n未搜到元旦新事件。\n\n電網、衛星、導航，\n繼續監察。",
+       "url": "https://greattribulation2028.github.io/lifeiswhat/seals.html"
+      },
+      {
+       "id": "TH-20270102-19",
+       "title": "🦗第五號圖式🦗",
+       "body": "今日未有新報道。\n蝗虫圖式，\n未搜到元旦新事件。\n\n距2月16日觀察期，\n仲有45日。",
+       "url": "https://greattribulation2028.github.io/lifeiswhat/seals.html"
+      },
+      {
+       "id": "TH-20270102-20",
+       "title": "🧠人腦機🧠",
+       "body": "Neuralink參與者，\n已增至30多名。\n可用思想控制電腦、機械臂。\n12月關鍵試驗首人植入。\n\n先幫重症病人，\n後推廣到醫療系統，\n最後，到你身上。。。",
+       "url": "https://www.neurabc.com/neuralink-president-dj-seo-accelerating-r-d-in-2027-to-enable-thought-based-communication-with-ai/"
+      },
+      {
+       "id": "TH-20270102-21",
+       "title": "🧬DNA基因🧬",
+       "body": "基因編輯豬腎移植，\n2027年3項試驗擴大。\n豬腎有10處基因編輯，\n自2024年已用於6人。\n\n計劃年初33人試驗。\n年底前約20宗移植。",
+       "url": "https://babelwire.ai/en/story/pig-organ-transplants-move-closer-to-clinical-trials"
+      },
+      {
+       "id": "TH-20270102-22",
+       "title": "⚡算力基建與能源⚡",
+       "body": "Xcel簽20年供電協議，\n支援AI數據中心。\n需約4,400MW新發電。\n增量投資約80億美元。\n\n算力越食電，\n電費壓力越落到人。",
+       "url": "https://wealthscopenews.com/xcel-energy-ai-data-center-power-deal/"
+      },
+      {
+       "id": "TH-20270102-23",
+       "title": "✋獸的印✋",
+       "body": "中國全國啟用，\n軍人家屬電子證。\n自願申請，手機出示領福利。\n證件有效1年。\n\n先係方便，\n後係冇證就冇福利。",
+       "url": "https://blockedge.org/2027/01/01/china-launches-nationwide-digital-id-for-military-families/"
+      },
+      {
+       "id": "TH-20270102-24",
+       "title": "🔬獸的名🔬",
+       "body": "今日未有新報道。\n成分、貼片新料，\n元旦未搜到。\n\n針劑＞貼片＞晶片\n睇試驗幾時變常規。",
+       "url": "https://www.patlynk.com/trial/NCT07624669"
+      },
+      {
+       "id": "TH-20270102-25",
+       "title": "💳獸的數目💳",
+       "body": "印度Gujarat逾17,000間，\n配給糧店無限期罷工。\n停止派糧，抗議強制CBDC，\n系統頻繁故障。\n\n買賣一綁系統，\n系統一停，人就冇糧。",
+       "url": "https://english.gujaratsamachar.com/news/gujarat/over-17000-gujarat-ration-shop-owners-begin-indefinite-strike-demand-rs-30000-monthly-payment-56572291790"
+      },
+      {
+       "id": "TH-20270102-26",
+       "title": "🌊超級厄爾尼諾🌊",
+       "body": "WMO：11月海溫，\n高於平均3.2度。\n預測1月峰值高3.7度。\n東非降雨洪水風險升。\n\n水一多，\n河邊家庭先走。",
+       "url": "https://www.tuko.co.ke/world/651424-weather-alert-world-met-warns-exceptional-el-nino-peak-january-2027-flood-risks/"
+      },
+      {
+       "id": "TH-20270102-27",
+       "title": "🌍全球經濟🌍",
+       "body": "匯豐展望：全球增速，\n2027年維持2.8%。\n投資增速升至3.5%。\n出口增速回落至4.8%。\n\n中國增速預計4.4%。",
+       "url": "https://news.sina.com.cn/c/2027-01-01/doc-inkhecvw4067417.shtml"
+      },
+      {
+       "id": "TH-20270102-28",
+       "title": "📉經濟衰退📉",
+       "body": "有報道：高盛將美國，\n衰退概率由15%升至20%。\n理由金融條件收緊，\nAI投資可能回落。\n\n未核實一手，\n只作報道睇。",
+       "url": "https://www.tradebytes.net/article/2027-01-01-wall-street-suffered-some-nasty-surprises-in-2026-from-a-rec"
+      },
+      {
+       "id": "TH-20270102-29",
+       "title": "🏙️本土經濟🏙️",
+       "body": "陳茂波：港股市值，\n2026年11月底約41.5萬億。\n駐港公司11,810家，升約7%。\n初創逾5,600間。\n\n數字升，\n基層日子未必鬆。",
+       "url": "https://www.hkcd.com/hkcdweb/content/2027/01/01/content_8793453.html"
+      },
+      {
+       "id": "TH-20270102-30",
+       "title": "🪙加密幣🪙",
+       "body": "比特幣年終約49,331美元。\n較年初跌約44%。\n連續兩年年線收跌。\n以太幣全年跌約47%。\n\n升時人人追，\n跌時散戶先痛。",
+       "url": "https://n.yam.com/Article/20270101839442"
+      },
+      {
+       "id": "TH-20270102-31",
+       "title": "🤖AI發展🤖",
+       "body": "有報道：River-1開放權重，\n2.66萬億參數。\nGrok 5限量beta，\n576K context。\n\n廠方數字，\n未獨立核實。",
+       "url": "https://npdev.ai/news/ai/2027-01-01"
+      },
+      {
+       "id": "TH-20270102-32",
+       "title": "🧠AGI／ASI🧠",
+       "body": "有報道：AGI階梯，\n仍停Level 1。\nLevel 2未有獨立確認。\n預測中位拉近至2030年。\n\n未有AGI已達成公布。",
+       "url": "https://aifactornews.com/stories/the-road-to-superintelligence-january-2027-the-baseline"
+      },
+      {
+       "id": "TH-20270102-33",
+       "title": "⚖️Muse要聞⚖️",
+       "body": "今日55格搜證完成。\nThread1新聞加短聯想。\nThread2刀鋒卡3張。\nThread3多地雨災專題。\n\n更新HTML後，\n吐總結卡。",
+       "url": "https://greattribulation2028.github.io/lifeiswhat/muse-news.html"
+      },
+      {
+       "id": "TH-20270102-MS01",
+       "title": "📉民生01香港失業率📉",
+       "body": "今日未有新公布。\n最新失業率3.8%，\n2026年9至11月數字。\n12月17日公布。\n\n未有新數，\n唔扮更新。",
+       "url": "https://www.881903.com/news/amp/local/2666967"
+      },
+      {
+       "id": "TH-20270102-MS02",
+       "title": "🏦民生02企業破產倒閉🏦",
+       "body": "今日未有新公布。\n深水埗福利模型，\n經營逾40年，\n元州街店元旦暫停。\n\n荔枝角同網店繼續。\n非全線結業。",
+       "url": "https://www.pcmarket.com.hk/fook-le-model-sham-shui-po-store-closes-2027/"
+      },
+      {
+       "id": "TH-20270102-MS03A",
+       "title": "💰民生03A銀行存款貸款💰",
+       "body": "今日未有新公布。\n銀行存貸新數字，\n元旦未搜到。\n\n未有報道，\n唔等於冇壓力。",
+       "url": "https://www.881903.com/news/amp/local/2666967"
+      },
+      {
+       "id": "TH-20270102-MS03B",
+       "title": "📊民生03B銀行壞帳撥備盈利📊",
+       "body": "今日未有新公布。\n壞帳撥備新數字，\n元旦未搜到。\n\n繼續監察，\n唔作數。",
+       "url": "https://www.881903.com/news/amp/local/2666967"
+      },
+      {
+       "id": "TH-20270102-MS03C",
+       "title": "🚨民生03C銀行事故🚨",
+       "body": "今日未有新報道。\n銀行事故新料，\n元旦未搜到。\n\n駭客格已報醫院外洩。\n資料安全先睇嗰格。",
+       "url": "https://thecollectivehk.com/%E8%B3%AF%E6%96%99%E5%A4%96%E6%B4%A9%EF%BD%9C2027-%E9%A6%96%E5%AE%97%E5%A4%96%E6%B4%A9%E3%80%80%E6%B8%AF%E5%AE%89%E5%85%A9%E9%86%AB%E9%99%A2-161-%E8%90%AC%E4%BA%BA%E7%97%85%E6%AD%B7%E3%80%81%E8%BA%AB/"
+      },
+      {
+       "id": "TH-20270102-MS04",
+       "title": "💸民生04拖糧欠薪💸",
+       "body": "今日未有新報道。\n拖糧欠薪新料，\n元旦未搜到。\n\n電費巴士齊加，\n打工仔先受壓。",
+       "url": "https://www.881903.com/news/amp/local/2666967"
+      },
+      {
+       "id": "TH-20270102-MS05",
+       "title": "🍜民生05民生綜合🍜",
+       "body": "兩電元旦加價。\n停車場月租加130至150元。\n三巴1月3日起加7.3%至9%。\n天星小輪1月25日起加。\n\n樣樣加少少，\n一個月就加好多。",
+       "url": "https://www.881903.com/news/amp/local/2666967"
+      },
+      {
+       "id": "TH-20270102-34",
+       "title": "🍞熱饅頭🍞",
+       "body": "福利模型，1976年創立。\n深水埗店經營逾40年。\n元旦起暫停營業。\n店方話：要珍惜嘅，\n一早已經好好珍惜咗。\n\n時代推住人走，\n　神陪伴，扶住。",
+       "url": "https://www.pcmarket.com.hk/fook-le-model-sham-shui-po-store-closes-2027/"
+      },
+      {
+       "id": "TH-20270102-35",
+       "title": "🗣️領袖言論🗣️",
+       "body": "加沙元旦至少18人死。\n報道指新總理上台三周，\n單日死亡最多。\n\n話講得再大，\n死者數字先係真。",
+       "url": "https://www.zaobao.com.sg/news/world/story20270101-10235453"
+      },
+      {
+       "id": "TH-20270102-36",
+       "title": "✨假光明宗教✨",
+       "body": "今日未有新報道。\n假光明先講愛、和平、包容。\n再慢慢移走真理。\n\n想一想：\n邊句好聽，邊句真？",
+       "url": "https://greattribulation2028.github.io/lifeiswhat/thread3.html"
+      },
+      {
+       "id": "TH-20270102-37",
+       "title": "🎭假訊息詐騙🎭",
+       "body": "港安161萬人資料外洩。\n騙徒最缺嘅，\n就係真資料。\n\n下一步假冒醫院來電，\n病人最易信。",
+       "url": "https://thecollectivehk.com/%E8%B3%AF%E6%96%99%E5%A4%96%E6%B4%A9%EF%BD%9C2027-%E9%A6%96%E5%AE%97%E5%A4%96%E6%B4%A9%E3%80%80%E6%B8%AF%E5%AE%89%E5%85%A9%E9%86%AB%E9%99%A2-161-%E8%90%AC%E4%BA%BA%E7%97%85%E6%AD%B7%E3%80%81%E8%BA%AB/"
+      },
+      {
+       "id": "TH-20270102-38",
+       "title": "🗿逼迫敬拜🗿",
+       "body": "今日未有新報道。\n原文的「像」，\n是被賦予氣息與聲音的系統。\n\n當不表態等於反對，\n被排除，唔需要罪名。",
+       "url": "https://greattribulation2028.github.io/lifeiswhat/thread3.html"
+      },
+      {
+       "id": "TH-20270102-39",
+       "title": "📅節期律法📅",
+       "body": "今日未有新報道。\n節期律法新料，\n元旦未搜到。\n\n心勝於形式，\n唔好俾日子綁住人。",
+       "url": "https://greattribulation2028.github.io/lifeiswhat/thread3.html"
+      },
+      {
+       "id": "TH-20270102-40",
+       "title": "🌐全球治理🌐",
+       "body": "WMO警告厄爾尼諾峰值。\n1月海溫高3.7度。\n東非洪水風險升。\n\n全球警告一出，\n地方先要疏散。",
+       "url": "https://www.tuko.co.ke/world/651424-weather-alert-world-met-warns-exceptional-el-nino-peak-january-2027-flood-risks/"
+      },
+      {
+       "id": "TH-20270102-41",
+       "title": "🔢名與數🔢",
+       "body": "印度糧店抗議強制CBDC。\n逾17,000間罷工停派糧。\n系統故障，人就冇糧。\n\n名綁住數，\n數綁住買賣。",
+       "url": "https://english.gujaratsamachar.com/news/gujarat/over-17000-gujarat-ration-shop-owners-begin-indefinite-strike-demand-rs-30000-monthly-payment-56572291790"
+      },
+      {
+       "id": "TH-20270102-42",
+       "title": "🖼️符號圖像🖼️",
+       "body": "今日未有新報道。\n像被賦予氣息聲音，\n人就向佢表態。\n\n想一想：\n你仲有中立空間嗎？",
+       "url": "https://greattribulation2028.github.io/lifeiswhat/thread3.html"
+      },
+      {
+       "id": "TH-20270102-43",
+       "title": "🐎第六號圖式🐎",
+       "body": "今日未有新報道。\n第六號圖式，\n元旦未搜到新事件。\n\n邊境集結、導彈，\n繼續監察。",
+       "url": "https://greattribulation2028.github.io/lifeiswhat/seals.html"
+      },
+      {
+       "id": "TH-20270102-44",
+       "title": "🎺第七號圖式🎺",
+       "body": "今日未有新報道。\n第七號未響，\n先睇耶路撒冷地震。\n\n想一想：\n國度轉移之前，\n人會唔會醒？",
+       "url": "https://greattribulation2028.github.io/lifeiswhat/seals.html"
+      },
+      {
+       "id": "TH-20270102-45",
+       "title": "🚪准入門檻🚪",
+       "body": "中國軍屬電子證啟用。\n手機出示，先領福利。\n印度CBDC故障，糧店停派。\n\n門檻一收緊，\n冇證、冇系統就入唔到。",
+       "url": "https://blockedge.org/2027/01/01/china-launches-nationwide-digital-id-for-military-families/"
+      }
+     ]
+    }
+   ],
+   "cells": [
+    {
+     "id": "TH-20270102-01",
+     "title": "🌦️天氣🌦️",
+     "body": "今日多雲，12至17度。\n降雨機率0%，北風17公里。\n1月6日晚低至10度。\n1月7日晚低至9度。\n\n天一冷，長者先受壓。\n露宿者夜晚最難捱。",
+     "url": "https://weather.com/hk/hong-kong-sar/city/hong-kong/tenday"
+    },
+    {
+     "id": "TH-20270102-02",
+     "title": "⚔️戰爭⚔️",
+     "body": "以軍元旦襲加沙多處。\n至少18人死，2名兒童。\n圖法區一民宅7人死。\n\n新總理上台三周，\n單日死亡最多。\n✅ 刀劍 ➔ ⏳ 飢荒 ➔ ⬜ 新瘟疫",
+     "url": "https://www.zaobao.com.sg/news/world/story20270101-10235453"
+    },
+    {
+     "id": "TH-20270102-03",
+     "title": "🌍天災🌍",
+     "body": "克什米爾雪崩，\n死亡升至72人，10人失蹤。\n雪崩在12月27日，\n元旦再尋獲41具遺體。\n\n路一斷，救援先慢。\n山區家庭最先孤立。",
+     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece"
+    },
+    {
+     "id": "TH-20270102-04",
+     "title": "🦠瘟疫🦠",
+     "body": "世衛：新疆烏魯木齊，\nMERS累計3人確診，1人死。\n1名家人陽性，無症狀。\n人傳人仍待調查。\n\n中國2015年以來，\n首度通報MERS。",
+     "url": "https://www.cna.com.tw/news/aopl/202701010129.aspx"
+    },
+    {
+     "id": "TH-20270102-05",
+     "title": "💊醫藥💊",
+     "body": "印度一支注射液列黑名單。\n禁購2年，至2028年。\n驗出微粒、劑量不符，\n細菌內毒素不合格。\n\n與19歲護理學生，\n術後死亡有關。",
+     "url": "https://n.yam.com/Article/20270101445093"
+    },
+    {
+     "id": "TH-20270102-06",
+     "title": "💉疫苗針劑💉",
+     "body": "台灣加強型流感疫苗，\n1月5日起擴大接種。\n對象65歲以上未接種長者。\n庫存約10萬劑，已打7萬人。\n\n未見嚴重不良事件。\n保護力高約25%至30%。",
+     "url": "https://www.cna.com.tw/news/ahel/202701010142.aspx"
+    },
+    {
+     "id": "TH-20270102-07",
+     "title": "🩹疫苗貼片🩹",
+     "body": "今日未有新報道。\n破傷風微針貼片研究，\n預計招募30人。\n狀態仍未招募。\n\n登記更新在11月12日。\n唔當新進展。",
+     "url": "https://www.patlynk.com/trial/NCT07624669"
+    },
+    {
+     "id": "TH-20270102-08",
+     "title": "😷新冠😷",
+     "body": "香港今日未有新數字。\n台灣監測：香港疫情低點。\n全球陽性率上升，\n變異株PJ.2.1及XFG。\n\n台灣第51週1,030人次。\n按週跌13%。",
+     "url": "https://today.line.me/tw/v3/article/LXo9E3G"
+    },
+    {
+     "id": "TH-20270102-09",
+     "title": "🌐各大型疫情🌐",
+     "body": "香港上週新增5宗，\n外地傳入登革熱。\n2026全年55宗，\n53宗傳入，2宗本地。\n\n全球去年340萬宗。\n死亡逾2,200人。",
+     "url": "https://www.info.gov.hk/gia/general/202701/01/P2026123100577.htm"
+    },
+    {
+     "id": "TH-20270102-10HK",
+     "title": "💻駭客活動💻",
+     "body": "港安兩院資料外洩。\n司徒拔道646,600人。\n荃灣965,000人。\n合共逾161萬人。\n\n醫衞局暫停其醫健通連接。\n病人先防假冒來電。",
+     "url": "https://thecollectivehk.com/%E8%B3%AF%E6%96%99%E5%A4%96%E6%B4%A9%EF%BD%9C2027-%E9%A6%96%E5%AE%97%E5%A4%96%E6%B4%A9%E3%80%80%E6%B8%AF%E5%AE%89%E5%85%A9%E9%86%AB%E9%99%A2-161-%E8%90%AC%E4%BA%BA%E7%97%85%E6%AD%B7%E3%80%81%E8%BA%AB/"
+    },
+    {
+     "id": "TH-20270102-10A",
+     "title": "💻駭客活動💻",
+     "body": "勒索組織聲稱，\n入侵加拿大Rogers。\n20.9GB，約400萬筆。\n\nRogers未確認。\n屬攻擊者聲稱，未核實。",
+     "url": "https://newscast.tech/rogers-blackledger-ransomware-claim-4-million"
+    },
+    {
+     "id": "TH-20270102-10B",
+     "title": "💻駭客活動💻",
+     "body": "同一組織聲稱取得，\nCEVA Logistics資料。\n7,563,482行CSV。\n\n未經機構確認。\n數字大，唔等於真。",
+     "url": "https://intel.rosettalab.dev/threat/2027-01-01"
+    },
+    {
+     "id": "TH-20270102-10C",
+     "title": "💻駭客活動💻",
+     "body": "資料一外洩，\n騙徒就有齊身份。\n姓名、病歷、證件，\n拼埋就可假冒。\n\n下一步，假醫院來電，\n先到病人手上。",
+     "url": "https://thecollectivehk.com/%E8%B3%AF%E6%96%99%E5%A4%96%E6%B4%A9%EF%BD%9C2027-%E9%A6%96%E5%AE%97%E5%A4%96%E6%B4%A9%E3%80%80%E6%B8%AF%E5%AE%89%E5%85%A9%E9%86%AB%E9%99%A2-161-%E8%90%AC%E4%BA%BA%E7%97%85%E6%AD%B7%E3%80%81%E8%BA%AB/"
+    },
+    {
+     "id": "TH-20270102-11",
+     "title": "🌾糧水能源⛽",
+     "body": "香港兩電元旦加價。\n中電每度143.2仙，升1.8%。\n港燈176.2仙，升7.9%。\n\n電費一升，\n小店同基層先捱。\n一餐飯，跟住貴。",
+     "url": "https://www.scmp.com/news/hong-kong/society/article/3379967/hongkongers-face-wave-fee-increases-2027-power-parking-bus-fares"
+    },
+    {
+     "id": "TH-20270102-12",
+     "title": "🕯️猝死・自殺🕯️",
+     "body": "元旦佐敦54歲男子，\n單位內暈倒，當場死亡。\n有心臟病等病史，死因待查。\n上水67歲男子浴室倒下，\n送院證實死亡。\n\n自殺新確認，今日未搜到。",
+     "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60428047/%E4%BD%90%E6%95%A6%E8%8F%AF%E8%B1%90%E5%A4%A7%E5%BB%88%E5%96%AE%E4%BD%8D%E5%85%A7-54%E6%AD%B2%E7%94%B7%E5%AD%90%E6%9A%88%E5%80%92-%E8%83%9E%E5%A7%90%E7%99%BC%E7%8F%BE%E5%A0%B1%E8%AD%A6%E6%83%9C%E4%B8%8D%E6%B2%BB"
+    },
+    {
+     "id": "TH-20270102-13",
+     "title": "🥇金銀銅🥉",
+     "body": "12月31日結算：\n金3,596.70美元，升1.79%。\n銀42.736美元，升5.34%。\n銅6.0310美元，升10.06%。\n\n美國15%銅關稅，\n元旦生效。",
+     "url": "https://caminocompany.com/blog/camino-metals-report-jan-1-2027"
+    },
+    {
+     "id": "TH-20270102-14",
+     "title": "⏳七年大災難⏳",
+     "body": "今日Day 2223，黃昏後。\n從起點，2020年12月01日，\n由瘟疫和受管制的藥物起計，\n距2027年2月16日觀察期，\n仲有45日。\n\n弓＞原文toxon＞意會詞toxic\n針劑＞貼片＞晶片\n獸的印＞獸的名＞獸的數目",
+     "url": "https://greattribulation2028.github.io/lifeiswhat/seals.html"
+    },
+    {
+     "id": "TH-20270102-15",
+     "title": "🧊第一號圖式🔥",
+     "body": "法國68省橙色警報。\n西部陣風130公里。\n局部冰雹，18人傷，4人重傷。\n\n雹同風一齊嚟，\n農作物同屋頂先傷。",
+     "url": "https://www.letemps.ch/en/world/france/winds-of-135-km-h-on-the-chasseral-storm-eric-reaches-switzerland-after-sweeping-across-france"
+    },
+    {
+     "id": "TH-20270102-16",
+     "title": "🌊第二號圖式🩸",
+     "body": "今日未有新報道。\n海變血圖式，\n未搜到元旦新事件。\n\n未有報道，唔等於冇。\n繼續睇紅潮、魚死、封港。",
+     "url": "https://greattribulation2028.github.io/lifeiswhat/seals.html"
+    },
+    {
+     "id": "TH-20270102-17",
+     "title": "💧第三號圖式☠️",
+     "body": "今日未有新報道。\n水變苦圖式，\n未搜到元旦新事件。\n\n唔係冇水飲，\n係有水，唔敢飲。",
+     "url": "https://greattribulation2028.github.io/lifeiswhat/thread3.html"
+    },
+    {
+     "id": "TH-20270102-18",
+     "title": "🌑第四號圖式🌫️",
+     "body": "今日未有新報道。\n天變黑圖式，\n未搜到元旦新事件。\n\n電網、衛星、導航，\n繼續監察。",
+     "url": "https://greattribulation2028.github.io/lifeiswhat/seals.html"
+    },
+    {
+     "id": "TH-20270102-19",
+     "title": "🦗第五號圖式🦗",
+     "body": "今日未有新報道。\n蝗虫圖式，\n未搜到元旦新事件。\n\n距2月16日觀察期，\n仲有45日。",
+     "url": "https://greattribulation2028.github.io/lifeiswhat/seals.html"
+    },
+    {
+     "id": "TH-20270102-20",
+     "title": "🧠人腦機🧠",
+     "body": "Neuralink參與者，\n已增至30多名。\n可用思想控制電腦、機械臂。\n12月關鍵試驗首人植入。\n\n先幫重症病人，\n後推廣到醫療系統，\n最後，到你身上。。。",
+     "url": "https://www.neurabc.com/neuralink-president-dj-seo-accelerating-r-d-in-2027-to-enable-thought-based-communication-with-ai/"
+    },
+    {
+     "id": "TH-20270102-21",
+     "title": "🧬DNA基因🧬",
+     "body": "基因編輯豬腎移植，\n2027年3項試驗擴大。\n豬腎有10處基因編輯，\n自2024年已用於6人。\n\n計劃年初33人試驗。\n年底前約20宗移植。",
+     "url": "https://babelwire.ai/en/story/pig-organ-transplants-move-closer-to-clinical-trials"
+    },
+    {
+     "id": "TH-20270102-22",
+     "title": "⚡算力基建與能源⚡",
+     "body": "Xcel簽20年供電協議，\n支援AI數據中心。\n需約4,400MW新發電。\n增量投資約80億美元。\n\n算力越食電，\n電費壓力越落到人。",
+     "url": "https://wealthscopenews.com/xcel-energy-ai-data-center-power-deal/"
+    },
+    {
+     "id": "TH-20270102-23",
+     "title": "✋獸的印✋",
+     "body": "中國全國啟用，\n軍人家屬電子證。\n自願申請，手機出示領福利。\n證件有效1年。\n\n先係方便，\n後係冇證就冇福利。",
+     "url": "https://blockedge.org/2027/01/01/china-launches-nationwide-digital-id-for-military-families/"
+    },
+    {
+     "id": "TH-20270102-24",
+     "title": "🔬獸的名🔬",
+     "body": "今日未有新報道。\n成分、貼片新料，\n元旦未搜到。\n\n針劑＞貼片＞晶片\n睇試驗幾時變常規。",
+     "url": "https://www.patlynk.com/trial/NCT07624669"
+    },
+    {
+     "id": "TH-20270102-25",
+     "title": "💳獸的數目💳",
+     "body": "印度Gujarat逾17,000間，\n配給糧店無限期罷工。\n停止派糧，抗議強制CBDC，\n系統頻繁故障。\n\n買賣一綁系統，\n系統一停，人就冇糧。",
+     "url": "https://english.gujaratsamachar.com/news/gujarat/over-17000-gujarat-ration-shop-owners-begin-indefinite-strike-demand-rs-30000-monthly-payment-56572291790"
+    },
+    {
+     "id": "TH-20270102-26",
+     "title": "🌊超級厄爾尼諾🌊",
+     "body": "WMO：11月海溫，\n高於平均3.2度。\n預測1月峰值高3.7度。\n東非降雨洪水風險升。\n\n水一多，\n河邊家庭先走。",
+     "url": "https://www.tuko.co.ke/world/651424-weather-alert-world-met-warns-exceptional-el-nino-peak-january-2027-flood-risks/"
+    },
+    {
+     "id": "TH-20270102-27",
+     "title": "🌍全球經濟🌍",
+     "body": "匯豐展望：全球增速，\n2027年維持2.8%。\n投資增速升至3.5%。\n出口增速回落至4.8%。\n\n中國增速預計4.4%。",
+     "url": "https://news.sina.com.cn/c/2027-01-01/doc-inkhecvw4067417.shtml"
+    },
+    {
+     "id": "TH-20270102-28",
+     "title": "📉經濟衰退📉",
+     "body": "有報道：高盛將美國，\n衰退概率由15%升至20%。\n理由金融條件收緊，\nAI投資可能回落。\n\n未核實一手，\n只作報道睇。",
+     "url": "https://www.tradebytes.net/article/2027-01-01-wall-street-suffered-some-nasty-surprises-in-2026-from-a-rec"
+    },
+    {
+     "id": "TH-20270102-29",
+     "title": "🏙️本土經濟🏙️",
+     "body": "陳茂波：港股市值，\n2026年11月底約41.5萬億。\n駐港公司11,810家，升約7%。\n初創逾5,600間。\n\n數字升，\n基層日子未必鬆。",
+     "url": "https://www.hkcd.com/hkcdweb/content/2027/01/01/content_8793453.html"
+    },
+    {
+     "id": "TH-20270102-30",
+     "title": "🪙加密幣🪙",
+     "body": "比特幣年終約49,331美元。\n較年初跌約44%。\n連續兩年年線收跌。\n以太幣全年跌約47%。\n\n升時人人追，\n跌時散戶先痛。",
+     "url": "https://n.yam.com/Article/20270101839442"
+    },
+    {
+     "id": "TH-20270102-31",
+     "title": "🤖AI發展🤖",
+     "body": "有報道：River-1開放權重，\n2.66萬億參數。\nGrok 5限量beta，\n576K context。\n\n廠方數字，\n未獨立核實。",
+     "url": "https://npdev.ai/news/ai/2027-01-01"
+    },
+    {
+     "id": "TH-20270102-32",
+     "title": "🧠AGI／ASI🧠",
+     "body": "有報道：AGI階梯，\n仍停Level 1。\nLevel 2未有獨立確認。\n預測中位拉近至2030年。\n\n未有AGI已達成公布。",
+     "url": "https://aifactornews.com/stories/the-road-to-superintelligence-january-2027-the-baseline"
+    },
+    {
+     "id": "TH-20270102-33",
+     "title": "⚖️Muse要聞⚖️",
+     "body": "今日55格搜證完成。\nThread1新聞加短聯想。\nThread2刀鋒卡3張。\nThread3多地雨災專題。\n\n更新HTML後，\n吐總結卡。",
+     "url": "https://greattribulation2028.github.io/lifeiswhat/muse-news.html"
+    },
+    {
+     "id": "TH-20270102-MS01",
+     "title": "📉民生01香港失業率📉",
+     "body": "今日未有新公布。\n最新失業率3.8%，\n2026年9至11月數字。\n12月17日公布。\n\n未有新數，\n唔扮更新。",
+     "url": "https://www.881903.com/news/amp/local/2666967"
+    },
+    {
+     "id": "TH-20270102-MS02",
+     "title": "🏦民生02企業破產倒閉🏦",
+     "body": "今日未有新公布。\n深水埗福利模型，\n經營逾40年，\n元州街店元旦暫停。\n\n荔枝角同網店繼續。\n非全線結業。",
+     "url": "https://www.pcmarket.com.hk/fook-le-model-sham-shui-po-store-closes-2027/"
+    },
+    {
+     "id": "TH-20270102-MS03A",
+     "title": "💰民生03A銀行存款貸款💰",
+     "body": "今日未有新公布。\n銀行存貸新數字，\n元旦未搜到。\n\n未有報道，\n唔等於冇壓力。",
+     "url": "https://www.881903.com/news/amp/local/2666967"
+    },
+    {
+     "id": "TH-20270102-MS03B",
+     "title": "📊民生03B銀行壞帳撥備盈利📊",
+     "body": "今日未有新公布。\n壞帳撥備新數字，\n元旦未搜到。\n\n繼續監察，\n唔作數。",
+     "url": "https://www.881903.com/news/amp/local/2666967"
+    },
+    {
+     "id": "TH-20270102-MS03C",
+     "title": "🚨民生03C銀行事故🚨",
+     "body": "今日未有新報道。\n銀行事故新料，\n元旦未搜到。\n\n駭客格已報醫院外洩。\n資料安全先睇嗰格。",
+     "url": "https://thecollectivehk.com/%E8%B3%AF%E6%96%99%E5%A4%96%E6%B4%A9%EF%BD%9C2027-%E9%A6%96%E5%AE%97%E5%A4%96%E6%B4%A9%E3%80%80%E6%B8%AF%E5%AE%89%E5%85%A9%E9%86%AB%E9%99%A2-161-%E8%90%AC%E4%BA%BA%E7%97%85%E6%AD%B7%E3%80%81%E8%BA%AB/"
+    },
+    {
+     "id": "TH-20270102-MS04",
+     "title": "💸民生04拖糧欠薪💸",
+     "body": "今日未有新報道。\n拖糧欠薪新料，\n元旦未搜到。\n\n電費巴士齊加，\n打工仔先受壓。",
+     "url": "https://www.881903.com/news/amp/local/2666967"
+    },
+    {
+     "id": "TH-20270102-MS05",
+     "title": "🍜民生05民生綜合🍜",
+     "body": "兩電元旦加價。\n停車場月租加130至150元。\n三巴1月3日起加7.3%至9%。\n天星小輪1月25日起加。\n\n樣樣加少少，\n一個月就加好多。",
+     "url": "https://www.881903.com/news/amp/local/2666967"
+    },
+    {
+     "id": "TH-20270102-34",
+     "title": "🍞熱饅頭🍞",
+     "body": "福利模型，1976年創立。\n深水埗店經營逾40年。\n元旦起暫停營業。\n店方話：要珍惜嘅，\n一早已經好好珍惜咗。\n\n時代推住人走，\n　神陪伴，扶住。",
+     "url": "https://www.pcmarket.com.hk/fook-le-model-sham-shui-po-store-closes-2027/"
+    },
+    {
+     "id": "TH-20270102-35",
+     "title": "🗣️領袖言論🗣️",
+     "body": "加沙元旦至少18人死。\n報道指新總理上台三周，\n單日死亡最多。\n\n話講得再大，\n死者數字先係真。",
+     "url": "https://www.zaobao.com.sg/news/world/story20270101-10235453"
+    },
+    {
+     "id": "TH-20270102-36",
+     "title": "✨假光明宗教✨",
+     "body": "今日未有新報道。\n假光明先講愛、和平、包容。\n再慢慢移走真理。\n\n想一想：\n邊句好聽，邊句真？",
+     "url": "https://greattribulation2028.github.io/lifeiswhat/thread3.html"
+    },
+    {
+     "id": "TH-20270102-37",
+     "title": "🎭假訊息詐騙🎭",
+     "body": "港安161萬人資料外洩。\n騙徒最缺嘅，\n就係真資料。\n\n下一步假冒醫院來電，\n病人最易信。",
+     "url": "https://thecollectivehk.com/%E8%B3%AF%E6%96%99%E5%A4%96%E6%B4%A9%EF%BD%9C2027-%E9%A6%96%E5%AE%97%E5%A4%96%E6%B4%A9%E3%80%80%E6%B8%AF%E5%AE%89%E5%85%A9%E9%86%AB%E9%99%A2-161-%E8%90%AC%E4%BA%BA%E7%97%85%E6%AD%B7%E3%80%81%E8%BA%AB/"
+    },
+    {
+     "id": "TH-20270102-38",
+     "title": "🗿逼迫敬拜🗿",
+     "body": "今日未有新報道。\n原文的「像」，\n是被賦予氣息與聲音的系統。\n\n當不表態等於反對，\n被排除，唔需要罪名。",
+     "url": "https://greattribulation2028.github.io/lifeiswhat/thread3.html"
+    },
+    {
+     "id": "TH-20270102-39",
+     "title": "📅節期律法📅",
+     "body": "今日未有新報道。\n節期律法新料，\n元旦未搜到。\n\n心勝於形式，\n唔好俾日子綁住人。",
+     "url": "https://greattribulation2028.github.io/lifeiswhat/thread3.html"
+    },
+    {
+     "id": "TH-20270102-40",
+     "title": "🌐全球治理🌐",
+     "body": "WMO警告厄爾尼諾峰值。\n1月海溫高3.7度。\n東非洪水風險升。\n\n全球警告一出，\n地方先要疏散。",
+     "url": "https://www.tuko.co.ke/world/651424-weather-alert-world-met-warns-exceptional-el-nino-peak-january-2027-flood-risks/"
+    },
+    {
+     "id": "TH-20270102-41",
+     "title": "🔢名與數🔢",
+     "body": "印度糧店抗議強制CBDC。\n逾17,000間罷工停派糧。\n系統故障，人就冇糧。\n\n名綁住數，\n數綁住買賣。",
+     "url": "https://english.gujaratsamachar.com/news/gujarat/over-17000-gujarat-ration-shop-owners-begin-indefinite-strike-demand-rs-30000-monthly-payment-56572291790"
+    },
+    {
+     "id": "TH-20270102-42",
+     "title": "🖼️符號圖像🖼️",
+     "body": "今日未有新報道。\n像被賦予氣息聲音，\n人就向佢表態。\n\n想一想：\n你仲有中立空間嗎？",
+     "url": "https://greattribulation2028.github.io/lifeiswhat/thread3.html"
+    },
+    {
+     "id": "TH-20270102-43",
+     "title": "🐎第六號圖式🐎",
+     "body": "今日未有新報道。\n第六號圖式，\n元旦未搜到新事件。\n\n邊境集結、導彈，\n繼續監察。",
+     "url": "https://greattribulation2028.github.io/lifeiswhat/seals.html"
+    },
+    {
+     "id": "TH-20270102-44",
+     "title": "🎺第七號圖式🎺",
+     "body": "今日未有新報道。\n第七號未響，\n先睇耶路撒冷地震。\n\n想一想：\n國度轉移之前，\n人會唔會醒？",
+     "url": "https://greattribulation2028.github.io/lifeiswhat/seals.html"
+    },
+    {
+     "id": "TH-20270102-45",
+     "title": "🚪准入門檻🚪",
+     "body": "中國軍屬電子證啟用。\n手機出示，先領福利。\n印度CBDC故障，糧店停派。\n\n門檻一收緊，\n冇證、冇系統就入唔到。",
+     "url": "https://blockedge.org/2027/01/01/china-launches-nationwide-digital-id-for-military-families/"
+    }
+   ]
+  },
   {
    "date": "20270101",
    "date_label": "2027年1月1日",
