@@ -12,8 +12,8 @@
 html{scroll-behavior:smooth}
 body{background:radial-gradient(900px 500px at 85% -10%,#16233f 0,var(--bg) 55%),var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.7;padding-bottom:90px;min-height:100vh}
 #lights{position:fixed;inset:0;z-index:0;pointer-events:none}
-.topbar{position:sticky;top:0;z-index:100;background:rgba(11,14,20,.93);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:10px 16px}
-.inner{max-width:var(--max);margin:0 auto;display:flex;flex-direction:column;gap:10px}
+.topbar{position:sticky;top:0;z-index:100;background:rgba(11,14,20,.93);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:10px 0}
+.inner{width:min(var(--max),calc(100% - 32px));margin:0 auto;display:flex;flex-direction:column;gap:10px}
 .row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
 .brand{display:flex;align-items:center;gap:8px;font-size:17px;font-weight:700;color:var(--orange)}
 .badge{font-size:12px;background:rgba(249,115,22,.15);color:var(--orange);padding:2px 8px;border-radius:4px;border:1px solid rgba(249,115,22,.3)}
@@ -30,7 +30,7 @@ input[type=search]::placeholder{color:#66788f}
 .pill{flex-shrink:0;background:var(--surface);border:1px solid var(--line);color:var(--sub);padding:5px 12px;border-radius:20px;font-size:13px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
 .pill.active{background:rgba(249,115,22,.18);border-color:var(--orange);color:var(--text);font-weight:600}
 .count{font-size:11px;background:rgba(243,244,246,.08);padding:1px 6px;border-radius:10px;color:var(--cyan)}
-main{position:relative;z-index:1;max-width:var(--max);margin:20px auto;padding:0 16px}
+main{position:relative;z-index:1;width:min(var(--max),calc(100% - 32px));margin:20px auto;padding:0}
 .status{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:12px;font-size:13px;color:var(--sub)}
 .feed{background:rgba(19,24,34,.94);border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .report{padding:18px 20px;border-bottom:1px solid var(--line)}
@@ -51,7 +51,7 @@ h2.title{font-size:17px;font-weight:600;line-height:1.5}
 footer{margin-top:28px;color:var(--sub);font-size:13px;border-top:1px solid var(--line);padding-top:14px}
 .fab{position:fixed;bottom:24px;right:20px;width:44px;height:44px;border-radius:50%;background:var(--surface);border:1px solid var(--cyan);color:var(--cyan);cursor:pointer;font-size:18px;z-index:99;opacity:0;pointer-events:none;transition:opacity .2s}
 .fab.show{opacity:1;pointer-events:auto}
-@media(max-width:600px){.report{padding:16px}.head{flex-direction:column}.actions{width:100%;justify-content:flex-end}}
+@media(min-width:761px){.report{padding:20px 24px}}@media(max-width:760px){.inner,main{width:calc(100% - 24px)}.report{padding:16px 14px}.head{flex-direction:column}.actions{width:100%}.actions .btn{flex:1;text-align:center}html,body{overflow-x:hidden}}
 </style>
 </head>
 <body>
@@ -60,7 +60,7 @@ footer{margin-top:28px;color:var(--sub);font-size:13px;border-top:1px solid var(
   <div class="row">
     <div class="brand">📡 MUSE要聞 <span class="badge">時代觀測・紀錄儀</span></div>
     <div class="group">
-      <a class="btn btn-sm" href="thread3.html">🧵 Thread3細化51</a>
+      <a class="btn btn-sm" href="thread3.html">細化51</a>
       <a class="btn btn-sm" href="index.html">災情報告分類</a>
       <a class="btn btn-sm" href="tg.html">TG 死亡記錄</a>
       <button class="btn btn-sm gold" id="copyAll">📑 複製當日全部</button>

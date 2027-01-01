@@ -1,136 +1,110 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1.0">
-<meta name="theme-color" content="#0B0E14">
-<title>Thread3細化51｜MUSE要聞</title>
-<meta name="description" content="Thread3：Thread2五十一套細化版。新聞適配時，先細化，末句一句新聞標題聯想。">
+<html lang="zh-Hant"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0B0E14"><title>細化51｜MUSE要聞</title>
 <style>
-:root{--bg:#0B0E14;--surface:#131822;--hover:#1C2333;--line:#232B3E;--text:#F3F4F6;--sub:#9CA3AF;--orange:#F97316;--cyan:#06B6D4;--gold:#d4a953;--max:820px}
+:root{--bg:#0B0E14;--card:#131822;--line:#232B3E;--text:#F3F4F6;--sub:#9CA3AF;--orange:#F97316;--cyan:#06B6D4;--wrap:min(880px,calc(100% - 32px))}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:radial-gradient(900px 500px at 85% -10%,#16233f 0,var(--bg) 55%),var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.7;padding-bottom:90px;min-height:100vh}
+html,body{overflow-x:hidden}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.75;padding-bottom:80px}
 #lights{position:fixed;inset:0;z-index:0;pointer-events:none}
-.topbar{position:sticky;top:0;z-index:100;background:rgba(11,14,20,.93);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:10px 16px}
-.inner{max-width:var(--max);margin:0 auto;display:flex;flex-direction:column;gap:10px}
-.row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
-.brand{font-size:17px;font-weight:700;color:var(--orange)}
-.badge{font-size:12px;background:rgba(249,115,22,.15);color:var(--orange);padding:2px 8px;border-radius:4px;border:1px solid rgba(249,115,22,.3)}
-.btn{background:var(--surface);border:1px solid var(--line);color:var(--text);padding:6px 11px;border-radius:6px;font-size:13px;cursor:pointer;text-decoration:none}
-.btn:hover{background:var(--hover)}
-.group{display:flex;gap:6px;flex-wrap:wrap}
-input[type=search]{flex:1 1 200px;background:var(--surface);border:1px solid var(--line);color:var(--text);padding:6px 11px;border-radius:6px;font-size:13px;outline:none}
-.scroller{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
-.scroller::-webkit-scrollbar{display:none}
-.pill{flex-shrink:0;background:var(--surface);border:1px solid var(--line);color:var(--sub);padding:5px 12px;border-radius:20px;font-size:13px;cursor:pointer}
-.pill.active{background:rgba(249,115,22,.18);border-color:var(--orange);color:var(--text);font-weight:600}
-main{position:relative;z-index:1;max-width:var(--max);margin:20px auto;padding:0 16px}
-.rule{background:rgba(19,24,34,.94);border:1px solid rgba(212,169,83,.45);border-radius:10px;padding:16px 20px;margin-bottom:14px;font-size:15px}
-.rule b{color:#f0d9a0}
-.status{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:12px;font-size:13px;color:var(--sub)}
-.feed{background:rgba(19,24,34,.94);border:1px solid var(--line);border-radius:10px;overflow:hidden}
-.report{padding:18px 20px;border-bottom:1px solid var(--line)}
+.wrap{width:var(--wrap);margin-left:auto;margin-right:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(11,14,20,.95);border-bottom:1px solid var(--line);padding:12px 0}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.brand{font-size:19px;font-weight:800;color:var(--orange)}
+.btn{background:var(--card);border:1px solid var(--line);color:var(--text);padding:7px 12px;border-radius:8px;font-size:14px;cursor:pointer;text-decoration:none;white-space:nowrap}
+.tools{display:flex;gap:8px;margin-top:10px}
+input[type=search]{flex:1;min-width:0;background:var(--card);border:1px solid var(--line);color:var(--text);padding:9px 12px;border-radius:8px;font-size:15px}
+.cats{display:flex;gap:8px;overflow-x:auto;padding:10px 0 2px;scrollbar-width:none}
+.cats::-webkit-scrollbar{display:none}
+.pill{flex:0 0 auto;background:var(--card);border:1px solid var(--line);color:var(--sub);padding:6px 14px;border-radius:999px;font-size:14px;cursor:pointer}
+.pill.active{border-color:var(--orange);color:var(--text);background:rgba(249,115,22,.18);font-weight:700}
+main{position:relative;z-index:1;padding-top:18px}
+h1{font-size:20px;margin:4px 0 12px}
+h1 small{color:var(--sub);font-size:13px;font-weight:400;margin-left:8px}
+.feed{background:rgba(19,24,34,.96);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-bottom:22px}
+.report{padding:20px;border-bottom:1px solid var(--line)}
 .report:last-child{border-bottom:none}
-.head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:6px;font-size:12px}
-.tag{color:var(--orange);font-weight:600}.id{color:var(--cyan);font-family:monospace}
-h2.title{font-size:17px;font-weight:600;line-height:1.5}
-.actions{display:flex;gap:6px;flex-shrink:0}.btn-sm{padding:4px 10px;font-size:12px}
-.meta{margin-top:8px;font-size:13px;color:var(--sub)}
-.body{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line);font-size:15px;color:#D1D5DB;white-space:pre-line}
-.redline{margin-top:12px;font-size:13px;color:#f0d9a0;border-top:1px dashed var(--line);padding-top:10px;white-space:pre-line}
-.report.collapsed .body,.report.collapsed .redline,.report.collapsed .meta{display:none}
-.empty{padding:40px;text-align:center;color:var(--sub)}
-footer{margin-top:28px;color:var(--sub);font-size:13px;border-top:1px solid var(--line);padding-top:14px}
-.fab{position:fixed;bottom:24px;right:20px;width:44px;height:44px;border-radius:50%;background:var(--surface);border:1px solid var(--cyan);color:var(--cyan);cursor:pointer;font-size:18px;z-index:99;opacity:0;pointer-events:none}
-.fab.show{opacity:1;pointer-events:auto}
-@media(max-width:600px){.report{padding:16px}.head{flex-direction:column}.actions{width:100%;justify-content:flex-end}}
-</style>
-</head>
-<body>
-<canvas id="lights" aria-hidden="true"></canvas>
-<header class="topbar"><div class="inner">
-<div class="row"><div class="brand">🧵 Thread3細化51 <span class="badge">先細化・後一句新聞</span></div>
-<div class="group"><a class="btn btn-sm" href="muse-news.html">📰 MUSE要聞</a><a class="btn btn-sm" href="index.html">災情報告分類</a></div></div>
-<div class="row"><input type="search" id="q" placeholder="搜尋：編號、題目、經文、觸發詞…" aria-label="搜尋Thread3">
-<div class="group"><button class="btn" id="expandAll">📂 全展開</button><button class="btn" id="collapseAll">📁 全摺疊</button></div></div>
-<nav class="scroller" id="groups" aria-label="Thread3分組"></nav>
+.cat{display:inline-block;color:var(--orange);border:1px solid rgba(249,115,22,.45);border-radius:999px;padding:1px 10px;font-size:13px;font-weight:700;margin-bottom:8px}
+.id{color:var(--cyan);font-family:monospace;font-size:13px;margin-left:8px}
+h2{font-size:18px;line-height:1.5}
+.body{margin-top:12px;font-size:16px;color:#E5E7EB;white-space:pre-wrap;overflow-wrap:anywhere}
+.meta{margin-top:8px;color:var(--sub);font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere}
+.actions{display:flex;gap:8px;justify-content:flex-end;margin-top:12px}
+.collapsed .body,.collapsed .meta{display:none}
+.status{color:var(--sub);font-size:13px;margin:0 0 10px}
+footer{color:var(--sub);font-size:13px;padding:16px 0;border-top:1px solid var(--line)}
+.fab{position:fixed;right:16px;bottom:20px;width:44px;height:44px;border-radius:50%;background:var(--card);border:1px solid var(--cyan);color:var(--cyan);font-size:18px;cursor:pointer;z-index:20}
+/* 電腦版 */
+@media(min-width:761px){.report{padding:22px 26px}.body{font-size:16px}}
+/* 手機版 */
+@media(max-width:760px){
+ :root{--wrap:calc(100% - 24px)}
+ .brand{font-size:17px}.tools{flex-wrap:wrap}.tools .btn{flex:1}
+ .report{padding:16px 14px}h2{font-size:17px}.body{font-size:16px;line-height:1.8}
+ .actions .btn{flex:1;text-align:center}
+}
+</style></head><body>
+<canvas id="lights"></canvas>
+<header><div class="wrap">
+<div class="row"><div class="brand">細化51</div><div><a class="btn" href="muse-news.html">MUSE要聞</a> <a class="btn" href="index.html">災情報告</a></div></div>
+<div class="tools"><input type="search" id="q" placeholder="搜尋題目、經文、關鍵字"><button class="btn" id="expandAll">全展開</button><button class="btn" id="collapseAll">全摺疊</button></div>
+<nav class="cats" id="cats"></nav>
 </div></header>
-<main>
-<section class="rule"><b>點用（Post 2027-01-01 定）：</b><br>
-Thread1＝每日新聞格，按類別揀最啱嘅 Thread2 聯想入段尾。<br>
-Thread3＝Thread2 五十一套細化版，本身可獨立成帖。<br>
-新聞真適配嗰日反轉：<b>先出細化正文，最後只加一句新聞標題聯想＋連結</b>。<br>
-三件唔齊（經文錨＋當日名數＋影響邊啲人）唔出，唔硬砌。熱饅頭 G 組按時事配當日真圖。</section>
-<section class="rule" id="todayBox"><b>今日精選5篇（候Post睇，未出帖）</b><div id="todayFeed">載入中…</div></section>
-<div class="status"><span id="dateLabel">載入中…</span><span id="countLabel"></span></div>
-<section class="feed" id="feed"><div class="empty">載入 Thread3 中…</div></section>
-<footer>資料：Thread3細化51正本 MD，thread3-build.py 自動產生 thread3-data.json，本頁即時讀取。每日報thread後更新要聞；Thread3適配出帖同步記入本頁資料。</footer>
+<main class="wrap">
+<h1>今日精選5篇<small id="todayStatus"></small></h1>
+<section class="feed" id="today"><div class="report">載入中…</div></section>
+<h1>全部51套<small id="count"></small></h1>
+<p class="status" id="updated"></p>
+<section class="feed" id="feed"><div class="report">載入中…</div></section>
+<footer>MUSE要聞</footer>
 </main>
-<button class="fab" id="topBtn" title="返回頂部">↑</button>
+<button class="fab" id="topBtn">↑</button>
 <script>
 (function(){
 "use strict";
-var c=document.getElementById("lights"),x=c.getContext("2d"),W,H,pts=[];
-var cols=["212,169,83","6,182,212","249,115,22","240,217,160"];
-var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-function size(){W=c.width=innerWidth;H=c.height=innerHeight;var n=Math.min(90,Math.floor(W*H/18000));pts=[];
- for(var i=0;i<n;i++)pts.push({x:Math.random()*W,y:Math.random()*H,r:.8+Math.random()*2,s:.1+Math.random()*.4,ph:Math.random()*6.28,col:cols[i%4]});}
-function draw(t){x.clearRect(0,0,W,H);for(var i=0;i<pts.length;i++){var p=pts[i];
- if(!reduce){p.y-=p.s;p.x+=Math.sin(t/1600+p.ph)*.15;if(p.y<-6){p.y=H+6;p.x=Math.random()*W;}}
- var a=.2+.5*Math.abs(Math.sin(t/900+p.ph));x.beginPath();x.arc(p.x,p.y,p.r,0,6.29);
- x.fillStyle="rgba("+p.col+","+a.toFixed(3)+")";x.shadowColor="rgba("+p.col+",.9)";x.shadowBlur=10;x.fill();x.shadowBlur=0;}
- if(!reduce)requestAnimationFrame(draw);}
-size();addEventListener("resize",function(){size();if(reduce)draw(0);});requestAnimationFrame(draw);
-function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(m){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m];});}
-var GROUPS=[["ALL","全部51"],["A","A 敵基督行為15"],["B","B 七災年7"],["C","C Gematria6"],["D","D 大重置6"],["E","E 號筒7"],["F","F 印記5"],["G","G 熱饅頭5"]];
+var c=document.getElementById("lights"),x=c.getContext("2d"),pts=[],W,H;
+function size(){W=c.width=innerWidth;H=c.height=innerHeight;pts=[];for(var i=0;i<60;i++)pts.push({x:Math.random()*W,y:Math.random()*H,r:1+Math.random()*1.6,s:.12+Math.random()*.3});}
+function draw(){x.clearRect(0,0,W,H);x.fillStyle="rgba(212,169,83,.55)";pts.forEach(function(p){p.y-=p.s;if(p.y<0)p.y=H;x.beginPath();x.arc(p.x,p.y,p.r,0,6.29);x.fill();});requestAnimationFrame(draw);}
+size();addEventListener("resize",size);draw();
+function esc(s){return String(s||"").replace(/[&<>"']/g,function(m){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m];});}
+var CATS=[["ALL","全部51"],["A","敵基督行為"],["B","七災年"],["C","數字"],["D","大重置"],["E","號筒"],["F","印記"],["G","熱饅頭"]];
+var NAMES={A:"敵基督行為",B:"七災年",C:"數字",D:"大重置",E:"號筒",F:"印記",G:"熱饅頭"};
 var DATA=null,cur="ALL",visible=[];
-var feed=document.getElementById("feed");
-function render(){
- var q=(document.getElementById("q").value||"").trim().toLowerCase();
- document.getElementById("dateLabel").textContent="更新："+(DATA.updated_at||"—")+"　共 "+(DATA.items||[]).length+" 套";
- visible=(DATA.items||[]).filter(function(it){
-  return (cur==="ALL"||it.group===cur)&&(!q||(it.id+" "+it.title+" "+it.meta+" "+it.body+" "+it.redline).toLowerCase().indexOf(q)>-1);});
- document.getElementById("countLabel").textContent="顯示 "+visible.length+" 套";
- if(!visible.length){feed.innerHTML='<div class="empty">冇符合紀錄，換分組或關鍵字。</div>';return;}
- feed.innerHTML=visible.map(function(it,i){
-  return '<article class="report collapsed" id="row-'+i+'"><div class="head"><div>'+
-   '<div class="tags"><span class="tag">['+esc(it.group)+'組]</span><span class="id">'+esc(it.id)+'</span></div>'+
-   '<h2 class="title">'+esc(it.title)+'</h2></div>'+
-   '<div class="actions"><button class="btn btn-sm" data-copy="'+i+'">📋 複製正文</button>'+
-   '<button class="btn btn-sm" data-toggle="'+i+'">展開</button></div></div>'+
-   '<div class="meta">'+esc(it.meta)+'</div><div class="body">'+esc(it.body)+'</div>'+
-   (it.redline?'<div class="redline">'+esc(it.redline)+'</div>':"")+'</article>';}).join("");
+function card(it,i,collapsed){
+ return '<article class="report'+(collapsed?" collapsed":"")+'"><span class="cat">'+esc(it.category||NAMES[it.group]||"")+'</span><span class="id">'+esc(it.id)+'</span><h2>'+esc(it.title)+'</h2>'+
+ (it.meta?'<div class="meta">'+esc(it.meta)+'</div>':"")+'<div class="body">'+esc(it.body)+'</div>'+
+ '<div class="actions"><button class="btn" data-copy="'+i+'">複製</button><button class="btn" data-toggle="'+i+'">'+(collapsed?"展開":"收合")+'</button></div></article>';
 }
-function copyText(text,btn){function done(){var o=btn.innerHTML;btn.innerHTML="✅ 已複製";setTimeout(function(){btn.innerHTML=o;},1600);}
- if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(text).then(done).catch(function(){fb();});else fb();
- function fb(){var ta=document.createElement("textarea");ta.value=text;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");done();}catch(e){}ta.remove();}}
-feed.addEventListener("click",function(e){
- var cp=e.target.closest("[data-copy]"),tg=e.target.closest("[data-toggle]");
- if(cp){var it=visible[+cp.getAttribute("data-copy")];copyText(it.body,cp);}
- if(tg){var row=document.getElementById("row-"+tg.getAttribute("data-toggle"));
-  row.classList.toggle("collapsed");tg.textContent=row.classList.contains("collapsed")?"展開":"收合";}});
-function toggleAll(col){document.querySelectorAll(".report").forEach(function(r){r.classList.toggle("collapsed",col);
- var b=r.querySelector("[data-toggle]");if(b)b.textContent=col?"展開":"收合";});}
-document.getElementById("expandAll").onclick=function(){toggleAll(false);};
-document.getElementById("collapseAll").onclick=function(){toggleAll(true);};
-document.getElementById("q").addEventListener("input",render);
-var topBtn=document.getElementById("topBtn");
-addEventListener("scroll",function(){topBtn.classList.toggle("show",scrollY>250);});
-topBtn.onclick=function(){window.scrollTo({top:0,behavior:"smooth"});};
-var g=document.getElementById("groups");
-g.innerHTML=GROUPS.map(function(v,i){return '<button class="pill'+(i===0?" active":"")+'" data-g="'+v[0]+'">'+esc(v[1])+"</button>";}).join("");
-g.addEventListener("click",function(e){var b=e.target.closest(".pill");if(!b)return;cur=b.getAttribute("data-g");
- g.querySelectorAll(".pill").forEach(function(n){n.classList.toggle("active",n===b);});if(DATA)render();});
-fetch("thread3-today.json?v="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json();}).then(function(d){
- document.getElementById("todayFeed").innerHTML='<div class="meta">'+esc(d.date)+'｜'+esc(d.status)+'｜類別唔重複</div>'+(d.items||[]).map(function(it){
-  return '<article class="report"><div class="tags"><span class="tag">['+esc(it.category)+']</span><span class="id">'+esc(it.id)+'</span></div><h2 class="title">'+esc(it.title)+'</h2><div class="body">'+esc(it.body)+'</div></article>';}).join("");
-}).catch(function(e){document.getElementById("todayFeed").textContent="今日精選載入失敗（"+e.message+"）。";});
-fetch("thread3-data.json?v="+Date.now(),{cache:"no-store"}).then(function(r){
- if(!r.ok)throw new Error("HTTP "+r.status);return r.json();
-}).then(function(d){DATA=d;render();}).catch(function(e){
- feed.innerHTML='<div class="empty">Thread3資料載入失敗（'+esc(e.message)+'）。</div>';});
+function bind(el,list){
+ el.onclick=function(e){
+  var cp=e.target.closest("[data-copy]"),tg=e.target.closest("[data-toggle]");
+  if(cp){navigator.clipboard&&navigator.clipboard.writeText(list[+cp.dataset.copy].body);cp.textContent="已複製";setTimeout(function(){cp.textContent="複製";},1400);}
+  if(tg){var r=tg.closest(".report");r.classList.toggle("collapsed");tg.textContent=r.classList.contains("collapsed")?"展開":"收合";}
+ };
+}
+function render(){
+ var q=document.getElementById("q").value.trim().toLowerCase();
+ visible=DATA.items.filter(function(it){return (cur==="ALL"||it.group===cur)&&(!q||(it.id+it.title+it.meta+it.body).toLowerCase().includes(q));});
+ document.getElementById("count").textContent="顯示 "+visible.length+" 套";
+ document.getElementById("feed").innerHTML=visible.length?visible.map(function(it,i){return card(it,i,true);}).join(""):'<div class="report">冇符合紀錄。</div>';
+ bind(document.getElementById("feed"),visible);
+}
+var cats=document.getElementById("cats");
+cats.innerHTML=CATS.map(function(v,i){return '<button class="pill'+(i?"":" active")+'" data-g="'+v[0]+'">'+v[1]+"</button>";}).join("");
+cats.onclick=function(e){var b=e.target.closest(".pill");if(!b)return;cur=b.dataset.g;cats.querySelectorAll(".pill").forEach(function(n){n.classList.toggle("active",n===b);});if(DATA)render();};
+document.getElementById("q").oninput=function(){if(DATA)render();};
+function all(col){document.querySelectorAll("#feed .report").forEach(function(r){r.classList.toggle("collapsed",col);var b=r.querySelector("[data-toggle]");if(b)b.textContent=col?"展開":"收合";});}
+document.getElementById("expandAll").onclick=function(){all(false);};
+document.getElementById("collapseAll").onclick=function(){all(true);};
+document.getElementById("topBtn").onclick=function(){scrollTo({top:0,behavior:"smooth"});};
+fetch("thread3-today.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(function(d){
+ document.getElementById("todayStatus").textContent=d.date+"｜"+d.status;
+ document.getElementById("today").innerHTML=d.items.map(function(it,i){return card(it,i,false);}).join("");
+ bind(document.getElementById("today"),d.items);
+});
+fetch("thread3-data.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(function(d){
+ DATA=d;document.getElementById("updated").textContent="更新："+d.updated_at;render();
+});
 })();
-</script>
-</body>
-</html>
+</script></body></html>
