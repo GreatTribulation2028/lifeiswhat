@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="theme-color" content="#0B0E14">
+<title>Thread3細化51｜MUSE要聞</title>
+<meta name="description" content="Thread3：Thread2五十一套細化版。新聞適配時，先細化，末句一句新聞標題聯想。">
+<style>
+:root{--bg:#0B0E14;--surface:#131822;--hover:#1C2333;--line:#232B3E;--text:#F3F4F6;--sub:#9CA3AF;--orange:#F97316;--cyan:#06B6D4;--gold:#d4a953;--max:820px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:radial-gradient(900px 500px at 85% -10%,#16233f 0,var(--bg) 55%),var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.7;padding-bottom:90px;min-height:100vh}
+#lights{position:fixed;inset:0;z-index:0;pointer-events:none}
+.topbar{position:sticky;top:0;z-index:100;background:rgba(11,14,20,.93);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:10px 16px}
+.inner{max-width:var(--max);margin:0 auto;display:flex;flex-direction:column;gap:10px}
+.row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.brand{font-size:17px;font-weight:700;color:var(--orange)}
+.badge{font-size:12px;background:rgba(249,115,22,.15);color:var(--orange);padding:2px 8px;border-radius:4px;border:1px solid rgba(249,115,22,.3)}
+.btn{background:var(--surface);border:1px solid var(--line);color:var(--text);padding:6px 11px;border-radius:6px;font-size:13px;cursor:pointer;text-decoration:none}
+.btn:hover{background:var(--hover)}
+.group{display:flex;gap:6px;flex-wrap:wrap}
+input[type=search]{flex:1 1 200px;background:var(--surface);border:1px solid var(--line);color:var(--text);padding:6px 11px;border-radius:6px;font-size:13px;outline:none}
+.scroller{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.scroller::-webkit-scrollbar{display:none}
+.pill{flex-shrink:0;background:var(--surface);border:1px solid var(--line);color:var(--sub);padding:5px 12px;border-radius:20px;font-size:13px;cursor:pointer}
+.pill.active{background:rgba(249,115,22,.18);border-color:var(--orange);color:var(--text);font-weight:600}
+main{position:relative;z-index:1;max-width:var(--max);margin:20px auto;padding:0 16px}
+.rule{background:rgba(19,24,34,.94);border:1px solid rgba(212,169,83,.45);border-radius:10px;padding:16px 20px;margin-bottom:14px;font-size:15px}
+.rule b{color:#f0d9a0}
+.status{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:12px;font-size:13px;color:var(--sub)}
+.feed{background:rgba(19,24,34,.94);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.report{padding:18px 20px;border-bottom:1px solid var(--line)}
+.report:last-child{border-bottom:none}
+.head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:6px;font-size:12px}
+.tag{color:var(--orange);font-weight:600}.id{color:var(--cyan);font-family:monospace}
+h2.title{font-size:17px;font-weight:600;line-height:1.5}
+.actions{display:flex;gap:6px;flex-shrink:0}.btn-sm{padding:4px 10px;font-size:12px}
+.meta{margin-top:8px;font-size:13px;color:var(--sub)}
+.body{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line);font-size:15px;color:#D1D5DB;white-space:pre-line}
+.redline{margin-top:12px;font-size:13px;color:#f0d9a0;border-top:1px dashed var(--line);padding-top:10px;white-space:pre-line}
+.report.collapsed .body,.report.collapsed .redline,.report.collapsed .meta{display:none}
+.empty{padding:40px;text-align:center;color:var(--sub)}
+footer{margin-top:28px;color:var(--sub);font-size:13px;border-top:1px solid var(--line);padding-top:14px}
+.fab{position:fixed;bottom:24px;right:20px;width:44px;height:44px;border-radius:50%;background:var(--surface);border:1px solid var(--cyan);color:var(--cyan);cursor:pointer;font-size:18px;z-index:99;opacity:0;pointer-events:none}
+.fab.show{opacity:1;pointer-events:auto}
+@media(max-width:600px){.report{padding:16px}.head{flex-direction:column}.actions{width:100%;justify-content:flex-end}}
+</style>
+</head>
+<body>
+<canvas id="lights" aria-hidden="true"></canvas>
+<header class="topbar"><div class="inner">
+<div class="row"><div class="brand">🧵 Thread3細化51 <span class="badge">先細化・後一句新聞</span></div>
+<div class="group"><a class="btn btn-sm" href="muse-news.html">📰 MUSE要聞</a><a class="btn btn-sm" href="index.html">災情報告分類</a></div></div>
+<div class="row"><input type="search" id="q" placeholder="搜尋：編號、題目、經文、觸發詞…" aria-label="搜尋Thread3">
+<div class="group"><button class="btn" id="expandAll">📂 全展開</button><button class="btn" id="collapseAll">📁 全摺疊</button></div></div>
+<nav class="scroller" id="groups" aria-label="Thread3分組"></nav>
+</div></header>
+<main>
+<section class="rule"><b>點用（Post 2027-01-01 定）：</b><br>
+Thread1＝每日新聞格，按類別揀最啱嘅 Thread2 聯想入段尾。<br>
+Thread3＝Thread2 五十一套細化版，本身可獨立成帖。<br>
+新聞真適配嗰日反轉：<b>先出細化正文，最後只加一句新聞標題聯想＋連結</b>。<br>
+三件唔齊（經文錨＋當日名數＋影響邊啲人）唔出，唔硬砌。熱饅頭 G 組按時事配當日真圖。</section>
+<div class="status"><span id="dateLabel">載入中…</span><span id="countLabel"></span></div>
+<section class="feed" id="feed"><div class="empty">載入 Thread3 中…</div></section>
+<footer>資料：Thread3細化51正本 MD，thread3-build.py 自動產生 thread3-data.json，本頁即時讀取。每日報thread後更新要聞；Thread3適配出帖同步記入本頁資料。</footer>
+</main>
+<button class="fab" id="topBtn" title="返回頂部">↑</button>
+<script>
+(function(){
+"use strict";
+var c=document.getElementById("lights"),x=c.getContext("2d"),W,H,pts=[];
+var cols=["212,169,83","6,182,212","249,115,22","240,217,160"];
+var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+function size(){W=c.width=innerWidth;H=c.height=innerHeight;var n=Math.min(90,Math.floor(W*H/18000));pts=[];
+ for(var i=0;i<n;i++)pts.push({x:Math.random()*W,y:Math.random()*H,r:.8+Math.random()*2,s:.1+Math.random()*.4,ph:Math.random()*6.28,col:cols[i%4]});}
+function draw(t){x.clearRect(0,0,W,H);for(var i=0;i<pts.length;i++){var p=pts[i];
+ if(!reduce){p.y-=p.s;p.x+=Math.sin(t/1600+p.ph)*.15;if(p.y<-6){p.y=H+6;p.x=Math.random()*W;}}
+ var a=.2+.5*Math.abs(Math.sin(t/900+p.ph));x.beginPath();x.arc(p.x,p.y,p.r,0,6.29);
+ x.fillStyle="rgba("+p.col+","+a.toFixed(3)+")";x.shadowColor="rgba("+p.col+",.9)";x.shadowBlur=10;x.fill();x.shadowBlur=0;}
+ if(!reduce)requestAnimationFrame(draw);}
+size();addEventListener("resize",function(){size();if(reduce)draw(0);});requestAnimationFrame(draw);
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(m){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m];});}
+var GROUPS=[["ALL","全部51"],["A","A 敵基督行為15"],["B","B 七災年7"],["C","C Gematria6"],["D","D 大重置6"],["E","E 號筒7"],["F","F 印記5"],["G","G 熱饅頭5"]];
+var DATA=null,cur="ALL",visible=[];
+var feed=document.getElementById("feed");
+function render(){
+ var q=(document.getElementById("q").value||"").trim().toLowerCase();
+ document.getElementById("dateLabel").textContent="更新："+(DATA.updated_at||"—")+"　共 "+(DATA.items||[]).length+" 套";
+ visible=(DATA.items||[]).filter(function(it){
+  return (cur==="ALL"||it.group===cur)&&(!q||(it.id+" "+it.title+" "+it.meta+" "+it.body+" "+it.redline).toLowerCase().indexOf(q)>-1);});
+ document.getElementById("countLabel").textContent="顯示 "+visible.length+" 套";
+ if(!visible.length){feed.innerHTML='<div class="empty">冇符合紀錄，換分組或關鍵字。</div>';return;}
+ feed.innerHTML=visible.map(function(it,i){
+  return '<article class="report collapsed" id="row-'+i+'"><div class="head"><div>'+
+   '<div class="tags"><span class="tag">['+esc(it.group)+'組]</span><span class="id">'+esc(it.id)+'</span></div>'+
+   '<h2 class="title">'+esc(it.title)+'</h2></div>'+
+   '<div class="actions"><button class="btn btn-sm" data-copy="'+i+'">📋 複製正文</button>'+
+   '<button class="btn btn-sm" data-toggle="'+i+'">展開</button></div></div>'+
+   '<div class="meta">'+esc(it.meta)+'</div><div class="body">'+esc(it.body)+'</div>'+
+   (it.redline?'<div class="redline">'+esc(it.redline)+'</div>':"")+'</article>';}).join("");
+}
+function copyText(text,btn){function done(){var o=btn.innerHTML;btn.innerHTML="✅ 已複製";setTimeout(function(){btn.innerHTML=o;},1600);}
+ if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(text).then(done).catch(function(){fb();});else fb();
+ function fb(){var ta=document.createElement("textarea");ta.value=text;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");done();}catch(e){}ta.remove();}}
+feed.addEventListener("click",function(e){
+ var cp=e.target.closest("[data-copy]"),tg=e.target.closest("[data-toggle]");
+ if(cp){var it=visible[+cp.getAttribute("data-copy")];copyText(it.body,cp);}
+ if(tg){var row=document.getElementById("row-"+tg.getAttribute("data-toggle"));
+  row.classList.toggle("collapsed");tg.textContent=row.classList.contains("collapsed")?"展開":"收合";}});
+function toggleAll(col){document.querySelectorAll(".report").forEach(function(r){r.classList.toggle("collapsed",col);
+ var b=r.querySelector("[data-toggle]");if(b)b.textContent=col?"展開":"收合";});}
+document.getElementById("expandAll").onclick=function(){toggleAll(false);};
+document.getElementById("collapseAll").onclick=function(){toggleAll(true);};
+document.getElementById("q").addEventListener("input",render);
+var topBtn=document.getElementById("topBtn");
+addEventListener("scroll",function(){topBtn.classList.toggle("show",scrollY>250);});
+topBtn.onclick=function(){window.scrollTo({top:0,behavior:"smooth"});};
+var g=document.getElementById("groups");
+g.innerHTML=GROUPS.map(function(v,i){return '<button class="pill'+(i===0?" active":"")+'" data-g="'+v[0]+'">'+esc(v[1])+"</button>";}).join("");
+g.addEventListener("click",function(e){var b=e.target.closest(".pill");if(!b)return;cur=b.getAttribute("data-g");
+ g.querySelectorAll(".pill").forEach(function(n){n.classList.toggle("active",n===b);});if(DATA)render();});
+fetch("thread3-data.json?v="+Date.now(),{cache:"no-store"}).then(function(r){
+ if(!r.ok)throw new Error("HTTP "+r.status);return r.json();
+}).then(function(d){DATA=d;render();}).catch(function(e){
+ feed.innerHTML='<div class="empty">Thread3資料載入失敗（'+esc(e.message)+'）。</div>';});
+})();
+</script>
+</body>
+</html>
