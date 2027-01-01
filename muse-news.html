@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="theme-color" content="#060a12">
+<title>MUSE要聞｜每日要聞記錄</title>
+<meta name="description" content="MUSE要聞：每日報thread要聞存檔，暗色浮光點版，按日期累計更新。">
+<style>
+:root{--bg:#060a12;--bg2:#0a1020;--card:rgba(13,20,38,.92);--line:rgba(212,169,83,.28);--gold:#d4a953;--gold2:#f0d9a0;--cyan:#3fb6e8;--rose:#ff8fa3;--text:#c9d4e6;--dim:#8fa0b8;--ink:#0b1220}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:radial-gradient(1100px 600px at 80% -10%,#16233f 0,var(--bg) 55%),var(--bg);color:var(--text);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;font-size:18px;line-height:1.85;min-height:100vh;overflow-x:hidden}
+#lights{position:fixed;inset:0;z-index:0;pointer-events:none}
+.wrap{position:relative;z-index:1;max-width:1080px;margin:0 auto;padding:28px 18px 70px}
+.top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:26px}
+.nav{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;color:var(--cyan);border:1px solid rgba(63,182,232,.5);border-radius:999px;padding:7px 16px;text-decoration:none;font-size:15px;background:rgba(10,16,32,.75)}
+.btn.gold{color:var(--gold2);border-color:var(--line)}
+.btn:hover{background:rgba(63,182,232,.14)}
+h1{font-size:clamp(38px,7vw,64px);letter-spacing:.08em;color:var(--gold2);line-height:1.2;text-shadow:0 0 26px rgba(212,169,83,.35)}
+.sub{color:var(--dim);margin:10px 0 4px;font-size:17px}
+.meta{color:var(--gold);font-size:15px;letter-spacing:.06em}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 8px}
+input[type=search]{flex:1 1 260px;background:var(--ink);color:var(--text);border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:17px;outline:none}
+input[type=search]::placeholder{color:#66788f}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+.chip{cursor:pointer;background:rgba(10,16,32,.8);color:var(--dim);border:1px solid rgba(143,160,184,.35);border-radius:999px;padding:5px 14px;font-size:15px}
+.chip.on{color:var(--gold2);border-color:var(--gold)}
+.day{margin-top:38px}
+.day h2{color:var(--gold2);font-size:28px;letter-spacing:.05em;border-bottom:1px solid var(--line);padding-bottom:8px}
+.day .count{color:var(--dim);font-size:15px;margin:6px 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid rgba(143,160,184,.18);border-radius:16px;padding:18px 18px 14px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.card h3{color:var(--gold2);font-size:19px;line-height:1.5;margin-bottom:10px}
+.card .id{color:var(--cyan);font-size:13px;letter-spacing:.08em;margin-bottom:6px}
+.card p{white-space:pre-line;margin-bottom:12px;color:var(--text)}
+.src{display:inline-block;color:var(--cyan);text-decoration:none;border:1px solid rgba(63,182,232,.45);border-radius:999px;padding:3px 13px;font-size:14px}
+.src:hover{background:rgba(63,182,232,.14)}
+.empty,.err{color:var(--rose);border:1px solid rgba(255,143,163,.4);border-radius:14px;padding:18px;margin-top:24px;background:rgba(20,12,22,.7)}
+footer{margin-top:52px;color:var(--dim);font-size:14px;border-top:1px solid rgba(143,160,184,.2);padding-top:16px}
+@media(max-width:640px){body{font-size:17px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<canvas id="lights" aria-hidden="true"></canvas>
+<div class="wrap">
+  <div class="top">
+    <div class="nav">
+      <a class="btn" href="index.html">← 返回首頁</a>
+      <a class="btn" href="tg.html">📡 TG 死亡記錄</a>
+    </div>
+    <div class="meta" id="updated">載入中…</div>
+  </div>
+  <h1>MUSE要聞</h1>
+  <p class="sub">每日要聞，逐格記錄。事實、演變、影響，一頁睇晒。</p>
+  <p class="meta">報thread 自動更新 · 按日期累計 · 新一日加喺最前</p>
+  <div class="tools">
+    <input type="search" id="q" placeholder="搜尋要聞關鍵字…" aria-label="搜尋要聞">
+  </div>
+  <div class="chips" id="chips"></div>
+  <main id="main"><p class="sub">載入要聞中…</p></main>
+  <footer>資料來源：每日報thread存檔，經 muse-news-update.py 自動產生 muse-news-data.json，本頁即時讀取顯示。每格來源連結見格內「來源」。</footer>
+</div>
+<script>
+(function(){
+"use strict";
+var c=document.getElementById("lights"),x=c.getContext("2d"),W,H,pts=[];
+var cols=["212,169,83","63,182,232","255,143,163","240,217,160"];
+var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+function size(){W=c.width=innerWidth;H=c.height=innerHeight;
+  var n=Math.min(130,Math.floor(W*H/14000));pts=[];
+  for(var i=0;i<n;i++)pts.push({x:Math.random()*W,y:Math.random()*H,r:.8+Math.random()*2.2,s:.12+Math.random()*.45,ph:Math.random()*6.28,col:cols[i%cols.length]});}
+function draw(t){x.clearRect(0,0,W,H);
+  for(var i=0;i<pts.length;i++){var p=pts[i];
+    if(!reduce){p.y-=p.s;p.x+=Math.sin(t/1600+p.ph)*.18;if(p.y<-6){p.y=H+6;p.x=Math.random()*W;}}
+    var a=.25+.55*Math.abs(Math.sin(t/900+p.ph));
+    x.beginPath();x.arc(p.x,p.y,p.r,0,6.29);
+    x.fillStyle="rgba("+p.col+","+a.toFixed(3)+")";
+    x.shadowColor="rgba("+p.col+",.9)";x.shadowBlur=12;x.fill();x.shadowBlur=0;}
+  if(!reduce)requestAnimationFrame(draw);}
+size();addEventListener("resize",function(){size();if(reduce)draw(0);});requestAnimationFrame(draw);
+
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(m){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m];});}
+var DATA=null,curDate="all";
+function render(){
+  var q=(document.getElementById("q").value||"").trim().toLowerCase(),html="",shown=0;
+  (DATA.days||[]).forEach(function(day){
+    if(curDate!=="all"&&day.date!==curDate)return;
+    var cells=(day.cells||[]).filter(function(cell){
+      return !q||(cell.id+" "+cell.title+" "+cell.body).toLowerCase().indexOf(q)>-1;});
+    if(!cells.length)return;
+    shown+=cells.length;
+    html+='<section class="day"><h2>'+esc(day.date_label||day.date)+'</h2><div class="count">共 '+cells.length+' 格</div><div class="grid">';
+    cells.forEach(function(cell){
+      html+='<article class="card"><div class="id">'+esc(cell.id)+'</div><h3>'+esc(cell.title)+'</h3><p>'+esc(cell.body)+'</p>';
+      if(cell.url&&/^https?:\/\//.test(cell.url))html+='<a class="src" href="'+esc(cell.url)+'" target="_blank" rel="noopener">來源 ↗</a>';
+      html+='</article>';});
+    html+='</div></section>';});
+  document.getElementById("main").innerHTML=html||'<div class="empty">冇符合嘅要聞。</div>';
+}
+fetch("muse-news-data.json?v="+Date.now(),{cache:"no-store"}).then(function(r){
+  if(!r.ok)throw new Error("HTTP "+r.status);return r.json();
+}).then(function(d){
+  DATA=d;
+  document.getElementById("updated").textContent="更新："+(d.updated_at||"—");
+  var chips='<button class="chip on" data-d="all">全部日期</button>';
+  (d.days||[]).forEach(function(day){chips+='<button class="chip" data-d="'+esc(day.date)+'">'+esc(day.date_label||day.date)+'</button>';});
+  var box=document.getElementById("chips");box.innerHTML=chips;
+  box.addEventListener("click",function(e){var b=e.target.closest(".chip");if(!b)return;
+    curDate=b.getAttribute("data-d");
+    box.querySelectorAll(".chip").forEach(function(n){n.classList.toggle("on",n===b);});render();});
+  document.getElementById("q").addEventListener("input",render);
+  render();
+}).catch(function(e){
+  document.getElementById("main").innerHTML='<div class="err">要聞資料載入失敗（'+esc(e.message)+'）。請稍後再試。</div>';
+});
+})();
+</script>
+</body>
+</html>
