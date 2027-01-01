@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0B0E14">
+  <title>字句與原文｜逐節深情紀錄・生死記錄儀</title>
+  <meta name="description" content="字句與原文：從譯文字句的止痛貼走進聖經逐節原文的深情，每篇自動展開並拆細為群組一鍵轉發段落，引導人心意更新、不再效法這個世界（羅 12:2）。">
+  <style>
+    /* ================= 暗黑情報終端配色系統（對齊生死記錄儀 & MUSE要聞，無萬年曆清爽版） ================= */
+    :root {
+      --bg-base: #0B0E14;
+      --bg-surface: #131822;
+      --bg-card-inner: #0F141D;
+      --bg-hover: #1C2333;
+      --border-line: #232B3E;
+      --text-primary: #F3F4F6;
+      --text-secondary: #9CA3AF;
+      --accent-orange: #F97316;
+      --accent-cyan: #06B6D4;
+      --accent-gold: #D4A953;
+      --accent-green: #10B981;
+      --max-width: 840px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", "PingFang HK", "Microsoft JhengHei", sans-serif;
+      background: radial-gradient(900px 500px at 85% -10%, #16233f 0, var(--bg-base) 58%), var(--bg-base);
+      color: var(--text-primary);
+      line-height: 1.78;
+      padding-bottom: 96px;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body.font-lg .seg-content {
+      font-size: 17.5px;
+      line-height: 1.9;
+    }
+
+    #lights {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    /* ================= 置頂控制中心（無萬年曆・單手秒篩秒複製） ================= */
+    .top-control-bar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(11, 14, 20, 0.93);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-line);
+      padding: 10px 16px;
+    }
+
+    .control-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .top-row, .action-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .brand-title {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 17px;
+      font-weight: 700;
+      color: #7EE8FA;
+    }
+
+    .brand-badge {
+      font-size: 12px;
+      background: rgba(6, 182, 212, 0.14);
+      color: var(--accent-cyan);
+      padding: 2px 9px;
+      border-radius: 4px;
+      border: 1px solid rgba(6, 182, 212, 0.35);
+      font-weight: 600;
+    }
+
+    .nav-group {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .btn {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-line);
+      color: var(--text-primary);
+      padding: 6px 11px;
+      border-radius: 6px;
+      font-size: 13px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      text-decoration: none;
+      font-family: inherit;
+    }
+
+    .btn:hover {
+      background: var(--bg-hover);
+      border-color: #3B4764;
+    }
+
+    .btn-gold {
+      color: #F0D9A0;
+      border-color: rgba(212, 169, 83, 0.55);
+      background: rgba(212, 169, 83, 0.10);
+      font-weight: 600;
+    }
+
+    .btn-gold:hover {
+      background: rgba(212, 169, 83, 0.22);
+      border-color: var(--accent-gold);
+    }
+
+    .btn-cyan {
+      color: #7EE8FA;
+      border-color: rgba(6, 182, 212, 0.50);
+      background: rgba(6, 182, 212, 0.10);
+      font-weight: 600;
+    }
+
+    .btn-cyan:hover {
+      background: rgba(6, 182, 212, 0.22);
+      border-color: var(--accent-cyan);
+    }
+
+    .btn-sm {
+      padding: 4px 10px;
+      font-size: 12px;
+    }
+
+    .search-input {
+      flex: 1 1 210px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-line);
+      color: var(--text-primary);
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 13px;
+      outline: none;
+      font-family: inherit;
+    }
+
+    .search-input:focus {
+      border-color: var(--accent-cyan);
+    }
+
+    .search-input::placeholder {
+      color: #66788F;
+    }
+
+    /* 單行橫向滑動主題膠囊（手機單手左右滑動定位拆細段落） */
+    .category-scroller {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 3px;
+      scrollbar-width: none;
+    }
+
+    .category-scroller::-webkit-scrollbar {
+      display: none;
+    }
+
+    .cat-pill {
+      flex-shrink: 0;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-line);
+      color: var(--text-secondary);
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-size: 13px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.18s ease;
+      font-family: inherit;
+    }
+
+    .cat-pill.active {
+      background: rgba(249, 115, 22, 0.18);
+      border-color: var(--accent-orange);
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    .cat-count {
+      font-size: 11px;
+      background: rgba(255, 255, 255, 0.08);
+      padding: 1px 6px;
+      border-radius: 10px;
+      color: var(--accent-cyan);
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+    }
+
+    /* ================= 主內容區：外層「一篇一個 TOGGLE（預設自動打開）」 ================= */
+    .main-feed {
+      position: relative;
+      z-index: 1;
+      max-width: var(--max-width);
+      margin: 18px auto;
+      padding: 0 16px;
+    }
+
+    .feed-status {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 12px;
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    .article-toggle-card {
+      background: rgba(19, 24, 34, 0.95);
+      border: 1px solid rgba(6, 182, 212, 0.35);
+      border-radius: 12px;
+      overflow: hidden;
+      margin-bottom: 20px;
+      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.38);
+    }
+
+    .article-master-header {
+      padding: 18px 20px;
+      background: linear-gradient(180deg, rgba(28, 35, 51, 0.85) 0%, rgba(19, 24, 34, 0.95) 100%);
+      border-bottom: 1px solid var(--border-line);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+      cursor: pointer;
+    }
+
+    .article-toggle-card.article-collapsed .article-master-header {
+      border-bottom: none;
+    }
+
+    .article-toggle-card.article-collapsed .article-segments-wrap {
+      display: none;
+    }
+
+    .article-meta-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 8px;
+      font-size: 12px;
+    }
+
+    .ep-badge {
+      background: rgba(249, 115, 22, 0.18);
+      color: var(--accent-orange);
+      border: 1px solid rgba(249, 115, 22, 0.4);
+      padding: 1px 8px;
+      border-radius: 4px;
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-weight: 700;
+    }
+
+    .series-label {
+      color: var(--accent-gold);
+      font-weight: 600;
+    }
+
+    .date-tag {
+      color: var(--text-secondary);
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+    }
+
+    .article-main-title {
+      font-size: 19px;
+      font-weight: 700;
+      color: #FFFFFF;
+      line-height: 1.48;
+      margin-bottom: 6px;
+    }
+
+    .article-subtitle {
+      font-size: 13.5px;
+      color: #A6B4C8;
+      line-height: 1.55;
+    }
+
+    .article-master-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 7px;
+      flex-shrink: 0;
+    }
+
+    /* ================= 內層：一條一行拆細段落 + 1px 分隔線 + 單段一鍵複製發群 ================= */
+    .report-row {
+      padding: 18px 20px;
+      border-bottom: 1px solid var(--border-line);
+      background: var(--bg-card-inner);
+      transition: background 0.15s ease;
+    }
+
+    .report-row:last-child {
+      border-bottom: none;
+    }
+
+    .report-row:hover {
+      background: rgba(28, 35, 51, 0.55);
+    }
+
+    .report-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      cursor: pointer;
+    }
+
+    .report-title-wrap {
+      flex: 1;
+    }
+
+    .report-tags {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 5px;
+      font-size: 12px;
+    }
+
+    .tag-cat {
+      color: var(--accent-orange);
+      font-weight: 600;
+    }
+
+    .tag-id {
+      color: var(--accent-cyan);
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+    }
+
+    .report-title {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--text-primary);
+      line-height: 1.5;
+    }
+
+    .report-actions {
+      display: flex;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .seg-content {
+      margin-top: 13px;
+      padding-top: 13px;
+      border-top: 1px dashed var(--border-line);
+      font-size: 15.5px;
+      color: #DCE3EE;
+      white-space: pre-line;
+      word-break: break-word;
+    }
+
+    .report-row.collapsed .seg-content {
+      display: none;
+    }
+
+    .heb-chip {
+      color: #FDE68A;
+      background: rgba(212, 169, 83, 0.13);
+      border: 1px solid rgba(212, 169, 83, 0.30);
+      padding: 0 5px;
+      border-radius: 4px;
+      font-family: "Times New Roman", "Noto Serif Hebrew", "SBL Hebrew", serif;
+      font-size: 1.04em;
+    }
+
+    .sec-subhead {
+      display: block;
+      color: #7EE8FA;
+      font-weight: 700;
+      margin-top: 6px;
+    }
+
+    .empty-box {
+      padding: 40px 20px;
+      text-align: center;
+      color: var(--text-secondary);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-line);
+      border-radius: 10px;
+    }
+
+    footer {
+      margin-top: 26px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border-line);
+      color: var(--text-secondary);
+      font-size: 12.5px;
+      line-height: 1.65;
+    }
+
+    /* ================= 右下角浮動返回頂部鍵 ================= */
+    .fab {
+      position: fixed;
+      bottom: 24px;
+      right: 20px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--bg-surface);
+      border: 1px solid var(--accent-cyan);
+      color: var(--accent-cyan);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.55);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      z-index: 99;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.2s ease;
+    }
+
+    .fab:hover {
+      background: var(--accent-cyan);
+      color: #000;
+      transform: translateY(-2px);
+    }
+
+    .fab.show {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    @media (max-width: 640px) {
+      .article-master-header, .report-header {
+        flex-direction: column;
+      }
+      .article-master-actions, .report-actions {
+        width: 100%;
+        flex-direction: row;
+        justify-content: flex-end;
+        margin-top: 6px;
+      }
+      .report-row {
+        padding: 15px 15px;
+      }
+      .article-main-title {
+        font-size: 17px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="lights" aria-hidden="true"></canvas>
+
+  <!-- 置頂控制中心（無萬年曆・直接展開文章與拆細發群） -->
+  <header class="top-control-bar">
+    <div class="control-inner">
+
+      <!-- 第一排：品牌標題 + 返回生死記錄儀主站導航 + 一鍵複製全篇 -->
+      <div class="top-row">
+        <div class="brand-title">
+          <span>📜 字句與原文</span>
+          <span class="brand-badge">逐節原文深情・不再效法世界</span>
+        </div>
+        <div class="nav-group">
+          <a class="btn btn-sm" href="index.html">災情報告分類</a>
+          <a class="btn btn-sm" href="muse-news.html">📰 MUSE要聞</a>
+          <a class="btn btn-sm" href="tg.html">📡 TG 死亡記錄</a>
+          <button class="btn btn-sm btn-gold" id="copyFullBtn">📑 複製全篇完整版</button>
+        </div>
+      </div>
+
+      <!-- 第二排：即時關鍵字過濾 + 字體切換 + 全局展開/摺疊 -->
+      <div class="action-row">
+        <input type="search" id="searchInput" class="search-input" placeholder="即時過濾經文、希伯來詞、主題（例：深爵、拉哈伯、207、572、客西馬尼、羅 12:2）…" aria-label="搜尋原文查經段落">
+        <div class="nav-group">
+          <button class="btn btn-sm" id="fontBtn" title="切換大字體">🔠 大字</button>
+          <button class="btn btn-sm btn-cyan" id="expandAllBtn">📂 全展開</button>
+          <button class="btn btn-sm" id="collapseAllBtn">📁 全摺疊</button>
+        </div>
+      </div>
+
+      <!-- 第三排：單行橫向滑動段落膠囊（手機單手切換拆細段落） -->
+      <nav class="category-scroller" id="pillBar" aria-label="文章段落分類"></nav>
+
+    </div>
+  </header>
+
+  <!-- 主內容區：一篇一個 Toggle（預設自動打開），內含拆細一條一行發群卡片 -->
+  <main class="main-feed">
+    <div class="feed-status">
+      <span id="statusLeft">載入中…</span>
+      <span id="statusRight">每段均可獨立一鍵複製貼入 WhatsApp／Telegram／團契群組</span>
+    </div>
+
+    <div id="articlesRoot"></div>
+
+    <footer>
+      📜 <strong>字句與原文（逐節原文查經引導系列）</strong>｜所有希伯來文、希臘文詞態、全本聖經詞頻及語文數值結構水印均經離線正本資料庫逐字實算核對。設計為「每篇獨立 Toggle 預設自動展開 ＋ 內部分段一鍵純文字複製」，方便在手機直接拆細分享至各群組，溫柔引導人心意更新、不再效法這個世界（羅 12:2）。
+    </footer>
+  </main>
+
+  <button class="fab" id="backToTop" title="返回頂部">↑</button>
+
+  <script>
+  (function() {
+    "use strict";
+
+    /* 1. 暗黑情報背景浮光點（與 MUSE要聞 視覺一致，支援無障礙減動態） */
+    var canvas = document.getElementById("lights");
+    var ctx = canvas.getContext("2d");
+    var W, H, pts = [];
+    var cols = ["212,169,83", "6,182,212", "249,115,22", "126,232,250"];
+    var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    function resizeCanvas() {
+      W = canvas.width = window.innerWidth;
+      H = canvas.height = window.innerHeight;
+      var count = Math.min(80, Math.floor(W * H / 20000));
+      pts = [];
+      for (var i = 0; i < count; i++) {
+        pts.push({
+          x: Math.random() * W,
+          y: Math.random() * H,
+          r: 0.8 + Math.random() * 1.9,
+          s: 0.08 + Math.random() * 0.32,
+          ph: Math.random() * 6.28,
+          col: cols[i % 4]
+        });
+      }
+    }
+    function drawLights(t) {
+      ctx.clearRect(0, 0, W, H);
+      for (var i = 0; i < pts.length; i++) {
+        var p = pts[i];
+        if (!reduceMotion) {
+          p.y -= p.s;
+          p.x += Math.sin(t / 1700 + p.ph) * 0.14;
+          if (p.y < -6) { p.y = H + 6; p.x = Math.random() * W; }
+        }
+        var alpha = 0.18 + 0.45 * Math.abs(Math.sin(t / 950 + p.ph));
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, 6.29);
+        ctx.fillStyle = "rgba(" + p.col + "," + alpha.toFixed(3) + ")";
+        ctx.fill();
+      }
+      if (!reduceMotion) requestAnimationFrame(drawLights);
+    }
+    resizeCanvas();
+    window.addEventListener("resize", resizeCanvas);
+    requestAnimationFrame(drawLights);
+
+    /* 2. 內置文章與拆細群組段落資料庫（日後新增第 2、3 篇只需在此陣列追加物件，自動生成新 Toggle！） */
+    var ARTICLES = [
+  {
+    "ep_id": "EP-001",
+    "date_tag": "2027-01-01",
+    "series_tag": "逐節原文查經・不再效法世界 #01",
+    "title": "從《以賽亞書》51 章看「字句的安慰」與「原文的深情」：為何我們需要回到逐節原文查經，心意更新不再效法這個世界？",
+    "subtitle": "零苦毒尊榮前輩 × 憐憫與惋惜痛心 × 全章 51:1–52:2 希伯來原文五層・罕見詞頻・跨卷十層閉環・同章 207/572 數值水印（已拆細 8 段供群組一鍵轉發）",
+    "auto_open": true,
+    "segments": [
+      {
+        "seg_id": "EP001-S0",
+        "pill_cat": "群組短引語",
+        "label": "群組開場短引",
+        "title": "【群組開場短引】只讀字句的止痛貼 vs 走進《以賽亞書》51 章原文的深情",
+        "copy_text": "【從《以賽亞書》51 章看「字句的安慰」與「原文的深情」】\n\n平時讀每日靈修小品（例如《以賽亞書》51 章的分享），那份溫柔的安慰確實像一塊止痛貼，給疲乏的人喘一口氣，我們真心為忠心服事的前輩感恩。\n\n但當我們把整章《以賽亞書》51 章（連同緊接的 52:1-2）放回希伯來原文逐節細讀時，心裡卻有一份說不出的惋惜與心疼：原來在簡短譯文字句背後，有整整一半最震撼靈魂的原文深情被無意間濾走了！\n\n・那裡有同一把鐵鑿（חָצַב），既從枯乾死石鑿出生命，亦一錘劈碎地上虛張聲勢的狂傲強權（拉哈伯與真光在原文同章呈 207 三重數值鏡像）；\n・有被日常靈修跳過的 51:6「天如破布煙雲撕散、地如舊衣漸爛」，先拆穿我們對必朽世界的幻想，顯出與「耶穌」同字根的「救恩（יְשׁוּעָתִי）」永不廢掉；\n・有　神雙重呼喊「我！惟有我！」（51:12），心痛我們為何把訓誨刻在心中，卻仍害怕必死凡人的辱罵與扣帽（51:7）；\n・更有地上宗教領袖「所養諸子無一人能引導攙扶」的痛心真相（51:18, 20），以及全本舊約唯二出現的「深爵苦渣（קֻבַּעַת = 572）」：原來我們之所以「必不至再喝」（51:22），是因為主耶穌在客西馬尼園親手替我們接過這隻毒爵一飲而盡，好叫我們聽見那三聲「醒起！醒起！（עוּרִי עוּרִי = 572）」，抖下世界塵土、解開頸項鎖鍊，心意更新「不再效法這個世界」（羅 12:2）！\n\n以下把這篇零苦毒、尊重前輩、同時將「字句的安慰」與「原文的深情」逐節還原的分享分段送上，邀請大家一起體驗逐節原文查經的寶貴："
+      },
+      {
+        "seg_id": "EP001-S1",
+        "pill_cat": "尊榮與惋惜",
+        "label": "一｜先感恩與認同",
+        "title": "一、先感恩與認同：傳統靈修分享做對了甚麼？為何「靈奶」不應變成一生的天花板？",
+        "copy_text": "【一、先感恩與認同：傳統靈修分享做對了甚麼？為何人容易停留在那裡？】\n\n寫在前面的一份心意：這份查考並非要否定任何忠心服事的前輩；恰恰相反，我們為歷代用文字牧養群羊的前輩感恩。正因為珍惜每一顆渴慕　神的心，當我們翻開希伯來文與希臘文原典，看見那些在日常簡短靈修裡被無意略去、卻滿載　神眼淚、焦急呼喚與十字架血價的經文時，心裡有一份說不出的惋惜與憐憫，盼望像點起一盞溫暖的燈，陪大家親眼看看「譯文字句」背後的「原文真情」。\n\n平日讀每日靈修小品，例如于中旻博士《聖道旅伴》分享《以賽亞書》第 51 章〈　神的百姓〉，許多在生活重擔中奔波的弟兄姊妹讀完，心裡都會感到一份安穩。平心而論，這類傳統福音派靈修分享有三個非常值得尊重與肯定的地方：\n\n1. 救贖主線純正敬虔：從古時選召孤身一人的亞伯拉罕（賽 51:2）、帶領以色列人出埃及過紅海砍碎拉哈伯（賽 51:9-10），一路連到基督救主從錫安出來消除罪惡（引 羅 11:26），信仰立場穩妥純正。\n2. 意象對比淺白易懂：借《詩篇》16:5 的「福杯」對比《以賽亞書》51:17 的「忿怒之杯」，讓讀者在兩三分鐘內就能抓住「雖受管教、終必蒙恩」的盼望。\n3. 體恤疲乏人的牧養初衷：許多信徒每天面對工作、家庭、病痛與焦慮，早已心力交瘁；一篇六百字的溫柔勉勵，就像一塊止痛暖貼，讓人暫時喘一口氣。\n\n主耶穌離世前，也曾極其溫柔體貼地對門徒說：「我還有好些事要告訴你們，但你們現在擔當不了。」（約 16:12；參 林前 3:2）初信或軟弱時先喝靈奶、先貼止痛貼，絕不是錯。\n\n真正令人痛心與惋惜的，不是信徒從「靈奶」開始，而是現代神學與日常靈修文化不知不覺把「靈奶」變成了信徒一生的天花板。\n\n當整章二十三節波瀾壯闊、字字帶血帶淚的先知信息，被濃縮成幾百字「　神必保佑你今生安全可靠、像保羅坐船遇風浪得平安」的撫慰短文時，讀者確實得到了「譯文字句裡的安慰」，卻在毫不知情之下，錯過了整章經文裡最震撼人心的一半真相：那裡有　神對必朽世界的清醒拆穿、有對地上宗教領袖無力引領群羊的悲嘆、有對信徒「怕必死世人多過敬畏　神」的心碎詰問，更有主耶穌在客西馬尼園親手接過毒爵苦渣的十字架深情！\n\n如果一個人一輩子只讀過濾了棱角的溫水字句，一旦遇上真實的苦難、建制的迷失或末後的震盪，那塊薄薄的止痛貼又怎能撐得住靈魂呢？"
+      },
+      {
+        "seg_id": "EP001-S2",
+        "pill_cat": "磐石與天地消散",
+        "label": "二上｜逐節原文 51:1–6",
+        "title": "二（上）、逐節走進《以賽亞書》51:1–6 原文：同一把鐵鑿鑿出生命，並先拆穿必如破布消散的舊天地",
+        "copy_text": "【二（上）、逐節走進《以賽亞書》51:1-6 原文：鐵鑿伏線與必消散的舊天地】\n\n《以賽亞書》第 51 章（連同被十三世紀後人分章切開的 52:1-2）在希伯來原文裡，是一首結構極其嚴密、情感層層推進的救贖交響曲：前半段（51:1-8）是三聲「你們當聽我言！」，先把人的眼目從地上的絕望與幻影拉回永恆；後半段（51:9-52:2）則是三聲雙重吶喊「醒起！醒起！」，把趴在地上任人踐踏的百姓喚醒站立。\n\n◆ 第一幕（51:1-3）：同一把鐵鑿，在死石中鑿出生命，也劈碎地上的狂傲巨獸\n・字句表面讀到的：回想祖先亞伯拉罕和撒拉，　神曾使孤單一人繁衍眾多，將來也必安慰錫安。\n・回到逐節原文與溯源看見的：\n1. 51:1 呼籲追求公義、尋求耶和華的人：「你們要追想被鑿而出的磐石，被挖而出的巖穴。」這裡「被鑿而出」的希伯來原文是 חֻצַּבְתֶּם（chutzavtem，字根 חָצַב H2672，指石匠拿鐵鑿一錘一錘劈開堅硬死石）。年老不育的亞伯拉罕與撒拉（51:2），在人看來就像毫無生機的死石頭與乾涸礦坑，　神卻能從死石中鑿出千萬子孫（跨卷印證 羅 4:17-21；來 11:11-12）。\n2. 單看中文譯本絕不會發現的原文暗線：短短八節之後，51:9 寫「從前砍碎拉哈伯的，不是你嗎？」，中文一個譯作「被鑿而出」，一個譯作「砍碎」，但在希伯來原文裡，用的竟是同一個動詞字根 חָצַב（הַמַּחְצֶבֶת）！同樣地，51:2 撒拉「生養（產難疼痛生出）」你們（תְּחוֹלֶלְכֶם），與 51:9「刺透」大魚海怪（מְחוֹלֶלֶת），在原文裡也是同形呼應的字根！\n3. 這份原文語意多麼震撼：　神手中只有一把鐵鑿，向著謙卑絕望的人，這把鑿子從死石裡雕琢出新生命，把荒涼曠野恢復成起初的「伊甸（עֵדֶן H5731）」（向頭溯源至《創世記》2:8 失落的樂園，向尾直通《啟示錄》22:1-2 生命樹的新天新地）；但向著地上欺壓人的狂傲強權（拉哈伯），同一把鑿子落下來，就是粉碎虛假權勢的公義審判！\n\n◆ 第二幕（51:4-6）：現代分享最常跳過的一節，卻是「不再效法世界」的清醒起點\n・字句靈修忽略了甚麼：日常靈修小品從第 2 節直接跳到第 9 節，整段避開了 51:6 天地消散的宣告。\n・回到逐節原文與跨卷印證看見的：\n1. 51:4-5 先宣告　神的訓誨（תּוֹרָה）必從祂而出，祂的公理必堅定成為「萬民之光（אוֹר עַמִּים）」；緊接著 51:6 卻突然命令所有讀者抬頭看天、低頭看地：\n「因為天必像煙雲消散，地必如衣服漸漸舊了，其上的居民也要如此死亡；惟有我的救恩永遠長存，我的公義也不廢掉。」（賽 51:6）\n2. 翻開希伯來原文，這裡藏著三個極具穿透力的細節：\n  - 「消散（נִמְלָחוּ）」：字根 מָלַח（H4414）原意不是雲霧輕輕飄走，而是「像破爛布條一樣被撕碎、扯散」！\n  - 「如此死亡（כְּמוֹ־כֵן יְמוּתוּן）」：原文 כֵּן（H3654）是一語雙關，字面既可作「照樣」，同時也是《出埃及記》十災裡「微小的蚊蚋／蠓蟲」！世人眼中不可一世的帝國、財富、名利與制度，在永恆面前不過像一件穿爛的舊衣、像轉眼死去的蚊蚋。\n  - 「我的救恩（יְשׁוּעָתִי Yeshuati，字根 H3444）」：這個在 51:6 與 51:8 連續兩次宣告「永遠長存、直到萬代」的希伯來字，正正是新約主耶穌希伯來原名 יֵשׁוּעַ（Yeshua，耶和華拯救）的同源字根！\n3. 為何略去這一節會令人如此惋惜？因為現代教會文化太習慣在「這個世界之內」許諾平安，教人求　神保佑地上的事業、物業與生活順遂；結果信徒口裡唱著屬天詩歌，心裡追求的安全感卻與世人毫無分別。但聖經原文恰恰相反：　神因為深愛我們，不忍心我們把一生押在必將撕碎的煙雲上，所以先帶我們看穿舊天地的短暫（跨卷直連主耶穌 太 24:35「天地要廢去，我的話卻不能廢去」，以及使徒彼得 彼後 3:10-13）。一個人唯有先在原文裡看穿這世界如舊衣必朽，心裡才會真正鬆開對世界的執迷，甘心踏上「不要效法這個世界」（羅 12:2）的道路。"
+      },
+      {
+        "seg_id": "EP001-S3",
+        "pill_cat": "心殿與新天新地",
+        "label": "二中｜逐節原文 51:7–16",
+        "title": "二（中）、逐節走進《以賽亞書》51:7–16 原文：訓誨刻在心殿不怕凡人扣帽 × 還原第 16 節開創新天新地的宇宙使命",
+        "copy_text": "【二（中）、逐節走進《以賽亞書》51:7-16 原文：心殿骨氣與新天新地使命】\n\n◆ 第三幕（51:7-8, 12-13）：訓誨刻在心殿的人，為何還怕必死世人的標籤與辱罵？\n・字句靈修忽略了甚麼：完全略去了 51:7-8 與 51:12-13 裡　神對屬祂子民最貼心、也最心痛的保護與詰問。\n・回到逐節原文與情意看見的：\n1. 51:7 點明誰才是真正認識公義的子民：「知道公義、將我訓誨存在心中（עַם תּוֹרָתִי בְלִבָּם）的民，要聽我言！」請留意，不是只把宗教字句掛在嘴邊、或只靠外在制度牌照的人，而是讓　神的話語直接刻進內心深處（לֵב H3820，心殿）的人（溯源直通《耶利米書》31:33 新約寫在心上，與《哥林多後書》3:3, 6「不是用墨寫的，乃是用永生　神的靈寫在心版上……字句是叫人死，精意是叫人活」）。\n2. 為何一提「把訓誨刻在心中」，下一句就立刻說：「不要怕人的辱罵（חֶרְפַּת אֱנוֹשׁ），也不要因人的毀謗（מִגִּדֻּפֹתָם）驚惶」？\n  - 原文特地不用尊貴的「亞當」，而用 אֱנוֹשׁ（H582 enosh），專指「脆弱、必死、轉眼歸塵土的凡人」；而「毀謗（גִּדּוּף H1421）」在全本舊約只出現過極罕見的 3 次，指惡意羞辱與扣帽子！\n  - 當一個基督徒不再滿足於表面的宗教口號，開始像庇哩亞人一樣天天親自查考聖經原文「要曉得這道是與不是」（徒 17:11）時，往往最先迎來的不是鼓勵，而是周圍人的誤解、冷言，甚至被扣上「鑽牛角尖、不順服權柄、異端外行」的帽子。\n3. 到了 51:12-13，　神更在原文裡發出極罕見的雙重自我呼喊：אָנֹכִי אָנֹכִי הוּא מְנַחֶמְכֶם（「我！惟有我！才是安慰你們的那一位！」），緊接著像一位心痛兒女受欺負的父親反問：\n「你是誰，竟怕那必死的人？怕那要變如草的世人？卻忘記鋪張諸天、立定地基、創造你的耶和華？又因欺壓者圖謀毀滅要發的暴怒，整天害怕；其實那欺壓者的暴怒在哪裡呢？」（賽 51:12-13）\n4. 讀懂這幾節原文的情意，我們對那些因懼怕人言而不敢查考真相的弟兄姊妹，就不會只剩下生氣，而會生出深深的憐憫：人之所以整天怕人、怕被群體排斥，是因為心裡忘記了創造諸天的父有多大！\n\n◆ 第四幕（51:9-11, 14-16）：被倒轉語法的第 16 節，把新天新地的宇宙使命縮小成今生避風港\n・字句靈修出現的語法倒置：靈修文章在結尾寫道：「『栽定諸天，立定地基』的主，應許祂的僕人說：『我將我的話傳給你，用我的手影遮蔽你。』這是多麼安全可靠！」接著引用保羅坐船遇風浪得平安（徒 27:23, 25）作結。\n・回到希伯來原文語法客觀核對：\n1. 翻開 賽 51:16 希伯來原典：\nוָאָשִׂים דְּבָרַי בְּפִיךָ וּבְצֵל יָדִי כִּסִּיתִיךָ לִנְטֹעַ שָׁמַיִם וְלִיסֹד אָרֶץ וְלֵאמֹר לְצִיּוֹן עַמִּי־אָתָּה\n2. 逐字核對詞性與語法次序：\n  - 前半句直譯是：「我將我的話放在你口中，用我手的蔭影遮蔽你」（直承《申命記》18:18 摩西預言那先知，以及兩章前《以賽亞書》49:2 受苦僕人之歌「他使我的口如快刀，將我藏在他手蔭之下」）。\n  - 後半句開頭的 לִנְטֹעַ（li-nto'a）與 וְלִיסֹד（ve-lisod），在希伯來語法裡是帶前綴 לְ 的不定詞目的結構（Infinitive Construct of Purpose），意思是「為要栽植諸天、為要立定地基，又對錫安說：你是我的百姓！」\n3. 在 51:13 描述過去創造主用的是分詞 נוֹטֶה שָׁמַיִם；但到了 51:16（在 51:6 舊天地消散、51:14 彎腰在死坑邊的被擄者 צֹעֶה 得釋放且生命之糧不缺之後），　神把聖道放在彌賽亞僕人（即 51:9 所呼求、並在兩章後 賽 53:1 顯明為受苦代贖基督的「耶和華的膀臂 זְרוֹעַ יְהוָה」）與屬祂子民口中，目的是藉著真道，在必朽舊世界廢去之際，栽植《以賽亞書》65:17、66:22 所應許的「新天新地」！把後半句的目的子句倒讀成前半句的頭銜，宇宙級的新創造使命就被縮小成今生避風港，怎能不叫人深深嘆息？"
+      },
+      {
+        "seg_id": "EP001-S4",
+        "pill_cat": "深爵代飲與甦醒",
+        "label": "二下｜逐節原文 51:17–52:2",
+        "title": "二（下）、全章最震撼的心臟（51:17–52:2）：地上牧者無一人能引導 × 客西馬尼園代飲毒爵 × 抖落世界鎖鍊",
+        "copy_text": "【二（下）、全章最震撼的心臟（51:17-52:2）：領袖失職、客西馬尼代飲毒爵與抖落鎖鍊】\n\n日常靈修提到 51:17 喝忿怒之杯後，往往只用一句「不過，　神不是永遠棄絕」就跳過了 51:18-23 整整六節，連那隻苦杯究竟去了哪裡、以及緊接 52:1-2 的第三聲甦醒呼喊都未觸及。回到逐節原文與跨卷十層印證（10LD），這裡藏著三大震撼真相：\n\n1. 痛心的建制真相（51:18-21）：城中養大的眾子，沒有一個能引導她！\n・51:18 寫下一句極沉痛的實況：「她所生育的諸子中，沒有一個引導（מְנַהֵל H5095）她的；她所養大的諸子中，沒有一個攙扶她手的。」\n・這裡「引導（מְנַהֵל）」的字根 נָהַל（H5095），正正是《詩篇》23:2「領我在可安歇的水邊」那同一個溫柔牧養的動詞！錫安城養大了無數宗教精英、祭司與智者，但到了荒涼、毀滅、饑荒、刀兵臨到的危機時刻（51:19），51:20 說她所倚靠的眾子自己都發昏躺臥在各街口，「好像黃羊困在網羅之中（כְּתוֹא מִכְמָר）」，百姓則陷在 51:21「困苦卻非因酒而醉（שְׁכֻרַת וְלֹא מִיָּיִן）」的屬靈昏迷裡（直連 賽 29:9-11 先知蒙頭沉睡、書卷封閉）。\n・這不正是主耶穌在《馬太福音》9:36 看見群眾就「憐憫他們，因為他們困苦流離，如同羊沒有牧人一般」的原文寫照嗎？當人間宗教建制自己都被世界網羅纏住、只能給人字句表面安慰時，人若把靈魂全交託在單一牧者、博士或地上制度手裡，大震盪時誰能牽扶你的手？正因人間無一人能引導，才逼使我們回轉單單仰望親自為百姓辨屈伸冤的主（51:22）！\n\n2. 全本舊約唯二出現的「深爵苦渣」，解開橫跨七百年的十字架與啟示錄雙向閉環（51:17, 22-23）\n・全本聖經原文詞頻檢索顯示兩顆極罕見原文寶石：\n  - קֻבַּעַת（Qubba'ath H6907，深杯碗底最苦澀的渣滓）：全本舊約 39 卷數十萬詞中只出現過 2 次，兩次都在 賽 51:17 與 51:22！\n  - תַּרְעֵלָה（Tar'elah H8653，令人東倒西歪的劇烈戰兢）：全本舊約亦只出現過 3 次（詩 60:3、賽 51:17, 22）；而「忿怒（חֵמָה H2534）」原文字義同時包含「烈火高熱」與「蛇蠍毒液」（見 申 32:24, 33）。\n・最核心的問題是：公義聖潔、萬不以有罪為無罪的　神，憑甚麼可以在 51:22 說：「看哪，我已將那使人東倒西歪的杯，就是我忿怒的深爵，從你手中接過來，你必不至再喝」？那杯毒渣去了哪裡？跨卷接通新舊約原文，答案讓人熱淚盈眶：\n  - 向一切肯悔改回轉的人（客西馬尼園的十字架代飲）：七百多年後，主耶穌在客西馬尼園汗珠如大血點滴地，三次俯伏禱告：「我父啊，倘若可行，求你叫這杯（希臘文 ποτήριον）離開我；然而，不要照我的意思，只要照你的意思。」（太 26:39, 42；約 18:11）原來「必不至再喝」不是廉價的口頭豁免，而是道成肉身的基督親手從我們發抖的手裡接過那隻全舊約唯二出現的毒熱深爵（קֻבַּעַת），在十字架上替我們一滴不剩喝盡最苦沉渣，才換來 51:11「憂愁嘆息盡都逃避」，直通《啟示錄》21:4 新天新地擦乾眼淚！\n  - 向拒不悔改、踐踏人靈魂的傲慢強權（末後巴比倫的移杯終審）：51:23 宣告：「我必將這杯遞在苦待你的人手中；他們曾對你的靈魂（原文 לְנַפְשֵׁךְ le-nafshekh）說：你屈身，由我們踐踏過去吧！你便以背為地，好像街市任人經過。」和合本只譯「對你說」，希伯來原文卻明寫「對你的靈魂（נֶפֶשׁ）說：趴下！」黑暗權勢與僵化轄制最愛叫人的良心與靈魂屈身當路面任其踐踏；而這隻杯移交的終點，跨卷精準落在《啟示錄》14:10、16:19、18:6 末後巴比倫大城喝盡　神烈怒純一不雜之杯的公義審判！\n\n3. 被中世紀分章硬生生切開的第三聲吶喊（52:1-2）：抖下塵土，解開頸鎖，穿上聖潔衣服！\n・若讀到 51:23 就停下，畫面仍是錫安趴在地上任人踐踏；但原文下一句（52:1-2），在主接過苦杯後立刻爆發第三次雙重呼喚：「錫安哪，醒起！醒起！（עוּרִי עוּרִי）披上你的能力！聖城耶路撒冷啊，穿上你華美的衣服！……要抖下塵土！起來坐在位上！錫安被擄的女子啊，要解開你頸項的鎖鍊！」\n・從 51:9 第一聲「醒起！醒起！」，到 51:17 第二聲「醒起！醒起！」，再到 52:1-2 第三聲「醒起！醒起！」（直連《啟示錄》16:15 與 19:8 看守聖潔衣服）：整章主旋律從來不是叫人在舊世界安心沉睡，而是三聲充滿愛與力量的「醒過來！」"
+      },
+      {
+        "seg_id": "EP001-S5",
+        "pill_cat": "原文數值水印",
+        "label": "三｜數值鏡像 207 / 572",
+        "title": "三、原文結構的精密暗記：語文數值鏡像（3LD 與 Gematria）的客觀輔助印證",
+        "copy_text": "【三、原文結構的精密暗記：語文數值鏡像（3LD 與 Gematria）的客觀輔助印證】\n\n除了字義、語法與跨卷脈絡之外，希伯來文與希臘文每個字母本身同時是數字（希伯來字母數值 Gematria 與希臘等值數 Isopsephy）。在嚴謹的逐節原文查經裡，我們絕不把數字當作占卜迷信，更絕不單憑「同值」就強指「同義」（一切必以原文明文語意與上下文為最高準繩）；但當我們用鎖定正本程式對《以賽亞書》51 至 52 章作零手算核對時，原文內部浮現出兩組令人驚嘆的同章結構鏡像，默默印證著經文深意：\n\n1. 同章「真光」對決「狂傲假強權」的三重同值反比鏡像（207 / 27 / 9）：\n・賽 51:4 　神公理發出的萬民之「光（אוֹר Or）」：希伯來標準數值（Hechrachi）為 207，字母序位值（Siduri）為 27，數位縮減值（Katan）為 9（連 Albam 半對折鏡像值亦為 119）。\n・同章僅隔五節，賽 51:9 那頭被　神膀臂一錘劈碎的狂傲海怪「拉哈伯（רַהַב Rahab，字義正是狂傲、虛張聲勢的地上強權）」：希伯來標準數值同樣精準等於 207，字母序位值同樣等於 27，數位縮減值同樣等於 9（連 Albam 半對折鏡像值亦同樣是 119）！\n・正如舊約裡「彌賽亞（משיח = 358）」與「蛇（נחש = 358）」構成 358 正邪反比對決；在《以賽亞書》51 章同一章內，　神話語的「真光（207）」也正正與地上虛張聲勢嚇唬世人的「拉哈伯（207）」構成三重同值對決：心裡沒有真光的人，會整天害怕地上拉哈伯的咆哮（51:12-13）；一旦真光進駐心殿（51:4, 7），一眼就看穿地上狂傲強權不過是一擊即碎的虛影！\n\n2. 同章「深爵苦渣」與「雙重甦醒吶喊」的救贖轉化呼應（572）：\n・賽 51:17, 22 全本舊約唯二出現的「深爵苦渣（קֻבַּעַת）」：希伯來標準數值正正是 572（100 + 2 + 70 + 400）。\n・而同章 51:9 與緊接 52:1 兩度爆發的雙重喚醒令「興起！興起！（עוּרִי עוּרִי）」：單字數值 286，雙重呼喊加起來亦精準等於 572（286 + 286）！\n・連同 51:17「忿怒之杯（כּוֹס הַחֵמָה）」希伯來標準值 144（12 × 12，盟約與審判的完全數），跨入新約希臘文客西馬尼園與啟示錄的「杯（ποτήριον）」希臘序位值 111、拉丁文「杯（calix）」古典值 333，以及 51:6 天地「消散（英文 pass away）」反向序位值 111：這些分毫不差的原文結構水印，就像古聖殿石塊間精密咬合的榫卯，見證著聖經原文一筆一劃的莊嚴與深邃。"
+      },
+      {
+        "seg_id": "EP001-S6",
+        "pill_cat": "提純與羅12:2",
+        "label": "四｜六組提純對照",
+        "title": "四、提純對照：一眼看清「只留字句表面」與「回到逐節原文」的六大分別（手機直讀版）",
+        "copy_text": "【四、提純對照：一眼看清「只留字句表面」與「回到逐節原文」的六大分別】\n\n1. 磐石與鐵鑿（賽 51:1-3, 9）\n・只留字句表面：讀到亞伯拉罕蒙召生子與出埃及過紅海的往事，知道　神在古時很有能力，心裡得著一般性的鼓勵。\n・走進逐節原文：看見同一個希伯來動詞字根 חָצַב（鑿出／砍碎）貫穿前後！同一把鐵鑿，向著枯乾絕望的人是從死石裡鑿出新生命、把荒場復原為起初的伊甸（由 創 2 直通 啟 22）；轉過身向著地上虛張聲勢的拉哈伯強權，卻是一錘劈碎虛假威嚇的公義審判。\n\n2. 天地與救恩（賽 51:4-6）\n・只留字句表面：這一段最常被日常靈修整節跳過，結果人讀完靈修，心裡仍把安全感寄託在今生環境的平穩順遂上。\n・走進逐節原文：先被　神誠實而溫柔地喚醒，看清天必如破布煙雲被撕散（נִמְלָחוּ）、地必如舊衣漸爛、世人脆弱如轉眼死去的蚊蚋（כֵּן），惟獨與主耶穌（יֵשׁוּעַ）同字根的「我的救恩（יְשׁוּעָתִי）」永遠長存，從根源拆去我們繼續效法這個必朽世界的幻想。\n\n3. 心殿與骨氣（賽 51:7-8, 12-13）\n・只留字句表面：略去了人言辱罵與懼怕的張力；信徒一遇到群體壓力、人情冷言或被權威扣帽子，立刻驚惶退縮。\n・走進逐節原文：親耳聽見父　神雙重呼喊 אָנֹכִי אָנֹכִי（我！惟有我！才是安慰你們的），明白真正屬　神的人是將訓誨刻入心殿（בְלִבָּם）的人，因此不再害怕必死凡人（אֱנוֹשׁ）的辱罵與惡意標籤（גִּדּוּף）。\n\n4. 僕人的使命（賽 51:14-16）\n・只留字句表面：容易把「栽定諸天、立定地基」倒讀成創造主的頭銜，把經文縮小成保佑個人今生避開風浪的安全保護傘。\n・走進逐節原文：按原文目的不定詞 לִנְטֹעַ（為要栽植）還原驚人真相：　神將聖道放在彌賽亞僕人與屬祂子民口中、用手影遮蔽，不是為了苟安於舊世界，而是為要在舊天地消散之際，栽植並開創永恆的新天新地（賽 65:17）！\n\n5. 牧者與苦爵（賽 51:17-23）\n・只留字句表面：只點到即止說一句「　神不是永遠棄絕」，輕輕滑過了地上領袖的失職，也未交代那隻忿怒苦杯究竟去了哪裡。\n・走進逐節原文：直面地上宗教建制「所養諸子無一人能引導（מְנַהֵל）、如黃羊困在網羅」的痛心真相（正如主在 太 9:36 憐憫困苦流離無牧人的羊）；更看見全本舊約唯二出現的深爵苦渣（קֻבַּעַת = 572），一面由基督在客西馬尼園親手替悔改者接過飲盡（太 26:39），另一面於末後移交給那喝令人的靈魂（נֶפֶשׁ）趴下任其踐踏的傲慢巴比倫強權（啟 16:19）。\n\n6. 甦醒與衣服（賽 51:9, 17; 52:1-2）\n・只留字句表面：停留在「好安全、好可靠」的撫慰感裡，合上書本後，依然按著原有的生活慣性融入世界。\n・走進逐節原文：接回被中世紀分章切斷的第三聲雙重吶喊「醒起！醒起！（עוּרִי עוּרִי = 572）」：既然主已替我們喝盡苦爵，我們就不再趴在地上做任世界踐踏的路面，而是站起來抖下世界塵土、解開頸項鎖鍊、穿上聖潔華美的衣服看守到底（啟 16:15）。"
+      },
+      {
+        "seg_id": "EP001-S7",
+        "pill_cat": "提純與羅12:2",
+        "label": "五｜結語：不再效法世界",
+        "title": "五、結語：回到逐節原文，不是為了知識自高，而是被真情喚醒「不再效法這個世界」（羅 12:1–2）",
+        "copy_text": "【五、結語：回到逐節原文，不是為了知識自高，而是被真情喚醒「不再效法這個世界」】\n\n寫下這一切對比，我們心裡沒有半點輕看前人的驕傲，只有一份深深的心疼與懇切。\n\n因為《哥林多前書》8:1 早就警戒我們：「知識是叫人自高自大，惟有愛心能造就人。」如果查考原文與數據只是為了證明自己比別人懂得多，那不過是換了另一種法利賽人的酵，毫無益處。\n\n我們之所以如此渴望邀請每一位弟兄姊妹、每一位尋求真理的朋友，從「只讀幾句二手靈修字句」往前踏出一步，回到逐節原文查經，原因只有一個：\n\n當你只讀被磨平了棱角的譯文字句，你很容易把信仰活成「求　神保佑我在這個世界過得安穩成功」的宗教消費，不知不覺繼續效法這個世界的價值觀、害怕這個世界的眼光、依附地上必朽的制度；\n\n但當你親自打開逐節原文，聽見父　神那一聲聲焦急的「醒起！醒起！」、看見地上煙雲即將消散、看見主耶穌在客西馬尼園替你接過那隻東倒西歪的毒爵一飲而盡時，再沒有人需要用教條逼你，你的心會被這份真實到發燙的愛深深融化與喚醒。\n\n那時候，《羅馬書》12:1-2 那句話就不再是一句沉重的道德口號，而是你心底最自然、最甘心的回應：\n\n「所以，弟兄們，我以　神的慈悲勸你們，將身體獻上，當作活祭，是聖潔的，是　神所喜悅的；你們如此事奉乃是理所當然的。不要效法這個世界，只要心意更新而變化，叫你們察驗何為　神的善良、純全、可喜悅的旨意。」（羅 12:1-2）\n\n願我們都不再只停留在字句門外取一絲短暫的暖意，而是走進聖經逐節原文的暖爐深處，親耳聽見　神的心跳，抖下身上的塵土與鎖鍊，穿上潔白華美的衣服，在末後的黑夜裡彼此相愛、清醒守望，歡喜迎接那永不廢去的新天新地。"
+      }
+    ]
+  }
+];
+
+    var currentPill = "ALL";
+    var rootEl = document.getElementById("articlesRoot");
+    var searchEl = document.getElementById("searchInput");
+
+    function esc(s) {
+      return String(s == null ? "" : s).replace(/[&<>"']/g, function(m) {
+        return {"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[m];
+      });
+    }
+
+    /* 美化畫面顯示（保留純文字 copy_text 供一鍵乾淨複製發群） */
+    function formatDisplayHtml(rawText) {
+      var safe = esc(rawText);
+      /* 高亮希伯來與希臘原文詞 */
+      safe = safe.replace(/([\u0590-\u05FF][\u0590-\u05FF\s־]*[\u0590-\u05FF]|[\u0370-\u03FF\u1F00-\u1FFF]{3,})/g, '<span class="heb-chip">$1</span>');
+      /* 高亮 ◆ 小標題 */
+      safe = safe.replace(/^(◆ .+)$/gm, '<span class="sec-subhead">$1</span>');
+      return safe;
+    }
+
+    function buildPills() {
+      var counts = {};
+      var totalSegs = 0;
+      ARTICLES.forEach(function(art) {
+        art.segments.forEach(function(seg) {
+          totalSegs++;
+          counts[seg.pill_cat] = (counts[seg.pill_cat] || 0) + 1;
+        });
+      });
+      var order = ["群組短引語", "尊榮與惋惜", "磐石與天地消散", "心殿與新天新地", "深爵代飲與甦醒", "原文數值水印", "提純與羅12:2"];
+      var html = '<button class="cat-pill active" data-pill="ALL">全部篇章 <span class="cat-count">' + ARTICLES.length + '篇 · ' + totalSegs + '段</span></button>';
+      order.forEach(function(cat) {
+        if (counts[cat]) {
+          html += '<button class="cat-pill" data-pill="' + esc(cat) + '">' + esc(cat) + ' <span class="cat-count">' + counts[cat] + '</span></button>';
+        }
+      });
+      var bar = document.getElementById("pillBar");
+      bar.innerHTML = html;
+      bar.addEventListener("click", function(e) {
+        var btn = e.target.closest(".cat-pill");
+        if (!btn) return;
+        currentPill = btn.getAttribute("data-pill");
+        bar.querySelectorAll(".cat-pill").forEach(function(p) { p.classList.toggle("active", p === btn); });
+        renderArticles();
+      });
+    }
+
+    function copyPlainText(text, btn) {
+      function showOk() {
+        if (!btn) return;
+        var orig = btn.innerHTML;
+        btn.innerHTML = "✅ 已複製";
+        btn.style.borderColor = "#10B981";
+        btn.style.color = "#10B981";
+        setTimeout(function() {
+          btn.innerHTML = orig;
+          btn.style.borderColor = "";
+          btn.style.color = "";
+        }, 1600);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(showOk).catch(fallbackCopy);
+      } else {
+        fallbackCopy();
+      }
+      function fallbackCopy() {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); showOk(); } catch (err) {}
+        ta.remove();
+      }
+    }
+
+    function buildFullArticlePlain(art) {
+      /* 跳過 S0 短引，直接串聯 S1..S7 成完整正文，連 S0 附在最前方便一次貼出 */
+      return "📜 " + art.title + "\n====================\n\n" +
+        art.segments.map(function(s) { return s.copy_text; }).join("\n\n--------------------\n\n");
+    }
+
+    function renderArticles() {
+      var q = (searchEl.value || "").trim().toLowerCase();
+      var shownArticles = 0;
+      var shownSegs = 0;
+      var out = "";
+
+      ARTICLES.forEach(function(art, aIdx) {
+        var matchedSegs = art.segments.filter(function(seg) {
+          var pillOk = (currentPill === "ALL" || seg.pill_cat === currentPill);
+          var qOk = (!q || (art.title + " " + seg.label + " " + seg.title + " " + seg.copy_text).toLowerCase().indexOf(q) > -1);
+          return pillOk && qOk;
+        });
+
+        if (!matchedSegs.length) return;
+        shownArticles++;
+        shownSegs += matchedSegs.length;
+
+        /* 外層：一篇一個 TOGGLE，預設自動打開（auto_open: true -> 無 article-collapsed） */
+        var collapsedCls = art.auto_open === false ? " article-collapsed" : "";
+        var toggleLabel = art.auto_open === false ? "展開本篇" : "收合本篇";
+
+        out += '<section class="article-toggle-card' + collapsedCls + '" id="art-' + aIdx + '">';
+        out += '  <div class="article-master-header" data-art-header="' + aIdx + '">';
+        out += '    <div>';
+        out += '      <div class="article-meta-row">';
+        out += '        <span class="ep-badge">' + esc(art.ep_id) + '</span>';
+        out += '        <span class="series-label">' + esc(art.series_tag) + '</span>';
+        out += '        <span class="date-tag">' + esc(art.date_tag) + ' · 共拆細 ' + matchedSegs.length + ' 段</span>';
+        out += '      </div>';
+        out += '      <h1 class="article-main-title">' + esc(art.title) + '</h1>';
+        out += '      <p class="article-subtitle">' + esc(art.subtitle) + '</p>';
+        out += '    </div>';
+        out += '    <div class="article-master-actions">';
+        out += '      <button class="btn btn-sm btn-gold" data-copy-art="' + aIdx + '">📑 複製本篇全文</button>';
+        out += '      <button class="btn btn-sm btn-cyan" data-toggle-art="' + aIdx + '">' + toggleLabel + '</button>';
+        out += '    </div>';
+        out += '  </div>';
+
+        out += '  <div class="article-segments-wrap">';
+        matchedSegs.forEach(function(seg) {
+          out += '    <article class="report-row" id="seg-' + esc(seg.seg_id) + '">';
+          out += '      <div class="report-header" data-seg-header="' + esc(seg.seg_id) + '">';
+          out += '        <div class="report-title-wrap">';
+          out += '          <div class="report-tags">';
+          out += '            <span class="tag-cat">[' + esc(seg.label) + ']</span>';
+          out += '            <span class="tag-id">' + esc(seg.seg_id) + ' · ' + esc(seg.pill_cat) + '</span>';
+          out += '          </div>';
+          out += '          <h2 class="report-title">' + esc(seg.title) + '</h2>';
+          out += '        </div>';
+          out += '        <div class="report-actions">';
+          out += '          <button class="btn btn-sm btn-gold" data-copy-seg="' + esc(seg.seg_id) + '">📋 複製此段發群</button>';
+          out += '          <button class="btn btn-sm seg-toggle-btn" data-toggle-seg="' + esc(seg.seg_id) + '">收合</button>';
+          out += '        </div>';
+          out += '      </div>';
+          out += '      <div class="seg-content">' + formatDisplayHtml(seg.copy_text) + '</div>';
+          out += '    </article>';
+        });
+        out += '  </div>';
+        out += '</section>';
+      });
+
+      document.getElementById("statusLeft").textContent = "📜 已自動展開 " + shownArticles + " 篇專文（共顯示 " + shownSegs + " 段群組拆細卡）";
+      if (!out) {
+        rootEl.innerHTML = '<div class="empty-box">找不到符合該關鍵字或分類的段落，請清除搜尋框或點選「全部篇章」。</div>';
+      } else {
+        rootEl.innerHTML = out;
+      }
+    }
+
+    function findSegById(segId) {
+      for (var i = 0; i < ARTICLES.length; i++) {
+        for (var j = 0; j < ARTICLES[i].segments.length; j++) {
+          if (ARTICLES[i].segments[j].seg_id === segId) return ARTICLES[i].segments[j];
+        }
+      }
+      return null;
+    }
+
+    /* 事件委派：支援外層整篇 Toggle、內層單段 Toggle、單段複製發群、整篇複製 */
+    rootEl.addEventListener("click", function(e) {
+      var copySegBtn = e.target.closest("[data-copy-seg]");
+      if (copySegBtn) {
+        e.stopPropagation();
+        var sObj = findSegById(copySegBtn.getAttribute("data-copy-seg"));
+        if (sObj) copyPlainText(sObj.copy_text, copySegBtn);
+        return;
+      }
+
+      var copyArtBtn = e.target.closest("[data-copy-art]");
+      if (copyArtBtn) {
+        e.stopPropagation();
+        var artObj = ARTICLES[+copyArtBtn.getAttribute("data-copy-art")];
+        if (artObj) copyPlainText(buildFullArticlePlain(artObj), copyArtBtn);
+        return;
+      }
+
+      var toggleArtBtn = e.target.closest("[data-toggle-art]");
+      var artHeader = e.target.closest("[data-art-header]");
+      if (toggleArtBtn || artHeader) {
+        var idx = toggleArtBtn ? toggleArtBtn.getAttribute("data-toggle-art") : artHeader.getAttribute("data-art-header");
+        var card = document.getElementById("art-" + idx);
+        if (card) {
+          card.classList.toggle("article-collapsed");
+          var b = card.querySelector("[data-toggle-art]");
+          if (b) b.textContent = card.classList.contains("article-collapsed") ? "展開本篇" : "收合本篇";
+        }
+        return;
+      }
+
+      var toggleSegBtn = e.target.closest("[data-toggle-seg]");
+      var segHeader = e.target.closest("[data-seg-header]");
+      if (toggleSegBtn || segHeader) {
+        var sid = toggleSegBtn ? toggleSegBtn.getAttribute("data-toggle-seg") : segHeader.getAttribute("data-seg-header");
+        var row = document.getElementById("seg-" + sid);
+        if (row) {
+          row.classList.toggle("collapsed");
+          var sb = row.querySelector(".seg-toggle-btn");
+          if (sb) sb.textContent = row.classList.contains("collapsed") ? "展開" : "收合";
+        }
+      }
+    });
+
+    /* 頂欄全局控制 */
+    document.getElementById("expandAllBtn").addEventListener("click", function() {
+      document.querySelectorAll(".article-toggle-card").forEach(function(c) {
+        c.classList.remove("article-collapsed");
+        var b = c.querySelector("[data-toggle-art]");
+        if (b) b.textContent = "收合本篇";
+      });
+      document.querySelectorAll(".report-row").forEach(function(r) {
+        r.classList.remove("collapsed");
+        var sb = r.querySelector(".seg-toggle-btn");
+        if (sb) sb.textContent = "收合";
+      });
+    });
+
+    document.getElementById("collapseAllBtn").addEventListener("click", function() {
+      document.querySelectorAll(".report-row").forEach(function(r) {
+        r.classList.add("collapsed");
+        var sb = r.querySelector(".seg-toggle-btn");
+        if (sb) sb.textContent = "展開";
+      });
+    });
+
+    document.getElementById("copyFullBtn").addEventListener("click", function() {
+      if (!ARTICLES.length) return;
+      copyPlainText(buildFullArticlePlain(ARTICLES[0]), this);
+    });
+
+    document.getElementById("fontBtn").addEventListener("click", function() {
+      document.body.classList.toggle("font-lg");
+      this.textContent = document.body.classList.contains("font-lg") ? "🔠 標準字" : "🔠 大字";
+    });
+
+    searchEl.addEventListener("input", renderArticles);
+
+    var topBtn = document.getElementById("backToTop");
+    window.addEventListener("scroll", function() {
+      topBtn.classList.toggle("show", window.scrollY > 250);
+    });
+    topBtn.addEventListener("click", function() {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    buildPills();
+    renderArticles();
+  })();
+  </script>
+</body>
+</html>
