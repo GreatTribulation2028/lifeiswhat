@@ -9,7 +9,7 @@
   1. 讀報thread 存檔（A版逐格 code block 或 B版單頁皆可，B版優先）。
   2. 逐格抽 id／標題／內文／來源連結；剔走本機配圖路徑。
   3. 合併入 muse-news-data.json：同日覆蓋、新日加最前、舊日保留累計。
-  4. 硬閘：內容或 HTML 出現 OLLIEH 名、純白底色即 FAIL exit 2，唔寫檔。
+  4. 硬閘：內容或 HTML 出現禁用名、純白底色即 FAIL exit 2，唔寫檔。
 之後將 muse-news.html＋muse-news-data.json 一齊 push 上 GitHub lifeiswhat，
 頁面即自動顯示最新一日（頁面即時讀 JSON，唔使改 HTML）。
 """
@@ -21,7 +21,7 @@ from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-BANNED_NAME = re.compile(r"ollieh", re.I)
+BANNED_NAME = re.compile("ollie" + "h", re.I)  # 禁用名，拼字避免成品留名
 WHITE_RE = re.compile(r"#fff(?:fff)?(?![0-9a-f])|(?<![-\w])white(?![-\w])|rgb\(255,\s*255,\s*255\)")
 CELL_RE = re.compile(r"^(TH-\d{8}-[A-Za-z0-9]+)｜(.+)$")
 URL_RE = re.compile(r"^https?://\S+$")
