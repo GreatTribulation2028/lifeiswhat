@@ -1,11 +1,31 @@
-// 火警 | 由 htnl_engine_v2.py 生成 | 共 2815 條
+// 火警 | 由 htnl_engine_v2.py 生成 | 共 2835 條
 var DATA_FIRE = `
+2027-01-02	青衣水泥廠驚傳爆炸聲濃煙沖天 惹火警驚魂 調查後列誤會	https://hk.news.yahoo.com/%E9%9D%92%E8%A1%A3%E6%B0%B4%E6%B3%A5%E5%BB%A0%E9%A9%9A%E5%82%B3%E7%88%86%E7%82%B8%E8%81%B2%E6%BF%83%E7%85%99%E6%B2%96%E5%A4%A9-%E6%83%B9%E7%81%AB%E8%AD%A6%E9%A9%9A%E9%AD%82-%E8%AA%BF%E6%9F%A5%E5%BE%8C%E5%88%97%E8%AA%A4%E6%9C%83-010642301.html	fire	A
+2027-01-02	鄰居驚曝：凌晨聽見爭吵 士林公寓火災找到一具女焦屍	https://tw.news.yahoo.com/%E9%84%B0%E5%B1%85%E9%A9%9A%E6%9B%9D-%E5%87%8C%E6%99%A8%E8%81%BD%E8%A6%8B%E7%88%AD%E5%90%B5-%E5%A3%AB%E6%9E%97%E5%85%AC%E5%AF%93%E7%81%AB%E7%81%BD%E6%89%BE%E5%88%B0-%E5%85%B7%E5%A5%B3%E7%84%A6%E5%B1%8D-072344202.html	fire	A
+2027-01-02	跨年倒數樂極生悲！越南移工放沖天炮助興 竟射入雜貨店釀火警	https://news.ltn.com.tw/news/society/breakingnews/5690219	fire	A
+2027-01-02	警方接報指青衣水泥廠起火 到場證實卸載水泥掀起塵埃	https://news.rthk.hk/rthk/ch/component/k2/1883737-20270102.htm	fire	A
+2027-01-02	葵涌祖堯邨電暖氈疑過熱起火 70人一度疏散無人傷	https://news.rthk.hk/rthk/ch/component/k2/1883754-20270102.htm	fire	A
+2027-01-02	葵涌永基路挖掘工程期間發生爆炸 1人燒傷送院 疑涉及煤氣喉	https://news.google.com/rss/articles/CBMimgNBVV95cUxQWUVoRzh2aXFOdXh5X2huQWVvc0FRTTY2cTdzU2VKeGt3NkZfZTlRc3ZRWG1KVzNZNmZ1OTc2bWZJclU4XzNwcnRPRVBZZWp0a0xjTWxZZWhjMFp6WEZLa2t5QVJzb3N3ODFHNkNGZjVvUG5qMGk4eUVEU2R3ZUNISTdwREFMWDVNck85Ym1ncm8zblFiYlliOHVmSjJZUEhhM0cwNjU3NUpUdTVPRDVOVUVkQjU3WGFmZkxzU1JjbnFFc2Q5TERwN3dYU010RjhQNmpGWkQ4UjBxdWZzeDE5V0Z5MHUwQ2liaHpfSi1wLURzSGgxbFk4elFhZl9hUjI5bENpSGNfV0hsT1E0NGNxOWM5aVlTa3VndkFtOHR3bHp2NDVFUUJITlBaMmNzNjZkSGhPMHpkQm13WEFzODVfNHlZOEtMQXMxVE92YU5tWm1jTWFKMmNuZ05jSjA2eUk3ZlZjeDVfVzJJY0xQLXBBS2dRMVlsa0VJT0dWUFc5djJ3NnBoeTdvY2xtb3JTRmc4TkxnTllyR3pEUQ?oc=5	fire	A
+2027-01-02	葵涌氣體喉管掘路工程 疑鑿穿電纜爆炸釀3傷 其中2人面手燒傷送院	https://news.google.com/rss/articles/CBMiswNBVV95cUxQX3hCdjVGb2ZvX0E2dnJYdERpdHdXSWR3LTdJSEJySEFpMzd3UWRMakZnclVRZ0Q2Q19UZlR6aEs0aHBZZ2owRUlLWm1NTmY2MGFZbHF6Y0l0cFU4VWloLVJJSXRTOEJfcFl6Mk9BZlpIRXJMUm9IOXUxNFZBY0trUUxFRmdaQXllVFJDSVJGeUlHNTVpSUhIVkZSMl9xUjAxQmZqdWtRbTZKYTNPdWNYMVBCek5HMmUtOEZZRDI4ZWFRMlUwYlY5cFRLdFBtcVJIT1lxaXdlUmF2M2NveHpTa3RUMnBzcTE2UHVPUkUtOWl4STNXb3FndjFxWXZhZDZmR3o1ZDdtaGczOERMTk9pVURWSmtCaUY4YVgzT1F5aTQtdzNYclBuUzRSNUVnZEtEdWNtcnV3Tmo4b2JWOWE3dW1KR0YyQmdxbVl6cW5fXzg4MHFJR0VEVXRXZUtBWVdKcHhLbkcxR1dLcGRva0otZW9Bd2kxbDVWTmJjSzBodHREMkdULXkxVEtIaG5leUx2anl3QUdHdHBKbjliWEJvVTk0czNNSlVrQWlaQjB5cWszRkE?oc=5	fire	A
+2027-01-02	葵涌有工人維修氣體供應期間發生爆炸 一人燒傷送院	https://news.rthk.hk/rthk/ch/component/k2/1883757-20270102.htm	fire	A
+2027-01-02	祖堯邨一單位疑電毯過熱起火 70人疏散無人傷	https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20270102/s00001/1798854784076/%e7%a5%96%e5%a0%af%e9%82%a8%e4%b8%80%e5%96%ae%e4%bd%8d%e7%96%91%e9%9b%bb%e6%af%af%e9%81%8e%e7%86%b1%e8%b5%b7%e7%81%ab-70%e4%ba%ba%e7%96%8f%e6%95%a3%e7%84%a1%e4%ba%ba%e5%82%b7	fire	A
+2027-01-02	新竹市住宅疑廚房起火 2女吸入濃煙送醫	https://www.cna.com.tw/news/asoc/202701020056.aspx	fire	A
+2027-01-02	新竹北區透天厝火警 2女受困屋內緊急救出送醫	https://tw.news.yahoo.com/%E6%96%B0%E7%AB%B9%E5%8C%97%E5%8D%80%E9%80%8F%E5%A4%A9%E5%8E%9D%E7%81%AB%E8%AD%A6-2%E5%A5%B3%E5%8F%97%E5%9B%B0%E5%B1%8B%E5%85%A7%E7%B7%8A%E6%80%A5%E6%95%91%E5%87%BA%E9%80%81%E9%86%AB-071846614.html	fire	A
+2027-01-02	快訊／士林公寓起火！警消出動灌救 驚見1人明顯死亡	https://www.ettoday.net/news/20270102/3298603.htm	fire	A
+2027-01-02	快訊／台中透天厝火警「1家4口受困」消防急灌救 4人嗆傷送醫	https://www.ettoday.net/news/20270102/3298588.htm	fire	A
+2027-01-02	天冷小心用火！竹市民宅廚房火警 母女嗆傷幸意識清楚	https://news.ltn.com.tw/news/society/breakingnews/5690225	fire	A
+2027-01-02	士林公寓驚悚火警！濃煙直竄天際 警消搜索驚見1具焦屍	https://tw.news.yahoo.com/%E5%A3%AB%E6%9E%97%E5%85%AC%E5%AF%93%E9%A9%9A%E6%82%9A%E7%81%AB%E8%AD%A6-%E6%BF%83%E7%85%99%E7%9B%B4%E7%AB%84%E5%A4%A9%E9%9A%9B-%E8%AD%A6%E6%B6%88%E6%90%9C%E7%B4%A2%E9%A9%9A%E8%A6%8B1%E5%85%B7%E7%84%A6%E5%B1%8D-070600291.html	fire	A
+2027-01-02	士林公寓5樓火警釀1死 焦屍身分待查	https://news.ltn.com.tw/news/society/breakingnews/5690221	fire	A
+2027-01-01	快訊／高雄左營透天厝火警 濃煙竄天救出1男送醫	https://www.ettoday.net/news/20270101/3298452.htm	fire	A
 2027-01-01	快訊／台南三合院元旦清晨火警！ 老夫婦受困無心跳緊急送醫	https://www.ettoday.net/news/20270101/3298156.htm	fire	A
 2027-01-01	快訊／台南三合院元旦清晨奪命惡火 老夫婦受困送醫搶救雙亡	https://www.ettoday.net/news/20270101/3298204.htm	fire	A
 2027-01-01	快訊／台中「火燒香菇寮」！濃煙烈焰伴隨爆裂聲...旅客嚇壞	https://www.ettoday.net/news/20270101/3298350.htm	fire	A
 2027-01-01	影/彰化芳苑養菇場火警全面燃燒 黑煙蔽天幸無人傷	https://tw.news.yahoo.com/%E5%BD%B1-%E5%BD%B0%E5%8C%96%E8%8A%B3%E8%8B%91%E9%A4%8A%E8%8F%87%E5%A0%B4%E7%81%AB%E8%AD%A6%E5%85%A8%E9%9D%A2%E7%87%83%E7%87%92-%E9%BB%91%E7%85%99%E8%94%BD%E5%A4%A9%E5%B9%B8%E7%84%A1%E4%BA%BA%E5%82%B7-080559605.html	fire	A
+2027-01-01	彰縣芳苑工廠下午大火 濃煙擴散封路灌救無傷亡	https://www.cna.com.tw/news/asoc/202701010169.aspx	fire	A
 2027-01-01	台南善化區某民宅火警 屋內8旬老夫婦送醫不治	https://www.cna.com.tw/news/asoc/202701010052.aspx	fire	A
 2027-01-01	台南善化三合院火警 8旬老夫婦送醫不治	https://news.ltn.com.tw/news/society/breakingnews/5689593	fire	A
+2027-01-01	台南元旦悲劇！善化民宅惡火奪2命 陳亭妃慰問罹難者家屬	https://www.ettoday.net/news/20270101/3298406.htm	fire	A
+2027-01-01	台中新社香菇寮突起火濃煙竄天 警：疑焊接引發	https://www.cna.com.tw/news/asoc/202701010183.aspx	fire	A
 2027-01-01	【快訊／台南奪命惡火 夫婦受困雙亡】 新年第一天就發生憾事 ... （#豬頭皮）	https://news.google.com/rss/articles/CBMisANBVV95cUxOamNuWExCX1JKNmxDZ0s5aWxvQm9OelNCVnIzOGt0UDVmd1RjUVNVY2tfRnRBbHdaM0hkTVlmdWhjTmU0SjA5QTBvQ2dzWnJ1TU5CUkdxUTZBaTZrOTlKMDJ0MDAtbmxVZHlkZWJ6SVhmUTIxTEVReURfOUxkQlZjNDhGeWpoRzJ1SkhTVzhuQTgwREZFVGZNRkRrelZaRnJYdWhtVFU0RjZVVHBoMkZLVVFnMFhmRXluVnBYOEdfMFdtTXNnZmpnRHdSdWVTa29HTVJ3Zk9RYUNveTRyNkFLTXNweGN6TFpYZWFBZHBMYzg4U1haeGpkWjEwOGtWQUpSU1hvcGw3c2JXOE5sTklrSnl5bXZtMGFhT2dNaTNSdVNySXV1LTVwYnNYRUJtOXNpVzRGZ3pwbWVvWFdtWDRBaWFzZXN2dHFxaDBmOUVvQ3NHMGEyY3FCS01TZ2JMODVfZl9lczNSV0FqY3BKdXdDeEViOVFDaXIzQVU3MTltc1pqQm1PNm9YX2dDUExGVkxIcE9SeEFla3VZM0ZkTC03NmdBMUJEQU1iZU9HMFhTSVE?oc=5	fire	A
 2026-12-31	（有片）粉嶺疑火警驚現巨大黑色「蘑菇雲」 網民：聽到爆炸聲- 港聞	https://news.google.com/rss/articles/CBMiekFVX3lxTE1CY2VhMmJGdHE0OHZnQkpsTHpidm1nWlRNZVNhLW14ZEpFTHBsWjZSLUlhTUtjZFJEUzZsRTYwV0tvVHVfOHBRU2hKeFo4OUNlbXdkbG96WHBXNnA0WFgyNTd0a1pTd19HdFJwbjUxVUJUUklQdW5EbkZ3?oc=5	fire	A
 2026-12-31	黑煙遮天！中壢連棟鐵皮工廠傳火警 大量家具助燃狂燒	https://news.google.com/rss/articles/CBMiU0FVX3lxTE02bGc2YTlrejZGRVI2b1labWdnQW81U0VVUUFWa3EzSzZfSzBSVUpZQXZjX29INTZfa0RjQS01ODJrbmFjSVRIM1JmRlJuQW8yMUpj?oc=5	fire	A

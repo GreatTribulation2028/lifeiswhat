@@ -1,5 +1,6 @@
-// 宗教 | 由 htnl_engine_v2.py 生成 | 共 152 條
+// 宗教 | 由 htnl_engine_v2.py 生成 | 共 153 條
 var DATA_RELIGION = `
+2027-01-01	針對今(1)日的滋擾騷亂事件台中清真寺嚴厲譴責不法份子涉嫌勾串境外勢力、破壞社會秩序、打壓宗教自由 - 墨新聞-MORE News	https://news.google.com/rss/articles/CBMiQkFVX3lxTE04LXFBWDduWFBfYW9xRFZoM0NzMmxKLXFybEZPc1RfaS1CZ3EyLWVmN3RfSldxTHpSV3Bobm1KSDZyUQ?oc=5	religion	A
 2026-12-30	蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿	https://www.bbc.com/zhongwen/articles/cm7998yzp207o/trad?at_medium=RSS&at_campaign=rss	religion	A
 2026-12-30	埃蘭斯樞機逝世，教宗讚揚他深愛教會、為福音服務- 梵蒂岡新聞網	https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNklxcEFpdG1qN3RKZkZPX0ZxNzRJdDZEUzJQVWh5djNTaHYtcW4tLThJVG54ek1pLVFuTjZuR3RKV09QNER5QjJmR1RhMnZGU243VzlhQ3pzSzU5cU1rd29nOWJoNFRYQ2QxcWVyUklzMHA0YWU0aXR0SUlGcGtTblMwYjNQQlpPSTlGeDBsRmFOLXpFYk1HZXdodUVKcld5SzFiSkVVNWZXQQ?oc=5	religion	B
 2026-12-30	埃蘭斯樞機逝世，教宗讚揚他深愛教會、為福音服務- 主業團	https://news.google.com/rss/articles/CBMiswFBVV95cUxOcjlQOFhFQnNoRGdsRTZweHYzU0hhRHNWNUc0M19xSjA1WjRhN0NpaXVhaURzREhLbGhpOWxkS2VoWndxUXlhMWRFWjNpcmRXLVdrMEpnTThBM3AwVWV4ZkwtYlJZcGNWYXRUQ2E3VVVOLVBqNS1DcGltSHB2NnJqUno1RDNjWEl0dmpLZl9ZQndpaTFWemsxRUtOVWtTbjhBaHI2MmVadDhHVi1sZDkycFVDdw?oc=5	religion	B
